@@ -1,0 +1,199 @@
+#!/usr/bin/env node
+import { readFile } from "node:fs/promises";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+import { enrichProject, reproducibilityStatus } from "./enrich-lib.mjs";
+import { createMemorySeed, handleGapApi } from "../functions/_lib/gap-api.js";
+import { hashStamp, merkleRoot } from "../functions/_lib/stamp.js";
+import { readJson } from "./lib.mjs";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const errors = [];
+
+function assert(condition, message) {
+  if (!condition) errors.push(message);
+}
+
+const data = await readJson(join(ROOT, "data", "projects.json"));
+const translations = await readJson(join(ROOT, "data", "translations.json"));
+const seed = await readJson(join(ROOT, "data", "gaps-seed.json"));
+const projects = data.projects || [];
+
+assert(projects.length >= 60, "expected seeded projects");
+assert(projects.every((project) => /^AB-#\d{5}$/.test(project.ab_id || "")), "every project needs a permanent ab_id");
+assert(new Set(projects.map((project) => project.ab_id)).size === projects.length, "project ab_id values must be unique");
+assert(
+  projects.every((project) => project.reproducibility_status),
+  "every project needs reproducibility_status",
+);
+assert(
+  ["verified_build", "schematics_only", "active", "archived"].every((status) =>
+    projects.some((project) => project.reproducibility_status === status),
+  ),
+  "seed data should cover all reproducibility statuses",
+);
+
+const oshw = projects.filter((project) => project.source === "oshwhub");
+assert(oshw.length >= 20, `expected 20 OSHWHub entries, got ${oshw.length}`);
+for (const project of oshw) {
+  assert(translations[project.id], `missing translation for ${project.id}`);
+  assert(!/[\u4e00-\u9fff]/.test(project.name), `${project.id} English name still Chinese`);
+  assert(!/[\u4e00-\u9fff]/.test(project.tagline), `${project.id} English tagline still Chinese`);
+  assert(project.name_zh && /[\u4e00-\u9fff]/.test(project.name_zh), `${project.id} missing Chinese original`);
+  assert(project.source_language === "bilingual", `${project.id} should be bilingual`);
+}
+
+assert(
+  reproducibilityStatus({ source: "official", updated_at: "2026-12-01", deliverables: ["docs"] }) === "verified_build",
+  "official products should be verified_build",
+);
+assert(
+  reproducibilityStatus({
+    source: "github",
+    updated_at: "2020-01-01",
+    deliverables: ["code"],
+  }) === "archived",
+  "stale projects should be archived",
+);
+assert(
+  reproducibilityStatus({
+    source: "oshwhub",
+    updated_at: "2026-05-30",
+    deliverables: ["docs", "pcb_bom"],
+  }) === "schematics_only",
+  "pcb-only entries should be schematics_only",
+);
+
+const enriched = enrichProject(
+  {
+    id: "oshwhub-ed6510c40a904eb7989568cd8f45866c",
+    name: "4轴CNC/3D打印主板，支持蓝牙和Wifi，支持脱机",
+    tagline: "4轴CNC主板",
+    tagline_zh: "4轴CNC主板",
+    source: "oshwhub",
+    deliverables: ["docs", "pcb_bom"],
+    updated_at: "2026-05-30",
+  },
+  translations,
+);
+assert(enriched.name.startsWith("4-Axis"), "enrich should apply English OSHWHub title");
+
+createMemorySeed(seed);
+const getGaps = await handleGapApi(new Request("http://ab.local/api/gaps"), {}, seed);
+const gapsBody = await getGaps.json();
+assert(getGaps.status === 200, "GET /api/gaps should succeed");
+assert(getGaps.headers.get("x-ratelimit-limit") === "20", "gap API should send rate-limit headers");
+assert(gapsBody.disclaimer.includes("未收录不代表不存在"), "gap board needs trust disclaimer");
+assert(gapsBody.wishes.some((wish) => wish.seed), "seed wishes should be marked");
+
+const pii = await handleGapApi(
+  new Request("http://ab.local/api/search-log", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ query: "me@example.com", hit_count: 0 }),
+  }),
+  {},
+  seed,
+);
+const piiBody = await pii.json();
+assert(piiBody.stored === false, "PII queries must not be stored");
+
+const logged = await handleGapApi(
+  new Request("http://ab.local/api/search-log", {
+    method: "POST",
+    headers: { "content-type": "application/json", "x-forwarded-for": "203.0.113.9" },
+    body: JSON.stringify({ query: "offline translator glasses", hit_count: 0 }),
+  }),
+  {},
+  seed,
+);
+assert((await logged.json()).stored === true, "anonymous search log should store");
+
+const wish = await handleGapApi(
+  new Request("http://ab.local/api/wishes", {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ idea: "Open modular e-ink badge" }),
+  }),
+  {},
+  seed,
+);
+const wishBody = await wish.json();
+assert(wishBody.wish?.id, "wish submit should return an id");
+assert(wishBody.wish?.stamp_id === "AB-#00007" || /^AB-#\d{5}$/.test(wishBody.wish?.stamp_id || ""), "wish should receive a sequential stamp id");
+assert(/^[0-9a-f]{64}$/.test(wishBody.wish?.sha256 || ""), "wish stamp should include sha256");
+assert(wishBody.wish?.external_claim_status === "none", "v2 claim field should stay reserved");
+const expectedHash = await hashStamp(
+  wishBody.wish.stamp_id,
+  wishBody.wish.idea,
+  wishBody.wish.description,
+  wishBody.wish.stamp_timestamp,
+);
+assert(expectedHash === wishBody.wish.sha256, "stamp hash must be deterministic");
+
+const stampGet = await handleGapApi(
+  new Request(`http://ab.local/api/stamps/${encodeURIComponent(wishBody.wish.stamp_id)}`),
+  {},
+  seed,
+);
+const stampBody = await stampGet.json();
+assert(stampGet.status === 200, "stamp verification endpoint should succeed");
+assert(stampBody.sha256 === wishBody.wish.sha256, "stamp verification should return the same hash");
+assert(stampBody.anchor_label === "Pending Daily Anchor", "new stamps start pending daily anchor");
+
+const merkle = await merkleRoot(["aa".repeat(32), "bb".repeat(32), "cc".repeat(32)]);
+assert(/^[0-9a-f]{64}$/.test(merkle.root), "merkle root should be sha256 hex");
+
+const vote = await handleGapApi(
+  new Request(`http://ab.local/api/wishes/${wishBody.wish.id}/upvote`, { method: "POST" }),
+  {},
+  seed,
+);
+assert((await vote.json()).wish.votes === 2, "upvote should increment");
+
+const claim = await handleGapApi(
+  new Request(`http://ab.local/api/wishes/${wishBody.wish.id}/claim`, {
+    method: "POST",
+    headers: { "content-type": "application/json" },
+    body: JSON.stringify({ url: "https://example.com/build" }),
+  }),
+  {},
+  seed,
+);
+assert((await claim.json()).wish.claims.length === 1, "claim should store a URL");
+
+let limited = false;
+for (let i = 0; i < 25; i += 1) {
+  const response = await handleGapApi(
+    new Request("http://ab.local/api/wishes", {
+      method: "POST",
+      headers: { "content-type": "application/json", "x-forwarded-for": "198.51.100.7" },
+      body: JSON.stringify({ idea: `rate limit probe ${i}` }),
+    }),
+    {},
+    seed,
+  );
+  if (response.status === 429) limited = true;
+}
+assert(limited, "wish API should rate-limit");
+
+const index = await readJson(join(ROOT, "public", "index.json"));
+assert(index.projects.every((project) => project.reproducibility_status), "index.json missing reproducibility_status");
+assert(index.projects.every((project) => /^AB-#\d{5}$/.test(project.ab_id || "")), "index.json missing ab_id");
+assert(new Set(index.projects.map((project) => project.ab_id)).size === index.projects.length, "ab_id values must be unique");
+assert(index.endpoints?.gaps === "/gaps", "index.json missing gaps endpoint");
+
+const skill = await readFile(join(ROOT, "public", "SKILL.md"), "utf8");
+assert(skill.includes("check_idea") && skill.includes("get_gap_board"), "SKILL.md missing tools");
+
+const mcp = await readFile(join(ROOT, "mcp", "src", "index.ts"), "utf8");
+assert(mcp.includes("check_idea") && mcp.includes("get_gap_board"), "MCP source missing tools");
+assert(mcp.includes("stamp_id") && mcp.includes("sha256"), "MCP gap board should expose stamp fields");
+assert(mcp.includes("ab_id"), "MCP results should expose ab_id");
+
+if (errors.length) {
+  console.error(errors.join("\n"));
+  process.exit(1);
+}
+
+console.log(`Tests passed: ${projects.length} entries, ${oshw.length} bilingual OSHWHub records, gap API + schema checks`);

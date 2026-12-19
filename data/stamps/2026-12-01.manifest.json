@@ -1,0 +1,49 @@
+{
+  "day": "2026-12-01",
+  "stamp_count": 1,
+  "merkle_root": "7fdb09c1c3940ac4af138046ada15066ef2a97b914172d7e25be1b61f157066f",
+  "anchor_status": "anchored",
+  "ots_path": "stamps/2026-12-01.ots",
+  "calendars": [
+    {
+      "calendar": "https://alice.btc.calendar.opentimestamps.org",
+      "ok": true,
+      "status": 200,
+      "proof_bytes": 242
+    },
+    {
+      "calendar": "https://bob.btc.calendar.opentimestamps.org",
+      "ok": true,
+      "status": 200,
+      "proof_bytes": 205
+    },
+    {
+      "calendar": "https://finney.calendar.eternitywall.com",
+      "ok": true,
+      "status": 200,
+      "proof_bytes": 156
+    }
+  ],
+  "stamps": [
+    {
+      "stamp_id": "AB-#00001",
+      "wish_id": "seed-open-fpv-goggles",
+      "title": "Open-source FPV goggles under $100 with replaceable optics",
+      "description": "百元内可换光学模组的开源FPV眼镜",
+      "timestamp": "2026-12-01T00:00:00.000Z",
+      "sha256": "7fdb09c1c3940ac4af138046ada15066ef2a97b914172d7e25be1b61f157066f",
+      "anchor_status": "pending_daily_anchor",
+      "anchor_label": "Pending Daily Anchor",
+      "merkle": {
+        "day": "2026-12-01",
+        "root": "7fdb09c1c3940ac4af138046ada15066ef2a97b914172d7e25be1b61f157066f",
+        "leaf_index": 0,
+        "leaf": "7fdb09c1c3940ac4af138046ada15066ef2a97b914172d7e25be1b61f157066f",
+        "proof": [],
+        "ots_path": "stamps/2026-12-01.ots"
+      },
+      "external_claim_status": "none"
+    }
+  ],
+  "generated_at": "2026-12-19T12:45:43.864Z"
+}

@@ -1,0 +1,35 @@
+/index.json
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+  X-RateLimit-Limit: 120
+  X-Content-Type-Options: nosniff
+
+/llms.txt
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+  X-RateLimit-Limit: 120
+
+/llms-full.txt
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+  X-RateLimit-Limit: 120
+
+/SKILL.md
+  Cache-Control: public, max-age=300, stale-while-revalidate=86400
+  X-RateLimit-Limit: 120
+
+/gaps
+  Cache-Control: public, max-age=60
+
+/gaps.json
+  Cache-Control: public, max-age=60, stale-while-revalidate=600
+  X-RateLimit-Limit: 120
+
+/api/gaps
+  Cache-Control: no-store
+  X-RateLimit-Limit: 120
+
+/api/stamps/*
+  Cache-Control: public, max-age=30
+  X-RateLimit-Limit: 120
+
+/api/*
+  Cache-Control: no-store
+  X-RateLimit-Limit: 20

@@ -1,0 +1,132 @@
+{
+  "domains": ["Hardware", "Software", "Hybrid"],
+  "access": ["Free", "Paid Kit", "Freemium", "Paid"],
+  "colors": {
+    "Hardware": "#FF4D00",
+    "Software": "#2563EB",
+    "Hybrid": "#059669",
+    "Commercial": "#7C3AED",
+    "Paid": "#D97706"
+  },
+  "pricing": [
+    "Free Open-Source",
+    "Open-Source + Paid Kit",
+    "Freemium",
+    "Paid / Commercial"
+  ],
+  "deliverables": ["code", "pcb_bom", "cad_3d", "firmware", "buyable_kit", "docs"],
+  "categories": [
+    {
+      "id": "robotics-drones",
+      "name": "Robotics & Drones",
+      "name_zh": "机器人与无人机",
+      "aliases": ["robot", "robotics", "drone", "uav", "机器人", "无人机"],
+      "subcategories": [
+        { "name": "Quadrupeds", "name_zh": "四足机器人", "aliases": ["quadruped", "robot dog", "四足", "机器狗"] },
+        { "name": "FPV & Teleop", "name_zh": "穿越机与遥控", "aliases": ["fpv", "teleop", "穿越机", "betaflight"] },
+        { "name": "Autopilots & Flight Stacks", "name_zh": "飞控与自动驾驶", "aliases": ["autopilot", "px4", "ardupilot", "飞控"] },
+        { "name": "Arms & Manipulators", "name_zh": "机械臂", "aliases": ["robot arm", "manipulator", "机械臂"] },
+        { "name": "Mobile Robots & SLAM", "name_zh": "移动机器人与SLAM", "aliases": ["slam", "amr", "turtlebot", "移动机器人"] },
+        { "name": "Simulation & ROS", "name_zh": "仿真与ROS", "aliases": ["ros", "gazebo", "webots", "仿真"] }
+      ]
+    },
+    {
+      "id": "ai-agents",
+      "name": "AI & Agents",
+      "name_zh": "AI与智能体",
+      "aliases": ["ai", "llm", "agent", "人工智能", "大模型", "智能体"],
+      "subcategories": [
+        { "name": "Local LLM", "name_zh": "本地大模型", "aliases": ["local llm", "llama", "ollama", "本地大模型", "离线模型"] },
+        { "name": "Speech & Audio AI", "name_zh": "语音AI", "aliases": ["whisper", "asr", "tts", "语音识别"] },
+        { "name": "Coding Agents", "name_zh": "编程智能体", "aliases": ["coding agent", "aider", "编程助手"] },
+        { "name": "Agent Frameworks", "name_zh": "智能体框架", "aliases": ["agent framework", "langchain", "crewai"] },
+        { "name": "Image & Video Models", "name_zh": "图像与视频模型", "aliases": ["stable diffusion", "comfyui", "文生图"] }
+      ]
+    },
+    {
+      "id": "audio-synth",
+      "name": "Audio & Synth",
+      "name_zh": "音频与合成器",
+      "aliases": ["synth", "audio", "eurorack", "合成器", "音频"],
+      "subcategories": [
+        { "name": "Software Synths", "name_zh": "软件合成器", "aliases": ["synthesizer", "vst", "软件合成器"] },
+        { "name": "Eurorack & Hardware Synths", "name_zh": "模块合成器", "aliases": ["eurorack", "daisy", "模块合成器"] },
+        { "name": "Music Programming", "name_zh": "音乐编程", "aliases": ["live coding", "supercollider", "音乐编程"] },
+        { "name": "DAW & Mixers", "name_zh": "音频工作站", "aliases": ["daw", "mixer", "混音"] }
+      ]
+    },
+    {
+      "id": "embedded-iot",
+      "name": "Embedded & IoT",
+      "name_zh": "嵌入式与物联网",
+      "aliases": ["embedded", "iot", "mcu", "esp32", "嵌入式", "物联网"],
+      "subcategories": [
+        { "name": "MCU SDKs & RTOSes", "name_zh": "单片机与实时系统", "aliases": ["rtos", "sdk", "单片机"] },
+        { "name": "Mesh & Radio", "name_zh": "组网与无线电", "aliases": ["mesh", "lora", "meshtastic", "无线电"] },
+        { "name": "Dev Boards", "name_zh": "开发板", "aliases": ["dev board", "开发板", "raspberry pi"] },
+        { "name": "Firmware Frameworks", "name_zh": "固件框架", "aliases": ["firmware", "micropython", "固件"] }
+      ]
+    },
+    {
+      "id": "developer-tools",
+      "name": "Developer Tools",
+      "name_zh": "开发者工具",
+      "aliases": ["devtools", "editor", "cli", "开发者工具"],
+      "subcategories": [
+        { "name": "Editors & IDEs", "name_zh": "编辑器", "aliases": ["editor", "ide", "neovim", "编辑器"] },
+        { "name": "CLI Utilities", "name_zh": "命令行工具", "aliases": ["cli", "terminal", "命令行"] },
+        { "name": "EDA & PCB", "name_zh": "电路设计", "aliases": ["kicad", "pcb", "eda", "电路"] },
+        { "name": "Build & Workflow", "name_zh": "构建与工作流", "aliases": ["build", "workflow", "构建"] }
+      ]
+    },
+    {
+      "id": "3d-fabrication",
+      "name": "3D & Fabrication",
+      "name_zh": "3D与制造",
+      "aliases": ["3d printing", "cnc", "cad", "3d打印", "制造"],
+      "subcategories": [
+        { "name": "Slicers", "name_zh": "切片软件", "aliases": ["slicer", "切片"] },
+        { "name": "Printer Firmware", "name_zh": "打印机固件", "aliases": ["klipper", "marlin", "打印机固件"] },
+        { "name": "CAD", "name_zh": "CAD建模", "aliases": ["cad", "freecad", "openscad", "建模"] },
+        { "name": "Printers & Motion", "name_zh": "打印机与运动控制", "aliases": ["voron", "3d printer", "打印机"] },
+        { "name": "Printable Models", "name_zh": "可打印模型", "aliases": ["stl", "printables", "模型"] }
+      ]
+    },
+    {
+      "id": "optics-wearables",
+      "name": "Optics & Wearables",
+      "name_zh": "光学与可穿戴",
+      "aliases": ["wearable", "glasses", "watch", "可穿戴", "眼镜"],
+      "subcategories": [
+        { "name": "Smart Glasses", "name_zh": "智能眼镜", "aliases": ["smart glasses", "ar glasses", "智能眼镜"] },
+        { "name": "Open Watches", "name_zh": "开源手表", "aliases": ["watch", "e-ink", "开源手表"] },
+        { "name": "Health Sensors", "name_zh": "健康传感", "aliases": ["emg", "ppg", "健康传感"] },
+        { "name": "Handhelds & Badges", "name_zh": "掌机与徽章", "aliases": ["handheld", "badge", "掌机"] }
+      ]
+    },
+    {
+      "id": "home-automation",
+      "name": "Home & Automation",
+      "name_zh": "家居与自动化",
+      "aliases": ["home assistant", "smart home", "智能家居", "自动化"],
+      "subcategories": [
+        { "name": "Home Hubs", "name_zh": "家居中枢", "aliases": ["home assistant", "hub", "中枢"] },
+        { "name": "Device Firmware", "name_zh": "设备固件", "aliases": ["esphome", "tasmota", "设备固件"] },
+        { "name": "Radios & Bridges", "name_zh": "无线桥接", "aliases": ["zigbee", "zwave", "bridge", "桥接"] },
+        { "name": "Vision & Security", "name_zh": "视觉与安防", "aliases": ["nvr", "frigate", "安防"] }
+      ]
+    },
+    {
+      "id": "media-video",
+      "name": "Media & Video",
+      "name_zh": "媒体与视频",
+      "aliases": ["video", "media", "streaming", "视频", "媒体"],
+      "subcategories": [
+        { "name": "Capture & Streaming", "name_zh": "采集与直播", "aliases": ["obs", "streaming", "直播"] },
+        { "name": "Edit & Transcode", "name_zh": "剪辑与转码", "aliases": ["ffmpeg", "nle", "剪辑"] },
+        { "name": "Media Libraries", "name_zh": "媒体库", "aliases": ["jellyfin", "immich", "媒体库"] },
+        { "name": "3D & Motion", "name_zh": "三维与动画", "aliases": ["blender", "animation", "动画"] }
+      ]
+    }
+  ]
+}

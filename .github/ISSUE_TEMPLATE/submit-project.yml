@@ -1,0 +1,70 @@
+name: Submit a project or product
+description: Suggest a hardware, software, hybrid, or commercial entry for AlreadyBuild (AB). Automated crawling remains primary.
+title: "[Submit]: "
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        AlreadyBuild is a pure redirection index. We store metadata and link to the original URL. We do not host source code, PCBs, or files.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Project or product name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Original URL
+      description: Direct URL to the original project, repo, or product page
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: tagline
+    attributes:
+      label: One-sentence English summary
+    validations:
+      required: true
+  - type: textarea
+    id: tagline_zh
+    attributes:
+      label: Concise Chinese summary
+      description: Optional, but helpful for bilingual search
+  - type: dropdown
+    id: domain
+    attributes:
+      label: Domain
+      options:
+        - Hardware
+        - Software
+        - Hybrid
+    validations:
+      required: true
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      options:
+        - Free Open-Source
+        - Open-Source + Paid Kit
+        - Freemium
+        - Paid / Commercial
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License
+      placeholder: MIT, Apache-2.0, GPL-3.0, Proprietary
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: Robotics & Drones, AI & Agents, Audio & Synth...
+  - type: textarea
+    id: notes
+    attributes:
+      label: Why should builders check this before reinventing it?

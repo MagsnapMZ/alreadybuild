@@ -1,0 +1,13 @@
+node_modules/
+dist/
+mcp/dist/
+mcp/node_modules/
+data/cache/
+data/runtime/
+.wrangler/
+.DS_Store
+*.log
+.env
+.env.*
+.vite/
+coverage/

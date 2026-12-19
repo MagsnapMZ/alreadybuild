@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# AI agents: start here
+# /llms.txt
+# /llms-full.txt
+# /index.json
+# /SKILL.md

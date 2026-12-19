@@ -1,0 +1,29 @@
+# AlreadyBuild (AB) — Cloudflare Pages
+# Build command: npm run build
+# Output directory: dist
+# Functions directory: functions/
+# Local: npm run build && npx wrangler pages dev dist
+#
+# After Max confirms publish:
+# 1. Create a KV namespace and paste its id below.
+# 2. Optional: create D1 database `alreadybuild`, apply schema.sql, paste database_id.
+# 3. Bind alreadybuild.com to the Pages project.
+# 4. Schedule `npm run anchor-stamps` once per UTC day after publish.
+
+name = "alreadybuild"
+pages_build_output_dir = "./dist"
+compatibility_date = "2026-12-19"
+
+[observability]
+enabled = true
+
+# Uncomment after creating production bindings. Functions fall back to
+# in-memory storage when these are absent, which is the local/dev path.
+# [[kv_namespaces]]
+# binding = "AB_KV"
+# id = "REPLACE_WITH_KV_NAMESPACE_ID"
+
+# [[d1_databases]]
+# binding = "AB_D1"
+# database_name = "alreadybuild"
+# database_id = "REPLACE_WITH_D1_DATABASE_ID"

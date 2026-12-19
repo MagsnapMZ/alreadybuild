@@ -1,0 +1,51 @@
+{
+  "started_at": "2026-12-19T12:06:18.666Z",
+  "sources": {
+    "github_curated": {
+      "requested": 85,
+      "kept": 84,
+      "missing": []
+    },
+    "github_discovery": {
+      "kept": 66
+    },
+    "crowdsupply": {
+      "kept": 0,
+      "error": "unavailable (403); adapter remains ready for unblocked environments"
+    },
+    "tindie": {
+      "kept": 10,
+      "total": 21307
+    },
+    "printables": {
+      "kept": 7
+    },
+    "hackaday": {
+      "mode": "html",
+      "kept": 8
+    },
+    "commercial": {
+      "requested": 43,
+      "kept": 43
+    },
+    "oshwhub": {
+      "kept": 20
+    }
+  },
+  "skipped": [
+    {
+      "source": "github",
+      "id": "microsoft/autogen",
+      "reason": "archived"
+    }
+  ],
+  "verified_urls": 237,
+  "failed_urls": [],
+  "finished_at": "2026-12-19T12:06:53.645Z",
+  "count": 237,
+  "daily_picks": [
+    "github-petoicamp-opencat-quadruped-robot",
+    "github-meshtastic-firmware",
+    "github-ggml-org-llama-cpp"
+  ]
+}

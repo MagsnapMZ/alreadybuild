@@ -1,0 +1,501 @@
+# AlreadyBuild (AB)
+
+> Don't burn tokens rebuilding what's already built. Check AB first.
+
+**Before you build anything, check AlreadyBuild.**
+
+AlreadyBuild is a **pure redirection index**. It stores structured metadata and sends every visitor to the original project or product URL. This repository does **not** host third-party source code, PCBs, firmware blobs, or binaries.
+
+Ask your AI: **“I have an idea for X — check AB first.”**
+
+## Ask Your AI to Check AB
+
+Universal prompt:
+
+```
+Before building anything, check AlreadyBuild (AB) at /llms.txt and /index.json to see if a hardware, software, hybrid, or commercial product already exists for: [your idea]
+```
+
+AI endpoints:
+
+- [`/llms.txt`](./public/llms.txt) — short agent overview
+- [`/llms-full.txt`](./public/llms-full.txt) — full machine-readable catalog
+- [`/index.json`](./public/index.json) — structured API
+- [`/SKILL.md`](./public/SKILL.md) — installable agent skill
+- [`mcp/`](./mcp/) — read-only MCP server (`search_alreadybuild`, `check_idea`, `list_categories`, `get_daily_picks`, `get_gap_board`)
+- Gap Board / Wish Wall: `/gaps`
+- Search log: `POST /api/search-log` (anonymized, no login, zero PII)
+- Idea Stamp / 创意出生证: each Wish Wall idea gets `AB-#00042`, a UTC timestamp, and a SHA-256 hash
+- Verify a stamp: `/api/stamps/:id` · Daily Merkle anchor: `npm run anchor-stamps`
+
+## Scope
+
+- **Hardware** — boards, robots, instruments, wearables, printers
+- **Software** — tools, models, firmware hosts, creative apps
+- **Hybrid** — projects that ship both hardware and software
+- **Commercial / Paid** — products and tools a builder should know already exist
+
+Indexed entries: **237** · Generated: 2026-12-19T12:06:53.641Z
+
+## Daily Picks
+
+- **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — Run a local LLM on a laptop with one lean inference engine. · Software · Free
+- **[Meshtastic](https://github.com/meshtastic/firmware)** — Turn cheap LoRa boards into an off-grid mesh network. · Hybrid · Free
+- **[OpenCat](https://github.com/PetoiCamp/OpenCat-Quadruped-Robot)** — An open robot dog you can rebuild, retrain, and film. · Hybrid · Paid Kit
+
+## Index
+
+### Hardware
+
+#### Robotics & Drones / 机器人与无人机
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [Boston Dynamics Spot](https://www.bostondynamics.com/products/spot) | Commercial agile mobile robot for inspection, mapping, and research. | Paid | verified_build | Proprietary | 0 | official |
+| [DJI](https://www.dji.com/) | Consumer and professional drones, gimbals, and aerial imaging systems. | Paid | verified_build | Proprietary | 0 | official |
+| [Unitree Go2](https://www.unitree.com/go2) | Buyable quadruped robot dog with onboard sensing and developer access. | Paid | verified_build | Proprietary | 0 | official |
+
+#### Audio & Synth / 音频与合成器
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [Elektron](https://www.elektron.se/) | Hardware grooveboxes, synthesizers, and sequencers for electronic music. | Paid | verified_build | Proprietary | 0 | official |
+
+#### Embedded & IoT / 嵌入式与物联网
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [3D Printer Filament Dryer](https://oshwhub.com/double_mumu/3d-printing-consumables-drying-b) | Heated filament dry box with live temperature and humidity readout, 45–70°C range, and 0–72 hour timers. | Free | archived | CC BY-NC-SA 3.0 | 270 | oshwhub |
+| [Arduino](https://store.arduino.cc/) | Official Arduino boards, kits, and education hardware storefront. | Paid Kit | verified_build | See project | 0 | official |
+| [Seeed Studio](https://www.seeedstudio.com/) | Hardware marketplace and manufacturer for IoT modules, kits, and custom boards. | Paid | verified_build | See project | 0 | official |
+
+#### Developer Tools / 开发者工具
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [AI Smart Bluetooth Earphones](https://www.tindie.com/products/adz1122/ai-smart-bluetooth-earphones/) | AI Smart Bluetooth Earphones is a commercial hardware product from Maker go on Tindie. | Paid | verified_build | Proprietary | 0 | tindie |
+| [ECM50-A Series Industrial Computer](https://www.tindie.com/products/luckybot/ecm50-a-series-industrial-computer/) | ECM50-A Series Industrial Computer is a commercial hardware product from luckybot on Tindie. | Paid | verified_build | Proprietary | 0 | tindie |
+| [NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module](https://www.tindie.com/products/luckybot/ne2-s1w-series-serial-to-ethernetwifi-smd-module/) | NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module is a commercial hardware product from luckybot on Tindie. | Paid | verified_build | Proprietary | 0 | tindie |
+
+#### 3D & Fabrication / 3D与制造
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [Voron-2](https://github.com/VoronDesign/Voron-2) | Voron 2 CoreXY 3D Printer design | Free | schematics_only | GPL-3.0 | 4645 | github |
+| [Goblin FPV Drone](https://www.printables.com/model/396395-goblin-fpv-drone) | A fully 3D printed 3" drone that stands out in one way and one way only: s e x i n e s s | Free | schematics_only | Creative Commons — Attribution  — Noncommercial | 1975 | printables |
+| [Dragonfly FPV Drone](https://www.printables.com/model/481521-dragonfly-fpv-drone) | A fully 3D printable and modular 5 inch quad that's quite good at everything, but most notably s e x i n e s s. | Free | schematics_only | Creative Commons — Attribution  — Noncommercial | 1016 | printables |
+| [Wraith FPV Drone](https://www.printables.com/model/1068065-wraith-fpv-drone) | A fully 3D printed 4" drone that stands out in one way and one way only: s e x i n e s s. | Free | schematics_only | Creative Commons — Attribution  — Noncommercial | 735 | printables |
+| [Nighthawk & Phoenix FPV Drone](https://www.printables.com/model/518729-nighthawk-phoenix-fpv-drone) | (Outdated model) fully 3D printed and fully modular 5" FPV drone. | Free | schematics_only | Creative Commons — Attribution  — Noncommercial | 601 | printables |
+| [Otto DIY Quadruped robot](https://www.printables.com/model/167324-otto-diy-quadruped-robot) | A great mix of 2 great opensource robots Otto and Kame, giving the ability to move around in a more dynamic way. | Free | schematics_only | Creative Commons — Attribution  — Share Alike | 224 | printables |
+| [Poor Mini Kame - 8 DOF Quadruped Robot](https://www.printables.com/model/76672-poor-mini-kame-8-dof-quadruped-robot) | I modify pieces to fit Tower Pro Sg90 servos, the original pieces didn`t fir correctly. | Free | archived | Creative Commons — Attribution  — Share Alike | 41 | printables |
+| [LMN 3 - DIY Synthesizer case files](https://www.printables.com/model/281059-lmn-3-diy-synthesizer-case-files) | LMN 3 Synthesizer DAW inspired by the OP-1 See: https://github.com/FundamentalFrequency | Free | archived | Creative Commons — Attribution  — Noncommercial  —  NoDerivatives | 34 | printables |
+| [Bambu Lab](https://us.store.bambulab.com/) | High-speed enclosed 3D printers and the Bambu software stack for desktop fabrication. | Paid | verified_build | Proprietary | 0 | official |
+| [Formlabs](https://www.formlabs.com/) | Professional SLA and SLS 3D printers for engineering and production. | Paid | verified_build | Proprietary | 0 | official |
+| [Prusa Research](https://www.prusa3d.com/) | Open-friendly desktop 3D printers, kits, and the Prusa print ecosystem. | Paid | verified_build | Proprietary | 0 | official |
+
+#### Optics & Wearables / 光学与可穿戴
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) | Spatial computer with high-resolution passthrough and eye/hand input. | Paid | verified_build | Proprietary | 0 | official |
+| [XREAL](https://www.xreal.com/) | Consumer AR glasses for media, gaming, and spatial display. | Paid | verified_build | Proprietary | 0 | official |
+
+#### Home & Automation / 家居与自动化
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [BP-2HA Bluetooth Proxy for Home Assistant](https://www.tindie.com/products/steche/bp-2ha-bluetooth-proxy-for-home-assistant/) | BP-2HA Bluetooth Proxy for Home Assistant is a commercial hardware product from Home automation devices for Home Assistant on Tindie. | Paid | verified_build | Proprietary | 0 | tindie |
+| [Speaker Dock for Home Assistant Voice PE](https://www.tindie.com/products/pnbgadgets/speaker-dock-for-home-assistant-voice-pe/) | Speaker Dock for Home Assistant Voice PE is a commercial hardware product from PNB Gadgets on Tindie. | Paid | verified_build | Proprietary | 0 | tindie |
+
+### Software
+
+#### Robotics & Drones / 机器人与无人机
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [cartographer](https://github.com/cartographer-project/cartographer) | Cartographer is a system that provides real-time simultaneous localization and mapping (SLAM) in 2D and 3D across multiple platforms and sensor configurations. | Free | archived | Apache-2.0 | 8038 | github |
+| [ros2](https://github.com/ros2/ros2) | The Robot Operating System, is a meta operating system for robots. | Free | verified_build | See project | 6510 | github |
+| [qgroundcontrol](https://github.com/mavlink/qgroundcontrol) | Cross-platform ground control station for drones (Android, iOS, Mac OS, Linux, Windows) | Free | verified_build | Apache-2.0 | 5188 | github |
+| [webots](https://github.com/cyberbotics/webots) | Webots Robot Simulator | Free | verified_build | Apache-2.0 | 4825 | github |
+| [moveit2](https://github.com/moveit/moveit2) | :robot: MoveIt for ROS 2 | Free | verified_build | BSD-3-Clause | 2155 | github |
+| [gz-sim](https://github.com/gazebosim/gz-sim) | Open source robotics simulator. | Free | verified_build | Apache-2.0 | 1627 | github |
+
+#### AI & Agents / AI与智能体
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [ollama](https://github.com/ollama/ollama) | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. | Free | verified_build | MIT | 190696 | github |
+| [open-webui](https://github.com/open-webui/open-webui) | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) | Free | verified_build | See project | 161480 | github |
+| [ComfyUI](https://github.com/Comfy-Org/ComfyUI) | The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. | Free | verified_build | GPL-3.0 | 152001 | github |
+| [langchain](https://github.com/langchain-ai/langchain) | The agent engineering platform. | Free | verified_build | MIT | 150939 | github |
+| [llama.cpp](https://github.com/ggml-org/llama.cpp) | LLM inference in C/C++ | Free | verified_build | MIT | 139826 | github |
+| [vllm](https://github.com/vllm-project/vllm) | A high-throughput and memory-efficient inference and serving engine for LLMs | Free | verified_build | Apache-2.0 | 99132 | github |
+| [gpt4all](https://github.com/nomic-ai/gpt4all) | GPT4All: Run Local LLMs on Any Device. | Free | active | MIT | 77332 | github |
+| [crewAI](https://github.com/crewAIInc/crewAI) | Framework for orchestrating role-playing, autonomous AI agents. | Free | verified_build | MIT | 62038 | github |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Port of OpenAI's Whisper model in C/C++ | Free | verified_build | MIT | 56253 | github |
+| [LocalAI](https://github.com/mudler/LocalAI) | LocalAI is the open-source AI engine. | Free | verified_build | MIT | 50966 | github |
+| [aider](https://github.com/Aider-AI/aider) | aider is AI pair programming in your terminal | Free | verified_build | Apache-2.0 | 50529 | github |
+| [continue](https://github.com/continuedev/continue) | open-source coding agent | Free | verified_build | Apache-2.0 | 36697 | github |
+| [Atomic-Chat](https://github.com/AtomicBot-ai/Atomic-Chat) | Local AI app and inference engine for agents. | Free | verified_build | See project | 3876 | github |
+| [inference-optimisation-skill](https://github.com/sybil-solutions/inference-optimisation-skill) | Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization | Free | verified_build | MIT | 3665 | github |
+| [ramalama](https://github.com/containers/ramalama) | RamaLama is an open-source developer tool that simplifies the local serving of AI models from any source and facilitates their use for inference in production, all through the f... | Free | verified_build | MIT | 3143 | github |
+| [ChatGPT](https://chatgpt.com/) | General-purpose conversational AI assistant for writing, coding, and research. | Freemium | verified_build | Proprietary | 0 | official |
+| [Cursor](https://cursor.com/) | AI-native code editor for writing, editing, and shipping software with agents. | Freemium | verified_build | Proprietary | 0 | official |
+| [ElevenLabs](https://elevenlabs.io/) | AI voice generation, cloning, and speech platform. | Freemium | verified_build | Proprietary | 0 | official |
+| [GitHub Copilot](https://github.com/features/copilot) | AI pair programmer integrated into editors and GitHub workflows. | Paid | verified_build | Proprietary | 0 | official |
+| [Replit](https://replit.com/) | Browser-based software creation platform with AI coding agents. | Freemium | verified_build | Proprietary | 0 | official |
+| [Runway](https://runwayml.com/) | AI video generation and editing tools for creators and studios. | Freemium | verified_build | Proprietary | 0 | official |
+
+#### Audio & Synth / 音频与合成器
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [sonic-pi](https://github.com/sonic-pi-net/sonic-pi) | Code. | Free | verified_build | See project | 12350 | github |
+| [lmms](https://github.com/LMMS/lmms) | Cross-platform music production software | Free | verified_build | GPL-2.0 | 10855 | github |
+| [mixxx](https://github.com/mixxxdj/mixxx) | Mixxx is Free DJ software that gives you everything you need to perform live mixes. | Free | verified_build | See project | 7551 | github |
+| [supercollider](https://github.com/supercollider/supercollider) | An audio server, programming language, and IDE for sound synthesis and algorithmic composition. | Free | verified_build | GPL-3.0 | 6887 | github |
+| [VCV Rack](https://github.com/VCVRack/Rack) | The virtual Eurorack studio | Freemium | verified_build | See project | 4498 | github |
+| [surge](https://github.com/surge-synthesizer/surge) | Free and open source hybrid synthesizer as a virtual instrument (previously released by Vember Audio as Surge) | Free | verified_build | GPL-3.0 | 4241 | github |
+| [dexed](https://github.com/asb2m10/dexed) | DX7 FM multi plaform/multi format plugin | Free | verified_build | GPL-3.0 | 3721 | github |
+| [pure-data](https://github.com/pure-data/pure-data) | Pure Data - a free real-time computer music system | Free | verified_build | See project | 2146 | github |
+| [Ableton Live](https://www.ableton.com/en/live/) | DAW for music production, performance, and clip-based arrangement. | Paid | verified_build | Proprietary | 0 | official |
+| [Cubase](https://www.steinberg.net/cubase/) | Steinberg DAW for recording, MIDI production, and mixing. | Paid | verified_build | Proprietary | 0 | official |
+| [FL Studio](https://www.image-line.com/) | Pattern-based DAW popular for beat making and electronic production. | Paid | verified_build | Proprietary | 0 | official |
+| [Logic Pro](https://www.apple.com/logic-pro/) | Apple's professional DAW for composition, recording, and mixing. | Paid | verified_build | Proprietary | 0 | official |
+| [Serum 2](https://xferrecords.com/products/serum-2) | Wavetable synthesizer widely used in electronic music production. | Paid | verified_build | Proprietary | 0 | official |
+
+#### Embedded & IoT / 嵌入式与物联网
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [micropython](https://github.com/micropython/micropython) | MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems | Free | verified_build | See project | 22369 | github |
+| [esp-idf](https://github.com/espressif/esp-idf) | Espressif IoT Development Framework. | Free | verified_build | Apache-2.0 | 19782 | github |
+| [zephyr](https://github.com/zephyrproject-rtos/zephyr) | Primary Git Repository for the Zephyr Project. | Free | verified_build | Apache-2.0 | 17388 | github |
+| [Arduino](https://github.com/arduino/Arduino) | Arduino IDE 1.x | Free | verified_build | See project | 14730 | github |
+| [platformio-core](https://github.com/platformio/platformio-core) | Your Gateway to Embedded Software Development Excellence :alien: | Free | verified_build | Apache-2.0 | 9711 | github |
+| [pico-sdk](https://github.com/raspberrypi/pico-sdk) | pico-sdk open project | Free | verified_build | BSD-3-Clause | 5063 | github |
+| [circuitpython](https://github.com/adafruit/circuitpython) | CircuitPython - a Python implementation for teaching coding with microcontrollers | Free | verified_build | See project | 4608 | github |
+| [LabVIEW](https://www.ni.com/en/shop/labview.html) | Graphical engineering software for test, measurement, and control systems. | Paid | verified_build | Proprietary | 0 | official |
+
+#### Developer Tools / 开发者工具
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [neovim](https://github.com/neovim/neovim) | Vim-fork focused on extensibility and usability | Free | verified_build | See project | 104462 | github |
+| [zed](https://github.com/zed-industries/zed) | Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter. | Free | verified_build | See project | 97223 | github |
+| [fzf](https://github.com/junegunn/fzf) | :cherry_blossom: A command-line fuzzy finder | Free | verified_build | MIT | 84957 | github |
+| [lazygit](https://github.com/jesseduffield/lazygit) | simple terminal UI for git commands | Free | verified_build | MIT | 84529 | github |
+| [ripgrep](https://github.com/BurntSushi/ripgrep) | ripgrep recursively searches directories for a regex pattern while respecting your gitignore | Free | verified_build | Unlicense | 71133 | github |
+| [bat](https://github.com/sharkdp/bat) | A cat(1) clone with wings. | Free | verified_build | Apache-2.0 | 61869 | github |
+| [helix](https://github.com/helix-editor/helix) | A post-modern modal text editor. | Free | verified_build | MPL-2.0 | 47314 | github |
+| [kicad-source-mirror](https://github.com/KiCad/kicad-source-mirror) | This is an active mirror of the KiCad development branch, which is hosted at GitLab (updated every time something is pushed). | Free | verified_build | GPL-3.0 | 3326 | github |
+| [LibrePCB](https://github.com/LibrePCB/LibrePCB) | A powerful, innovative and intuitive EDA suite for everyone! | Free | verified_build | GPL-3.0 | 3088 | github |
+| [Altium Designer](https://www.altium.com/altium-designer) | Professional PCB and electronics design suite for commercial hardware teams. | Paid | verified_build | Proprietary | 0 | official |
+| [Figma](https://www.figma.com/) | Collaborative interface design tool used as the default canvas for product UI. | Freemium | verified_build | Proprietary | 0 | official |
+| [Framer](https://www.framer.com/) | Design-to-site tool for shipping interactive websites without a custom stack. | Freemium | verified_build | Proprietary | 0 | official |
+| [Linear](https://linear.app/) | Issue tracking and product planning tool built for software teams. | Freemium | verified_build | Proprietary | 0 | official |
+| [Notion](https://www.notion.so/) | All-in-one workspace for notes, docs, databases, and team wikis. | Freemium | verified_build | Proprietary | 0 | official |
+| [Shopify](https://www.shopify.com/) | Commerce platform for storefronts, checkout, and merchant operations. | Paid | verified_build | Proprietary | 0 | official |
+| [Slack](https://slack.com/) | Team messaging and workflow hub used across software organizations. | Freemium | verified_build | Proprietary | 0 | official |
+| [Stripe](https://stripe.com/) | Payments infrastructure for online businesses and platforms. | Paid | verified_build | Proprietary | 0 | official |
+| [Vercel](https://vercel.com/) | Frontend cloud for deploying web apps, previews, and edge functions. | Freemium | verified_build | Proprietary | 0 | official |
+| [Webflow](https://webflow.com/) | Visual web development platform for production marketing sites. | Freemium | verified_build | Proprietary | 0 | official |
+
+#### 3D & Fabrication / 3D与制造
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [FreeCAD](https://github.com/FreeCAD/FreeCAD) | Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler. | Free | verified_build | LGPL-2.1 | 36706 | github |
+| [OrcaSlicer](https://github.com/OrcaSlicer/OrcaSlicer) | G-code generator for 3D printers (Bambu, Prusa, Voron, VzBot, RatRig, Creality, etc.) | Free | verified_build | AGPL-3.0 | 16960 | github |
+| [openscad](https://github.com/openscad/openscad) | OpenSCAD - The Programmers Solid 3D CAD Modeller | Free | verified_build | See project | 10939 | github |
+| [PrusaSlicer](https://github.com/prusa3d/PrusaSlicer) | G-code generator for 3D printers (RepRap, Makerbot, Ultimaker etc.) | Free | verified_build | AGPL-3.0 | 9577 | github |
+| [OctoPrint](https://github.com/OctoPrint/OctoPrint) | OctoPrint is the snappy web interface for your 3D printer! | Free | verified_build | AGPL-3.0 | 9265 | github |
+| [Cura](https://github.com/Ultimaker/Cura) | 3D printer / slicing GUI built on top of the Uranium framework | Free | verified_build | LGPL-3.0 | 7111 | github |
+| [cadquery](https://github.com/CadQuery/cadquery) | A python parametric CAD scripting framework based on OCCT | Free | verified_build | See project | 6339 | github |
+| [mainsail](https://github.com/mainsail-crew/mainsail) | Mainsail is the popular web interface for managing and controlling 3D printers with Klipper. | Free | verified_build | GPL-3.0 | 2263 | github |
+| [Onshape](https://www.onshape.com/) | Cloud-native CAD and PDM platform for mechanical design teams. | Freemium | verified_build | Proprietary | 0 | official |
+| [Rhino](https://www.rhino3d.com/) | NURBS 3D modeler used in industrial design, jewelry, and architecture. | Paid | verified_build | Proprietary | 0 | official |
+| [SketchUp](https://www.sketchup.com/) | 3D modeling tool widely used for architecture, interiors, and fabrication. | Freemium | verified_build | Proprietary | 0 | official |
+
+#### Optics & Wearables / 光学与可穿戴
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [RetroArch](https://github.com/libretro/RetroArch) | Cross-platform, sophisticated frontend for the libretro API. | Free | verified_build | GPL-3.0 | 14879 | github |
+
+#### Home & Automation / 家居与自动化
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [Home Assistant](https://github.com/home-assistant/core) | :house_with_garden: Open source home automation that puts local control and privacy first. | Free | verified_build | Apache-2.0 | 93007 | github |
+| [frigate](https://github.com/blakeblackshear/frigate) | NVR with realtime local object detection for IP cameras | Free | verified_build | MIT | 38744 | github |
+| [ProxmoxVE](https://github.com/community-scripts/ProxmoxVE) | Proxmox VE Helper-Scripts (Community Edition) | Free | verified_build | MIT | 30370 | github |
+| [homebridge](https://github.com/homebridge/homebridge) | HomeKit support for the impatient. | Free | verified_build | Apache-2.0 | 25593 | github |
+| [node-red](https://github.com/node-red/node-red) | Low-code programming for event-driven applications | Free | verified_build | Apache-2.0 | 23992 | github |
+| [Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | Self-Hosting Guide. | Free | active | See project | 23843 | github |
+| [ha_xiaomi_home](https://github.com/XiaoMi/ha_xiaomi_home) | Xiaomi Home Integration for Home Assistant | Free | verified_build | See project | 22463 | github |
+| [phonebox](https://github.com/ersinkoc/phonebox) | Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, m... | Free | verified_build | MIT | 18292 | github |
+| [zigbee2mqtt](https://github.com/Koenkk/zigbee2mqtt) | Zigbee 🐝 to MQTT bridge 🌉, get rid of your proprietary Zigbee bridges 🔨 | Free | verified_build | GPL-3.0 | 15941 | github |
+| [go2rtc](https://github.com/AlexxIT/go2rtc) | Ultimate camera streaming application and universal low-latency media gateway | Free | verified_build | MIT | 14954 | github |
+| [home-assistant.io](https://github.com/home-assistant/home-assistant.io) | :blue_book: Home Assistant User documentation | Free | verified_build | See project | 10408 | github |
+| [espectre](https://github.com/francescopace/espectre) | Wi-Fi motion sensing platform for ESP32. | Free | verified_build | GPL-3.0 | 10015 | github |
+
+#### Media & Video / 媒体与视频
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [yt-dlp](https://github.com/yt-dlp/yt-dlp) | A feature-rich command-line audio/video downloader | Free | verified_build | Unlicense | 216664 | github |
+| [immich](https://github.com/immich-app/immich) | High performance self-hosted photo and video management solution. | Free | verified_build | AGPL-3.0 | 121948 | github |
+| [obs-studio](https://github.com/obsproject/obs-studio) | OBS Studio - Free and open source software for live streaming and screen recording | Free | verified_build | GPL-2.0 | 81226 | github |
+| [FFmpeg](https://github.com/FFmpeg/FFmpeg) | Mirror of https://git.ffmpeg.org/ffmpeg.git | Free | verified_build | See project | 69891 | github |
+| [jellyfin](https://github.com/jellyfin/jellyfin) | The Free Software Media System - Server Backend & API | Free | verified_build | GPL-2.0 | 60686 | github |
+| [HandBrake](https://github.com/HandBrake/HandBrake) | HandBrake's development repository | Free | verified_build | See project | 25441 | github |
+| [blender](https://github.com/blender/blender) | Official mirror of Blender | Free | verified_build | See project | 23969 | github |
+| [shotcut](https://github.com/mltframework/shotcut) | cross-platform (Qt), open-source (GPLv3) video editor | Free | verified_build | GPL-3.0 | 15984 | github |
+| [Cinema 4D](https://www.maxon.net/en/cinema-4d) | 3D modeling, animation, and motion-graphics suite from Maxon. | Paid | verified_build | Proprietary | 0 | official |
+| [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Professional editing, color, VFX, and audio post suite with a free tier. | Freemium | verified_build | Proprietary | 0 | official |
+| [Final Cut Pro](https://www.apple.com/final-cut-pro/) | Apple's professional non-linear video editor for Mac. | Paid | verified_build | Proprietary | 0 | official |
+| [Unity](https://unity.com/) | Real-time 3D engine for games, simulation, and interactive experiences. | Freemium | verified_build | Proprietary | 0 | official |
+
+### Hybrid
+
+#### Robotics & Drones / 机器人与无人机
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [LimonOS my hobbyOS new OS](https://hackaday.io/project/207536-limonos-my-hobbyos-new-os) | ESP32 WROOM + NRF24 Jammer - What devices it jams (WiFi 2.4GHz, Bluetooth, ZigBee, drones) | Free | active | See project | 207536 | hackaday |
+| [ardupilot](https://github.com/ArduPilot/ardupilot) | ArduPlane, ArduCopter, ArduRover, ArduSub source | Free | verified_build | GPL-3.0 | 16611 | github |
+| [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot) | PX4 Autopilot Software | Free | verified_build | BSD-3-Clause | 13270 | github |
+| [betaflight](https://github.com/betaflight/betaflight) | Open Source Flight Controller Firmware | Free | verified_build | GPL-3.0 | 11922 | github |
+| [gyroflow](https://github.com/gyroflow/gyroflow) | Video stabilization using gyroscope data | Free | verified_build | GPL-3.0 | 9870 | github |
+| [OpenCat](https://github.com/PetoiCamp/OpenCat-Quadruped-Robot) | An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics education, IoT robotics applica... | Paid Kit | verified_build | MIT | 5652 | github |
+| [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS) | High Performance Open Source Radio Control Link | Free | verified_build | GPL-3.0 | 5579 | github |
+| [sesame-robot](https://github.com/dorianborian/sesame-robot) | An open and affordable mini quadruped robot based on ESP32. | Free | verified_build | Apache-2.0 | 5366 | github |
+| [dimos](https://github.com/dimensionalOS/dimos) | Dimensional is the agentic operating system for physical space. | Free | verified_build | Apache-2.0 | 4876 | github |
+| [inav](https://github.com/iNavFlight/inav) | INAV: Navigation-enabled flight control software | Free | verified_build | GPL-3.0 | 4339 | github |
+| [OpenHD](https://github.com/OpenHD/OpenHD) | OpenHD | Free | verified_build | GPL-3.0 | 2713 | github |
+| [StanfordDoggoProject](https://github.com/Nate711/StanfordDoggoProject) | Stanford Doggo is an open source quadruped robot that jumps, flips, and trots! | Free | archived | MIT | 2591 | github |
+| [edgetx](https://github.com/EdgeTX/edgetx) | EdgeTX is the cutting edge open source firmware for your R/C radio | Free | verified_build | GPL-2.0 | 2520 | github |
+| [OpenIPC](https://github.com/OpenIPC/firmware) | Alternative IP Camera firmware from an open community | Free | verified_build | MIT | 2414 | github |
+| [foc-wheel-legged-robot](https://github.com/Skythinker616/foc-wheel-legged-robot) | Open source materials for a novel structured legged robot, including mechanical design, electronic design, algorithm simulation, and software development. | Free | archived | GPL-3.0 | 1897 | github |
+| [ESP32-CAM_MJPEG2SD](https://github.com/s60sc/ESP32-CAM_MJPEG2SD) | ESP32 Camera motion capture application to record JPEGs to SD card as AVI files and stream to browser as MJPEG. | Free | verified_build | AGPL-3.0 | 1825 | github |
+| [wfb-ng](https://github.com/svpcom/wfb-ng) | WFB-NG - the next generation of long-range packet radio link based on raw WiFi radio | Free | verified_build | GPL-3.0 | 1599 | github |
+| [crazyflie-firmware](https://github.com/bitcraze/crazyflie-firmware) | The main firmware for the Crazyflie Nano Quadcopter, Crazyflie Bolt Quadcopter and Roadrunner Positioning Tag. | Paid Kit | verified_build | GPL-3.0 | 1592 | github |
+| [rl_sar](https://github.com/fan-ziqi/rl_sar) | Simulation verification and physical deployment of robot reinforcement learning algorithms, suitable for quadruped robots, wheeled robots, and humanoid robots. | Free | verified_build | Apache-2.0 | 1524 | github |
+| [dRonin](https://github.com/dRoninFlight/dRonin) | The dRonin flight controller software. | Free | verified_build | See project | 1502 | github |
+| [py-apple-quadruped-robot](https://github.com/ToanTech/py-apple-quadruped-robot) | 一个低成本大型全套quadruped robot软硬件open-source项目 | Free | verified_build | GPL-3.0 | 1372 | github |
+| [Awesome_Quadrupedal_Robots](https://github.com/curieuxjy/Awesome_Quadrupedal_Robots) | Awesome Quadrupedal Robots | Free | verified_build | See project | 1189 | github |
+| [ESP32 Mini Drone](https://oshwhub.com/malagis/esp32-mini-plane) | Tiny ESP32 quadcopter using an MPU6500 or MPU6050 IMU, AO3416 drivers, and 8520 motors. | Free | schematics_only | GPL-3.0 | 1137 | oshwhub |
+| [Compact Quadcopter for Short-Range Carry](https://oshwhub.com/yyds8051/uav-quadcopter) | Small quadcopter designed for short-range light cargo transport or local monitoring. | Free | schematics_only | GPL-3.0 | 1129 | oshwhub |
+| [rex-gym](https://github.com/nicrusso7/rex-gym) | OpenAI Gym environments for an open-source quadruped robot (SpotMicro) | Free | archived | Apache-2.0 | 1108 | github |
+| [towr](https://github.com/ethz-adrl/towr) | A light-weight, Eigen-based C++ library for trajectory optimization for legged robots. | Free | archived | BSD-3-Clause | 1091 | github |
+| [rl-mpc-locomotion](https://github.com/silvery107/rl-mpc-locomotion) | Deep RL for MPC control of Quadruped Robot Locomotion | Free | verified_build | MIT | 1037 | github |
+| [dial-mpc](https://github.com/LeCAR-Lab/dial-mpc) | Official implementation for the paper "Full-Order Sampling-Based MPC for Torque-Level Locomotion Control via Diffusion-Style Annealing". | Free | active | Apache-2.0 | 1021 | github |
+| [DroneBridge](https://github.com/DroneBridge/DroneBridge) | DroneBridge is a system based on the WifiBroadcast approach. | Free | archived | Apache-2.0 | 962 | github |
+| [STM32H7 Drone Flight Controller](https://oshwhub.com/urmouky/h743-x8_fc) | FPV and drone flight controller based on STM32H743VI with support for full firmware images. | Free | verified_build | GPL-3.0 | 897 | oshwhub |
+| [ESP32 Mini Quadruped Robot](https://oshwhub.com/shukkkk/xin-xiao-si-zu-_esp32c3-ban) | Simple ESP32-C3 mini quadruped with Bluetooth remote control and expressive poses. | Free | schematics_only | GPL-3.0 | 852 | oshwhub |
+| [rx5808-pro-diversity](https://github.com/sheaivey/rx5808-pro-diversity) | DIY project to create your own 5.8ghz FPV diversity basestation - based off the rx5808 receiver module. | Free | archived | MIT | 765 | github |
+| [3D-Printed Robot Arm](https://oshwhub.com/qinzr/robot) | 3D-printed arm with 2.4 kg payload, 765 mm reach, phone teaching, and remote monitoring. | Free | schematics_only | GPL-3.0 | 555 | oshwhub |
+| [Embodied-AI 6-Axis Robot Arm](https://oshwhub.com/gshaoburuchuan/project_oajuxfqg) | Six-axis arm with cycloidal reducers, stepper drives, and multimodal interaction for embodied AI demos. | Free | schematics_only | GPL-3.0 | 217 | oshwhub |
+| [VR Motion-Controlled Robot Arm](https://oshwhub.com/tamakokirto/vr-somatosensory-robotic-arm) | Six-axis arm driven by an IMU motion controller inspired by industrial teleoperation demos. | Free | schematics_only | GPL-3.0 | 176 | oshwhub |
+| [Low-Cost Open Quadruped Explorer](https://oshwhub.com/reversed/explore-the-quadruped-robot) | Low-cost open quadruped that combines embedded control, wireless links, and bio-inspired walking. | Free | schematics_only | GPL-3.0 | 164 | oshwhub |
+| [STC Quadruped Robot](https://oshwhub.com/affinia/si-zu-ji-qi-ren-affinia) | STC8 quadruped that drives eight servos through a PCA9685 for walking, waving, lights, and simple shows. | Free | schematics_only | GPL-3.0 | 140 | oshwhub |
+
+#### AI & Agents / AI与智能体
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [IoT Smart-Home Monitor and Control System](https://oshwhub.com/edcullen/SMART_HOME) | STM32 smart-home monitor that uploads sensor data through ESP8266 and supports remote app plus local voice control. | Free | schematics_only | CC0-1.0 | 389 | oshwhub |
+| [Offline AI Voice Night Light](https://oshwhub.com/course-examples/zhi-neng-jia-ju-zhi-nengai-yu-yin-xiao-ye-deng) | Smart night light built around the Chipintelli C1122 offline voice module for local spoken control. | Free | schematics_only | GPL-3.0 | 373 | oshwhub |
+
+#### Audio & Synth / 音频与合成器
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [eurorack](https://github.com/pichenettes/eurorack) | Eurorack modules | Free | verified_build | See project | 3406 | github |
+| [Cardinal](https://github.com/DISTRHO/Cardinal) | Virtual modular synthesizer plugin | Free | verified_build | GPL-3.0 | 3313 | github |
+| [DaisySP](https://github.com/daisyaudio/DaisySP) | A Powerful DSP Library in C++ | Paid Kit | verified_build | See project | 1295 | github |
+| [eurorack-cpu](https://github.com/katef/eurorack-cpu) | A CPU implemented in a modular synthesizer | Free | archived | See project | 317 | github |
+| [arduino-eurorack-projects](https://github.com/joeSeggiola/arduino-eurorack-projects) | Eurorack modular synthesizer DIY projects with Arduino and C++ libraries. | Free | verified_build | GPL-3.0 | 312 | github |
+| [ctag-tbd](https://github.com/ctag-fh-kiel/ctag-tbd) | CTAG TBD >>to be determined<< an extendible open source Eurorack sound module | Free | verified_build | See project | 265 | github |
+| [teensy-eurorack](https://github.com/newdigate/teensy-eurorack) | Hardware Design: Eurorack shield for teensy 4.1 with 14 in / 16 out analog channels | Free | archived | MIT | 262 | github |
+| [eurorack-pmod](https://github.com/apfaudio/eurorack-pmod) | A eurorack-friendly audio frontend compatible with many FPGA boards, based on the AK4619VN audio CODEC. | Free | verified_build | See project | 245 | github |
+| [monome-rack](https://github.com/Dewb/monome-rack) | VCV Rack plugin for monome Eurorack modules | Free | verified_build | GPL-2.0 | 242 | github |
+| [WaveEdit](https://github.com/AndrewBelt/WaveEdit) | Synthesis Technology WaveEdit for the E370 and E352 Eurorack synthesizer modules | Free | active | GPL-3.0 | 233 | github |
+| [vcv-rack](https://github.com/cachefoxcool/vcv-rack) | VCV Rack is a virtual Eurorack modular synthesizer environment for patching modules together to build and play custom synth voices. | Free | verified_build | See project | 189 | github |
+| [patchcab](https://github.com/spectrome/patchcab) | Modular Eurorack style synthesizer made with Web Audio | Free | archived | MIT | 175 | github |
+| [CATs-Eurosynth](https://github.com/mzuelch/CATs-Eurosynth) | Analog Synth Eurorack Modules | Free | archived | MIT | 169 | github |
+| [Eurorack](https://github.com/Fihdi/Eurorack) | Schematics and PCBs for my Eurorack modules | Free | verified_build | See project | 155 | github |
+| [Bandao Iron Box Portable Synthesizer Set](https://oshwhub.com/tomoya/tripping-iron-box-electronic-syn) | A portable electronic synthesizer collection designed as a compact hardware instrument kit. | Free | schematics_only | GPL-3.0 | 27 | oshwhub |
+| [AD9958 Direct Digital Synthesizer](https://oshwhub.com/SWQ572245254/ji-yuad9958-di-shuang-tong-dao-xin-hao-fa-sheng-qi) | STM32 course project that drives an AD9958 DDS chip for frequency synthesis experiments. | Free | archived | CC0-1.0 | 21 | oshwhub |
+| [Ableton Push](https://www.ableton.com/en/push/) | Standalone instrument and Ableton Live controller for playing and producing. | Paid | verified_build | Proprietary | 0 | official |
+| [Drumboy Pro: Beatmaking Redefined](https://www.tindie.com/products/randomwaves/drumboy-pro-beatmaking-redefined/) | Drumboy Pro: Beatmaking Redefined is an open source product from Randomwaves. | Paid Kit | verified_build | See project | 0 | tindie |
+| [Native Instruments](https://www.native-instruments.com/) | Hardware and software instruments, including Komplete and Maschine. | Paid | verified_build | Proprietary | 0 | official |
+| [Seeds](https://www.tindie.com/products/mur_lab/seeds/) | Seeds is an open source product from muR Lab. | Paid Kit | verified_build | See project | 0 | tindie |
+
+#### Embedded & IoT / 嵌入式与物联网
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [Robot vs Human Tic-Tac-Toe! myCobot 280](https://hackaday.io/project/207812-robot-vs-human-tic-tac-toe-mycobot-280) | Custom Bluetooth firmware for Solum EL016Fxxxx/EL022Fxxxx e-paper tags: PWA, NFC control, optional OpenDisplay mode, BTHome beacon | Free | verified_build | See project | 207812 | hackaday |
+| [RuView](https://github.com/ruvnet/RuView) | π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video. | Free | verified_build | MIT | 107762 | github |
+| [raylib](https://github.com/raysan5/raylib) | A simple and easy-to-use library to enjoy videogames programming | Free | verified_build | Zlib | 36030 | github |
+| [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | An MCP-based chatbot \| 一个基于MCP的聊天机器人 | Free | verified_build | MIT | 34809 | github |
+| [lvgl](https://github.com/lvgl/lvgl) | A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. | Free | verified_build | MIT | 25420 | github |
+| [Tasmota](https://github.com/arendst/Tasmota) | Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local con... | Free | verified_build | GPL-3.0 | 25092 | github |
+| [WLED](https://github.com/wled/WLED) | Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi! | Free | verified_build | EUPL-1.2 | 19272 | github |
+| [tinygo](https://github.com/tinygo-org/tinygo) | Go compiler for small places. | Free | verified_build | See project | 18252 | github |
+| [arduino-esp32](https://github.com/espressif/arduino-esp32) | Arduino core for the ESP32 family of SoCs | Free | verified_build | LGPL-2.1 | 18017 | github |
+| [ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) | A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32 | Free | verified_build | See project | 13485 | github |
+| [oomwoo](https://github.com/makerspet/oomwoo) | Open-source vacuum robot cleaner | Free | verified_build | Apache-2.0 | 13437 | github |
+| [Meshtastic](https://github.com/meshtastic/firmware) | The official firmware for Meshtastic, an open-source, off-grid mesh communication system. | Free | verified_build | GPL-3.0 | 8759 | github |
+| [ESP32 Wi-Fi / Bluetooth Gateway](https://oshwhub.com/yanqisui/esp32-getway) | DIY ESP32 gateway that bridges local Wi-Fi and Bluetooth devices for home and maker setups. | Free | schematics_only | GPL-3.0 | 538 | oshwhub |
+| [ESP32 Digital Bench Power Supply](https://oshwhub.com/FJ956391150/esp32-shuo-kong-dian-yuan) | Portable ESP32 programmable supply with 2.5–50 V / 0–8 A output and USB-C PD input. | Free | schematics_only | CC-BY 3.0 | 437 | oshwhub |
+| [ESP32 LoRa / Wi-Fi / Bluetooth Remote](https://oshwhub.com/bhwj/esp32-yao-kong) | ESP32 remote that controls DIY robots and cars over LoRa, Wi-Fi, or Bluetooth. | Free | schematics_only | CC0-1.0 | 431 | oshwhub |
+| [ESP32 3D Printing Pen](https://oshwhub.com/TXdodo/406ab6851e9b4259a4a71824e5da5786) | Handheld 3D printing pen with ESP32 control, 50–220°C heat range, and USB-C or DC power. | Free | schematics_only | GPL-3.0 | 224 | oshwhub |
+
+#### Developer Tools / 开发者工具
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [MerryMake Xmas Ring](https://hackaday.io/project/207841-merrymake-xmas-ring) | A fast and graceful remote-controlled spider | Free | active | See project | 207841 | hackaday |
+| [UltronAI by Dr](https://hackaday.io/project/207784-ultronai) | Say it. | Free | active | See project | 207784 | hackaday |
+| [HoloSpin](https://hackaday.io/project/207752-holospin) | a countdown, a Christmas Day celebration and a Boxing Day gift in one ring | Free | active | See project | 207752 | hackaday |
+| [Mini Jammer 5m](https://hackaday.io/project/207591-mini-jammer-5m) | This project combines robotics, computer vision and game strategy into a complete interactive system. | Free | active | See project | 207591 | hackaday |
+| [pin16](https://hackaday.io/project/207441-pin16) | An open-source holographic 3D display based on rotating LEDs and persistence of vision. | Free | verified_build | See project | 207441 | hackaday |
+| [DIY Electronic Clock Kit 4 Digital Tube 7 color](https://www.tindie.com/products/etaxopowo/diy-electronic-clock-kit-4-digital-tube-7-color/) | DIY Electronic Clock Kit 4 Digital Tube 7 color is an open source product from Electronic Tinker Assembly. | Paid Kit | verified_build | See project | 0 | tindie |
+| [Infrared Remote Control Hub](https://www.tindie.com/products/dgtie/infrared-remote-control-hub/) | Infrared Remote Control Hub is an open source product from Lams Workshop. | Paid Kit | verified_build | See project | 0 | tindie |
+| [SZ901 4-Ch Ethernet Xilinx FPGA JTAG/XVC](https://www.tindie.com/products/kkkkkkkkkc/sz901-4-ch-ethernet-xilinx-fpga-jtagxvc/) | SZ901 4-Ch Ethernet Xilinx FPGA JTAG/XVC is an open source product from S&Z X-FPGA Labs. | Paid Kit | verified_build | See project | 0 | tindie |
+
+#### 3D & Fabrication / 3D与制造
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [Marlin](https://github.com/MarlinFirmware/Marlin) | Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers. | Free | verified_build | GPL-3.0 | 17708 | github |
+| [klipper](https://github.com/Klipper3d/klipper) | Klipper is a 3d-printer firmware | Free | verified_build | GPL-3.0 | 12202 | github |
+| [kiauh](https://github.com/dw-0/kiauh) | Klipper Installation And Update Helper | Free | verified_build | GPL-3.0 | 4631 | github |
+| [obico-server](https://github.com/TheSpaghettiDetective/obico-server) | Open-source AI failure detection and remote monitoring for 3D printers running OctoPrint or Klipper. | Free | verified_build | AGPL-3.0 | 1958 | github |
+| [fluidd](https://github.com/fluidd-core/fluidd) | Fluidd, the klipper UI. | Free | verified_build | GPL-3.0 | 1867 | github |
+| [KlipperScreen](https://github.com/KlipperScreen/KlipperScreen) | GUI for Klipper | Free | verified_build | AGPL-3.0 | 1406 | github |
+| [klipper_z_calibration](https://github.com/protoloft/klipper_z_calibration) | Klipper plugin for self-calibrating z-offset | Free | verified_build | GPL-3.0 | 1277 | github |
+| [klippain](https://github.com/Frix-x/klippain) | Generic Klipper configuration for 3D printers | Free | verified_build | GPL-3.0 | 1213 | github |
+| [PancakeSlicer](https://github.com/ZimengXiong/PancakeSlicer) | Self-hosted 3D printing slicer with a web UI, built on the OrcaSlicer engine, with non-planar slicing. | Free | verified_build | AGPL-3.0 | 1206 | github |
+| [klippain-shaketune](https://github.com/Frix-x/klippain-shaketune) | Klipper streamlined input shaper workflow and calibration tools | Free | verified_build | GPL-3.0 | 1204 | github |
+| [the100](https://github.com/MSzturc/the100) | THE 100 - The worlds fastest 3D Printer based on a printed frame | Free | archived | See project | 1138 | github |
+| [Sovol-SV06-firmware](https://github.com/bassamanator/Sovol-SV06-firmware) | 🔥 A comprehensive Klipper configuration for a variety of 3D printers 🔥 | Free | verified_build | AGPL-3.0 | 1096 | github |
+| [4-Axis CNC / 3D Printer Mainboard](https://oshwhub.com/renyufei/xie-zi-ji-diao-ke-ji_copy_copy_copy_copy_copy_copy_copy) | Offline-capable 4-axis CNC and 3D printer controller with Bluetooth, Wi-Fi, Grbl, and Marlin support. | Free | schematics_only | GPL-3.0 | 678 | oshwhub |
+
+#### Optics & Wearables / 光学与可穿戴
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [flipperzero-firmware](https://github.com/flipperdevices/flipperzero-firmware) | Flipper Zero firmware source code | Paid Kit | verified_build | GPL-3.0 | 17212 | github |
+| [RetroPie-Setup](https://github.com/RetroPie/RetroPie-Setup) | Shell script to set up a Raspberry Pi/Odroid/PC with RetroArch emulator and various cores | Free | verified_build | See project | 10468 | github |
+| [InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime) | Firmware for Pinetime smartwatch written in C++ and based on FreeRTOS | Free | verified_build | GPL-3.0 | 3472 | github |
+| [Watchy](https://github.com/sqfmi/Watchy) | Watchy - An Open Source E-Ink Smartwatch | Paid Kit | verified_build | MIT | 2898 | github |
+| [OpenSourceSmartGlasses](https://github.com/Mentra-Community/OpenSourceSmartGlasses) | Open Source smart glasses designed to be 1. | Free | archived | See project | 1272 | github |
+| [BangleApps](https://github.com/espruino/BangleApps) | Bangle.js App Loader (and Apps) | Free | verified_build | MIT | 583 | github |
+| [RFSentinel](https://github.com/CIS-C0/RFSentinel) | RF Sentinel (RFSentinel): free, open-source police detector app for Android. | Free | verified_build | GPL-3.0 | 383 | github |
+| [OpenVision](https://github.com/rayl15/OpenVision) | Open-source iOS app connecting Meta Ray-Ban smart glasses to AI — 5 backends (on-device MLX models, Apple Intelligence, OpenAI, Gemini Live, OpenClaw), on-device neural voice, f... | Free | verified_build | MIT | 265 | github |
+| [even-g2-protocol](https://github.com/i-soxi/even-g2-protocol) | Let's reverse engineer the EvenRealities G2s! | Free | verified_build | See project | 203 | github |
+| [RokidAIAssistant](https://github.com/zero2005x/RokidAIAssistant) | Your smart companion for Rokid Glasses. | Free | verified_build | Apache-2.0 | 115 | github |
+| [Flipper Zero](https://www.flipperzero.one/) | Portable multi-tool for RFID, radio, GPIO, and hardware exploration. | Paid Kit | verified_build | GPL-3.0 | 0 | official |
+
+#### Home & Automation / 家居与自动化
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [esphome](https://github.com/esphome/esphome) | ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful configuration files and control them remotely through Home Automation systems. | Free | verified_build | See project | 12320 | github |
+| [Allwinner T113-S3 Smart-Home 86 Panel](https://oshwhub.com/eda_kwazdnpkc/t113-s3-86panel) | Wall-mount 86 mm smart-home control panel built around the Allwinner T113-S3. | Free | schematics_only | GPL-3.0 | 359 | oshwhub |
+
+### Commercial & Paid
+
+| Product | Summary | Domain | Access |
+| --- | --- | --- | --- |
+| [Ableton Live](https://www.ableton.com/en/live/) | DAW for music production, performance, and clip-based arrangement. | Software | Paid |
+| [Ableton Push](https://www.ableton.com/en/push/) | Standalone instrument and Ableton Live controller for playing and producing. | Hybrid | Paid |
+| [AI Smart Bluetooth Earphones](https://www.tindie.com/products/adz1122/ai-smart-bluetooth-earphones/) | AI Smart Bluetooth Earphones is a commercial hardware product from Maker go on Tindie. | Hardware | Paid |
+| [Altium Designer](https://www.altium.com/altium-designer) | Professional PCB and electronics design suite for commercial hardware teams. | Software | Paid |
+| [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) | Spatial computer with high-resolution passthrough and eye/hand input. | Hardware | Paid |
+| [Arduino](https://store.arduino.cc/) | Official Arduino boards, kits, and education hardware storefront. | Hardware | Paid Kit |
+| [Bambu Lab](https://us.store.bambulab.com/) | High-speed enclosed 3D printers and the Bambu software stack for desktop fabrication. | Hardware | Paid |
+| [Boston Dynamics Spot](https://www.bostondynamics.com/products/spot) | Commercial agile mobile robot for inspection, mapping, and research. | Hardware | Paid |
+| [BP-2HA Bluetooth Proxy for Home Assistant](https://www.tindie.com/products/steche/bp-2ha-bluetooth-proxy-for-home-assistant/) | BP-2HA Bluetooth Proxy for Home Assistant is a commercial hardware product from Home automation devices for Home Assistant on Tindie. | Hardware | Paid |
+| [ChatGPT](https://chatgpt.com/) | General-purpose conversational AI assistant for writing, coding, and research. | Software | Freemium |
+| [Cinema 4D](https://www.maxon.net/en/cinema-4d) | 3D modeling, animation, and motion-graphics suite from Maxon. | Software | Paid |
+| [Cubase](https://www.steinberg.net/cubase/) | Steinberg DAW for recording, MIDI production, and mixing. | Software | Paid |
+| [Cursor](https://cursor.com/) | AI-native code editor for writing, editing, and shipping software with agents. | Software | Freemium |
+| [DaVinci Resolve](https://www.blackmagicdesign.com/products/davinciresolve) | Professional editing, color, VFX, and audio post suite with a free tier. | Software | Freemium |
+| [DJI](https://www.dji.com/) | Consumer and professional drones, gimbals, and aerial imaging systems. | Hardware | Paid |
+| [ECM50-A Series Industrial Computer](https://www.tindie.com/products/luckybot/ecm50-a-series-industrial-computer/) | ECM50-A Series Industrial Computer is a commercial hardware product from luckybot on Tindie. | Hardware | Paid |
+| [Elektron](https://www.elektron.se/) | Hardware grooveboxes, synthesizers, and sequencers for electronic music. | Hardware | Paid |
+| [ElevenLabs](https://elevenlabs.io/) | AI voice generation, cloning, and speech platform. | Software | Freemium |
+| [Figma](https://www.figma.com/) | Collaborative interface design tool used as the default canvas for product UI. | Software | Freemium |
+| [Final Cut Pro](https://www.apple.com/final-cut-pro/) | Apple's professional non-linear video editor for Mac. | Software | Paid |
+| [FL Studio](https://www.image-line.com/) | Pattern-based DAW popular for beat making and electronic production. | Software | Paid |
+| [Flipper Zero](https://www.flipperzero.one/) | Portable multi-tool for RFID, radio, GPIO, and hardware exploration. | Hybrid | Paid Kit |
+| [Formlabs](https://www.formlabs.com/) | Professional SLA and SLS 3D printers for engineering and production. | Hardware | Paid |
+| [Framer](https://www.framer.com/) | Design-to-site tool for shipping interactive websites without a custom stack. | Software | Freemium |
+| [GitHub Copilot](https://github.com/features/copilot) | AI pair programmer integrated into editors and GitHub workflows. | Software | Paid |
+| [LabVIEW](https://www.ni.com/en/shop/labview.html) | Graphical engineering software for test, measurement, and control systems. | Software | Paid |
+| [Linear](https://linear.app/) | Issue tracking and product planning tool built for software teams. | Software | Freemium |
+| [Logic Pro](https://www.apple.com/logic-pro/) | Apple's professional DAW for composition, recording, and mixing. | Software | Paid |
+| [Native Instruments](https://www.native-instruments.com/) | Hardware and software instruments, including Komplete and Maschine. | Hybrid | Paid |
+| [NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module](https://www.tindie.com/products/luckybot/ne2-s1w-series-serial-to-ethernetwifi-smd-module/) | NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module is a commercial hardware product from luckybot on Tindie. | Hardware | Paid |
+| [Notion](https://www.notion.so/) | All-in-one workspace for notes, docs, databases, and team wikis. | Software | Freemium |
+| [Onshape](https://www.onshape.com/) | Cloud-native CAD and PDM platform for mechanical design teams. | Software | Freemium |
+| [Prusa Research](https://www.prusa3d.com/) | Open-friendly desktop 3D printers, kits, and the Prusa print ecosystem. | Hardware | Paid |
+| [Replit](https://replit.com/) | Browser-based software creation platform with AI coding agents. | Software | Freemium |
+| [Rhino](https://www.rhino3d.com/) | NURBS 3D modeler used in industrial design, jewelry, and architecture. | Software | Paid |
+| [Runway](https://runwayml.com/) | AI video generation and editing tools for creators and studios. | Software | Freemium |
+| [Seeed Studio](https://www.seeedstudio.com/) | Hardware marketplace and manufacturer for IoT modules, kits, and custom boards. | Hardware | Paid |
+| [Serum 2](https://xferrecords.com/products/serum-2) | Wavetable synthesizer widely used in electronic music production. | Software | Paid |
+| [Shopify](https://www.shopify.com/) | Commerce platform for storefronts, checkout, and merchant operations. | Software | Paid |
+| [SketchUp](https://www.sketchup.com/) | 3D modeling tool widely used for architecture, interiors, and fabrication. | Software | Freemium |
+| [Slack](https://slack.com/) | Team messaging and workflow hub used across software organizations. | Software | Freemium |
+| [Speaker Dock for Home Assistant Voice PE](https://www.tindie.com/products/pnbgadgets/speaker-dock-for-home-assistant-voice-pe/) | Speaker Dock for Home Assistant Voice PE is a commercial hardware product from PNB Gadgets on Tindie. | Hardware | Paid |
+| [Stripe](https://stripe.com/) | Payments infrastructure for online businesses and platforms. | Software | Paid |
+| [Unitree Go2](https://www.unitree.com/go2) | Buyable quadruped robot dog with onboard sensing and developer access. | Hardware | Paid |
+| [Unity](https://unity.com/) | Real-time 3D engine for games, simulation, and interactive experiences. | Software | Freemium |
+| [VCV Rack](https://github.com/VCVRack/Rack) | The virtual Eurorack studio | Software | Freemium |
+| [Vercel](https://vercel.com/) | Frontend cloud for deploying web apps, previews, and edge functions. | Software | Freemium |
+| [Webflow](https://webflow.com/) | Visual web development platform for production marketing sites. | Software | Freemium |
+| [XREAL](https://www.xreal.com/) | Consumer AR glasses for media, gaming, and spatial display. | Hardware | Paid |
+
+## Crawl & regenerate
+
+```bash
+npm install
+npm run crawl      # live public APIs → data/projects.json
+npm run enrich     # reproducibility_status + bilingual OSHWHub titles
+npm run generate   # README, llms.txt, llms-full.txt, index.json, SKILL.md, gaps.json
+npm run validate
+npm test
+npm run build      # output directory: dist
+npm run dev
+```
+
+Crawler sources: GitHub Search API, OSHWHub public API, Tindie product API, Printables GraphQL, Hackaday.io public listing or API key, Crowd Supply adapter, and verified official commercial URLs.
+
+Community submissions: [`.github/ISSUE_TEMPLATE/submit-project.yml`](./.github/ISSUE_TEMPLATE/submit-project.yml). Automated crawling remains the primary channel.
+
+## MCP Server
+
+See [`mcp/README.md`](./mcp/README.md).
+
+## Cloudflare Pages
+
+- Build command: `npm run build`
+- Output directory: `dist`
+- Functions: `functions/` (`/api/search-log`, `/api/gaps`, wish submit / upvote / claim)
+- Config: [`wrangler.toml`](./wrangler.toml) with `pages_build_output_dir = "./dist"`
+- Bind `AB_KV` (preferred) or `AB_D1` after creating the namespace/database. Without bindings, functions fall back to in-memory seed data.
+- Daily Idea Stamp anchor: `npm run anchor-stamps` writes Merkle manifests and OpenTimestamps proofs under `data/stamps/` and `public/stamps/`.
+- Custom domain `alreadybuild.com` is attached after publish confirmation. Do not deploy until then.
+
+Trust rule: **Not listed ≠ doesn't exist / 未收录不代表不存在**.
+
+## License
+
+AlreadyBuild index metadata and site code: MIT. Each listed project or product keeps its original license. Always open the original URL before you build.
+

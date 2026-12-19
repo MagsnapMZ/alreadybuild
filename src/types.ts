@@ -1,0 +1,67 @@
+export type Domain = "Hardware" | "Software" | "Hybrid";
+export type Access = "Free" | "Paid Kit" | "Freemium" | "Paid";
+export type Pricing =
+  | "Free Open-Source"
+  | "Open-Source + Paid Kit"
+  | "Freemium"
+  | "Paid / Commercial";
+
+export type Deliverable = "code" | "pcb_bom" | "cad_3d" | "firmware" | "buyable_kit" | "docs";
+export type Reproducibility = "verified_build" | "schematics_only" | "active" | "archived";
+export type SourceLanguage = "en" | "zh" | "bilingual";
+
+export interface Project {
+  id: string;
+  ab_id: string;
+  name: string;
+  image?: string;
+  name_zh?: string;
+  tagline: string;
+  tagline_zh: string;
+  url: string;
+  source: string;
+  domain: Domain;
+  category: string;
+  subcategory: string;
+  tags: string[];
+  pricing: Pricing;
+  license: string;
+  commercial_ok: boolean;
+  deliverables: Deliverable[];
+  stars: number;
+  updated_at: string;
+  featured: boolean;
+  hook: string;
+  access: Access;
+  commercial_product?: boolean;
+  reproducibility_status: Reproducibility;
+  source_language?: SourceLanguage;
+}
+
+export interface IndexPayload {
+  name: string;
+  aka: string;
+  slogan: string;
+  hook: string;
+  generated_at: string;
+  count: number;
+  daily_picks: string[];
+  projects: Project[];
+}
+
+export interface TaxonomyCategory {
+  id: string;
+  name: string;
+  name_zh: string;
+  aliases: string[];
+  subcategories: { name: string; name_zh: string; aliases: string[] }[];
+}
+
+export interface Taxonomy {
+  domains: Domain[];
+  access: Access[];
+  colors: Record<string, string>;
+  pricing: Pricing[];
+  deliverables: Deliverable[];
+  categories: TaxonomyCategory[];
+}

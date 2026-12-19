@@ -1,0 +1,82 @@
+{
+  "oshwhub-ed6510c40a904eb7989568cd8f45866c": {
+    "name": "4-Axis CNC / 3D Printer Mainboard",
+    "tagline": "Offline-capable 4-axis CNC and 3D printer controller with Bluetooth, Wi-Fi, Grbl, and Marlin support."
+  },
+  "oshwhub-0700077999094f5ba0b49e33a3c481d9": {
+    "name": "IoT Smart-Home Monitor and Control System",
+    "tagline": "STM32 smart-home monitor that uploads sensor data through ESP8266 and supports remote app plus local voice control."
+  },
+  "oshwhub-48e896d079644873a5f1d02b963ba564": {
+    "name": "Offline AI Voice Night Light",
+    "tagline": "Smart night light built around the Chipintelli C1122 offline voice module for local spoken control."
+  },
+  "oshwhub-14d75e134bad4a9daf0ddd48eadb2245": {
+    "name": "Bandao Iron Box Portable Synthesizer Set",
+    "tagline": "A portable electronic synthesizer collection designed as a compact hardware instrument kit."
+  },
+  "oshwhub-aad2c11fb4e8449f874e63cc1ebd4555": {
+    "name": "AD9958 Direct Digital Synthesizer",
+    "tagline": "STM32 course project that drives an AD9958 DDS chip for frequency synthesis experiments."
+  },
+  "oshwhub-7e33b3d823c843ea892ce166af009ef0": {
+    "name": "ESP32 Wi-Fi / Bluetooth Gateway",
+    "tagline": "DIY ESP32 gateway that bridges local Wi-Fi and Bluetooth devices for home and maker setups."
+  },
+  "oshwhub-be6abadb0d3844bdba921357906fd7bd": {
+    "name": "ESP32 Digital Bench Power Supply",
+    "tagline": "Portable ESP32 programmable supply with 2.5–50 V / 0–8 A output and USB-C PD input."
+  },
+  "oshwhub-2e07c2fa32384ef393686dfa7c7222f6": {
+    "name": "ESP32 LoRa / Wi-Fi / Bluetooth Remote",
+    "tagline": "ESP32 remote that controls DIY robots and cars over LoRa, Wi-Fi, or Bluetooth."
+  },
+  "oshwhub-307cd160b4974a22864ae28fca2f51ef": {
+    "name": "3D Printer Filament Dryer",
+    "tagline": "Heated filament dry box with live temperature and humidity readout, 45–70°C range, and 0–72 hour timers."
+  },
+  "oshwhub-03be80023e84401085de81dabfe0e2f5": {
+    "name": "ESP32 3D Printing Pen",
+    "tagline": "Handheld 3D printing pen with ESP32 control, 50–220°C heat range, and USB-C or DC power."
+  },
+  "oshwhub-e12eda4617914363ac17c52020ec85b8": {
+    "name": "Allwinner T113-S3 Smart-Home 86 Panel",
+    "tagline": "Wall-mount 86 mm smart-home control panel built around the Allwinner T113-S3."
+  },
+  "oshwhub-cd09eebd01364c4ab1f46f6f895d3466": {
+    "name": "ESP32 Mini Drone",
+    "tagline": "Tiny ESP32 quadcopter using an MPU6500 or MPU6050 IMU, AO3416 drivers, and 8520 motors."
+  },
+  "oshwhub-30d060bce30149299a4f00a36afe2df5": {
+    "name": "Compact Quadcopter for Short-Range Carry",
+    "tagline": "Small quadcopter designed for short-range light cargo transport or local monitoring."
+  },
+  "oshwhub-ab14affef2cd4dd7a85cc9b1204161e0": {
+    "name": "STM32H7 Drone Flight Controller",
+    "tagline": "FPV and drone flight controller based on STM32H743VI with support for full firmware images."
+  },
+  "oshwhub-e1510c97615d440eb2828f023ac6e88b": {
+    "name": "ESP32 Mini Quadruped Robot",
+    "tagline": "Simple ESP32-C3 mini quadruped with Bluetooth remote control and expressive poses."
+  },
+  "oshwhub-27a180102e9348889b15b23f8b85c532": {
+    "name": "3D-Printed Robot Arm",
+    "tagline": "3D-printed arm with 2.4 kg payload, 765 mm reach, phone teaching, and remote monitoring."
+  },
+  "oshwhub-9a235229058145ab88f9e036bb97512a": {
+    "name": "Embodied-AI 6-Axis Robot Arm",
+    "tagline": "Six-axis arm with cycloidal reducers, stepper drives, and multimodal interaction for embodied AI demos."
+  },
+  "oshwhub-72e5daadc44b443aacdb14730e60a840": {
+    "name": "VR Motion-Controlled Robot Arm",
+    "tagline": "Six-axis arm driven by an IMU motion controller inspired by industrial teleoperation demos."
+  },
+  "oshwhub-7593fe75b81e4c1e95f35b3ffefb52b6": {
+    "name": "Low-Cost Open Quadruped Explorer",
+    "tagline": "Low-cost open quadruped that combines embedded control, wireless links, and bio-inspired walking."
+  },
+  "oshwhub-316c7f8840a74e879c907b0e89ee9a34": {
+    "name": "STC Quadruped Robot",
+    "tagline": "STC8 quadruped that drives eight servos through a PCA9685 for walking, waving, lights, and simple shows."
+  }
+}

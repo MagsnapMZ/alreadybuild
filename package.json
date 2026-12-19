@@ -1,0 +1,34 @@
+{
+  "name": "alreadybuild",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AlreadyBuild (AB) — Don't burn tokens rebuilding what's already built. Check AB first. A pure redirection index for hardware, software, hybrid, and commercial products.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4173",
+    "crawl": "node scripts/crawl.mjs",
+    "generate": "node scripts/generate.mjs",
+    "enrich": "node scripts/enrich.mjs",
+    "stamp-seed": "node scripts/stamp-seed.mjs",
+    "assign-ab-ids": "node scripts/assign-ab-ids.mjs",
+    "anchor-stamps": "node scripts/anchor-stamps.mjs",
+    "validate": "node scripts/validate.mjs",
+    "test": "node scripts/test.mjs",
+    "seed": "npm run crawl && npm run enrich && npm run stamp-seed && npm run generate && npm run validate && npm test",
+    "mcp:install": "npm --prefix mcp install",
+    "mcp:build": "npm --prefix mcp run build"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.1.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.2.0"
+  }
+}
