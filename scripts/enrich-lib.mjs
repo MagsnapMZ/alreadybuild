@@ -1,3 +1,5 @@
+import { assignChips } from "./chips.mjs";
+
 const GENERIC_GLOSSARY = [
   ["四足机器人", "quadruped robot"],
   ["机器狗", "robot dog"],
@@ -58,6 +60,13 @@ export function enrichProject(project, translations = {}) {
       ? glossaryTranslate(project.tagline)
       : project.tagline);
   const sourceLanguage = chineseOrigin ? (hasChinese(name) ? "zh" : "bilingual") : detectLanguage(`${project.name} ${project.tagline}`);
+  const tagged = assignChips({
+    ...project,
+    name,
+    name_zh: nameZh || undefined,
+    tagline,
+    tagline_zh: taglineZh || project.tagline_zh,
+  });
   return {
     ...project,
     name,
@@ -67,6 +76,8 @@ export function enrichProject(project, translations = {}) {
     source_language: sourceLanguage,
     reproducibility_status: reproducibilityStatus(project),
     hook: chineseOrigin && hasChinese(project.hook) ? tagline : project.hook,
+    chips: tagged.chips,
+    mcu: tagged.mcu,
   };
 }
 

@@ -60,7 +60,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00095"
+      "ab_id": "AB-#00095",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-marlinfirmware-marlin",
@@ -107,7 +109,14 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00129"
+      "ab_id": "AB-#00129",
+      "chips": [
+        "stm32",
+        "esp32",
+        "arduino",
+        "avr"
+      ],
+      "mcu": "arduino"
     },
     {
       "id": "github-orcaslicer-orcaslicer",
@@ -149,7 +158,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00154"
+      "ab_id": "AB-#00154",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-klipper3d-klipper",
@@ -187,7 +198,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00118"
+      "ab_id": "AB-#00118",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-openscad-openscad",
@@ -237,7 +250,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00153"
+      "ab_id": "AB-#00153",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-prusa3d-prusaslicer",
@@ -274,7 +289,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00159"
+      "ab_id": "AB-#00159",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-octoprint-octoprint",
@@ -315,7 +332,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00148"
+      "ab_id": "AB-#00148",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040"
     },
     {
       "id": "github-ultimaker-cura",
@@ -360,7 +381,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00183"
+      "ab_id": "AB-#00183",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-cadquery-cadquery",
@@ -407,7 +430,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00062"
+      "ab_id": "AB-#00062",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-vorondesign-voron-2",
@@ -446,7 +471,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00186"
+      "ab_id": "AB-#00186",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-dw-0-kiauh",
@@ -488,7 +515,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00080"
+      "ab_id": "AB-#00080",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040"
     },
     {
       "id": "github-mainsail-crew-mainsail",
@@ -532,7 +563,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00127"
+      "ab_id": "AB-#00127",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "printables-396395",
@@ -568,7 +601,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00224"
+      "ab_id": "AB-#00224",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-thespaghettidetective-obico-server",
@@ -618,7 +653,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00180"
+      "ab_id": "AB-#00180",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-fluidd-core-fluidd",
@@ -658,7 +695,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00093"
+      "ab_id": "AB-#00093",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-klipperscreen-klipperscreen",
@@ -694,7 +733,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00119"
+      "ab_id": "AB-#00119",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-protoloft-klipper-z-calibration",
@@ -730,7 +771,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00158"
+      "ab_id": "AB-#00158",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-frix-x-klippain",
@@ -775,7 +818,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00096"
+      "ab_id": "AB-#00096",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-zimengxiong-pancakeslicer",
@@ -824,7 +869,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00193"
+      "ab_id": "AB-#00193",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-frix-x-klippain-shaketune",
@@ -865,7 +912,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00097"
+      "ab_id": "AB-#00097",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-mszturc-the100",
@@ -904,7 +953,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00138"
+      "ab_id": "AB-#00138",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-bassamanator-sovol-sv06-firmware",
@@ -948,7 +999,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00055"
+      "ab_id": "AB-#00055",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "printables-481521",
@@ -984,7 +1037,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00225"
+      "ab_id": "AB-#00225",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "printables-1068065",
@@ -1020,7 +1075,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00221"
+      "ab_id": "AB-#00221",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-ed6510c40a904eb7989568cd8f45866c",
@@ -1056,7 +1113,9 @@
       "name_zh": "4轴CNC/3D打印主板，支持蓝牙和Wifi，支持脱机",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00220"
+      "ab_id": "AB-#00220",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "printables-518729",
@@ -1092,7 +1151,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00226"
+      "ab_id": "AB-#00226",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "printables-167324",
@@ -1128,7 +1189,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00222"
+      "ab_id": "AB-#00222",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "printables-76672",
@@ -1164,7 +1227,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00227"
+      "ab_id": "AB-#00227",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "printables-281059",
@@ -1199,7 +1264,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00223"
+      "ab_id": "AB-#00223",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-bambulab",
@@ -1234,7 +1301,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00005"
+      "ab_id": "AB-#00005",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-onshape",
@@ -1269,7 +1338,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00026"
+      "ab_id": "AB-#00026",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-prusa",
@@ -1304,7 +1375,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00027"
+      "ab_id": "AB-#00027",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-formlabs",
@@ -1340,7 +1413,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00018"
+      "ab_id": "AB-#00018",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-sketchup",
@@ -1374,7 +1449,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00034"
+      "ab_id": "AB-#00034",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-rhino",
@@ -1409,7 +1486,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00029"
+      "ab_id": "AB-#00029",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-ollama-ollama",
@@ -1459,7 +1538,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00149"
+      "ab_id": "AB-#00149",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-open-webui-open-webui",
@@ -1510,7 +1591,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00150"
+      "ab_id": "AB-#00150",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-comfy-org-comfyui",
@@ -1552,7 +1635,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00065"
+      "ab_id": "AB-#00065",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-langchain-ai-langchain",
@@ -1606,7 +1691,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00121"
+      "ab_id": "AB-#00121",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-ggml-org-llama-cpp",
@@ -1646,7 +1733,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00099"
+      "ab_id": "AB-#00099",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-vllm-project-vllm",
@@ -1702,7 +1791,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00185"
+      "ab_id": "AB-#00185",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-nomic-ai-gpt4all",
@@ -1742,7 +1833,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "active",
-      "ab_id": "AB-#00146"
+      "ab_id": "AB-#00146",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-crewaiinc-crewai",
@@ -1784,7 +1877,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00069"
+      "ab_id": "AB-#00069",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-ggml-org-whisper-cpp",
@@ -1827,7 +1922,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00100"
+      "ab_id": "AB-#00100",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-mudler-localai",
@@ -1881,7 +1978,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00139"
+      "ab_id": "AB-#00139",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-aider-ai-aider",
@@ -1931,7 +2030,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00046"
+      "ab_id": "AB-#00046",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-continuedev-continue",
@@ -1973,7 +2074,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00068"
+      "ab_id": "AB-#00068",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-atomicbot-ai-atomic-chat",
@@ -2026,7 +2129,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00054"
+      "ab_id": "AB-#00054",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-sybil-solutions-inference-optimisation-skill",
@@ -2065,7 +2170,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00179"
+      "ab_id": "AB-#00179",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-containers-ramalama",
@@ -2109,7 +2216,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00067"
+      "ab_id": "AB-#00067",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-0700077999094f5ba0b49e33a3c481d9",
@@ -2144,7 +2253,12 @@
       "name_zh": "物联网智能家居监测控制系统",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00202"
+      "ab_id": "AB-#00202",
+      "chips": [
+        "stm32",
+        "esp8266"
+      ],
+      "mcu": "stm32"
     },
     {
       "id": "oshwhub-48e896d079644873a5f1d02b963ba564",
@@ -2179,7 +2293,9 @@
       "name_zh": "【智能家居】智能AI语音小夜灯",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00209"
+      "ab_id": "AB-#00209",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-cursor",
@@ -2214,7 +2330,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00009"
+      "ab_id": "AB-#00009",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-chatgpt",
@@ -2249,7 +2367,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00006"
+      "ab_id": "AB-#00006",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-github-copilot",
@@ -2284,7 +2404,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00020"
+      "ab_id": "AB-#00020",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-runway",
@@ -2318,7 +2440,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00030"
+      "ab_id": "AB-#00030",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-elevenlabs",
@@ -2353,7 +2477,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00013"
+      "ab_id": "AB-#00013",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-replit",
@@ -2387,7 +2513,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00028"
+      "ab_id": "AB-#00028",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-sonic-pi-net-sonic-pi",
@@ -2435,7 +2563,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00173"
+      "ab_id": "AB-#00173",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-lmms-lmms",
@@ -2476,7 +2606,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00125"
+      "ab_id": "AB-#00125",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-mixxxdj-mixxx",
@@ -2521,7 +2653,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00135"
+      "ab_id": "AB-#00135",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-supercollider-supercollider",
@@ -2572,7 +2706,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00176"
+      "ab_id": "AB-#00176",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-vcvrack-rack",
@@ -2610,7 +2746,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00184"
+      "ab_id": "AB-#00184",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-surge-synthesizer-surge",
@@ -2650,7 +2788,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00177"
+      "ab_id": "AB-#00177",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-asb2m10-dexed",
@@ -2689,7 +2829,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00053"
+      "ab_id": "AB-#00053",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-pichenettes-eurorack",
@@ -2729,7 +2871,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00156"
+      "ab_id": "AB-#00156",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-distrho-cardinal",
@@ -2769,7 +2913,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00076"
+      "ab_id": "AB-#00076",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-pure-data-pure-data",
@@ -2806,7 +2952,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00160"
+      "ab_id": "AB-#00160",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-daisyaudio-daisysp",
@@ -2851,7 +2999,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00073"
+      "ab_id": "AB-#00073",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-katef-eurorack-cpu",
@@ -2889,7 +3039,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00116"
+      "ab_id": "AB-#00116",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-joeseggiola-arduino-eurorack-projects",
@@ -2930,7 +3082,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00113"
+      "ab_id": "AB-#00113",
+      "chips": [
+        "arduino"
+      ],
+      "mcu": "arduino"
     },
     {
       "id": "github-ctag-fh-kiel-ctag-tbd",
@@ -2972,7 +3128,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00070"
+      "ab_id": "AB-#00070",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-newdigate-teensy-eurorack",
@@ -3025,7 +3185,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00143"
+      "ab_id": "AB-#00143",
+      "chips": [
+        "teensy"
+      ],
+      "mcu": "teensy"
     },
     {
       "id": "github-apfaudio-eurorack-pmod",
@@ -3071,7 +3235,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00049"
+      "ab_id": "AB-#00049",
+      "chips": [
+        "fpga"
+      ],
+      "mcu": "fpga"
     },
     {
       "id": "github-dewb-monome-rack",
@@ -3112,7 +3280,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00074"
+      "ab_id": "AB-#00074",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-andrewbelt-waveedit",
@@ -3146,7 +3316,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "active",
-      "ab_id": "AB-#00048"
+      "ab_id": "AB-#00048",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-cachefoxcool-vcv-rack",
@@ -3200,7 +3372,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00061"
+      "ab_id": "AB-#00061",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-spectrome-patchcab",
@@ -3238,7 +3412,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00174"
+      "ab_id": "AB-#00174",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-mzuelch-cats-eurosynth",
@@ -3279,7 +3455,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00140"
+      "ab_id": "AB-#00140",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-fihdi-eurorack",
@@ -3321,7 +3499,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00091"
+      "ab_id": "AB-#00091",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-14d75e134bad4a9daf0ddd48eadb2245",
@@ -3356,7 +3536,9 @@
       "name_zh": "绊倒铁盒电子合成器",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00203"
+      "ab_id": "AB-#00203",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-aad2c11fb4e8449f874e63cc1ebd4555",
@@ -3391,7 +3573,11 @@
       "name_zh": "【课程设计】基于AD9958直接数字频率合成器+662763A",
       "source_language": "bilingual",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00214"
+      "ab_id": "AB-#00214",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32"
     },
     {
       "id": "tindie-45120",
@@ -3427,7 +3613,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00231"
+      "ab_id": "AB-#00231",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "tindie-45137",
@@ -3463,7 +3651,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00237"
+      "ab_id": "AB-#00237",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-ableton-live",
@@ -3498,7 +3688,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00001"
+      "ab_id": "AB-#00001",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-logic-pro",
@@ -3532,7 +3724,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00023"
+      "ab_id": "AB-#00023",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-serum-2",
@@ -3567,7 +3761,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00032"
+      "ab_id": "AB-#00032",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-native-instruments",
@@ -3603,7 +3799,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00024"
+      "ab_id": "AB-#00024",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-cubase",
@@ -3637,7 +3835,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00008"
+      "ab_id": "AB-#00008",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-fl-studio",
@@ -3672,7 +3872,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00016"
+      "ab_id": "AB-#00016",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-elektron",
@@ -3708,7 +3910,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00012"
+      "ab_id": "AB-#00012",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-ableton-push",
@@ -3743,7 +3947,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00002"
+      "ab_id": "AB-#00002",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "hackaday-project-207841-merrymake-xmas-ring",
@@ -3774,7 +3980,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "active",
-      "ab_id": "AB-#00200"
+      "ab_id": "AB-#00200",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "hackaday-project-207784-ultronai",
@@ -3805,7 +4013,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "active",
-      "ab_id": "AB-#00198"
+      "ab_id": "AB-#00198",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "hackaday-project-207752-holospin",
@@ -3836,7 +4046,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "active",
-      "ab_id": "AB-#00197"
+      "ab_id": "AB-#00197",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "hackaday-project-207591-mini-jammer-5m",
@@ -3868,7 +4080,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "active",
-      "ab_id": "AB-#00196"
+      "ab_id": "AB-#00196",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "hackaday-project-207441-pin16",
@@ -3900,7 +4114,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00194"
+      "ab_id": "AB-#00194",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-neovim-neovim",
@@ -3942,7 +4158,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00142"
+      "ab_id": "AB-#00142",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-zed-industries-zed",
@@ -3982,7 +4200,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00190"
+      "ab_id": "AB-#00190",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-junegunn-fzf",
@@ -4027,7 +4247,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00114"
+      "ab_id": "AB-#00114",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-jesseduffield-lazygit",
@@ -4066,7 +4288,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00112"
+      "ab_id": "AB-#00112",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-burntsushi-ripgrep",
@@ -4112,7 +4336,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00060"
+      "ab_id": "AB-#00060",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-sharkdp-bat",
@@ -4157,7 +4383,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00169"
+      "ab_id": "AB-#00169",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-helix-editor-helix",
@@ -4198,7 +4426,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00103"
+      "ab_id": "AB-#00103",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-kicad-kicad-source-mirror",
@@ -4245,7 +4475,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00117"
+      "ab_id": "AB-#00117",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-librepcb-librepcb",
@@ -4291,7 +4523,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00123"
+      "ab_id": "AB-#00123",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "tindie-45115",
@@ -4326,7 +4560,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00228"
+      "ab_id": "AB-#00228",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "tindie-45116",
@@ -4361,7 +4597,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00229"
+      "ab_id": "AB-#00229",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "tindie-45119",
@@ -4397,7 +4635,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00230"
+      "ab_id": "AB-#00230",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "tindie-45124",
@@ -4433,7 +4673,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00232"
+      "ab_id": "AB-#00232",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "tindie-45125",
@@ -4469,7 +4711,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00233"
+      "ab_id": "AB-#00233",
+      "chips": [
+        "fpga"
+      ],
+      "mcu": "fpga"
     },
     {
       "id": "tindie-45134",
@@ -4504,7 +4750,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00236"
+      "ab_id": "AB-#00236",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-figma",
@@ -4539,7 +4787,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00014"
+      "ab_id": "AB-#00014",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-altium",
@@ -4574,7 +4824,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00003"
+      "ab_id": "AB-#00003",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-linear",
@@ -4609,7 +4861,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00022"
+      "ab_id": "AB-#00022",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-notion",
@@ -4644,7 +4898,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00025"
+      "ab_id": "AB-#00025",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-shopify",
@@ -4679,7 +4935,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00033"
+      "ab_id": "AB-#00033",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-framer",
@@ -4714,7 +4972,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00019"
+      "ab_id": "AB-#00019",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-webflow",
@@ -4749,7 +5009,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00042"
+      "ab_id": "AB-#00042",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-slack",
@@ -4784,7 +5046,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00035"
+      "ab_id": "AB-#00035",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-vercel",
@@ -4819,7 +5083,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00040"
+      "ab_id": "AB-#00040",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-stripe",
@@ -4854,7 +5120,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00037"
+      "ab_id": "AB-#00037",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "hackaday-project-207812-robot-vs-human-tic-tac-toe-mycobot-280",
@@ -4888,7 +5156,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00199"
+      "ab_id": "AB-#00199",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-ruvnet-ruview",
@@ -4941,7 +5211,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00167"
+      "ab_id": "AB-#00167",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-raysan5-raylib",
@@ -4993,7 +5267,13 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00164"
+      "ab_id": "AB-#00164",
+      "chips": [
+        "esp32",
+        "rp2040",
+        "riscv"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-78-xiaozhi-esp32",
@@ -5031,7 +5311,11 @@
       "name_zh": "xiaozhi-esp32",
       "source_language": "bilingual",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00044"
+      "ab_id": "AB-#00044",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-lvgl-lvgl",
@@ -5084,7 +5368,12 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00126"
+      "ab_id": "AB-#00126",
+      "chips": [
+        "stm32",
+        "esp32"
+      ],
+      "mcu": "stm32"
     },
     {
       "id": "github-arendst-tasmota",
@@ -5131,7 +5420,13 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00052"
+      "ab_id": "AB-#00052",
+      "chips": [
+        "esp32",
+        "arduino",
+        "esp8266"
+      ],
+      "mcu": "arduino"
     },
     {
       "id": "github-micropython-micropython",
@@ -5171,7 +5466,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00133"
+      "ab_id": "AB-#00133",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-espressif-esp-idf",
@@ -5209,7 +5506,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00085"
+      "ab_id": "AB-#00085",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-wled-wled",
@@ -5247,7 +5548,12 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00187"
+      "ab_id": "AB-#00187",
+      "chips": [
+        "esp32",
+        "esp8266"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-tinygo-org-tinygo",
@@ -5299,7 +5605,17 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00181"
+      "ab_id": "AB-#00181",
+      "chips": [
+        "stm32",
+        "esp32",
+        "nrf52",
+        "arduino",
+        "avr",
+        "nrf51",
+        "samd"
+      ],
+      "mcu": "arduino"
     },
     {
       "id": "github-espressif-arduino-esp32",
@@ -5335,7 +5651,12 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00084"
+      "ab_id": "AB-#00084",
+      "chips": [
+        "esp32",
+        "arduino"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-zephyrproject-rtos-zephyr",
@@ -5381,7 +5702,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00191"
+      "ab_id": "AB-#00191",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-arduino-arduino",
@@ -5419,7 +5742,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00050"
+      "ab_id": "AB-#00050",
+      "chips": [
+        "arduino"
+      ],
+      "mcu": "arduino"
     },
     {
       "id": "github-justcallmekoko-esp32marauder",
@@ -5474,7 +5801,12 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00115"
+      "ab_id": "AB-#00115",
+      "chips": [
+        "esp32",
+        "arduino"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-makerspet-oomwoo",
@@ -5522,7 +5854,13 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00128"
+      "ab_id": "AB-#00128",
+      "chips": [
+        "esp32",
+        "rp2040",
+        "arduino"
+      ],
+      "mcu": "arduino"
     },
     {
       "id": "github-platformio-platformio-core",
@@ -5577,7 +5915,15 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00157"
+      "ab_id": "AB-#00157",
+      "chips": [
+        "esp32",
+        "arduino",
+        "riscv",
+        "esp8266",
+        "avr"
+      ],
+      "mcu": "arduino"
     },
     {
       "id": "github-meshtastic-firmware",
@@ -5629,7 +5975,14 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00132"
+      "ab_id": "AB-#00132",
+      "chips": [
+        "stm32",
+        "esp32",
+        "rp2040",
+        "nrf52"
+      ],
+      "mcu": "stm32"
     },
     {
       "id": "github-raspberrypi-pico-sdk",
@@ -5666,7 +6019,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00162"
+      "ab_id": "AB-#00162",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040"
     },
     {
       "id": "github-adafruit-circuitpython",
@@ -5712,7 +6069,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00045"
+      "ab_id": "AB-#00045",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-7e33b3d823c843ea892ce166af009ef0",
@@ -5748,7 +6107,11 @@
       "name_zh": "ESP32 WiFi/蓝牙网关 ESP32 GetWay",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00212"
+      "ab_id": "AB-#00212",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "oshwhub-be6abadb0d3844bdba921357906fd7bd",
@@ -5784,7 +6147,11 @@
       "name_zh": "ESP32数控电源",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00216"
+      "ab_id": "AB-#00216",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "oshwhub-2e07c2fa32384ef393686dfa7c7222f6",
@@ -5822,7 +6189,11 @@
       "name_zh": "ESP32遥控",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00205"
+      "ab_id": "AB-#00205",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "oshwhub-307cd160b4974a22864ae28fca2f51ef",
@@ -5858,7 +6229,9 @@
       "name_zh": "3D打印耗材干燥箱",
       "source_language": "bilingual",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00206"
+      "ab_id": "AB-#00206",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-03be80023e84401085de81dabfe0e2f5",
@@ -5895,7 +6268,11 @@
       "name_zh": "3D打印笔",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00201"
+      "ab_id": "AB-#00201",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "commercial-arduino-store",
@@ -5930,7 +6307,11 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00004"
+      "ab_id": "AB-#00004",
+      "chips": [
+        "arduino"
+      ],
+      "mcu": "arduino"
     },
     {
       "id": "commercial-labview",
@@ -5965,7 +6346,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00021"
+      "ab_id": "AB-#00021",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-seeed",
@@ -6001,7 +6384,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00031"
+      "ab_id": "AB-#00031",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-home-assistant-core",
@@ -6046,7 +6431,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00104"
+      "ab_id": "AB-#00104",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040"
     },
     {
       "id": "github-blakeblackshear-frigate",
@@ -6095,7 +6484,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00058"
+      "ab_id": "AB-#00058",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-community-scripts-proxmoxve",
@@ -6148,7 +6539,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00066"
+      "ab_id": "AB-#00066",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-homebridge-homebridge",
@@ -6190,7 +6583,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00106"
+      "ab_id": "AB-#00106",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-node-red-node-red",
@@ -6232,7 +6627,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00145"
+      "ab_id": "AB-#00145",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-mikeroyal-self-hosting-guide",
@@ -6287,7 +6684,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "active",
-      "ab_id": "AB-#00134"
+      "ab_id": "AB-#00134",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040"
     },
     {
       "id": "github-xiaomi-ha-xiaomi-home",
@@ -6328,7 +6729,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00188"
+      "ab_id": "AB-#00188",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-ersinkoc-phonebox",
@@ -6381,7 +6784,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00082"
+      "ab_id": "AB-#00082",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-koenkk-zigbee2mqtt",
@@ -6420,7 +6825,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00120"
+      "ab_id": "AB-#00120",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-alexxit-go2rtc",
@@ -6474,7 +6881,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00047"
+      "ab_id": "AB-#00047",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-esphome-esphome",
@@ -6522,7 +6931,13 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00083"
+      "ab_id": "AB-#00083",
+      "chips": [
+        "esp32",
+        "rp2040",
+        "esp8266"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-home-assistant-home-assistant-io",
@@ -6562,7 +6977,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00105"
+      "ab_id": "AB-#00105",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-francescopace-espectre",
@@ -6608,7 +7025,12 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00094"
+      "ab_id": "AB-#00094",
+      "chips": [
+        "esp32",
+        "arduino"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "oshwhub-e12eda4617914363ac17c52020ec85b8",
@@ -6643,7 +7065,11 @@
       "name_zh": "全志T113-S3智能家居86屏",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00218"
+      "ab_id": "AB-#00218",
+      "chips": [
+        "allwinner"
+      ],
+      "mcu": "allwinner"
     },
     {
       "id": "tindie-45128",
@@ -6679,7 +7105,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00234"
+      "ab_id": "AB-#00234",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "tindie-45130",
@@ -6715,7 +7143,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00235"
+      "ab_id": "AB-#00235",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-yt-dlp-yt-dlp",
@@ -6758,7 +7188,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00189"
+      "ab_id": "AB-#00189",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-immich-app-immich",
@@ -6810,7 +7242,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00108"
+      "ab_id": "AB-#00108",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-obsproject-obs-studio",
@@ -6859,7 +7293,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00147"
+      "ab_id": "AB-#00147",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-ffmpeg-ffmpeg",
@@ -6910,7 +7346,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00090"
+      "ab_id": "AB-#00090",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-jellyfin-jellyfin",
@@ -6950,7 +7388,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00111"
+      "ab_id": "AB-#00111",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-handbrake-handbrake",
@@ -6990,7 +7430,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00102"
+      "ab_id": "AB-#00102",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-blender-blender",
@@ -7032,7 +7474,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00059"
+      "ab_id": "AB-#00059",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-mltframework-shotcut",
@@ -7073,7 +7517,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00136"
+      "ab_id": "AB-#00136",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-davinci-resolve",
@@ -7109,7 +7555,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00010"
+      "ab_id": "AB-#00010",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-final-cut",
@@ -7143,7 +7591,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00015"
+      "ab_id": "AB-#00015",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-unity",
@@ -7178,7 +7628,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00039"
+      "ab_id": "AB-#00039",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-cinema-4d",
@@ -7213,7 +7665,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00007"
+      "ab_id": "AB-#00007",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-flipperdevices-flipperzero-firmware",
@@ -7262,7 +7716,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00092"
+      "ab_id": "AB-#00092",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32"
     },
     {
       "id": "github-libretro-retroarch",
@@ -7300,7 +7758,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00124"
+      "ab_id": "AB-#00124",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-retropie-retropie-setup",
@@ -7341,7 +7801,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00165"
+      "ab_id": "AB-#00165",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040"
     },
     {
       "id": "github-infinitimeorg-infinitime",
@@ -7387,7 +7851,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00110"
+      "ab_id": "AB-#00110",
+      "chips": [
+        "nrf52"
+      ],
+      "mcu": "nrf52"
     },
     {
       "id": "github-sqfmi-watchy",
@@ -7435,7 +7903,12 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00175"
+      "ab_id": "AB-#00175",
+      "chips": [
+        "esp32",
+        "arduino"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-mentra-community-opensourcesmartglasses",
@@ -7479,7 +7952,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00131"
+      "ab_id": "AB-#00131",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-espruino-bangleapps",
@@ -7520,7 +7995,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00086"
+      "ab_id": "AB-#00086",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-cis-c0-rfsentinel",
@@ -7575,7 +8052,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00064"
+      "ab_id": "AB-#00064",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-rayl15-openvision",
@@ -7629,7 +8108,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00163"
+      "ab_id": "AB-#00163",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-i-soxi-even-g2-protocol",
@@ -7670,7 +8151,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00107"
+      "ab_id": "AB-#00107",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-zero2005x-rokidaiassistant",
@@ -7704,7 +8187,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00192"
+      "ab_id": "AB-#00192",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-vision-pro",
@@ -7740,7 +8225,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00041"
+      "ab_id": "AB-#00041",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-xreal",
@@ -7776,7 +8263,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00043"
+      "ab_id": "AB-#00043",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-flipper-zero",
@@ -7814,7 +8303,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00017"
+      "ab_id": "AB-#00017",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "hackaday-project-207536-limonos-my-hobbyos-new-os",
@@ -7847,7 +8338,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "active",
-      "ab_id": "AB-#00195"
+      "ab_id": "AB-#00195",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-ardupilot-ardupilot",
@@ -7903,7 +8398,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00051"
+      "ab_id": "AB-#00051",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-px4-px4-autopilot",
@@ -7958,7 +8455,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00161"
+      "ab_id": "AB-#00161",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-betaflight-betaflight",
@@ -8000,7 +8499,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00056"
+      "ab_id": "AB-#00056",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-gyroflow-gyroflow",
@@ -8045,7 +8546,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00101"
+      "ab_id": "AB-#00101",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-cartographer-project-cartographer",
@@ -8088,7 +8591,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00063"
+      "ab_id": "AB-#00063",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-ros2-ros2",
@@ -8126,7 +8631,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00166"
+      "ab_id": "AB-#00166",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-petoicamp-opencat-quadruped-robot",
@@ -8188,7 +8695,12 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00155"
+      "ab_id": "AB-#00155",
+      "chips": [
+        "rp2040",
+        "arduino"
+      ],
+      "mcu": "rp2040"
     },
     {
       "id": "github-expresslrs-expresslrs",
@@ -8239,7 +8751,12 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00088"
+      "ab_id": "AB-#00088",
+      "chips": [
+        "esp32",
+        "esp8266"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-dorianborian-sesame-robot",
@@ -8278,7 +8795,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00077"
+      "ab_id": "AB-#00077",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-mavlink-qgroundcontrol",
@@ -8324,7 +8845,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00130"
+      "ab_id": "AB-#00130",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-dimensionalos-dimos",
@@ -8376,7 +8899,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00075"
+      "ab_id": "AB-#00075",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-cyberbotics-webots",
@@ -8430,7 +8955,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00072"
+      "ab_id": "AB-#00072",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-inavflight-inav",
@@ -8475,7 +9002,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00109"
+      "ab_id": "AB-#00109",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-openhd-openhd",
@@ -8519,7 +9048,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00151"
+      "ab_id": "AB-#00151",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040"
     },
     {
       "id": "github-nate711-stanforddoggoproject",
@@ -8560,7 +9093,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00141"
+      "ab_id": "AB-#00141",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-edgetx-edgetx",
@@ -8603,7 +9138,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00081"
+      "ab_id": "AB-#00081",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-openipc-firmware",
@@ -8657,7 +9194,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00152"
+      "ab_id": "AB-#00152",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-moveit-moveit2",
@@ -8696,7 +9235,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00137"
+      "ab_id": "AB-#00137",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-skythinker616-foc-wheel-legged-robot",
@@ -8739,7 +9280,12 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00172"
+      "ab_id": "AB-#00172",
+      "chips": [
+        "stm32",
+        "esp32"
+      ],
+      "mcu": "stm32"
     },
     {
       "id": "github-s60sc-esp32-cam-mjpeg2sd",
@@ -8792,7 +9338,12 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00168"
+      "ab_id": "AB-#00168",
+      "chips": [
+        "esp32",
+        "arduino"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-gazebosim-gz-sim",
@@ -8845,7 +9396,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00098"
+      "ab_id": "AB-#00098",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-svpcom-wfb-ng",
@@ -8888,7 +9441,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00178"
+      "ab_id": "AB-#00178",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040"
     },
     {
       "id": "github-bitcraze-crazyflie-firmware",
@@ -8927,7 +9484,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00057"
+      "ab_id": "AB-#00057",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-fan-ziqi-rl-sar",
@@ -8962,7 +9521,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00089"
+      "ab_id": "AB-#00089",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-droninflight-dronin",
@@ -9008,7 +9569,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00079"
+      "ab_id": "AB-#00079",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-toantech-py-apple-quadruped-robot",
@@ -9046,7 +9609,9 @@
       "name_zh": "py-apple-quadruped-robot",
       "source_language": "bilingual",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00182"
+      "ab_id": "AB-#00182",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-curieuxjy-awesome-quadrupedal-robots",
@@ -9085,7 +9650,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00071"
+      "ab_id": "AB-#00071",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-cd09eebd01364c4ab1f46f6f895d3466",
@@ -9121,7 +9688,11 @@
       "name_zh": "ESP32迷你无人机",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00217"
+      "ab_id": "AB-#00217",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "oshwhub-30d060bce30149299a4f00a36afe2df5",
@@ -9156,7 +9727,9 @@
       "name_zh": "无人机/四轴飞行器",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00207"
+      "ab_id": "AB-#00207",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-nicrusso7-rex-gym",
@@ -9209,7 +9782,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00144"
+      "ab_id": "AB-#00144",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-ethz-adrl-towr",
@@ -9259,7 +9834,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00087"
+      "ab_id": "AB-#00087",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-silvery107-rl-mpc-locomotion",
@@ -9298,7 +9875,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00171"
+      "ab_id": "AB-#00171",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-lecar-lab-dial-mpc",
@@ -9340,7 +9919,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "active",
-      "ab_id": "AB-#00122"
+      "ab_id": "AB-#00122",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "github-dronebridge-dronebridge",
@@ -9393,7 +9974,9 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00078"
+      "ab_id": "AB-#00078",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-ab14affef2cd4dd7a85cc9b1204161e0",
@@ -9429,7 +10012,11 @@
       "name_zh": "无人机H7飞控",
       "source_language": "bilingual",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00215"
+      "ab_id": "AB-#00215",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32"
     },
     {
       "id": "oshwhub-e1510c97615d440eb2828f023ac6e88b",
@@ -9466,7 +10053,11 @@
       "name_zh": "迷你四足机器人ESP32",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00219"
+      "ab_id": "AB-#00219",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32"
     },
     {
       "id": "github-sheaivey-rx5808-pro-diversity",
@@ -9511,7 +10102,11 @@
       "commercial_product": false,
       "source_language": "en",
       "reproducibility_status": "archived",
-      "ab_id": "AB-#00170"
+      "ab_id": "AB-#00170",
+      "chips": [
+        "arduino"
+      ],
+      "mcu": "arduino"
     },
     {
       "id": "oshwhub-27a180102e9348889b15b23f8b85c532",
@@ -9547,7 +10142,9 @@
       "name_zh": "3D打印机械臂",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00204"
+      "ab_id": "AB-#00204",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-9a235229058145ab88f9e036bb97512a",
@@ -9583,7 +10180,9 @@
       "name_zh": "【立创开发板】追问•具身AI六轴机械臂",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00213"
+      "ab_id": "AB-#00213",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-72e5daadc44b443aacdb14730e60a840",
@@ -9619,7 +10218,9 @@
       "name_zh": "VR体感机械臂",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00210"
+      "ab_id": "AB-#00210",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-7593fe75b81e4c1e95f35b3ffefb52b6",
@@ -9655,7 +10256,9 @@
       "name_zh": "探索四足机器人",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00211"
+      "ab_id": "AB-#00211",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "oshwhub-316c7f8840a74e879c907b0e89ee9a34",
@@ -9691,7 +10294,9 @@
       "name_zh": "四足机器人",
       "source_language": "bilingual",
       "reproducibility_status": "schematics_only",
-      "ab_id": "AB-#00208"
+      "ab_id": "AB-#00208",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-dji",
@@ -9727,7 +10332,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00011"
+      "ab_id": "AB-#00011",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-unitree-go2",
@@ -9764,7 +10371,9 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00038"
+      "ab_id": "AB-#00038",
+      "chips": [],
+      "mcu": ""
     },
     {
       "id": "commercial-spot",
@@ -9800,8 +10409,10 @@
       "commercial_product": true,
       "source_language": "en",
       "reproducibility_status": "verified_build",
-      "ab_id": "AB-#00036"
+      "ab_id": "AB-#00036",
+      "chips": [],
+      "mcu": ""
     }
   ],
-  "enriched_at": "2026-12-19T12:43:19.091Z"
+  "enriched_at": "2026-12-19T14:18:25.461Z"
 }

@@ -30,6 +30,8 @@ type Project = {
   commercial_product?: boolean;
   reproducibility_status?: string;
   source_language?: string;
+  chips?: string[];
+  mcu?: string;
 };
 
 type IndexPayload = {
@@ -38,6 +40,7 @@ type IndexPayload = {
   slogan?: string;
   count: number;
   daily_picks?: string[];
+  taxonomy?: { chips?: Array<{ id: string; label: string; count: number }> };
   projects: Project[];
 };
 
@@ -111,6 +114,8 @@ function haystack(project: Project) {
     project.access || "",
     project.reproducibility_status || "",
     ...(project.tags || []),
+    ...(project.chips || []),
+    project.mcu || "",
   ]
     .join(" ")
     .toLowerCase();
@@ -155,6 +160,8 @@ function summarize(project: Project) {
     stars: project.stars,
     reproducibility_status: project.reproducibility_status,
     source_language: project.source_language,
+    chips: project.chips || [],
+    mcu: project.mcu || "",
   };
 }
 
@@ -176,13 +183,18 @@ server.tool(
     query: z.string().describe("Idea or keywords in English or Chinese"),
     domain: z.string().optional().describe("Hardware, Software, or Hybrid"),
     access: z.string().optional().describe("Free, Paid Kit, Freemium, or Paid"),
+    chip: z.string().optional().describe("Chip family id such as stm32, esp32, rp2040, nrf52, arduino, fpga, riscv"),
     limit: z.number().int().min(1).max(25).optional(),
   },
-  async ({ query, domain, access, limit }) => {
+  async ({ query, domain, access, chip, limit }) => {
     const index = await loadIndex();
     let rows = search(index.projects, query, 100);
     if (domain) rows = rows.filter((project) => project.domain === domain);
     if (access) rows = rows.filter((project) => project.access === access);
+    if (chip) {
+      const needle = chip.toLowerCase();
+      rows = rows.filter((project) => (project.chips || []).includes(needle) || project.mcu === needle);
+    }
     const matches = rows.slice(0, limit || 8).map(summarize);
     return text({
       query,
@@ -237,6 +249,7 @@ server.tool(
       domains: ["Hardware", "Software", "Hybrid"],
       access: ["Free", "Paid Kit", "Freemium", "Paid"],
       reproducibility_status: ["verified_build", "schematics_only", "active", "archived"],
+      chips: index.taxonomy?.chips || [],
       categories: [...categories.entries()].map(([name, value]) => ({ name, ...value })),
     });
   },

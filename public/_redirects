@@ -1,2 +1,4 @@
-/gaps    /index.html   200
-/gaps/   /index.html   200
+# Cloudflare Pages canonicalizes the SPA shell path to / with a 308.
+# Rewrite Gap Board routes to / so /gaps and /gaps/ stay HTTP 200.
+/gaps    /   200
+/gaps/   /   200

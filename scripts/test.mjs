@@ -182,6 +182,15 @@ assert(index.projects.every((project) => project.reproducibility_status), "index
 assert(index.projects.every((project) => /^AB-#\d{5}$/.test(project.ab_id || "")), "index.json missing ab_id");
 assert(new Set(index.projects.map((project) => project.ab_id)).size === index.projects.length, "ab_id values must be unique");
 assert(index.endpoints?.gaps === "/gaps", "index.json missing gaps endpoint");
+assert(index.projects.every((project) => Array.isArray(project.chips)), "index.json missing chips");
+assert(index.taxonomy?.chips?.some((family) => family.id === "stm32" && family.count > 0), "index.json missing STM32 chip counts");
+assert(
+  index.projects.some((project) => (project.chips || []).includes("stm32") && project.name.toLowerCase().includes("stm32")),
+  "STM32 catalog entries should keep real STM32 metadata",
+);
+const gapsRedirects = await readFile(join(ROOT, "public", "_redirects"), "utf8");
+assert(!gapsRedirects.includes("/index.html"), "Gap Board rewrites must not target /index.html");
+assert(/\/gaps\s+\/\s+200/.test(gapsRedirects) && /\/gaps\/\s+\/\s+200/.test(gapsRedirects), "Gap Board routes should rewrite to /");
 
 const skill = await readFile(join(ROOT, "public", "SKILL.md"), "utf8");
 assert(skill.includes("check_idea") && skill.includes("get_gap_board"), "SKILL.md missing tools");
@@ -190,6 +199,7 @@ const mcp = await readFile(join(ROOT, "mcp", "src", "index.ts"), "utf8");
 assert(mcp.includes("check_idea") && mcp.includes("get_gap_board"), "MCP source missing tools");
 assert(mcp.includes("stamp_id") && mcp.includes("sha256"), "MCP gap board should expose stamp fields");
 assert(mcp.includes("ab_id"), "MCP results should expose ab_id");
+assert(mcp.includes("chips") && mcp.includes("mcu"), "MCP results should expose chip metadata");
 
 if (errors.length) {
   console.error(errors.join("\n"));

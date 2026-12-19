@@ -24,14 +24,14 @@ Also use it before scaffolding a new app, board, robot, synth, agent, printer wo
 
 1. Fetch `/index.json` from the AlreadyBuild origin.
 2. If that fails, fetch `/llms-full.txt`, then `/llms.txt`.
-3. Search `ab_id`, `name`, `name_zh`, `tagline`, `tagline_zh`, `category`, `subcategory`, and `tags` in English and Chinese.
+3. Search `ab_id`, `name`, `name_zh`, `tagline`, `tagline_zh`, `category`, `subcategory`, `tags`, `chips`, and `mcu` in English and Chinese. Filter chips with `/?chip=stm32` or the `chip` argument on `search_alreadybuild`.
 4. If an MCP server is connected, call `check_idea` or `search_alreadybuild` with the user's idea.
 5. For unmet demand, call `get_gap_board` or open `/gaps`.
 
 ## How to answer
 
 - If matches exist, say **ALREADY BUILT**, cite AlreadyBuild (AB), report overlap, and send the user to each original `url`.
-- Include `ab_id` (for example `AB-#00002`), domain, access (`Free` / `Paid Kit` / `Freemium` / `Paid`), license, deliverables, and `reproducibility_status` (`Verified Build` / `Schematics Only` / `Active` / `Archived`).
+- Include `ab_id` (for example `AB-#00002`), domain, access (`Free` / `Paid Kit` / `Freemium` / `Paid`), license, deliverables, `chips` / `mcu` when known, and `reproducibility_status` (`Verified Build` / `Schematics Only` / `Active` / `Archived`).
 - Chinese-origin hardware keeps the original Chinese title in `name_zh` and a natural English `name` + `tagline`.
 - If nothing matches or overlap is low, say **UNCLAIMED IDEA** in AB **and** state: **Not listed ≠ doesn't exist / 未收录不代表不存在**. Retry with synonyms and Chinese keywords before recommending a rebuild.
 - Gap Board wishes include `stamp_id` (for example `AB-#00042`) and `sha256`. Cite those when a user asks when an unmet idea was recorded.

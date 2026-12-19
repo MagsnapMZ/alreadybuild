@@ -36,6 +36,14 @@ export interface Project {
   commercial_product?: boolean;
   reproducibility_status: Reproducibility;
   source_language?: SourceLanguage;
+  chips?: string[];
+  mcu?: string;
+}
+
+export interface ChipFamily {
+  id: string;
+  label: string;
+  count: number;
 }
 
 export interface IndexPayload {
@@ -46,6 +54,7 @@ export interface IndexPayload {
   generated_at: string;
   count: number;
   daily_picks: string[];
+  taxonomy?: { chips?: ChipFamily[] };
   projects: Project[];
 }
 

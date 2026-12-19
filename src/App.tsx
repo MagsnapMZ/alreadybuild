@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import taxonomyJson from "../data/taxonomy.json";
 import ClaimStamp from "./ClaimStamp";
+import { chipLabel, liveChipFamilies, projectHasChip } from "./chips";
 import Cover from "./cover";
 import {
   CANONICAL_LLMS,
@@ -48,6 +49,7 @@ function readParams() {
     commercial: params.get("commercial") === "1" || quick === "commercial",
     oshw: params.get("oshw") === "1" || quick === "oshw",
     deliverable: (params.get("deliverable") || "") as Deliverable | "",
+    chip: (params.get("chip") || "").toLowerCase(),
     tab: (params.get("tab") === "picks" ? "picks" : "index") as "index" | "picks",
   };
 }
@@ -70,6 +72,7 @@ export default function App() {
   const [commercialOnly, setCommercialOnly] = useState(initial.commercial);
   const [oshwOnly, setOshwOnly] = useState(initial.oshw);
   const [deliverable, setDeliverable] = useState<Deliverable | "">(initial.deliverable);
+  const [chip, setChip] = useState(initial.chip);
   const [tab, setTab] = useState<"index" | "picks">(initial.tab);
   const [copied, setCopied] = useState("");
   const [toast, setToast] = useState("");
@@ -108,11 +111,12 @@ export default function App() {
     if (commercialOnly) params.set("commercial", "1");
     if (oshwOnly) params.set("oshw", "1");
     if (deliverable) params.set("deliverable", deliverable);
+    if (chip) params.set("chip", chip);
     if (tab === "picks") params.set("tab", "picks");
     const next = params.toString();
     const url = next ? `/?${next}` : "/";
     window.history.replaceState(null, "", url);
-  }, [query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, tab, gapsView]);
+  }, [query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, chip, tab, gapsView]);
 
   useEffect(() => {
     if (!detail && !claimOpen) return;
@@ -140,11 +144,13 @@ export default function App() {
       if (commercialOnly && !project.commercial_product) return false;
       if (oshwOnly && project.source !== "oshwhub") return false;
       if (deliverable && !project.deliverables.includes(deliverable)) return false;
+      if (chip && !projectHasChip(project, chip)) return false;
       return true;
     });
-  }, [projects, query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, tab]);
+  }, [projects, query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, chip, tab]);
 
   const picks = projects.filter((project) => project.featured);
+  const chipFamilies = liveChipFamilies(projects, data?.taxonomy?.chips || []);
   const searching = query.trim().length > 0;
   const overlap = overlapLevel(filtered.length);
   const closest = closestProjects(filtered);
@@ -246,6 +252,28 @@ export default function App() {
         </nav>
       </header>
 
+      {!gapsView && chipFamilies.length > 0 && (
+        <div className="chip-bar" role="navigation" aria-label="Chip and board platforms">
+          <span className="chip-bar-label">MCU / Chip</span>
+          <button className={!chip ? "chip on" : "chip"} onClick={() => setChip("")}>
+            All boards
+          </button>
+          {chipFamilies.map((family) => (
+            <button
+              key={family.id}
+              className={chip === family.id ? "chip on" : "chip"}
+              onClick={() => {
+                setGapsView(false);
+                setTab("index");
+                setChip(chip === family.id ? "" : family.id);
+              }}
+            >
+              {family.label} <em>{family.count}</em>
+            </button>
+          ))}
+        </div>
+      )}
+
       <section className="hero">
         <p className="kicker">PURE REDIRECTION INDEX · HARDWARE · SOFTWARE · HYBRID · COMMERCIAL</p>
         <h1>Don't burn tokens rebuilding what's already built. Check AB first.</h1>
@@ -324,9 +352,18 @@ export default function App() {
 
           <section className="directory">
             <div className="section-head">
-              <h2>{tab === "picks" ? "Daily Picks" : searching ? "Search results" : "Model library"}</h2>
+              <h2>
+                {tab === "picks"
+                  ? "Daily Picks"
+                  : chip
+                    ? `${chipLabel(chip)} builds`
+                    : searching
+                      ? "Search results"
+                      : "Model library"}
+              </h2>
               <p>
                 {data ? `${filtered.length} shown · ${data.count} indexed` : "Loading live index…"}
+                {chip ? ` · ${chipLabel(chip)}` : ""}
                 {error ? ` · ${error}` : ""}
               </p>
             </div>
@@ -419,7 +456,9 @@ export default function App() {
               </div>
             </div>
 
-            {zeroResults ? (
+            {data && !searching && filtered.length === 0 ? (
+              <p className="empty">No indexed projects match this chip and filter combination.</p>
+            ) : zeroResults ? (
               <article className="claim-empty">
                 <p className="kicker">ZERO-HIT · CLAIM THE STAMP</p>
                 <h2>Not in our library yet — you might be first!</h2>
@@ -447,7 +486,7 @@ export default function App() {
             )}
           </section>
 
-          {tab === "index" && !searching && picks.length > 0 && (
+          {tab === "index" && !searching && !chip && picks.length > 0 && (
             <section className="picks">
               <div className="section-head">
                 <h2>Daily Picks</h2>
@@ -541,6 +580,11 @@ export default function App() {
                 </span>
                 <span className="badge license">{licenseBadge(detail)}</span>
                 <span className="tokens">{tokensSavedLabel(detail)}</span>
+                {(detail.chips || []).map((id) => (
+                  <span className="badge chip-badge" key={id}>
+                    {chipLabel(id)}
+                  </span>
+                ))}
               </div>
               <h2>{detail.name}</h2>
               {detail.name_zh && detail.name_zh !== detail.name && <p className="zh">{detail.name_zh}</p>}
@@ -616,6 +660,9 @@ function ProjectCard({
           <span className={`pill ${DOMAIN_CLASS[project.domain]}`}>{project.domain}</span>
           {project.commercial_product && <span className="pill commercial">Commercial</span>}
           {project.source === "oshwhub" && <span className="status bilingual">中文 / EN</span>}
+          {(project.domain === "Hardware" || project.domain === "Hybrid") && project.mcu && (
+            <span className="badge chip-badge">{chipLabel(project.mcu)}</span>
+          )}
           <span>★ {formatStars(project.stars)}</span>
         </div>
         <div className="card-actions">

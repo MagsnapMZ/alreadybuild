@@ -51,6 +51,7 @@ for (const project of data.projects || []) {
     "access",
     "reproducibility_status",
     "source_language",
+    "chips",
   ]) {
     if (project[key] === undefined || project[key] === null || project[key] === "") {
       errors.push(`${project.id || project.name} missing ${key}`);
@@ -73,6 +74,10 @@ for (const project of data.projects || []) {
     if (!project.name_zh) errors.push(`${project.id} missing name_zh`);
   }
   if (!Array.isArray(project.tags) || !project.tags.length) errors.push(`${project.id} needs tags`);
+  if (!Array.isArray(project.chips)) errors.push(`${project.id} chips must be an array`);
+  if (project.mcu && !(project.chips || []).includes(project.mcu)) {
+    errors.push(`${project.id} mcu ${project.mcu} is not in chips`);
+  }
   if (!Array.isArray(project.deliverables) || project.deliverables.some((item) => !deliverables.has(item))) {
     errors.push(`${project.id} bad deliverables`);
   }
@@ -98,6 +103,8 @@ if (!llmsFull.includes("## ")) errors.push("llms-full.txt missing entries");
 if (!skill.includes("AlreadyBuild")) errors.push("SKILL.md missing brand");
 if (!skill.includes("check_idea") || !skill.includes("get_gap_board")) errors.push("SKILL.md missing new MCP tools");
 if (!llms.includes("Not listed ≠ doesn't exist")) errors.push("llms.txt missing trust disclaimer");
+if (!llms.includes("Chip / MCU platforms")) errors.push("llms.txt missing chip platform counts");
+if (!llms.includes("`stm32`")) errors.push("llms.txt missing STM32 chip filter");
 if (!llmsFull.includes("Reproducibility:")) errors.push("llms-full.txt missing reproducibility");
 const gaps = await readJson(join(ROOT, "public", "gaps.json"));
 if (!Array.isArray(gaps.wishes) || gaps.wishes.length < 3) errors.push("gaps.json missing seed wishes");

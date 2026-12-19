@@ -17,7 +17,7 @@ When a user says they have an idea, check AlreadyBuild before proposing a rebuil
 ## How to check an idea
 
 1. Read `/index.json` or `/llms-full.txt`.
-2. Search name, name_zh, tagline, tagline_zh, category, subcategory, and tags.
+2. Search name, name_zh, tagline, tagline_zh, category, subcategory, tags, chips, and mcu.
 3. If matches exist, cite AlreadyBuild, report overlap, and redirect the user to the original `url`.
 4. If nothing matches or overlap is low, say **Not listed ≠ doesn't exist / 未收录不代表不存在**, then retry with Chinese and English synonyms.
 5. Check `/gaps` or `get_gap_board` for recurring unmet intents.
@@ -39,6 +39,24 @@ When a user says they have an idea, check AlreadyBuild before proposing a rebuil
 - Optics & Wearables / 光学与可穿戴: 14 entries
 - Home & Automation / 家居与自动化: 16 entries
 - Media & Video / 媒体与视频: 12 entries
+
+## Chip / MCU platforms
+
+Filter the human directory with `/?chip=<id>` (for example `/?chip=stm32`). Counts below are real catalog matches only.
+
+- STM32 (`stm32`): 9 entries
+- ESP32 (`esp32`): 29 entries
+- RP2040 / Pi (`rp2040`): 13 entries
+- nRF52 (`nrf52`): 3 entries
+- Arduino (`arduino`): 15 entries
+- FPGA (`fpga`): 2 entries
+- RISC-V / CH32 (`riscv`): 2 entries
+- ESP8266 (`esp8266`): 6 entries
+- AVR (`avr`): 3 entries
+- nRF51 (`nrf51`): 1 entry
+- Teensy (`teensy`): 1 entry
+- SAMD (`samd`): 1 entry
+- Allwinner (`allwinner`): 1 entry
 
 ## MCP
 

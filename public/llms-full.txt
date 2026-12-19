@@ -43,6 +43,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: marlin, 3d printer, firmware, 打印机固件, 3d-printing, arduino, atmel, avr, esp32, hacktoberfest, reprap, stmicro, Printer Firmware, 3D & Fabrication, 3d printing
+- Chips: stm32, esp32, arduino, avr
+- MCU: arduino
 - EN: Marlin — Marlin is a firmware for RepRap 3D printers optimized for both 8 and 32 bit microcontrollers.
 - ZH: 覆盖大量消费级3D打印机的经典开源固件。
 
@@ -143,6 +145,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-16
 - Tags: octoprint, 3d printer, web ui, 打印服务器, 3d-printer, python, raspberry-pi, Printers & Motion, 3D & Fabrication, 3d printing
+- Chips: rp2040
+- MCU: rp2040
 - EN: OctoPrint — OctoPrint is the snappy web interface for your 3D printer!
 - ZH: 通过网页远程监控和管理3D打印机的服务。
 
@@ -223,6 +227,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-11-10
 - Tags: 3d-printing, fluidd, klipper, klipperscreen, mainsail, moonraker, obico, raspberry-pi, telegram, Printer Firmware, 3D & Fabrication
+- Chips: rp2040
+- MCU: rp2040
 - EN: kiauh — Klipper Installation And Update Helper
 - ZH: kiauh：3D与制造方向的公开项目。
 
@@ -1026,6 +1032,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Chinese name: 物联网智能家居监测控制系统
 - Updated: 2026-09-26
 - Tags: 智能家居, 立创开源, OSHWHub
+- Chips: stm32, esp8266
+- MCU: stm32
 - EN: IoT Smart-Home Monitor and Control System — STM32 smart-home monitor that uploads sensor data through ESP8266 and supports remote app plus local voice control.
 - ZH: 基于STM32F103RCT6的物联网智能家居监测控制系统，借助ESP8266完成数据上云，小程序远距离检测控制以及近距离语音控制。
 
@@ -1427,6 +1435,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2025-08-30
 - Tags: 3d-printing, arduino, diy, eurorack, midi, modular-synthesizers, music, Eurorack & Hardware Synths, Audio & Synth, synth
+- Chips: arduino
+- MCU: arduino
 - EN: arduino-eurorack-projects — Eurorack modular synthesizer DIY projects with Arduino and C++ libraries.
 - ZH: arduino-eurorack-projects：音频与合成器方向的公开项目。
 
@@ -1447,6 +1457,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-09-19
 - Tags: audio, ctag-tbd, esp32, eurorack, eurorack-diy, eurorack-synth, hardware, synthesizer, Eurorack & Hardware Synths, Audio & Synth, synth
+- Chips: esp32
+- MCU: esp32
 - EN: ctag-tbd — CTAG TBD >>to be determined<< an extendible open source Eurorack sound module
 - ZH: ctag-tbd：音频与合成器方向的公开项目。
 
@@ -1467,6 +1479,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2023-07-22
 - Tags: analog, audio, control-voltage, design, diy, eurorack, eurorack-diy, eurorack-shield, hardware, kicad, maker, microcontroller, panel, pcb, printed-circuit-boards, synth, synthesizer, teensy, Eurorack & Hardware Synths, Audio & Synth
+- Chips: teensy
+- MCU: teensy
 - EN: teensy-eurorack — Hardware Design: Eurorack shield for teensy 4.1 with 14 in / 16 out analog channels
 - ZH: teensy-eurorack：音频与合成器方向的公开项目。
 
@@ -1487,6 +1501,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-01-29
 - Tags: cocotb, electronics, eurorack, fpga, hardware, kicad, modular-synthesizers, pmod, synthesizer, verilog, yosys, Eurorack & Hardware Synths, Audio & Synth, synth
+- Chips: fpga
+- MCU: fpga
 - EN: eurorack-pmod — A eurorack-friendly audio frontend compatible with many FPGA boards, based on the AK4619VN audio CODEC.
 - ZH: eurorack-pmod：音频与合成器方向的公开项目。
 
@@ -1649,6 +1665,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Chinese name: 【课程设计】基于AD9958直接数字频率合成器+662763A
 - Updated: 2022-10-17
 - Tags: 合成器, 立创开源, OSHWHub
+- Chips: stm32
+- MCU: stm32
 - EN: AD9958 Direct Digital Synthesizer — STM32 course project that drives an AD9958 DDS chip for frequency synthesis experiments.
 - ZH: 基于stm32单片机的ad9958直接数字频率合成器，给快要竞赛的小伙伴试试水，第一次使用这个芯片，特别是ucos和emwin，都是赶鸭子上架的，马马虎虎吧
 
@@ -2229,6 +2247,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-07
 - Tags: diy-electronics, tindie, kit, open
+- Chips: fpga
+- MCU: fpga
 - EN: SZ901 4-Ch Ethernet Xilinx FPGA JTAG/XVC — SZ901 4-Ch Ethernet Xilinx FPGA JTAG/XVC is an open source product from S&Z X-FPGA Labs.
 - ZH: SZ901 4-Ch Ethernet Xilinx FPGA JTAG/XVC：开发者工具方向的公开项目。
 
@@ -2489,6 +2509,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: claude, claude-code, esp32, firmware, home-assistant, home-automation, iot, mcp, monitoring, networking, pose-estimation, react, rf, self-learning, spatial-intelligence, typescript, webassembly, wifi, wifi-security, Firmware Frameworks, Embedded & IoT
+- Chips: esp32
+- MCU: esp32
 - EN: RuView — π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.
 - ZH: RuView：嵌入式与物联网方向的公开项目。
 
@@ -2509,6 +2531,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: android, c, embedded, esp32, game-development, game-engine, gamedev, graphics, iot, linux, macos, opengl, programming, raspberry-pi, raylib, riscv, wasm, webassembly, win32, Firmware Frameworks, Embedded & IoT
+- Chips: esp32, rp2040, riscv
+- MCU: esp32
 - EN: raylib — A simple and easy-to-use library to enjoy videogames programming
 - ZH: raylib：嵌入式与物联网方向的公开项目。
 
@@ -2530,6 +2554,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Chinese name: xiaozhi-esp32
 - Updated: 2026-12-15
 - Tags: chatbot, esp32, mcp, Firmware Frameworks, Embedded & IoT, 机器人
+- Chips: esp32
+- MCU: esp32
 - EN: xiaozhi-esp32 — An MCP-based chatbot | 一个基于MCP的聊天机器人
 - ZH: An MCP-based chatbot | 一个基于MCP的聊天机器人
 
@@ -2550,6 +2576,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-18
 - Tags: c, cpp, declarative, display, e-ink-display, embedded-ui, esp32, graphics-library, hmi, linux, lvgl, lvgl-pro, nxp, oled-display, renesas, stm32, tft-display, ui, xml, zephyr, Firmware Frameworks, Embedded & IoT
+- Chips: stm32, esp32
+- MCU: stm32
 - EN: lvgl — A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs.
 - ZH: lvgl：嵌入式与物联网方向的公开项目。
 
@@ -2570,6 +2598,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-18
 - Tags: arduino, automation, esp32, esp8266, firmware, iot, knx, mqtt, ota, smart-home, sonoff, tasmota, tuya, Firmware Frameworks, Embedded & IoT
+- Chips: esp32, arduino, esp8266
+- MCU: arduino
 - EN: Tasmota — Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local con...
 - ZH: Tasmota：嵌入式与物联网方向的公开项目。
 
@@ -2610,6 +2640,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-18
 - Tags: esp-idf, esp32, sdk, 乐鑫, 嵌入式, MCU SDKs & RTOSes, Embedded & IoT
+- Chips: esp32
+- MCU: esp32
 - EN: esp-idf — Espressif IoT Development Framework.
 - ZH: 乐鑫ESP32系列官方物联网开发框架。
 
@@ -2630,6 +2662,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: esp32, esp8266, hacktoberfest, led, light, Firmware Frameworks, Embedded & IoT
+- Chips: esp32, esp8266
+- MCU: esp32
 - EN: WLED — Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi!
 - ZH: WLED：嵌入式与物联网方向的公开项目。
 
@@ -2650,6 +2684,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: adafruit, arduino, arm, avr, esp32, gpio, i2c, llvm, microbit, microcontroller, nrf51, nrf52, samd21, spi, stm32, tinygo, wasi, wasm, webassembly, Firmware Frameworks, Embedded & IoT
+- Chips: stm32, esp32, nrf52, arduino, avr, nrf51, samd
+- MCU: arduino
 - EN: tinygo — Go compiler for small places.
 - ZH: tinygo：嵌入式与物联网方向的公开项目。
 
@@ -2670,6 +2706,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: arduino, esp-idf, esp32, Firmware Frameworks, Embedded & IoT
+- Chips: esp32, arduino
+- MCU: esp32
 - EN: arduino-esp32 — Arduino core for the ESP32 family of SoCs
 - ZH: arduino-esp32：嵌入式与物联网方向的公开项目。
 
@@ -2710,6 +2748,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2025-10-11
 - Tags: arduino, ide, mcu, 创客, 单片机, Firmware Frameworks, Embedded & IoT
+- Chips: arduino
+- MCU: arduino
 - EN: Arduino — Arduino IDE 1.x
 - ZH: 面向创客与嵌入式入门的开源开发环境。
 
@@ -2730,6 +2770,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-18
 - Tags: arduino, beacon, bluetooth, command-line, deauthentication, defensive, dualband, esp32, esp32-c5, esp32-s2, espressif, firmware, flipperzero, flock-safety, offensive, portscanner, scanner, wardriving, wifi, wpa3, Firmware Frameworks, Embedded & IoT, llm
+- Chips: esp32, arduino
+- MCU: esp32
 - EN: ESP32Marauder — A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32
 - ZH: ESP32Marauder：嵌入式与物联网方向的公开项目。
 
@@ -2750,6 +2792,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-17
 - Tags: 3d-printing, arduino, diy-electronics, diy-project, esp32, esp32-arduino, home-assistant, lidar, lidar-slam, raspberry-pi, ros2, slam, vacuum-cleaner, vacuum-robot, Firmware Frameworks, Embedded & IoT, robot
+- Chips: esp32, rp2040, arduino
+- MCU: arduino
 - EN: oomwoo — Open-source vacuum robot cleaner
 - ZH: oomwoo：嵌入式与物联网方向的公开项目。
 
@@ -2770,6 +2814,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-18
 - Tags: platformio, embedded, build, 嵌入式开发, arduino, arm, avr, build-system, cmsis, debugging, esp32, esp8266, firmware, ide, iot, libraries, microcontroller, package-manager, risc-v, rtos, unit-testing, zephyr-rtos, Firmware Frameworks, Embedded & IoT
+- Chips: esp32, arduino, riscv, esp8266, avr
+- MCU: arduino
 - EN: platformio-core — Your Gateway to Embedded Software Development Excellence :alien:
 - ZH: 跨平台嵌入式开发生态的核心命令行工具。
 
@@ -2790,6 +2836,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: meshtastic, lora, mesh, off grid, 组网, 无线电, esp32, gps, heltec, hiking, mesh-networks, nrf52, off-grid, pico, rp2040, stm32, ttgo, ttgo-tbeam, Mesh & Radio, Embedded & IoT
+- Chips: stm32, esp32, rp2040, nrf52
+- MCU: stm32
 - EN: Meshtastic — The official firmware for Meshtastic, an open-source, off-grid mesh communication system.
 - ZH: 基于LoRa的离网网状通信固件，可用廉价开发板组网。
 - Daily pick hook: Turn cheap LoRa boards into an off-grid mesh network.
@@ -2811,6 +2859,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-14
 - Tags: pico, rp2040, sdk, 树莓派, MCU SDKs & RTOSes, Embedded & IoT
+- Chips: rp2040
+- MCU: rp2040
 - EN: pico-sdk — pico-sdk open project
 - ZH: 树莓派Pico与RP2040官方C/C++ SDK。
 
@@ -2852,6 +2902,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Chinese name: ESP32 WiFi/蓝牙网关 ESP32 GetWay
 - Updated: 2025-12-03
 - Tags: ESP32, esp32, 立创开源, OSHWHub
+- Chips: esp32
+- MCU: esp32
 - EN: ESP32 Wi-Fi / Bluetooth Gateway — DIY ESP32 gateway that bridges local Wi-Fi and Bluetooth devices for home and maker setups.
 - ZH: 我知道你也想要一个属于自己的WiFi/蓝牙网关
 
@@ -2873,6 +2925,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Chinese name: ESP32数控电源
 - Updated: 2026-12-09
 - Tags: ESP32, esp32, 立创开源, OSHWHub
+- Chips: esp32
+- MCU: esp32
 - EN: ESP32 Digital Bench Power Supply — Portable ESP32 programmable supply with 2.5–50 V / 0–8 A output and USB-C PD input.
 - ZH: ESP32数控电源是 一款便携数控可调稳压电源 支持DC 9~30V或Type-C:PD100W输入 2.5~50V/0~8A 输出 并附带TYPE-C/TYP
 
@@ -2894,6 +2948,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Chinese name: ESP32遥控
 - Updated: 2026-09-26
 - Tags: ESP32, esp32, lora, 机器人, 立创开源, OSHWHub
+- Chips: esp32
+- MCU: esp32
 - EN: ESP32 LoRa / Wi-Fi / Bluetooth Remote — ESP32 remote that controls DIY robots and cars over LoRa, Wi-Fi, or Bluetooth.
 - ZH: ESP32遥控，可以通过LoRa、WiFi、蓝牙来控制自己的DIY的机器人和小车。
 
@@ -2936,6 +2992,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Chinese name: 3D打印笔
 - Updated: 2026-05-30
 - Tags: 3D打印, esp32, 3d打印, 立创开源, OSHWHub
+- Chips: esp32
+- MCU: esp32
 - EN: ESP32 3D Printing Pen — Handheld 3D printing pen with ESP32 control, 50–220°C heat range, and USB-C or DC power.
 - ZH: 3D打印笔，可以实现立体画图功能，esp32模组开发，电压5-12伏，温度50-220℃，可以使用typec供电，DC头供电。
 
@@ -2956,6 +3014,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: arduino, dev board, 开发板, commercial
+- Chips: arduino
+- MCU: arduino
 - EN: Arduino — Official Arduino boards, kits, and education hardware storefront.
 - ZH: Arduino 官方开发板、套件与教育硬件商店。
 
@@ -3016,6 +3076,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: home assistant, smart home, automation, 智能家居, asyncio, hacktoberfest, home-automation, internet-of-things, iot, mqtt, python, raspberry-pi, Home Hubs, Home & Automation
+- Chips: rp2040
+- MCU: rp2040
 - EN: Home Assistant — :house_with_garden: Open source home automation that puts local control and privacy first.
 - ZH: 本地优先的开源智能家居中枢。
 
@@ -3116,6 +3178,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2025-06-27
 - Tags: authentication, awesome, awesome-list, decentralized, docker-compose, home-assistant, home-automation, linux, oauth, observability, open-source, privacy, raspberry-pi, reverse-proxy, search, self-hosted, self-hosting, selfhosted, ssh, wireguard, Home Hubs, Home & Automation, llm, home assistant
+- Chips: rp2040
+- MCU: rp2040
 - EN: Self-Hosting-Guide — Self-Hosting Guide.
 - ZH: Self-Hosting-Guide：家居与自动化方向的公开项目。
 
@@ -3216,6 +3280,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: esphome, esp32, home assistant, 智能家居, 固件, esp8266, hacktoberfest, home-assistant, home-automation, iot, mqtt, platformio, python, yaml, Device Firmware, Home & Automation
+- Chips: esp32, rp2040, esp8266
+- MCU: esp32
 - EN: esphome — ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful configuration files and control them remotely through Home Automation systems.
 - ZH: 用YAML配置ESP设备并接入Home Assistant的固件系统。
 
@@ -3256,6 +3322,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: arduino-library, csi, diy, embedded, esp-32, espectre, espressif, home-assistant, matter, motion-detection, wifi, wifi-sensing, Home Hubs, Home & Automation, esp32
+- Chips: esp32, arduino
+- MCU: esp32
 - EN: espectre — Wi-Fi motion sensing platform for ESP32.
 - ZH: espectre：家居与自动化方向的公开项目。
 
@@ -3277,6 +3345,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Chinese name: 全志T113-S3智能家居86屏
 - Updated: 2026-06-08
 - Tags: 智能家居, 立创开源, OSHWHub
+- Chips: allwinner
+- MCU: allwinner
 - EN: Allwinner T113-S3 Smart-Home 86 Panel — Wall-mount 86 mm smart-home control panel built around the Allwinner T113-S3.
 - ZH: 全志T113-S3智能家居86屏
 
@@ -3577,6 +3647,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-16
 - Tags: flipper zero, handheld, rfid, 掌机, armv7m, ble, firmware, flipper, flipperzero, infrared, nfc, onewire, stm32, subghz, Handhelds & Badges, Optics & Wearables
+- Chips: stm32
+- MCU: stm32
 - EN: flipperzero-firmware — Flipper Zero firmware source code
 - ZH: Flipper Zero多功能掌上硬件工具的官方固件。
 
@@ -3617,6 +3689,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-16
 - Tags: retropie, emulation, handheld, 复古游戏, 掌机, pi, raspberry-pi, retrogaming, Handhelds & Badges, Optics & Wearables
+- Chips: rp2040
+- MCU: rp2040
 - EN: RetroPie-Setup — Shell script to set up a Raspberry Pi/Odroid/PC with RetroArch emulator and various cores
 - ZH: 在树莓派上搭建复古游戏主机的安装与配置系统。
 
@@ -3637,6 +3711,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-11-24
 - Tags: infinitime, pinetime, watch, 开源手表, bluetooth-low-energy, cpp, embedded, foss, freertos, hacktoberfest, nrf52, smartwatch, Open Watches, Optics & Wearables
+- Chips: nrf52
+- MCU: nrf52
 - EN: InfiniTime — Firmware for Pinetime smartwatch written in C++ and based on FreeRTOS
 - ZH: PineTime智能手表的开源固件。
 
@@ -3657,6 +3733,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2025-08-19
 - Tags: watchy, e-ink, watch, esp32, 开源手表, 墨水屏, arduino, arduino-library, bluetooth-low-energy, iot, smartwatch, Open Watches, Optics & Wearables
+- Chips: esp32, arduino
+- MCU: esp32
 - EN: Watchy — Watchy - An Open Source E-Ink Smartwatch
 - ZH: 基于ESP32的开源墨水屏手表，软硬件均可定制。
 
@@ -3857,6 +3935,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: hackaday, esp32, drone
+- Chips: esp32
+- MCU: esp32
 - EN: LimonOS my hobbyOS new OS — ESP32 WROOM + NRF24 Jammer - What devices it jams (WiFi 2.4GHz, Bluetooth, ZigBee, drones)
 - ZH: LimonOS my hobbyOS new OS：机器人与无人机方向的公开项目。
 
@@ -3997,6 +4077,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-08
 - Tags: quadruped, robot dog, 四足机器人, OpenCat, servo, Petoi, ai, arduino, block-coding, education, iot, legged-robot, physical-ai, quadruped-robot-gaits, raspberry-pi, reinforcement-learning, robot-cat, robot-dog, robot-kit, robotics, robotics-education, simulation, stem, visual-programming, walking, Quadrupeds, Robotics & Drones, robot
+- Chips: rp2040, arduino
+- MCU: rp2040
 - EN: OpenCat — An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics education, IoT robotics applica...
 - ZH: 开源四足机器狗平台，覆盖舵机控制、步态与可扩展技能。
 - Daily pick hook: An open robot dog you can rebuild, retrain, and film.
@@ -4018,6 +4100,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-18
 - Tags: elrs, expresslrs, radio, fpv, 遥控, 链路, drone, esp32, esp8266, lora, lr1121, quadcopter, rc, remote-control, sx1276, sx1280, FPV & Teleop, Robotics & Drones
+- Chips: esp32, esp8266
+- MCU: esp32
 - EN: ExpressLRS — High Performance Open Source Radio Control Link
 - ZH: 低延迟开源遥控链路，广泛用于穿越机与固定翼。
 
@@ -4038,6 +4122,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-16
 - Tags: hardware, robotics, walking-robot, Quadrupeds, Robotics & Drones, esp32, quadruped, robot
+- Chips: esp32
+- MCU: esp32
 - EN: sesame-robot — An open and affordable mini quadruped robot based on ESP32.
 - ZH: sesame-robot：机器人与无人机方向的公开项目。
 
@@ -4138,6 +4224,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-19
 - Tags: fpv, long-range, low-latency, mavlink, openhd, raspberry-pi, rtp, streaming, wifi, wifibroadcast, x86, FPV & Teleop, Robotics & Drones
+- Chips: rp2040
+- MCU: rp2040
 - EN: OpenHD — OpenHD
 - ZH: OpenHD：机器人与无人机方向的公开项目。
 
@@ -4238,6 +4326,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2023-11-23
 - Tags: android, esp32, foc, fpv, robot, simscape-multibody, solidworks, stm32, FPV & Teleop, Robotics & Drones, 机器人
+- Chips: stm32, esp32
+- MCU: stm32
 - EN: foc-wheel-legged-robot — Open source materials for a novel structured legged robot, including mechanical design, electronic design, algorithm simulation, and software development.
 - ZH: foc-wheel-legged-robot：机器人与无人机方向的公开项目。
 
@@ -4258,6 +4348,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-16
 - Tags: arduino-esp32, avi, camera, esp32, esp32-cam, esp32s3, fpv, freenove, machine-learning, microphone, mjpeg, motion-capture, ov2640, ov5640, rtsp, sd-card, telegram-bot, telemetry, video-processing, wav, FPV & Teleop, Robotics & Drones
+- Chips: esp32, arduino
+- MCU: esp32
 - EN: ESP32-CAM_MJPEG2SD — ESP32 Camera motion capture application to record JPEGs to SD card as AVI files and stream to browser as MJPEG.
 - ZH: ESP32-CAM_MJPEG2SD：机器人与无人机方向的公开项目。
 
@@ -4298,6 +4390,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2026-12-18
 - Tags: camera, fpv, mavlink, px4, raspberry-pi, rtp, telemetry, video, wfb-ng, wifibroadcast, FPV & Teleop, Robotics & Drones
+- Chips: rp2040
+- MCU: rp2040
 - EN: wfb-ng — WFB-NG - the next generation of long-range packet radio link based on raw WiFi radio
 - ZH: wfb-ng：机器人与无人机方向的公开项目。
 
@@ -4420,6 +4514,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Chinese name: ESP32迷你无人机
 - Updated: 2026-11-30
 - Tags: 无人机, esp32, 立创开源, OSHWHub
+- Chips: esp32
+- MCU: esp32
 - EN: ESP32 Mini Drone — Tiny ESP32 quadcopter using an MPU6500 or MPU6050 IMU, AO3416 drivers, and 8520 motors.
 - ZH: 基于ESP32开发板的迷你小飞机，采用MPU6500或MPU6050模块，4个AO3416电机芯片，4个8520电机。
 
@@ -4562,6 +4658,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Chinese name: 无人机H7飞控
 - Updated: 2026-04-25
 - Tags: 无人机, 立创开源, OSHWHub
+- Chips: stm32
+- MCU: stm32
 - EN: STM32H7 Drone Flight Controller — FPV and drone flight controller based on STM32H743VI with support for full firmware images.
 - ZH: 穿越机/无人机飞控，主控STM32H743VI，可以下载各种完整版固件。
 
@@ -4583,6 +4681,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Chinese name: 迷你四足机器人ESP32
 - Updated: 2026-09-26
 - Tags: 四足机器人, esp32, 机器人, 立创开源, OSHWHub
+- Chips: esp32
+- MCU: esp32
 - EN: ESP32 Mini Quadruped Robot — Simple ESP32-C3 mini quadruped with Bluetooth remote control and expressive poses.
 - ZH: 使用ESP32C3超简单制作迷你四足机器人，蓝牙遥控，姿态灵活，有头有脸。
 
@@ -4603,6 +4703,8 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source language: en
 - Updated: 2024-02-21
 - Tags: arduino, diversity, drones, fpv, oled, quadcopters, receiver, rssi, rx5808, video, FPV & Teleop, Robotics & Drones, drone
+- Chips: arduino
+- MCU: arduino
 - EN: rx5808-pro-diversity — DIY project to create your own 5.8ghz FPV diversity basestation - based off the rx5808 receiver module.
 - ZH: rx5808-pro-diversity：机器人与无人机方向的公开项目。
 

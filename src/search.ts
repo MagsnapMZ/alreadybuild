@@ -28,6 +28,8 @@ export function haystack(project: Project) {
       project.license,
       project.source,
       ...(project.tags || []),
+      ...(project.chips || []),
+      project.mcu || "",
     ].join(" "),
   );
 }
