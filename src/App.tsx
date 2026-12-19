@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import taxonomyJson from "../data/taxonomy.json";
 import ClaimStamp from "./ClaimStamp";
-import { chipColor, chipLabel, liveChipFamilies, projectHasChip } from "./chips";
+import { chipBanner, chipColor, chipLabel, liveChipFamilies, projectHasChip, showcaseChipOrder } from "./chips";
 import Cover from "./cover";
 import {
   CANONICAL_LLMS,
@@ -16,7 +16,7 @@ import Gaps from "./Gaps";
 import { closestProjects, DISCLAIMER, needsDisclaimer, overlapLabel, overlapLevel, REPRO_LABELS } from "./health";
 import { searchProjects } from "./search";
 import type { Access, Deliverable, Domain, IndexPayload, Project, Taxonomy } from "./types";
-import { liveUseCases, projectHasUseCase, useCaseLabel, useCaseLabelZh } from "./usecases";
+import { liveUseCases, projectHasUseCase, useCaseColor, useCaseLabel, useCaseLabelZh } from "./usecases";
 
 const taxonomy = taxonomyJson as Taxonomy;
 
@@ -155,12 +155,13 @@ export default function App() {
   }, [projects, query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, tab]);
 
   const filtered = useMemo(() => {
-    return scoped.filter((project) => {
+    const rows = scoped.filter((project) => {
       if (chip && !projectHasChip(project, chip)) return false;
       if (cat && !projectHasUseCase(project, cat)) return false;
       return true;
     });
-  }, [scoped, chip, cat]);
+    return query.trim() ? rows : showcaseChipOrder(rows);
+  }, [scoped, chip, cat, query]);
 
   const picks = projects.filter((project) => project.featured);
   const chipCountBase = scoped.filter((project) => !cat || projectHasUseCase(project, cat));
@@ -305,7 +306,11 @@ export default function App() {
             <button
               key={family.id}
               className={chip === family.id ? "chip tag on" : "chip tag"}
-              style={{ ["--tag" as string]: family.color || chipColor(family.id) }}
+              style={{
+                ["--tag" as string]: family.color || chipColor(family.id),
+                ["--tag-soft" as string]: chipBanner({ mcu: family.id, domain: "Hybrid" }).from,
+                ["--tag-mid" as string]: chipBanner({ mcu: family.id, domain: "Hybrid" }).to,
+              }}
               onClick={() => {
                 setGapsView(false);
                 setTab("index");
@@ -402,34 +407,54 @@ export default function App() {
                 <span>All use cases</span>
                 <em>{catCountBase.length}</em>
               </button>
-              {useCases.map((family) => (
-                <button
-                  key={family.id}
-                  className={cat === family.id ? "use-item on" : "use-item"}
-                  onClick={() => selectUseCase(family.id)}
-                >
-                  <span>
-                    {family.label}
-                    <small>{family.label_zh}</small>
-                  </span>
-                  <em>{family.count}</em>
-                </button>
-              ))}
+              {useCases.map((family) => {
+                const tone = useCaseColor(family.id);
+                return (
+                  <button
+                    key={family.id}
+                    className={cat === family.id ? "use-item on" : "use-item"}
+                    style={{
+                      ["--cat" as string]: tone.accent,
+                      ["--cat-soft" as string]: tone.wash,
+                      ["--cat-ink" as string]: tone.ink,
+                    }}
+                    onClick={() => selectUseCase(family.id)}
+                  >
+                    <span className="use-item-copy">
+                      <i className="cat-dot" aria-hidden="true" />
+                      <span>
+                        {family.label}
+                        <small>{family.label_zh}</small>
+                      </span>
+                    </span>
+                    <em>{family.count}</em>
+                  </button>
+                );
+              })}
             </aside>
 
             <div className="use-strip" role="navigation" aria-label="Use-case categories">
               <button className={!cat ? "chip on" : "chip"} onClick={() => setCat("")}>
                 All use cases <em>{catCountBase.length}</em>
               </button>
-              {useCases.map((family) => (
-                <button
-                  key={family.id}
-                  className={cat === family.id ? "chip on" : "chip"}
-                  onClick={() => selectUseCase(family.id)}
-                >
-                  {family.label} <em>{family.count}</em>
-                </button>
-              ))}
+              {useCases.map((family) => {
+                const tone = useCaseColor(family.id);
+                return (
+                  <button
+                    key={family.id}
+                    className={cat === family.id ? "chip use-tag on" : "chip use-tag"}
+                    style={{
+                      ["--cat" as string]: tone.accent,
+                      ["--cat-soft" as string]: tone.wash,
+                      ["--cat-ink" as string]: tone.ink,
+                    }}
+                    onClick={() => selectUseCase(family.id)}
+                  >
+                    <i className="cat-dot" aria-hidden="true" />
+                    {family.label} <em>{family.count}</em>
+                  </button>
+                );
+              })}
             </div>
 
           <section className="directory">
@@ -682,7 +707,17 @@ export default function App() {
                 </span>
                 <span className="badge license">{licenseBadge(detail)}</span>
                 <span className="tokens">{tokensSavedLabel(detail)}</span>
-                {detail.use_case && <span className="badge use-badge">{detail.use_case_label || useCaseLabel(detail.use_case)}</span>}
+                {detail.use_case && (
+                  <span
+                    className="badge use-badge"
+                    style={{
+                      ["--cat" as string]: useCaseColor(detail.use_case).accent,
+                      ["--cat-soft" as string]: useCaseColor(detail.use_case).wash,
+                    }}
+                  >
+                    {detail.use_case_label || useCaseLabel(detail.use_case)}
+                  </span>
+                )}
                 {(detail.chips || []).map((id) => (
                   <span className="badge chip-badge" key={id} style={{ ["--tag" as string]: chipColor(id) }}>
                     <i className="tag-dot" aria-hidden="true" />
@@ -742,7 +777,7 @@ function ProjectCard({
   return (
     <article
       className={`card ${DOMAIN_CLASS[project.domain]}${project.mcu ? " tagged" : ""}`}
-      style={project.mcu ? { ["--tag" as string]: chipColor(project.mcu) } : undefined}
+      style={{ ["--tag" as string]: chipBanner(project).accent }}
     >
       <button className="card-hit" onClick={onOpen} aria-label={`Open ${project.name}`}>
         <Cover project={project} />
@@ -767,7 +802,17 @@ function ProjectCard({
           <span className={`pill ${DOMAIN_CLASS[project.domain]}`}>{project.domain}</span>
           {project.commercial_product && <span className="pill commercial">Commercial</span>}
           {project.source === "oshwhub" && <span className="status bilingual">中文 / EN</span>}
-          {project.use_case && <span className="badge use-badge">{project.use_case_label || useCaseLabel(project.use_case)}</span>}
+          {project.use_case && (
+            <span
+              className="badge use-badge"
+              style={{
+                ["--cat" as string]: useCaseColor(project.use_case).accent,
+                ["--cat-soft" as string]: useCaseColor(project.use_case).wash,
+              }}
+            >
+              {project.use_case_label || useCaseLabel(project.use_case)}
+            </span>
+          )}
           {project.mcu && (
             <span className="badge chip-badge" style={{ ["--tag" as string]: chipColor(project.mcu) }}>
               <i className="tag-dot" aria-hidden="true" />

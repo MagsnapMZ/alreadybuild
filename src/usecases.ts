@@ -14,6 +14,22 @@ export const USE_CASES: Array<Omit<UseCaseFamily, "count">> = [
 
 export const USE_CASE_ORDER = USE_CASES.map((item) => item.id);
 
+export const USE_CASE_COLORS: Record<string, { wash: string; accent: string; ink: string }> = {
+  "comms-rf": { wash: "#BAE6FD", accent: "#0284C7", ink: "#075985" },
+  "music-audio": { wash: "#F5D0FE", accent: "#C026D3", ink: "#86198F" },
+  gaming: { wash: "#FECDD3", accent: "#E11D48", ink: "#9F1239" },
+  "robotics-drones": { wash: "#C7D2FE", accent: "#4F46E5", ink: "#3730A3" },
+  "smart-home": { wash: "#BBF7D0", accent: "#16A34A", ink: "#166534" },
+  "tools-instruments": { wash: "#FDE68A", accent: "#D97706", ink: "#92400E" },
+  "displays-wearables": { wash: "#A5F3FC", accent: "#0891B2", ink: "#155E75" },
+  "ai-vision": { wash: "#DDD6FE", accent: "#7C3AED", ink: "#5B21B6" },
+  "software-devtools": { wash: "#E2E8F0", accent: "#475569", ink: "#334155" },
+};
+
+export function useCaseColor(id: string) {
+  return USE_CASE_COLORS[id] || USE_CASE_COLORS["software-devtools"];
+}
+
 export function useCaseLabel(id: string) {
   return USE_CASES.find((item) => item.id === id)?.label || id;
 }

@@ -1,20 +1,7 @@
 import { useState } from "react";
-import type { Domain, Project } from "./types";
-
-const DOMAIN_COLOR: Record<Domain, string> = {
-  Hardware: "#FF4D00",
-  Software: "#2563EB",
-  Hybrid: "#059669",
-};
-
-function hashId(value: string) {
-  let hash = 2166136261;
-  for (let i = 0; i < value.length; i += 1) {
-    hash ^= value.charCodeAt(i);
-    hash = Math.imul(hash, 16777619);
-  }
-  return hash >>> 0;
-}
+import { chipBanner, chipBannerLabel } from "./chips";
+import type { Project } from "./types";
+import { useCaseColor, useCaseLabel } from "./usecases";
 
 function initials(name: string) {
   const parts = name.replace(/[^\p{L}\p{N}\s]/gu, " ").trim().split(/\s+/).filter(Boolean);
@@ -23,84 +10,114 @@ function initials(name: string) {
   return `${parts[0][0]}${parts[1][0]}`.toUpperCase();
 }
 
-function HardwareMark({ color }: { color: string }) {
-  return (
-    <g fill="none" stroke={color} strokeWidth="3">
-      <rect x="18" y="18" width="44" height="44" rx="6" />
-      <path d="M28 18v-8M40 18v-8M52 18v-8M28 62v8M40 62v8M52 62v8M18 28h-8M18 40h-8M18 52h-8M62 28h8M62 40h8M62 52h8" />
-      <rect x="30" y="30" width="20" height="20" rx="3" fill={color} stroke="none" opacity="0.9" />
-    </g>
-  );
+function wrapLabel(value: string, max = 14) {
+  if (value.length <= max) return [value];
+  const words = value.split(/\s+/);
+  if (words.length === 1) return [value];
+  const lines: string[] = [];
+  let current = "";
+  for (const word of words) {
+    const next = current ? `${current} ${word}` : word;
+    if (next.length > max && current) {
+      lines.push(current);
+      current = word;
+    } else {
+      current = next;
+    }
+  }
+  if (current) lines.push(current);
+  return lines.slice(0, 2);
 }
 
-function SoftwareMark({ color }: { color: string }) {
-  return (
-    <g fill="none" stroke={color} strokeWidth="3" strokeLinecap="round">
-      <rect x="12" y="16" width="56" height="44" rx="6" />
-      <path d="M12 28h56" />
-      <circle cx="22" cy="22" r="2" fill={color} stroke="none" />
-      <circle cx="30" cy="22" r="2" fill={color} stroke="none" />
-      <path d="M28 40l-8 8 8 8M52 40l8 8-8 8M44 38l-8 20" />
-    </g>
-  );
+function formatStars(value: number) {
+  if (!value) return "No stars yet";
+  if (value >= 1000) return `★ ${(value / 1000).toFixed(value >= 10000 ? 0 : 1)}k`;
+  return `★ ${value}`;
 }
 
-function HybridMark({ color }: { color: string }) {
-  return (
-    <g fill="none" stroke={color} strokeWidth="3" strokeLinecap="round">
-      <circle cx="40" cy="40" r="10" />
-      <path d="M40 18v8M40 54v8M18 40h8M54 40h8M24 24l6 6M50 50l6 6M56 24l-6 6M24 56l6-6" />
-      <rect x="30" y="30" width="20" height="20" rx="3" />
-    </g>
-  );
-}
-
-function SchematicCover({ project }: { project: Project }) {
-  const color = project.commercial_product ? "#7C3AED" : DOMAIN_COLOR[project.domain];
-  const seed = hashId(project.id);
-  const tilt = (seed % 7) - 3;
-  const spec = project.stars ? `★ ${project.stars >= 1000 ? `${(project.stars / 1000).toFixed(1)}k` : project.stars}` : project.subcategory;
-  const Mark = project.domain === "Hardware" ? HardwareMark : project.domain === "Software" ? SoftwareMark : HybridMark;
+function SplitCover({ project }: { project: Project }) {
+  const chip = chipBanner(project);
+  const category = useCaseColor(project.use_case || "software-devtools");
+  const chipName = chipBannerLabel(project);
+  const categoryName = project.use_case_label || useCaseLabel(project.use_case || "") || project.category;
+  const categoryLines = wrapLabel(categoryName, 13);
+  const chipLines = wrapLabel(chipName, 11);
 
   return (
-    <svg className="cover-svg" viewBox="0 0 640 400" role="img" aria-label={`${project.name} schematic preview`}>
+    <svg className="cover-svg" viewBox="0 0 640 400" role="img" aria-label={`${project.name} split color banner`}>
       <defs>
-        <pattern id={`grid-${project.id}`} width="24" height="24" patternUnits="userSpaceOnUse">
-          <path d="M24 0H0V24" fill="none" stroke={color} strokeOpacity="0.16" strokeWidth="1" />
+        <pattern id={`grid-left-${project.id}`} width="22" height="22" patternUnits="userSpaceOnUse">
+          <path d="M22 0H0V22" fill="none" stroke={chip.accent} strokeOpacity="0.22" strokeWidth="1" />
         </pattern>
-        <linearGradient id={`wash-${project.id}`} x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#ffffff" />
-          <stop offset="100%" stopColor={color} stopOpacity="0.16" />
+        <pattern id={`grid-right-${project.id}`} width="22" height="22" patternUnits="userSpaceOnUse">
+          <path d="M22 0H0V22" fill="none" stroke={category.accent} strokeOpacity="0.2" strokeWidth="1" />
+        </pattern>
+        <linearGradient id={`left-${project.id}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor={chip.from} />
+          <stop offset="100%" stopColor={chip.to} />
+        </linearGradient>
+        <linearGradient id={`right-${project.id}`} x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stopColor={category.wash} />
+          <stop offset="100%" stopColor={category.wash} stopOpacity="0.82" />
         </linearGradient>
       </defs>
-      <rect width="640" height="400" fill={`url(#wash-${project.id})`} />
-      <rect width="640" height="400" fill={`url(#grid-${project.id})`} />
-      <rect x="0" y="0" width="12" height="400" fill={color} />
-      <g transform={`translate(48 48) rotate(${tilt} 40 40)`}>
-        <Mark color={color} />
-      </g>
-      <text x="48" y="188" fill="#111827" fontFamily="IBM Plex Sans, sans-serif" fontSize="42" fontWeight="700">
-        {initials(project.name)}
+
+      <rect x="0" y="0" width="320" height="400" fill={`url(#left-${project.id})`} />
+      <rect x="0" y="0" width="320" height="400" fill={`url(#grid-left-${project.id})`} />
+      <rect x="320" y="0" width="320" height="400" fill={`url(#right-${project.id})`} />
+      <rect x="320" y="0" width="320" height="400" fill={`url(#grid-right-${project.id})`} />
+      <rect x="318" y="0" width="4" height="400" fill="#ffffff" fillOpacity="0.92" />
+
+      <text x="28" y="48" fill={chip.accent} fontFamily="IBM Plex Mono, monospace" fontSize="14" fontWeight="600" letterSpacing="1.2">
+        BOARD / CHIP
       </text>
-      <text x="48" y="228" fill="#4B5563" fontFamily="IBM Plex Mono, monospace" fontSize="18">
-        {project.category}
+      {chipLines.map((line, index) => (
+        <text
+          key={line}
+          x="28"
+          y={108 + index * 38}
+          fill={chip.ink}
+          fontFamily="IBM Plex Sans, sans-serif"
+          fontSize="32"
+          fontWeight="700"
+        >
+          {line}
+        </text>
+      ))}
+      <text x="28" y="352" fill={chip.ink} fontFamily="IBM Plex Mono, monospace" fontSize="15" opacity="0.78">
+        {project.domain}
       </text>
-      <text x="48" y="258" fill={color} fontFamily="IBM Plex Mono, monospace" fontSize="16">
-        {project.domain.toUpperCase()} · {project.ab_id}
+
+      <text x="448" y="48" fill={category.accent} fontFamily="IBM Plex Mono, monospace" fontSize="14" fontWeight="600" letterSpacing="1.2">
+        USE CASE
       </text>
-      <g transform="translate(48 292)">
-        <rect width="168" height="36" rx="18" fill={color} />
-        <text x="84" y="24" textAnchor="middle" fill="#fff" fontFamily="IBM Plex Mono, monospace" fontSize="14">
-          {spec}
+      {categoryLines.map((line, index) => (
+        <text
+          key={line}
+          x="448"
+          y={108 + index * 32}
+          fill={category.ink}
+          fontFamily="IBM Plex Sans, sans-serif"
+          fontSize="24"
+          fontWeight="700"
+        >
+          {line}
+        </text>
+      ))}
+      <g transform="translate(448 312)">
+        <rect width="156" height="40" rx="20" fill={category.accent} />
+        <text x="78" y="26" textAnchor="middle" fill="#fff" fontFamily="IBM Plex Mono, monospace" fontSize="15">
+          {formatStars(project.stars)}
         </text>
       </g>
-      <g transform="translate(430 48)" opacity="0.9">
-        <rect width="162" height="92" rx="12" fill="#fff" stroke={color} strokeWidth="2" />
-        <text x="81" y="38" textAnchor="middle" fill="#6B7280" fontFamily="IBM Plex Mono, monospace" fontSize="12">
-          BLUEPRINT
+
+      <g transform="translate(236 150)">
+        <rect width="168" height="100" rx="28" fill="#ffffff" fillOpacity="0.94" stroke="#ffffff" strokeWidth="2" />
+        <text x="84" y="56" textAnchor="middle" fill="#111827" fontFamily="IBM Plex Sans, sans-serif" fontSize="38" fontWeight="700">
+          {initials(project.name)}
         </text>
-        <text x="81" y="66" textAnchor="middle" fill="#111827" fontFamily="IBM Plex Sans, sans-serif" fontSize="16" fontWeight="600">
-          {project.subcategory.slice(0, 16)}
+        <text x="84" y="80" textAnchor="middle" fill="#4B5563" fontFamily="IBM Plex Mono, monospace" fontSize="13">
+          {project.ab_id}
         </text>
       </g>
     </svg>
@@ -110,18 +127,26 @@ function SchematicCover({ project }: { project: Project }) {
 export default function Cover({ project }: { project: Project }) {
   const [failed, setFailed] = useState(false);
   const image = project.image?.trim();
+  const chip = chipBanner(project);
+  const category = useCaseColor(project.use_case || "software-devtools");
 
   if (image && !failed) {
     return (
-      <div className="cover">
+      <div
+        className="cover"
+        style={{ background: `linear-gradient(90deg, ${chip.from} 50%, ${category.wash} 50%)` }}
+      >
         <img src={image} alt="" onError={() => setFailed(true)} />
       </div>
     );
   }
 
   return (
-    <div className="cover">
-      <SchematicCover project={project} />
+    <div
+      className="cover"
+      style={{ background: `linear-gradient(90deg, ${chip.from} 50%, ${category.wash} 50%)` }}
+    >
+      <SplitCover project={project} />
     </div>
   );
 }

@@ -149,79 +149,79 @@
       {
         "id": "stm32",
         "label": "STM32",
-        "color": "#2563EB",
+        "color": "#3B82F6",
         "count": 9
       },
       {
         "id": "esp32",
         "label": "ESP32",
-        "color": "#EA580C",
+        "color": "#F97316",
         "count": 29
       },
       {
         "id": "rp2040",
         "label": "RP2040 / Pi",
-        "color": "#DB2777",
+        "color": "#EC4899",
         "count": 13
       },
       {
         "id": "nrf52",
         "label": "nRF52",
-        "color": "#7C3AED",
+        "color": "#8B5CF6",
         "count": 3
       },
       {
         "id": "arduino",
         "label": "Arduino",
-        "color": "#0D9488",
+        "color": "#14B8A6",
         "count": 15
       },
       {
         "id": "fpga",
         "label": "FPGA",
-        "color": "#D97706",
+        "color": "#F59E0B",
         "count": 2
       },
       {
         "id": "riscv",
         "label": "RISC-V / CH32",
-        "color": "#059669",
+        "color": "#10B981",
         "count": 2
       },
       {
         "id": "esp8266",
         "label": "ESP8266",
-        "color": "#0284C7",
+        "color": "#0EA5E9",
         "count": 6
       },
       {
         "id": "avr",
         "label": "AVR",
-        "color": "#E11D48",
+        "color": "#F43F5E",
         "count": 3
       },
       {
         "id": "nrf51",
         "label": "nRF51",
-        "color": "#4F46E5",
+        "color": "#8B5CF6",
         "count": 1
       },
       {
         "id": "teensy",
         "label": "Teensy",
-        "color": "#A16207",
+        "color": "#D97706",
         "count": 1
       },
       {
         "id": "samd",
         "label": "SAMD",
-        "color": "#64748B",
+        "color": "#6366F1",
         "count": 1
       },
       {
         "id": "allwinner",
         "label": "Allwinner",
-        "color": "#0F766E",
+        "color": "#84CC16",
         "count": 1
       }
     ],
