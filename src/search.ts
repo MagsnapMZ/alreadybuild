@@ -30,6 +30,8 @@ export function haystack(project: Project) {
       ...(project.tags || []),
       ...(project.chips || []),
       project.mcu || "",
+      project.use_case || "",
+      project.use_case_label || "",
     ].join(" "),
   );
 }

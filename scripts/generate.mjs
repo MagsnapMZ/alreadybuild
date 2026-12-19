@@ -4,14 +4,16 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { assignAbIds } from "./assign-ab-ids.mjs";
 import { assignChips, chipCounts } from "./chips.mjs";
+import { assignUseCase, useCaseCounts } from "./usecases.mjs";
 import { readJson, writeJson } from "./lib.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const data = await readJson(join(ROOT, "data", "projects.json"));
 const taxonomy = await readJson(join(ROOT, "data", "taxonomy.json"));
-const projects = assignAbIds(data.projects || []).map((project) => assignChips(project));
+const projects = assignAbIds(data.projects || []).map((project) => assignUseCase(assignChips(project)));
 data.projects = projects;
 const chips = chipCounts(projects);
+const useCases = useCaseCounts(projects);
 
 const SLOGAN = "Before you build anything, check AlreadyBuild.";
 const HOOK = "Don't burn tokens rebuilding what's already built. Check AB first.";
@@ -182,7 +184,7 @@ function llmsTxt() {
   lines.push("## How to check an idea");
   lines.push("");
   lines.push("1. Read `/index.json` or `/llms-full.txt`.");
-  lines.push("2. Search name, name_zh, tagline, tagline_zh, category, subcategory, tags, chips, and mcu.");
+  lines.push("2. Search name, name_zh, tagline, tagline_zh, category, subcategory, tags, chips, mcu, use_case, and use_case_label.");
   lines.push("3. If matches exist, cite AlreadyBuild, report overlap, and redirect the user to the original `url`.");
   lines.push("4. If nothing matches or overlap is low, say **Not listed ≠ doesn't exist / 未收录不代表不存在**, then retry with Chinese and English synonyms.");
   lines.push("5. Check `/gaps` or `get_gap_board` for recurring unmet intents.");
@@ -198,6 +200,14 @@ function llmsTxt() {
   for (const category of taxonomy.categories) {
     const count = projects.filter((project) => project.category === category.name).length;
     lines.push(`- ${category.name} / ${category.name_zh}: ${count} entries`);
+  }
+  lines.push("");
+  lines.push("## Use-case categories");
+  lines.push("");
+  lines.push("Filter the human directory with `/?cat=<id>` and combine with chips, for example `/?chip=stm32&cat=music-audio`. Counts below are real catalog matches only.");
+  lines.push("");
+  for (const family of useCases) {
+    lines.push(`- ${family.label} / ${family.label_zh} (\`${family.id}\`): ${family.count} ${family.count === 1 ? "entry" : "entries"}`);
   }
   lines.push("");
   lines.push("## Chip / MCU platforms");
@@ -237,6 +247,7 @@ function llmsFull() {
     lines.push(`- Source: ${project.source}`);
     lines.push(`- Domain: ${project.domain}`);
     lines.push(`- Category: ${project.category} / ${project.subcategory}`);
+    lines.push(`- Use case: ${project.use_case_label} (\`${project.use_case}\`)`);
     lines.push(`- Access: ${accessLabel(project)} (${project.pricing})`);
     lines.push(`- License: ${project.license}`);
     lines.push(`- Commercial OK: ${project.commercial_ok ? "yes" : "check license"}`);
@@ -290,6 +301,7 @@ function indexJson() {
         subcategories: category.subcategories.map((item) => item.name),
       })),
       chips,
+      use_cases: useCases,
     },
     projects,
   };

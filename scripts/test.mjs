@@ -184,6 +184,17 @@ assert(new Set(index.projects.map((project) => project.ab_id)).size === index.pr
 assert(index.endpoints?.gaps === "/gaps", "index.json missing gaps endpoint");
 assert(index.projects.every((project) => Array.isArray(project.chips)), "index.json missing chips");
 assert(index.taxonomy?.chips?.some((family) => family.id === "stm32" && family.count > 0), "index.json missing STM32 chip counts");
+assert(index.projects.every((project) => project.use_case && project.use_case_label), "index.json missing use-case categories");
+assert(
+  index.taxonomy?.use_cases?.every((family) => family.count > 0) &&
+    index.taxonomy.use_cases.some((family) => family.id === "music-audio" && family.count > 0) &&
+    index.taxonomy.use_cases.some((family) => family.id === "comms-rf" && family.count > 0),
+  "index.json missing live use-case counts",
+);
+assert(
+  index.taxonomy.use_cases.reduce((sum, family) => sum + family.count, 0) === index.projects.length,
+  "use-case counts must cover every indexed project",
+);
 assert(
   index.projects.some((project) => (project.chips || []).includes("stm32") && project.name.toLowerCase().includes("stm32")),
   "STM32 catalog entries should keep real STM32 metadata",
@@ -200,6 +211,7 @@ assert(mcp.includes("check_idea") && mcp.includes("get_gap_board"), "MCP source 
 assert(mcp.includes("stamp_id") && mcp.includes("sha256"), "MCP gap board should expose stamp fields");
 assert(mcp.includes("ab_id"), "MCP results should expose ab_id");
 assert(mcp.includes("chips") && mcp.includes("mcu"), "MCP results should expose chip metadata");
+assert(mcp.includes("use_case") && mcp.includes("use_cases"), "MCP results should expose use-case categories");
 
 if (errors.length) {
   console.error(errors.join("\n"));

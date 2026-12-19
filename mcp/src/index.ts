@@ -32,6 +32,8 @@ type Project = {
   source_language?: string;
   chips?: string[];
   mcu?: string;
+  use_case?: string;
+  use_case_label?: string;
 };
 
 type IndexPayload = {
@@ -40,7 +42,10 @@ type IndexPayload = {
   slogan?: string;
   count: number;
   daily_picks?: string[];
-  taxonomy?: { chips?: Array<{ id: string; label: string; count: number }> };
+  taxonomy?: {
+    chips?: Array<{ id: string; label: string; count: number }>;
+    use_cases?: Array<{ id: string; label: string; label_zh: string; count: number }>;
+  };
   projects: Project[];
 };
 
@@ -116,6 +121,8 @@ function haystack(project: Project) {
     ...(project.tags || []),
     ...(project.chips || []),
     project.mcu || "",
+    project.use_case || "",
+    project.use_case_label || "",
   ]
     .join(" ")
     .toLowerCase();
@@ -162,6 +169,8 @@ function summarize(project: Project) {
     source_language: project.source_language,
     chips: project.chips || [],
     mcu: project.mcu || "",
+    use_case: project.use_case || "",
+    use_case_label: project.use_case_label || "",
   };
 }
 
@@ -184,9 +193,10 @@ server.tool(
     domain: z.string().optional().describe("Hardware, Software, or Hybrid"),
     access: z.string().optional().describe("Free, Paid Kit, Freemium, or Paid"),
     chip: z.string().optional().describe("Chip family id such as stm32, esp32, rp2040, nrf52, arduino, fpga, riscv"),
+    cat: z.string().optional().describe("Use-case id such as music-audio, comms-rf, robotics-drones, smart-home"),
     limit: z.number().int().min(1).max(25).optional(),
   },
-  async ({ query, domain, access, chip, limit }) => {
+  async ({ query, domain, access, chip, cat, limit }) => {
     const index = await loadIndex();
     let rows = search(index.projects, query, 100);
     if (domain) rows = rows.filter((project) => project.domain === domain);
@@ -194,6 +204,10 @@ server.tool(
     if (chip) {
       const needle = chip.toLowerCase();
       rows = rows.filter((project) => (project.chips || []).includes(needle) || project.mcu === needle);
+    }
+    if (cat) {
+      const needle = cat.toLowerCase();
+      rows = rows.filter((project) => project.use_case === needle);
     }
     const matches = rows.slice(0, limit || 8).map(summarize);
     return text({
@@ -250,6 +264,7 @@ server.tool(
       access: ["Free", "Paid Kit", "Freemium", "Paid"],
       reproducibility_status: ["verified_build", "schematics_only", "active", "archived"],
       chips: index.taxonomy?.chips || [],
+      use_cases: index.taxonomy?.use_cases || [],
       categories: [...categories.entries()].map(([name, value]) => ({ name, ...value })),
     });
   },

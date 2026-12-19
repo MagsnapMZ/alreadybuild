@@ -52,6 +52,8 @@ for (const project of data.projects || []) {
     "reproducibility_status",
     "source_language",
     "chips",
+    "use_case",
+    "use_case_label",
   ]) {
     if (project[key] === undefined || project[key] === null || project[key] === "") {
       errors.push(`${project.id || project.name} missing ${key}`);
@@ -75,6 +77,7 @@ for (const project of data.projects || []) {
   }
   if (!Array.isArray(project.tags) || !project.tags.length) errors.push(`${project.id} needs tags`);
   if (!Array.isArray(project.chips)) errors.push(`${project.id} chips must be an array`);
+  if (!project.use_case) errors.push(`${project.id} missing use_case`);
   if (project.mcu && !(project.chips || []).includes(project.mcu)) {
     errors.push(`${project.id} mcu ${project.mcu} is not in chips`);
   }
@@ -105,6 +108,9 @@ if (!skill.includes("check_idea") || !skill.includes("get_gap_board")) errors.pu
 if (!llms.includes("Not listed ≠ doesn't exist")) errors.push("llms.txt missing trust disclaimer");
 if (!llms.includes("Chip / MCU platforms")) errors.push("llms.txt missing chip platform counts");
 if (!llms.includes("`stm32`")) errors.push("llms.txt missing STM32 chip filter");
+if (!llms.includes("Use-case categories")) errors.push("llms.txt missing use-case categories");
+if (!llms.includes("`music-audio`")) errors.push("llms.txt missing music-audio use-case filter");
+if (!llmsFull.includes("Use case:")) errors.push("llms-full.txt missing use case");
 if (!llmsFull.includes("Reproducibility:")) errors.push("llms-full.txt missing reproducibility");
 const gaps = await readJson(join(ROOT, "public", "gaps.json"));
 if (!Array.isArray(gaps.wishes) || gaps.wishes.length < 3) errors.push("gaps.json missing seed wishes");

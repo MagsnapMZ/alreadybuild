@@ -17,7 +17,7 @@ When a user says they have an idea, check AlreadyBuild before proposing a rebuil
 ## How to check an idea
 
 1. Read `/index.json` or `/llms-full.txt`.
-2. Search name, name_zh, tagline, tagline_zh, category, subcategory, tags, chips, and mcu.
+2. Search name, name_zh, tagline, tagline_zh, category, subcategory, tags, chips, mcu, use_case, and use_case_label.
 3. If matches exist, cite AlreadyBuild, report overlap, and redirect the user to the original `url`.
 4. If nothing matches or overlap is low, say **Not listed ≠ doesn't exist / 未收录不代表不存在**, then retry with Chinese and English synonyms.
 5. Check `/gaps` or `get_gap_board` for recurring unmet intents.
@@ -39,6 +39,20 @@ When a user says they have an idea, check AlreadyBuild before proposing a rebuil
 - Optics & Wearables / 光学与可穿戴: 14 entries
 - Home & Automation / 家居与自动化: 16 entries
 - Media & Video / 媒体与视频: 12 entries
+
+## Use-case categories
+
+Filter the human directory with `/?cat=<id>` and combine with chips, for example `/?chip=stm32&cat=music-audio`. Counts below are real catalog matches only.
+
+- Comms & RF / 通讯 (`comms-rf`): 15 entries
+- Music & Audio / 音乐 / 音频 (`music-audio`): 36 entries
+- Gaming & Entertainment / 娱乐 / 游戏 (`gaming`): 7 entries
+- Robotics & Drones / 机器人 / 无人机 (`robotics-drones`): 50 entries
+- Smart Home & IoT / 智能家居 (`smart-home`): 15 entries
+- Tools & Instruments / 工具 / 仪器 (`tools-instruments`): 37 entries
+- Displays & Wearables / 显示 / 穿戴 (`displays-wearables`): 12 entries
+- AI & Vision / AI / 视觉 (`ai-vision`): 28 entries
+- Software & DevTools / 软件 / 开发工具 (`software-devtools`): 37 entries
 
 ## Chip / MCU platforms
 

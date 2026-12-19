@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import taxonomyJson from "../data/taxonomy.json";
 import ClaimStamp from "./ClaimStamp";
-import { chipLabel, liveChipFamilies, projectHasChip } from "./chips";
+import { chipColor, chipLabel, liveChipFamilies, projectHasChip } from "./chips";
 import Cover from "./cover";
 import {
   CANONICAL_LLMS,
@@ -16,6 +16,7 @@ import Gaps from "./Gaps";
 import { closestProjects, DISCLAIMER, needsDisclaimer, overlapLabel, overlapLevel, REPRO_LABELS } from "./health";
 import { searchProjects } from "./search";
 import type { Access, Deliverable, Domain, IndexPayload, Project, Taxonomy } from "./types";
+import { liveUseCases, projectHasUseCase, useCaseLabel, useCaseLabelZh } from "./usecases";
 
 const taxonomy = taxonomyJson as Taxonomy;
 
@@ -50,6 +51,7 @@ function readParams() {
     oshw: params.get("oshw") === "1" || quick === "oshw",
     deliverable: (params.get("deliverable") || "") as Deliverable | "",
     chip: (params.get("chip") || "").toLowerCase(),
+    cat: (params.get("cat") || "").toLowerCase(),
     tab: (params.get("tab") === "picks" ? "picks" : "index") as "index" | "picks",
   };
 }
@@ -73,6 +75,7 @@ export default function App() {
   const [oshwOnly, setOshwOnly] = useState(initial.oshw);
   const [deliverable, setDeliverable] = useState<Deliverable | "">(initial.deliverable);
   const [chip, setChip] = useState(initial.chip);
+  const [cat, setCat] = useState(initial.cat);
   const [tab, setTab] = useState<"index" | "picks">(initial.tab);
   const [copied, setCopied] = useState("");
   const [toast, setToast] = useState("");
@@ -112,11 +115,12 @@ export default function App() {
     if (oshwOnly) params.set("oshw", "1");
     if (deliverable) params.set("deliverable", deliverable);
     if (chip) params.set("chip", chip);
+    if (cat) params.set("cat", cat);
     if (tab === "picks") params.set("tab", "picks");
     const next = params.toString();
     const url = next ? `/?${next}` : "/";
     window.history.replaceState(null, "", url);
-  }, [query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, chip, tab, gapsView]);
+  }, [query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, chip, cat, tab, gapsView]);
 
   useEffect(() => {
     if (!detail && !claimOpen) return;
@@ -133,28 +137,47 @@ export default function App() {
   const projects = data?.projects || [];
   const selectedCategory = taxonomy.categories.find((item) => item.name === category);
 
-  const filtered = useMemo(() => {
+  const matchesBase = (project: Project) => {
+    if (domain && project.domain !== domain) return false;
+    if (category && project.category !== category) return false;
+    if (subcategory && project.subcategory !== subcategory) return false;
+    if (access && project.access !== access) return false;
+    if (commercialOnly && !project.commercial_product) return false;
+    if (oshwOnly && project.source !== "oshwhub") return false;
+    if (deliverable && !project.deliverables.includes(deliverable)) return false;
+    return true;
+  };
+
+  const scoped = useMemo(() => {
     let rows = tab === "picks" ? projects.filter((project) => project.featured) : projects;
     rows = searchProjects(rows, query);
-    return rows.filter((project) => {
-      if (domain && project.domain !== domain) return false;
-      if (category && project.category !== category) return false;
-      if (subcategory && project.subcategory !== subcategory) return false;
-      if (access && project.access !== access) return false;
-      if (commercialOnly && !project.commercial_product) return false;
-      if (oshwOnly && project.source !== "oshwhub") return false;
-      if (deliverable && !project.deliverables.includes(deliverable)) return false;
+    return rows.filter(matchesBase);
+  }, [projects, query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, tab]);
+
+  const filtered = useMemo(() => {
+    return scoped.filter((project) => {
       if (chip && !projectHasChip(project, chip)) return false;
+      if (cat && !projectHasUseCase(project, cat)) return false;
       return true;
     });
-  }, [projects, query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, chip, tab]);
+  }, [scoped, chip, cat]);
 
   const picks = projects.filter((project) => project.featured);
-  const chipFamilies = liveChipFamilies(projects, data?.taxonomy?.chips || []);
+  const chipCountBase = scoped.filter((project) => !cat || projectHasUseCase(project, cat));
+  const catCountBase = scoped.filter((project) => !chip || projectHasChip(project, chip));
+  const chipFamilies = liveChipFamilies(projects, data?.taxonomy?.chips || [], chipCountBase);
+  const useCases = liveUseCases(projects, data?.taxonomy?.use_cases || [], catCountBase);
   const searching = query.trim().length > 0;
   const overlap = overlapLevel(filtered.length);
   const closest = closestProjects(filtered);
-  const zeroResults = Boolean(data) && searching && filtered.length === 0;
+  const filtersActive = Boolean(
+    query || domain || category || subcategory || access || commercialOnly || oshwOnly || deliverable || chip || cat,
+  );
+  const emptyResults = Boolean(data) && filtered.length === 0;
+  const claimQuery =
+    query.trim() ||
+    [chip ? chipLabel(chip) : "", cat ? useCaseLabel(cat) : ""].filter(Boolean).join(" · ") ||
+    "Untitled idea";
   const quick: QuickFilter = oshwOnly
     ? "oshw"
     : commercialOnly
@@ -220,6 +243,26 @@ export default function App() {
     setDomain(next === "Hardware" || next === "Software" || next === "Hybrid" ? next : "");
   }
 
+  function clearFilters() {
+    setQuery("");
+    setDomain("");
+    setCategory("");
+    setSubcategory("");
+    setAccess("");
+    setCommercialOnly(false);
+    setOshwOnly(false);
+    setDeliverable("");
+    setChip("");
+    setCat("");
+    setTab("index");
+  }
+
+  function selectUseCase(next: string) {
+    setGapsView(false);
+    setTab("index");
+    setCat(cat === next ? "" : next);
+  }
+
   return (
     <div className="shell">
       <header className="topbar">
@@ -255,19 +298,21 @@ export default function App() {
       {!gapsView && chipFamilies.length > 0 && (
         <div className="chip-bar" role="navigation" aria-label="Chip and board platforms">
           <span className="chip-bar-label">MCU / Chip</span>
-          <button className={!chip ? "chip on" : "chip"} onClick={() => setChip("")}>
+          <button className={!chip ? "chip tag-all on" : "chip tag-all"} onClick={() => setChip("")}>
             All boards
           </button>
           {chipFamilies.map((family) => (
             <button
               key={family.id}
-              className={chip === family.id ? "chip on" : "chip"}
+              className={chip === family.id ? "chip tag on" : "chip tag"}
+              style={{ ["--tag" as string]: family.color || chipColor(family.id) }}
               onClick={() => {
                 setGapsView(false);
                 setTab("index");
                 setChip(chip === family.id ? "" : family.id);
               }}
             >
+              <i className="tag-dot" aria-hidden="true" />
               {family.label} <em>{family.count}</em>
             </button>
           ))}
@@ -311,7 +356,7 @@ export default function App() {
         <Gaps />
       ) : (
         <>
-          {searching && data && !zeroResults && (
+          {searching && data && !emptyResults && (
             <section className={`viral health ${filtered.length ? "built" : "open"}`}>
               <div>
                 <p className="viral-kicker">IDEA HEALTH CHECK · 想法体检卡片</p>
@@ -350,22 +395,71 @@ export default function App() {
             </section>
           )}
 
+          <section className="matrix">
+            <aside className="use-rail" aria-label="Use-case categories">
+              <p className="use-rail-label">Use case</p>
+              <button className={!cat ? "use-item on" : "use-item"} onClick={() => setCat("")}>
+                <span>All use cases</span>
+                <em>{catCountBase.length}</em>
+              </button>
+              {useCases.map((family) => (
+                <button
+                  key={family.id}
+                  className={cat === family.id ? "use-item on" : "use-item"}
+                  onClick={() => selectUseCase(family.id)}
+                >
+                  <span>
+                    {family.label}
+                    <small>{family.label_zh}</small>
+                  </span>
+                  <em>{family.count}</em>
+                </button>
+              ))}
+            </aside>
+
+            <div className="use-strip" role="navigation" aria-label="Use-case categories">
+              <button className={!cat ? "chip on" : "chip"} onClick={() => setCat("")}>
+                All use cases <em>{catCountBase.length}</em>
+              </button>
+              {useCases.map((family) => (
+                <button
+                  key={family.id}
+                  className={cat === family.id ? "chip on" : "chip"}
+                  onClick={() => selectUseCase(family.id)}
+                >
+                  {family.label} <em>{family.count}</em>
+                </button>
+              ))}
+            </div>
+
           <section className="directory">
             <div className="section-head">
-              <h2>
-                {tab === "picks"
-                  ? "Daily Picks"
-                  : chip
-                    ? `${chipLabel(chip)} builds`
-                    : searching
-                      ? "Search results"
-                      : "Model library"}
-              </h2>
-              <p>
-                {data ? `${filtered.length} shown · ${data.count} indexed` : "Loading live index…"}
-                {chip ? ` · ${chipLabel(chip)}` : ""}
-                {error ? ` · ${error}` : ""}
-              </p>
+              <div>
+                <h2>
+                  {tab === "picks"
+                    ? "Daily Picks"
+                    : chip && cat
+                      ? `${chipLabel(chip)} · ${useCaseLabel(cat)}`
+                      : chip
+                        ? `${chipLabel(chip)} builds`
+                        : cat
+                          ? useCaseLabel(cat)
+                          : searching
+                            ? "Search results"
+                            : "Model library"}
+                </h2>
+                <p>
+                  {data ? `${filtered.length} shown · ${data.count} indexed` : "Loading live index…"}
+                  {chip ? ` · ${chipLabel(chip)}` : ""}
+                  {cat ? ` · ${useCaseLabel(cat)}${useCaseLabelZh(cat) ? ` / ${useCaseLabelZh(cat)}` : ""}` : ""}
+                  {error ? ` · ${error}` : ""}
+                </p>
+              </div>
+              {filtersActive && (
+                <button className="clear-filters" onClick={clearFilters}>
+                  Clear filters
+                </button>
+              )}
             </div>
 
             <div className="quick-pills">
@@ -456,20 +550,27 @@ export default function App() {
               </div>
             </div>
 
-            {data && !searching && filtered.length === 0 ? (
-              <p className="empty">No indexed projects match this chip and filter combination.</p>
-            ) : zeroResults ? (
+            {emptyResults ? (
               <article className="claim-empty">
                 <p className="kicker">ZERO-HIT · CLAIM THE STAMP</p>
                 <h2>Not in our library yet — you might be first!</h2>
                 <p>
-                  “{query}” is not in the AlreadyBuild index. Claim a permanent Global-First Idea Stamp and post it to the
-                  Gap Board.
+                  {searching
+                    ? `“${query}” is not in the AlreadyBuild index.`
+                    : "This chip and use-case intersection has no indexed projects yet."}{" "}
+                  Claim a permanent Global-First Idea Stamp and post it to the Gap Board.
                 </p>
                 <p className="disclaimer">{DISCLAIMER}</p>
-                <button className="claim-cta" onClick={() => setClaimOpen(true)}>
-                  Claim Global Idea Stamp (AB-#...) & Post to Gap Board
-                </button>
+                <div className="claim-empty-actions">
+                  {filtersActive && (
+                    <button className="ghost" onClick={clearFilters}>
+                      Clear filters
+                    </button>
+                  )}
+                  <button className="claim-cta" onClick={() => setClaimOpen(true)}>
+                    Claim Global Idea Stamp (AB-#...) & Post to Gap Board
+                  </button>
+                </div>
               </article>
             ) : (
               <div className="grid">
@@ -485,8 +586,9 @@ export default function App() {
               </div>
             )}
           </section>
+          </section>
 
-          {tab === "index" && !searching && !chip && picks.length > 0 && (
+          {tab === "index" && !searching && !chip && !cat && picks.length > 0 && (
             <section className="picks">
               <div className="section-head">
                 <h2>Daily Picks</h2>
@@ -580,8 +682,10 @@ export default function App() {
                 </span>
                 <span className="badge license">{licenseBadge(detail)}</span>
                 <span className="tokens">{tokensSavedLabel(detail)}</span>
+                {detail.use_case && <span className="badge use-badge">{detail.use_case_label || useCaseLabel(detail.use_case)}</span>}
                 {(detail.chips || []).map((id) => (
-                  <span className="badge chip-badge" key={id}>
+                  <span className="badge chip-badge" key={id} style={{ ["--tag" as string]: chipColor(id) }}>
+                    <i className="tag-dot" aria-hidden="true" />
                     {chipLabel(id)}
                   </span>
                 ))}
@@ -611,7 +715,7 @@ export default function App() {
         </div>
       )}
 
-      {claimOpen && <ClaimStamp query={query.trim()} onClose={() => setClaimOpen(false)} />}
+      {claimOpen && <ClaimStamp query={claimQuery} onClose={() => setClaimOpen(false)} />}
 
       {toast && <div className="toast">{toast}</div>}
 
@@ -636,7 +740,10 @@ function ProjectCard({
   onFeed: () => void;
 }) {
   return (
-    <article className={`card ${DOMAIN_CLASS[project.domain]}`}>
+    <article
+      className={`card ${DOMAIN_CLASS[project.domain]}${project.mcu ? " tagged" : ""}`}
+      style={project.mcu ? { ["--tag" as string]: chipColor(project.mcu) } : undefined}
+    >
       <button className="card-hit" onClick={onOpen} aria-label={`Open ${project.name}`}>
         <Cover project={project} />
       </button>
@@ -660,8 +767,12 @@ function ProjectCard({
           <span className={`pill ${DOMAIN_CLASS[project.domain]}`}>{project.domain}</span>
           {project.commercial_product && <span className="pill commercial">Commercial</span>}
           {project.source === "oshwhub" && <span className="status bilingual">中文 / EN</span>}
-          {(project.domain === "Hardware" || project.domain === "Hybrid") && project.mcu && (
-            <span className="badge chip-badge">{chipLabel(project.mcu)}</span>
+          {project.use_case && <span className="badge use-badge">{project.use_case_label || useCaseLabel(project.use_case)}</span>}
+          {project.mcu && (
+            <span className="badge chip-badge" style={{ ["--tag" as string]: chipColor(project.mcu) }}>
+              <i className="tag-dot" aria-hidden="true" />
+              {chipLabel(project.mcu)}
+            </span>
           )}
           <span>★ {formatStars(project.stars)}</span>
         </div>

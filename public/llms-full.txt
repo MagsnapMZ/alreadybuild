@@ -14,6 +14,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: 3D & Fabrication / CAD
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: LGPL-2.1
 - Commercial OK: check license
@@ -34,6 +35,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -56,6 +58,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: 3D & Fabrication / Slicers
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
 - Commercial OK: check license
@@ -76,6 +79,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -96,6 +100,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: 3D & Fabrication / CAD
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -116,6 +121,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: 3D & Fabrication / Slicers
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
 - Commercial OK: check license
@@ -136,6 +142,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: 3D & Fabrication / Printers & Motion
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
 - Commercial OK: check license
@@ -158,6 +165,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: 3D & Fabrication / Slicers
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: LGPL-3.0
 - Commercial OK: check license
@@ -178,6 +186,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: 3D & Fabrication / CAD
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -198,6 +207,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hardware
 - Category: 3D & Fabrication / Printers & Motion
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -218,6 +228,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -240,6 +251,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: 3D & Fabrication / Printers & Motion
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -260,6 +272,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: printables
 - Domain: Hardware
 - Category: 3D & Fabrication / Printable Models
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Creative Commons — Attribution  — Noncommercial
 - Commercial OK: check license
@@ -280,6 +293,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
 - Commercial OK: check license
@@ -300,6 +314,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -320,6 +335,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
 - Commercial OK: check license
@@ -340,6 +356,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -360,6 +377,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -380,6 +398,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
 - Commercial OK: check license
@@ -400,6 +419,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -420,6 +440,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -440,6 +461,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
 - Commercial OK: check license
@@ -460,6 +482,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: printables
 - Domain: Hardware
 - Category: 3D & Fabrication / Printable Models
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Creative Commons — Attribution  — Noncommercial
 - Commercial OK: check license
@@ -480,6 +503,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: printables
 - Domain: Hardware
 - Category: 3D & Fabrication / Printable Models
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Creative Commons — Attribution  — Noncommercial
 - Commercial OK: check license
@@ -500,6 +524,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: 3D & Fabrication / Printer Firmware
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -521,6 +546,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: printables
 - Domain: Hardware
 - Category: 3D & Fabrication / Printable Models
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Creative Commons — Attribution  — Noncommercial
 - Commercial OK: check license
@@ -541,6 +567,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: printables
 - Domain: Hardware
 - Category: 3D & Fabrication / Printable Models
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Creative Commons — Attribution  — Share Alike
 - Commercial OK: check license
@@ -561,6 +588,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: printables
 - Domain: Hardware
 - Category: 3D & Fabrication / Printable Models
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Creative Commons — Attribution  — Share Alike
 - Commercial OK: check license
@@ -581,6 +609,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: printables
 - Domain: Hardware
 - Category: 3D & Fabrication / Printable Models
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: Creative Commons — Attribution  — Noncommercial  —  NoDerivatives
 - Commercial OK: check license
@@ -601,6 +630,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hardware
 - Category: 3D & Fabrication / Printers & Motion
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -621,6 +651,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: 3D & Fabrication / CAD
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -641,6 +672,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hardware
 - Category: 3D & Fabrication / Printers & Motion
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -661,6 +693,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hardware
 - Category: 3D & Fabrication / Printers & Motion
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -681,6 +714,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: 3D & Fabrication / CAD
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -701,6 +735,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: 3D & Fabrication / CAD
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -721,6 +756,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Local LLM
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -741,6 +777,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Local LLM
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -761,6 +798,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Image & Video Models
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -781,6 +819,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Agent Frameworks
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -801,6 +840,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Local LLM
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -822,6 +862,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Local LLM
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -842,6 +883,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Local LLM
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -862,6 +904,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Agent Frameworks
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -882,6 +925,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Speech & Audio AI
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -902,6 +946,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Local LLM
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -922,6 +967,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Coding Agents
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -942,6 +988,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Coding Agents
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -962,6 +1009,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Local LLM
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -982,6 +1030,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Local LLM
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -1002,6 +1051,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: AI & Agents / Local LLM
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -1022,6 +1072,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: AI & Agents / Speech & Audio AI
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: CC0-1.0
 - Commercial OK: yes
@@ -1045,6 +1096,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: AI & Agents / Speech & Audio AI
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -1066,6 +1118,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: AI & Agents / Coding Agents
+- Use case: AI & Vision (`ai-vision`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -1086,6 +1139,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: AI & Agents / Local LLM
+- Use case: AI & Vision (`ai-vision`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -1106,6 +1160,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: AI & Agents / Coding Agents
+- Use case: AI & Vision (`ai-vision`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -1126,6 +1181,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: AI & Agents / Image & Video Models
+- Use case: AI & Vision (`ai-vision`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -1146,6 +1202,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: AI & Agents / Speech & Audio AI
+- Use case: AI & Vision (`ai-vision`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -1166,6 +1223,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: AI & Agents / Coding Agents
+- Use case: AI & Vision (`ai-vision`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -1186,6 +1244,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Audio & Synth / Music Programming
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1206,6 +1265,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Audio & Synth / DAW & Mixers
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: GPL-2.0
 - Commercial OK: check license
@@ -1226,6 +1286,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Audio & Synth / DAW & Mixers
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1246,6 +1307,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Audio & Synth / Music Programming
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -1266,6 +1328,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Freemium (Freemium)
 - License: See project
 - Commercial OK: check license
@@ -1286,6 +1349,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Audio & Synth / Software Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -1306,6 +1370,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Audio & Synth / Software Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -1326,6 +1391,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1346,6 +1412,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -1366,6 +1433,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Audio & Synth / Music Programming
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1386,6 +1454,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: See project
 - Commercial OK: check license
@@ -1406,6 +1475,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1426,6 +1496,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -1448,6 +1519,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1470,6 +1542,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -1492,6 +1565,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1514,6 +1588,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: GPL-2.0
 - Commercial OK: check license
@@ -1534,6 +1609,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -1554,6 +1630,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1574,6 +1651,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -1594,6 +1672,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -1614,6 +1693,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1634,6 +1714,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Audio & Synth / Software Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -1655,6 +1736,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Audio & Synth / Software Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: CC0-1.0
 - Commercial OK: yes
@@ -1678,6 +1760,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: tindie
 - Domain: Hybrid
 - Category: Audio & Synth / Software Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: See project
 - Commercial OK: check license
@@ -1698,6 +1781,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: tindie
 - Domain: Hybrid
 - Category: Audio & Synth / Software Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: See project
 - Commercial OK: check license
@@ -1718,6 +1802,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Audio & Synth / DAW & Mixers
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -1738,6 +1823,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Audio & Synth / DAW & Mixers
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -1758,6 +1844,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Audio & Synth / Software Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -1778,6 +1865,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hybrid
 - Category: Audio & Synth / Software Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -1798,6 +1886,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Audio & Synth / DAW & Mixers
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -1818,6 +1907,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Audio & Synth / DAW & Mixers
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -1838,6 +1928,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hardware
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -1858,6 +1949,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hybrid
 - Category: Audio & Synth / Eurorack & Hardware Synths
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -1878,6 +1970,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: hackaday
 - Domain: Hybrid
 - Category: Developer Tools / Editors & IDEs
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1898,6 +1991,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: hackaday
 - Domain: Hybrid
 - Category: Developer Tools / Build & Workflow
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1918,6 +2012,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: hackaday
 - Domain: Hybrid
 - Category: Developer Tools / Build & Workflow
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1938,6 +2033,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: hackaday
 - Domain: Hybrid
 - Category: Developer Tools / Build & Workflow
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1958,6 +2054,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: hackaday
 - Domain: Hybrid
 - Category: Developer Tools / Build & Workflow
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1978,6 +2075,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Developer Tools / Editors & IDEs
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -1998,6 +2096,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Developer Tools / Editors & IDEs
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -2018,6 +2117,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Developer Tools / CLI Utilities
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -2038,6 +2138,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Developer Tools / CLI Utilities
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -2058,6 +2159,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Developer Tools / CLI Utilities
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: Unlicense
 - Commercial OK: yes
@@ -2078,6 +2180,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Developer Tools / CLI Utilities
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -2098,6 +2201,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Developer Tools / Editors & IDEs
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MPL-2.0
 - Commercial OK: check license
@@ -2118,6 +2222,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Developer Tools / EDA & PCB
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -2138,6 +2243,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Developer Tools / EDA & PCB
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -2158,6 +2264,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: tindie
 - Domain: Hardware
 - Category: Developer Tools / Build & Workflow
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -2178,6 +2285,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: tindie
 - Domain: Hardware
 - Category: Developer Tools / Build & Workflow
+- Use case: Comms & RF (`comms-rf`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -2198,6 +2306,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: tindie
 - Domain: Hybrid
 - Category: Developer Tools / Build & Workflow
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: See project
 - Commercial OK: check license
@@ -2218,6 +2327,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: tindie
 - Domain: Hybrid
 - Category: Developer Tools / Build & Workflow
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: See project
 - Commercial OK: check license
@@ -2238,6 +2348,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: tindie
 - Domain: Hybrid
 - Category: Developer Tools / Build & Workflow
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: See project
 - Commercial OK: check license
@@ -2260,6 +2371,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: tindie
 - Domain: Hardware
 - Category: Developer Tools / Build & Workflow
+- Use case: Music & Audio (`music-audio`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -2280,6 +2392,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Developer Tools / Build & Workflow
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -2300,6 +2413,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Developer Tools / EDA & PCB
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -2320,6 +2434,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Developer Tools / Build & Workflow
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -2340,6 +2455,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Developer Tools / Build & Workflow
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -2360,6 +2476,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Developer Tools / Build & Workflow
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -2380,6 +2497,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Developer Tools / Build & Workflow
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -2400,6 +2518,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Developer Tools / Build & Workflow
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -2420,6 +2539,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Developer Tools / Build & Workflow
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -2440,6 +2560,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Developer Tools / Build & Workflow
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -2460,6 +2581,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Developer Tools / Build & Workflow
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -2480,6 +2602,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: hackaday
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -2500,6 +2623,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -2522,6 +2646,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Gaming & Entertainment (`gaming`)
 - Access: Free (Free Open-Source)
 - License: Zlib
 - Commercial OK: yes
@@ -2544,6 +2669,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -2567,6 +2693,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -2589,6 +2716,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -2611,6 +2739,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -2631,6 +2760,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Embedded & IoT / MCU SDKs & RTOSes
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -2653,6 +2783,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: EUPL-1.2
 - Commercial OK: check license
@@ -2675,6 +2806,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -2697,6 +2829,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: LGPL-2.1
 - Commercial OK: check license
@@ -2719,6 +2852,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Embedded & IoT / MCU SDKs & RTOSes
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -2739,6 +2873,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -2761,6 +2896,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -2783,6 +2919,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -2805,6 +2942,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -2827,6 +2965,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Embedded & IoT / Mesh & Radio
+- Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -2850,6 +2989,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Embedded & IoT / MCU SDKs & RTOSes
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: BSD-3-Clause
 - Commercial OK: yes
@@ -2872,6 +3012,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -2892,6 +3033,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -2915,6 +3057,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: CC-BY 3.0
 - Commercial OK: check license
@@ -2938,6 +3081,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Embedded & IoT / Mesh & Radio
+- Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: CC0-1.0
 - Commercial OK: yes
@@ -2961,6 +3105,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hardware
 - Category: Embedded & IoT / Dev Boards
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: CC BY-NC-SA 3.0
 - Commercial OK: check license
@@ -2982,6 +3127,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Embedded & IoT / Firmware Frameworks
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -3005,6 +3151,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hardware
 - Category: Embedded & IoT / Dev Boards
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: See project
 - Commercial OK: check license
@@ -3027,6 +3174,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Embedded & IoT / MCU SDKs & RTOSes
+- Use case: Tools & Instruments (`tools-instruments`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -3047,6 +3195,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hardware
 - Category: Embedded & IoT / Dev Boards
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Paid (Paid / Commercial)
 - License: See project
 - Commercial OK: check license
@@ -3067,6 +3216,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Home Hubs
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -3089,6 +3239,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Vision & Security
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -3109,6 +3260,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Home Hubs
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -3129,6 +3281,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Home Hubs
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -3149,6 +3302,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Home Hubs
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -3169,6 +3323,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Home Hubs
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -3191,6 +3346,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Home Hubs
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -3211,6 +3367,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Home Hubs
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -3231,6 +3388,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Radios & Bridges
+- Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -3251,6 +3409,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Home Hubs
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -3271,6 +3430,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Home & Automation / Device Firmware
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -3293,6 +3453,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Home Hubs
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -3313,6 +3474,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Home & Automation / Home Hubs
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -3335,6 +3497,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Home & Automation / Home Hubs
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -3358,6 +3521,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: tindie
 - Domain: Hardware
 - Category: Home & Automation / Home Hubs
+- Use case: Comms & RF (`comms-rf`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -3378,6 +3542,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: tindie
 - Domain: Hardware
 - Category: Home & Automation / Home Hubs
+- Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -3398,6 +3563,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Media & Video / Edit & Transcode
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: Unlicense
 - Commercial OK: yes
@@ -3418,6 +3584,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Media & Video / Media Libraries
+- Use case: Gaming & Entertainment (`gaming`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
 - Commercial OK: check license
@@ -3438,6 +3605,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Media & Video / Capture & Streaming
+- Use case: Gaming & Entertainment (`gaming`)
 - Access: Free (Free Open-Source)
 - License: GPL-2.0
 - Commercial OK: check license
@@ -3458,6 +3626,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Media & Video / Edit & Transcode
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -3478,6 +3647,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Media & Video / Media Libraries
+- Use case: Gaming & Entertainment (`gaming`)
 - Access: Free (Free Open-Source)
 - License: GPL-2.0
 - Commercial OK: check license
@@ -3498,6 +3668,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Media & Video / Edit & Transcode
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -3518,6 +3689,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Media & Video / 3D & Motion
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -3538,6 +3710,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Media & Video / Edit & Transcode
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -3558,6 +3731,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Media & Video / Edit & Transcode
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -3578,6 +3752,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Media & Video / Edit & Transcode
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -3598,6 +3773,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Media & Video / 3D & Motion
+- Use case: Gaming & Entertainment (`gaming`)
 - Access: Freemium (Freemium)
 - License: Proprietary
 - Commercial OK: yes
@@ -3618,6 +3794,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Software
 - Category: Media & Video / 3D & Motion
+- Use case: Software & DevTools (`software-devtools`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -3638,6 +3815,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Optics & Wearables / Handhelds & Badges
+- Use case: Comms & RF (`comms-rf`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -3660,6 +3838,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Optics & Wearables / Handhelds & Badges
+- Use case: Gaming & Entertainment (`gaming`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -3680,6 +3859,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Optics & Wearables / Handhelds & Badges
+- Use case: Gaming & Entertainment (`gaming`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -3702,6 +3882,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Optics & Wearables / Open Watches
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -3724,6 +3905,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Optics & Wearables / Open Watches
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: MIT
 - Commercial OK: yes
@@ -3746,6 +3928,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Optics & Wearables / Smart Glasses
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -3766,6 +3949,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Optics & Wearables / Open Watches
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -3786,6 +3970,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Optics & Wearables / Smart Glasses
+- Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -3806,6 +3991,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Optics & Wearables / Smart Glasses
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -3826,6 +4012,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Optics & Wearables / Smart Glasses
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -3846,6 +4033,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Optics & Wearables / Smart Glasses
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -3866,6 +4054,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hardware
 - Category: Optics & Wearables / Smart Glasses
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -3886,6 +4075,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hardware
 - Category: Optics & Wearables / Smart Glasses
+- Use case: Displays & Wearables (`displays-wearables`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -3906,6 +4096,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hybrid
 - Category: Optics & Wearables / Handhelds & Badges
+- Use case: Comms & RF (`comms-rf`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -3926,6 +4117,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: hackaday
 - Domain: Hybrid
 - Category: Robotics & Drones / Autopilots & Flight Stacks
+- Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -3948,6 +4140,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Autopilots & Flight Stacks
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -3968,6 +4161,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Autopilots & Flight Stacks
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: BSD-3-Clause
 - Commercial OK: yes
@@ -3988,6 +4182,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4008,6 +4203,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4028,6 +4224,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Robotics & Drones / Mobile Robots & SLAM
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -4048,6 +4245,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Robotics & Drones / Simulation & ROS
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -4068,6 +4266,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: MIT
 - Commercial OK: yes
@@ -4091,6 +4290,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4113,6 +4313,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -4135,6 +4336,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Robotics & Drones / Autopilots & Flight Stacks
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -4155,6 +4357,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -4175,6 +4378,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Robotics & Drones / Simulation & ROS
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -4195,6 +4399,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4215,6 +4420,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4237,6 +4443,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -4257,6 +4464,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-2.0
 - Commercial OK: check license
@@ -4277,6 +4485,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -4297,6 +4506,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Robotics & Drones / Arms & Manipulators
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: BSD-3-Clause
 - Commercial OK: yes
@@ -4317,6 +4527,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4339,6 +4550,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
 - Commercial OK: check license
@@ -4361,6 +4573,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Software
 - Category: Robotics & Drones / Simulation & ROS
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -4381,6 +4594,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4403,6 +4617,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Paid Kit (Open-Source + Paid Kit)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4423,6 +4638,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -4443,6 +4659,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -4463,6 +4680,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4484,6 +4702,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See project
 - Commercial OK: check license
@@ -4504,6 +4723,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Robotics & Drones / Autopilots & Flight Stacks
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4527,6 +4747,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Robotics & Drones / Autopilots & Flight Stacks
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4548,6 +4769,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -4568,6 +4790,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: BSD-3-Clause
 - Commercial OK: yes
@@ -4588,6 +4811,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -4608,6 +4832,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -4628,6 +4853,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
 - Commercial OK: yes
@@ -4648,6 +4874,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4671,6 +4898,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4694,6 +4922,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: github
 - Domain: Hybrid
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: MIT
 - Commercial OK: yes
@@ -4716,6 +4945,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Robotics & Drones / Arms & Manipulators
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4737,6 +4967,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Robotics & Drones / Arms & Manipulators
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4758,6 +4989,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Robotics & Drones / Arms & Manipulators
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4779,6 +5011,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4800,6 +5033,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: oshwhub
 - Domain: Hybrid
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
 - Commercial OK: check license
@@ -4821,6 +5055,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hardware
 - Category: Robotics & Drones / FPV & Teleop
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -4841,6 +5076,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hardware
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes
@@ -4861,6 +5097,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Source: official
 - Domain: Hardware
 - Category: Robotics & Drones / Quadrupeds
+- Use case: Robotics & Drones (`robotics-drones`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
 - Commercial OK: yes

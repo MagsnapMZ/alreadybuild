@@ -38,11 +38,21 @@ export interface Project {
   source_language?: SourceLanguage;
   chips?: string[];
   mcu?: string;
+  use_case?: string;
+  use_case_label?: string;
 }
 
 export interface ChipFamily {
   id: string;
   label: string;
+  color?: string;
+  count: number;
+}
+
+export interface UseCaseFamily {
+  id: string;
+  label: string;
+  label_zh: string;
   count: number;
 }
 
@@ -54,7 +64,7 @@ export interface IndexPayload {
   generated_at: string;
   count: number;
   daily_picks: string[];
-  taxonomy?: { chips?: ChipFamily[] };
+  taxonomy?: { chips?: ChipFamily[]; use_cases?: UseCaseFamily[] };
   projects: Project[];
 }
 
