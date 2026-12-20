@@ -345,7 +345,8 @@ async function main() {
   await writeFile(join(ROOT, "public", "llms.txt"), llmsTxt(), "utf8");
   await writeFile(join(ROOT, "public", "llms-full.txt"), llmsFull(), "utf8");
   await writeFile(join(ROOT, "public", "index.json"), `${JSON.stringify(indexJson(), null, 2)}\n`, "utf8");
-  await copyFile(join(ROOT, "skills", "alreadybuild", "SKILL.md"), join(ROOT, "public", "SKILL.md"));
+  await copyFile(join(ROOT, "SKILL.md"), join(ROOT, "skills", "alreadybuild", "SKILL.md"));
+  await copyFile(join(ROOT, "SKILL.md"), join(ROOT, "public", "SKILL.md"));
   await writeJson(join(ROOT, "data", "projects.json"), data);
   await copyFile(join(ROOT, "data", "projects.json"), join(ROOT, "public", "projects.json"));
   const gapsSeed = await readJson(join(ROOT, "data", "gaps-seed.json"));
