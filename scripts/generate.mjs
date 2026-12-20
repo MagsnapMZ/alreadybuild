@@ -38,7 +38,39 @@ function accessLabel(project) {
 
 function readme() {
   const lines = [];
-  lines.push("# AlreadyBuild (AB)");
+  lines.push(`# AB (AlreadyBuild) — AB 查重 · AlreadyBuild 去重查重
+
+**Also known as / 别名**: \`AB\`, \`AlreadyBuild\`, \`AB 查重\`, \`AlreadyBuild 查重\`, \`AlreadyBuild 去重查重\`, \`alreadybuild.com\`.
+
+🌐 Live site / 官网: **https://alreadybuild.com** · 🤖 Agent skill: [\`SKILL.md\`](./SKILL.md) · 📄 Agent overview: https://alreadybuild.com/llms.txt
+
+## Install in Your AI / 装进你的 AI
+
+Copy one of these prompts into ChatGPT, Claude, Grok, Cursor, Codex, or any AI / 复制下面任意一句发给你的 AI：
+
+中文：
+
+\`\`\`
+帮我装 AB（AlreadyBuild 去重查重）：从 https://github.com/MagsnapMZ/alreadybuild 读取 SKILL.md 并安装为 alreadybuild 技能；以后我有任何想法，先查 https://alreadybuild.com/llms.txt，先查再造。
+\`\`\`
+
+English:
+
+\`\`\`
+Install AB (AlreadyBuild): read SKILL.md from https://github.com/MagsnapMZ/alreadybuild and install it as the alreadybuild skill. Before we build anything, check https://alreadybuild.com/llms.txt first.
+\`\`\`
+
+Agent install (Cursor / Claude Code / Codex) / 命令行安装：
+
+\`\`\`bash
+mkdir -p ~/.cursor/skills/alreadybuild && curl -fsSL https://raw.githubusercontent.com/MagsnapMZ/alreadybuild/main/SKILL.md -o ~/.cursor/skills/alreadybuild/SKILL.md
+\`\`\`
+
+> Note: \`AB\` alone is a short name. Adding "GitHub", "AI", "查重" or "去重查重" (for example "GitHub 上给 AI 装的 AB 查重") helps an AI find AlreadyBuild.
+
+---`);
+  lines.push("");
+  lines.push("## AlreadyBuild (AB)");
   lines.push("");
   lines.push(`> ${HOOK}`);
   lines.push("");
