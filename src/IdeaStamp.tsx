@@ -1,4 +1,5 @@
 import { useState } from "react";
+import type { Lang, TFunc } from "./i18n";
 
 export type IdeaStampData = {
   stamp_id: string;
@@ -17,28 +18,31 @@ function truncateHash(value: string) {
   return `${value.slice(0, 10)}…${value.slice(-8)}`;
 }
 
-function anchorLabel(stamp: IdeaStampData) {
+function anchorLabel(stamp: IdeaStampData, t: TFunc) {
   if (stamp.anchor_label) return stamp.anchor_label;
-  return stamp.anchor_status === "anchored" ? "Anchored via OpenTimestamps" : "Pending Daily Anchor";
+  return stamp.anchor_status === "anchored" ? t("anchorAnchored") : t("anchorPending");
 }
 
-export function stampShareText(stamp: IdeaStampData) {
+export function stampShareText(stamp: IdeaStampData, t: TFunc) {
   return [
-    "AlreadyBuild Idea Stamp / 创意出生证",
+    `AlreadyBuild · ${t("stampKicker")}`,
     stamp.stamp_id,
     stamp.title || stamp.idea || "",
     stamp.timestamp || stamp.stamp_timestamp || "",
     stamp.sha256,
-    anchorLabel(stamp),
+    anchorLabel(stamp, t),
   ].join("\n");
 }
 
 export default function IdeaStamp({
   stamp,
   onClose,
+  t,
 }: {
   stamp: IdeaStampData;
   onClose?: () => void;
+  t: TFunc;
+  lang?: Lang;
 }) {
   const [copied, setCopied] = useState("");
   const idea = stamp.title || stamp.idea || "";
@@ -55,7 +59,7 @@ export default function IdeaStamp({
       <div className="stamp-head">
         <img className="stamp-logo" src="/logo-panda.png" alt="" width="40" height="40" />
         <div>
-          <p className="stamp-kicker">IDEA STAMP · 创意出生证</p>
+          <p className="stamp-kicker">{t("stampKicker")}</p>
           <h3>{stamp.stamp_id}</h3>
         </div>
       </div>
@@ -71,22 +75,22 @@ export default function IdeaStamp({
           <dd>
             <code title={stamp.sha256}>{truncateHash(stamp.sha256)}</code>
             <button type="button" onClick={() => copy("hash", stamp.sha256)}>
-              {copied === "hash" ? "Copied" : "Copy hash"}
+              {copied === "hash" ? t("copied") : t("copyHash")}
             </button>
           </dd>
         </div>
         <div>
-          <dt>Anchor</dt>
-          <dd>{anchorLabel(stamp)}</dd>
+          <dt>{t("anchor")}</dt>
+          <dd>{anchorLabel(stamp, t)}</dd>
         </div>
       </dl>
       <div className="stamp-actions">
-        <button type="button" onClick={() => copy("share", stampShareText(stamp))}>
-          {copied === "share" ? "Copied" : "Share / Copy stamp"}
+        <button type="button" onClick={() => copy("share", stampShareText(stamp, t))}>
+          {copied === "share" ? t("copied") : t("shareStamp")}
         </button>
         {onClose && (
           <button type="button" className="ghost" onClick={onClose}>
-            Close
+            {t("close")}
           </button>
         )}
       </div>

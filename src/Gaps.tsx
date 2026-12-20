@@ -1,6 +1,6 @@
 import { useEffect, useState, type FormEvent } from "react";
 import IdeaStamp, { type IdeaStampData } from "./IdeaStamp";
-import { DISCLAIMER } from "./health";
+import type { Lang, TFunc } from "./i18n";
 
 type Wish = {
   id: string;
@@ -55,7 +55,7 @@ function toStamp(wish: Wish): IdeaStampData | null {
   };
 }
 
-export default function Gaps() {
+export default function Gaps({ t, lang }: { t: TFunc; lang: Lang }) {
   const [data, setData] = useState<GapPayload | null>(null);
   const [error, setError] = useState("");
   const [idea, setIdea] = useState("");
@@ -74,6 +74,11 @@ export default function Gaps() {
     refresh().catch((err: Error) => setError(err.message));
   }, []);
 
+  function errorText(payload: { error?: string }) {
+    if (payload.error === "rate_limited") return t("rateLimited");
+    return payload.error || t("requestFailed");
+  }
+
   async function post(path: string, body: Record<string, string>) {
     const response = await fetch(path, {
       method: "POST",
@@ -81,9 +86,7 @@ export default function Gaps() {
       body: JSON.stringify(body),
     });
     const payload = await response.json().catch(() => ({}));
-    if (!response.ok) {
-      throw new Error(payload.error === "rate_limited" ? "Rate limited. Try again in a minute." : payload.error || "Request failed");
-    }
+    if (!response.ok) throw new Error(errorText(payload));
     return payload;
   }
 
@@ -95,10 +98,10 @@ export default function Gaps() {
       setIdea("");
       setDescription("");
       setFreshStamp(payload.stamp || toStamp(payload.wish));
-      setNotice("Wish posted. Your Idea Stamp is ready.");
+      setNotice(t("wishPosted"));
       await refresh();
     } catch (err) {
-      setNotice(err instanceof Error ? err.message : "Could not post wish");
+      setNotice(err instanceof Error ? err.message : t("couldNotPost"));
     }
   }
 
@@ -108,7 +111,7 @@ export default function Gaps() {
       await post(`/api/wishes/${id}/upvote`, {});
       await refresh();
     } catch (err) {
-      setNotice(err instanceof Error ? err.message : "Could not upvote");
+      setNotice(err instanceof Error ? err.message : t("couldNotUpvote"));
     }
   }
 
@@ -117,10 +120,10 @@ export default function Gaps() {
     try {
       await post(`/api/wishes/${id}/claim`, { url: claimUrls[id] || "" });
       setClaimUrls((current) => ({ ...current, [id]: "" }));
-      setNotice("Claim link saved. AB only stores the URL.");
+      setNotice(t("claimSaved"));
       await refresh();
     } catch (err) {
-      setNotice(err instanceof Error ? err.message : "Could not claim");
+      setNotice(err instanceof Error ? err.message : t("couldNotClaim"));
     }
   }
 
@@ -139,91 +142,88 @@ export default function Gaps() {
   return (
     <section className="gaps">
       <div className="section-head">
-        <p className="kicker">GAP BOARD · 缺口榜 · WISH WALL · 想法许愿墙</p>
-        <h2>AB Match v1 — zero money, zero login</h2>
-        <p>
-          Recurring unmet searches and wishes. Anyone can submit “我想做但没人做”, upvote “I want this too (+1)”,
-          or drop an “I can build / Claim” link. Each new idea gets a free Idea Stamp / 创意出生证.
-        </p>
+        <p className="kicker">{t("gapsKicker")}</p>
+        <h2>{t("gapsTitle")}</h2>
+        <p>{t("gapsDesc")}</p>
       </div>
-      <p className="disclaimer">{data?.disclaimer || DISCLAIMER}</p>
+      <p className="disclaimer">{t("disclaimer")}</p>
       {error && <p className="empty">{error}</p>}
       {notice && <p className="notice">{notice}</p>}
 
       <form className="wish-form" onSubmit={submitWish}>
         <label>
-          Unmet idea / 我想做但没人做
+          {t("wishLabel")}
           <input
             value={idea}
             onChange={(event) => setIdea(event.target.value)}
-            placeholder="Open FPV goggles under $100 / 离线翻译眼镜"
+            placeholder={t("wishPlaceholder")}
             maxLength={120}
           />
         </label>
         <label>
-          One-line description
+          {t("descLabel")}
           <input
             value={description}
             onChange={(event) => setDescription(event.target.value)}
-            placeholder="Optional detail for the Idea Stamp"
+            placeholder={t("descPlaceholder")}
             maxLength={120}
           />
         </label>
-        <button type="submit">Post wish</button>
+        <button type="submit">{t("postWish")}</button>
       </form>
 
-      {freshStamp && <IdeaStamp stamp={freshStamp} />}
+      {freshStamp && <IdeaStamp stamp={freshStamp} t={t} lang={lang} />}
 
       <div className="gap-grid">
         <article>
-          <h3>Top zero-hit intents</h3>
+          <h3>{t("topZero")}</h3>
           <ul className="gap-list">
             {(data?.zero_hit_queries || []).map((item) => (
               <li key={item.query}>
                 <strong>{item.query}</strong>
                 <span>
                   {item.count}× · {item.language}
-                  {item.seed ? " · seed example" : ""}
+                  {item.seed ? ` · ${t("seedExample")}` : ""}
                 </span>
               </li>
             ))}
           </ul>
         </article>
         <article>
-          <h3>Wish Wall</h3>
+          <h3>{t("wishWall")}</h3>
           <ul className="wish-list">
             {(data?.wishes || []).map((wish) => (
               <li key={wish.id}>
                 <div>
                   <strong>{wish.idea}</strong>
-                  {wish.idea_zh && <em>{wish.idea_zh}</em>}
+                  {wish.idea_zh && wish.idea_zh !== wish.idea && <em>{wish.idea_zh}</em>}
                   <span>
-                    {wish.votes} want this
+                    {t("wantThis", { n: wish.votes })}
                     {wish.stamp_id ? ` · ${wish.stamp_id}` : ""}
-                    {wish.seed ? " · seed example" : ""}
+                    {wish.seed ? ` · ${t("seedExample")}` : ""}
                   </span>
                   {(wish.claims || []).map((item) => (
                     <a key={item.url} href={item.url} target="_blank" rel="noreferrer">
-                      Claim: {item.url}
+                      {t("claimLabel", { url: item.url })}
                     </a>
                   ))}
                 </div>
                 <div className="wish-actions">
                   <button type="button" onClick={() => upvote(wish.id)}>
-                    I want this too (+1)
+                    {t("wantToo")}
                   </button>
                   <button type="button" onClick={() => openWishStamp(wish)}>
-                    Idea Stamp / Share
+                    {t("stampShare")}
                   </button>
                   <input
                     value={claimUrls[wish.id] || ""}
                     onChange={(event) =>
                       setClaimUrls((current) => ({ ...current, [wish.id]: event.target.value }))
                     }
-                    placeholder="https:// original build URL"
+                    placeholder={t("claimUrlPlaceholder")}
                   />
                   <button type="button" onClick={() => claim(wish.id)}>
-                    I can build / Claim
+                    {t("claimBtn")}
                   </button>
                 </div>
               </li>
@@ -233,8 +233,8 @@ export default function Gaps() {
       </div>
 
       {openStamp && (
-        <div className="stamp-modal" role="dialog" aria-label="Idea Stamp">
-          <IdeaStamp stamp={openStamp} onClose={() => setOpenStamp(null)} />
+        <div className="stamp-modal" role="dialog" aria-label={t("stampKicker")}>
+          <IdeaStamp stamp={openStamp} onClose={() => setOpenStamp(null)} t={t} lang={lang} />
         </div>
       )}
     </section>

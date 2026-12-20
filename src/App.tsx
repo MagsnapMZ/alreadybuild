@@ -1,22 +1,24 @@
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import taxonomyJson from "../data/taxonomy.json";
 import ClaimStamp from "./ClaimStamp";
 import { chipBanner, chipColor, chipLabel, liveChipFamilies, projectHasChip, showcaseChipOrder } from "./chips";
 import Cover from "./cover";
+import { chipShortLabel } from "./chips";
 import {
   CANONICAL_LLMS,
   copyText,
   feedPrompt,
   mcpConfig,
   originUrl,
-  tokensSavedLabel,
+  tokensSavedKey,
   universalPrompt,
 } from "./feed";
 import Gaps from "./Gaps";
-import { closestProjects, DISCLAIMER, needsDisclaimer, overlapLabel, overlapLevel, REPRO_LABELS } from "./health";
+import { closestProjects, needsDisclaimer, overlapLevel } from "./health";
 import { searchProjects } from "./search";
 import type { Access, Deliverable, Domain, IndexPayload, Project, Taxonomy } from "./types";
-import { liveUseCases, projectHasUseCase, useCaseColor, useCaseLabel, useCaseLabelZh } from "./usecases";
+import { liveUseCases, projectHasUseCase, useCaseColor, useCaseLabel } from "./usecases";
+import { LANGS, useI18n, type Lang, type TFunc } from "./i18n";
 
 const taxonomy = taxonomyJson as Taxonomy;
 
@@ -56,10 +58,104 @@ function readParams() {
   };
 }
 
-function licenseBadge(project: Project) {
-  if (project.commercial_product) return "Commercial";
-  if (project.commercial_ok) return `${project.license} · Commercial OK`;
-  return `${project.license} · Check License`;
+function licenseBadge(project: Project, t: TFunc) {
+  if (project.commercial_product) return t("commercial");
+  if (project.commercial_ok) return `${project.license === "See project" ? t("seeProject") : project.license} · ${t("commercialOk")}`;
+  const license = project.license === "See project" ? t("seeProject") : project.license;
+  return `${license} · ${t("checkLicense")}`;
+}
+
+const OVERLAP_KEYS: Record<string, string> = { none: "overlapNone", low: "overlapLow", moderate: "overlapModerate", high: "overlapHigh" };
+
+const CATEGORY_KEYS: Record<string, string> = {
+  "Robotics & Drones": "tc_robotics",
+  "AI & Agents": "tc_ai",
+  "Audio & Synth": "tc_audio",
+  "Embedded & IoT": "tc_embedded",
+  "Developer Tools": "tc_devtools",
+  "3D & Fabrication": "tc_3d",
+  "Optics & Wearables": "tc_optics",
+  "Home & Automation": "tc_home",
+  "Media & Video": "tc_media",
+};
+
+const DOMAIN_KEYS: Record<Domain, string> = { Hardware: "hardware", Software: "software", Hybrid: "hybrid" };
+
+const CHIP_PREFIX: Record<string, string[]> = {
+  esp32: ["esp32"], esp8266: ["esp8266"], stm32: ["stm32"], rp2040: ["rp2040", "rp2350"], nrf52: ["nrf52"], nrf51: ["nrf51"],
+  avr: ["atmega"], samd: ["atsamd"], teensy: ["teensy"], riscv: ["ch32"], allwinner: ["t113", "allwinner"], arduino: ["atmega", "esp", "stm32", "rp2040", "samd"],
+};
+
+/** Specific chip part if the project's own text names one (e.g. ESP32-S3, STM32H743VI), else the chip family. Never invented. */
+export function chipDisplay(project: Project) {
+  const text = `${project.name} ${project.tagline} ${project.tagline_zh || ""}`;
+  const match = text.match(/\b(ESP32(?:-[A-Z]\d)?|ESP8266|STM32[A-Z]\d{2,3}[A-Z0-9]*|RP2040|RP2350|nRF5[12]\d{3}|ATmega\d+[A-Z0-9]*|ATtiny\d+|Teensy ?\d(?:\.\d)?|CH32[VF]\d{3}[A-Z0-9]*|STC\d+[A-Z]\d+[A-Z0-9]*|T113-S3)\b/i);
+  if (match && project.mcu) {
+    const part = match[1];
+    const prefixes = CHIP_PREFIX[project.mcu] || [project.mcu];
+    if (prefixes.some((prefix) => part.toLowerCase().startsWith(prefix))) return part.replace(/^(esp|stm)/i, (m) => m.toUpperCase());
+  }
+  if (project.mcu) return chipShortLabel(project.mcu);
+  return "";
+}
+
+function LanguageSelect({ lang, setLang, label }: { lang: Lang; setLang: (lang: Lang) => void; label: string }) {
+  const [open, setOpen] = useState(false);
+  const ref = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    if (!open) return;
+    const onDown = (event: MouseEvent | TouchEvent) => {
+      if (ref.current && !ref.current.contains(event.target as Node)) setOpen(false);
+    };
+    const onKey = (event: KeyboardEvent) => {
+      if (event.key === "Escape") setOpen(false);
+    };
+    document.addEventListener("mousedown", onDown);
+    document.addEventListener("touchstart", onDown);
+    document.addEventListener("keydown", onKey);
+    return () => {
+      document.removeEventListener("mousedown", onDown);
+      document.removeEventListener("touchstart", onDown);
+      document.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+  const current = LANGS.find((item) => item.id === lang) || LANGS[0];
+  return (
+    <div className="lang-select" ref={ref} title={label}>
+      <button
+        type="button"
+        className="lang-trigger"
+        aria-label={label + ": " + current.label}
+        aria-haspopup="listbox"
+        aria-expanded={open}
+        onClick={() => setOpen((value) => !value)}
+      >
+        <span className="lang-globe" aria-hidden="true">🌐</span>
+        <span className="lang-current">{current.label}</span>
+        <span className="lang-caret" aria-hidden="true">▾</span>
+      </button>
+      {open && (
+        <ul className="lang-menu" role="listbox" aria-label={label}>
+          {LANGS.map((item) => (
+            <li key={item.id} role="option" aria-selected={item.id === lang}>
+              <button
+                type="button"
+                lang={item.htmlLang}
+                className={item.id === lang ? "lang-option on" : "lang-option"}
+                onClick={() => {
+                  setLang(item.id);
+                  setOpen(false);
+                }}
+              >
+                <span>{item.label}</span>
+                <small>{item.id.toUpperCase()}</small>
+              </button>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
 }
 
 export default function App() {
@@ -83,6 +179,7 @@ export default function App() {
   const [gapsView, setGapsView] = useState(isGapsPath());
   const [detail, setDetail] = useState<Project | null>(null);
   const [claimOpen, setClaimOpen] = useState(false);
+  const { lang, setLang, t, pt } = useI18n();
 
   useEffect(() => {
     fetch("/index.json")
@@ -117,10 +214,17 @@ export default function App() {
     if (chip) params.set("chip", chip);
     if (cat) params.set("cat", cat);
     if (tab === "picks") params.set("tab", "picks");
+    if (lang !== "en" || new URLSearchParams(window.location.search).has("lang")) params.set("lang", lang);
     const next = params.toString();
     const url = next ? `/?${next}` : "/";
     window.history.replaceState(null, "", url);
-  }, [query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, chip, cat, tab, gapsView]);
+  }, [query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, chip, cat, tab, gapsView, lang]);
+
+  useEffect(() => {
+    if (!gapsView) return;
+    const next = lang !== "en" || new URLSearchParams(window.location.search).has("lang") ? `/gaps?lang=${lang}` : "/gaps";
+    if (isGapsPath() && `${window.location.pathname}${window.location.search}` !== next) window.history.replaceState(null, "", next);
+  }, [gapsView, lang]);
 
   useEffect(() => {
     if (!detail && !claimOpen) return;
@@ -170,6 +274,9 @@ export default function App() {
   const useCases = liveUseCases(projects, data?.taxonomy?.use_cases || [], catCountBase);
   const searching = query.trim().length > 0;
   const overlap = overlapLevel(filtered.length);
+  const ucLabel = (id: string) => (id ? t("uc_" + id) : "");
+  const catLabel = (name: string) => (CATEGORY_KEYS[name] ? t(CATEGORY_KEYS[name]) : name);
+  const reproLabel = (status: string) => (status ? t(status) : t("active"));
   const closest = closestProjects(filtered);
   const filtersActive = Boolean(
     query || domain || category || subcategory || access || commercialOnly || oshwOnly || deliverable || chip || cat,
@@ -178,7 +285,7 @@ export default function App() {
   const claimQuery =
     query.trim() ||
     [chip ? chipLabel(chip) : "", cat ? useCaseLabel(cat) : ""].filter(Boolean).join(" · ") ||
-    "Untitled idea";
+    t("untitled");
   const quick: QuickFilter = oshwOnly
     ? "oshw"
     : commercialOnly
@@ -201,7 +308,7 @@ export default function App() {
     return () => window.clearTimeout(handle);
   }, [query, filtered.length, searching]);
 
-  async function markCopied(label: string, value: string, toastText = "Copied") {
+  async function markCopied(label: string, value: string, toastText = t("copied")) {
     await copyText(value);
     setCopied(label);
     setToast(toastText);
@@ -212,23 +319,23 @@ export default function App() {
   }
 
   async function feedToAi(project: Project) {
-    await markCopied(`feed-${project.id}`, feedPrompt(project), "Copied for your AI ✓");
+    await markCopied(`feed-${project.id}`, feedPrompt(project, lang), t("copiedForAi"));
   }
 
   function shareCard() {
     const status = filtered.length
-      ? `IDEA HEALTH CHECK · ${overlapLabel(overlap)} · ${filtered.length} matches`
-      : "IDEA HEALTH CHECK · 0 matches yet";
+      ? `${t("healthKicker")} · ${t(OVERLAP_KEYS[overlap] || "overlapNone")} · ${t("matches", { n: filtered.length })}`
+      : `${t("healthKicker")} · ${t("matches", { n: 0 })}`;
     const lines = [
       status,
       query ? `"${query}"` : "AlreadyBuild (AB)",
       ...closest.map(
         (project, index) =>
-          `${index + 1}. ${project.ab_id} ${project.name} · ${REPRO_LABELS[project.reproducibility_status] || project.reproducibility_status}`,
+          `${index + 1}. ${project.ab_id} ${project.name} · ${reproLabel(project.reproducibility_status)}`,
       ),
     ];
-    if (needsDisclaimer(filtered.length)) lines.push(DISCLAIMER);
-    lines.push("Don't burn tokens rebuilding what's already built. Check AB first.");
+    if (needsDisclaimer(filtered.length)) lines.push(t("disclaimer"));
+    lines.push(t("heroTitle"));
     lines.push(window.location.href);
     return lines.join("\n");
   }
@@ -278,7 +385,7 @@ export default function App() {
         </a>
         <nav>
           <button className={!gapsView && tab === "index" ? "nav-on" : ""} onClick={goIndex}>
-            Index
+            {t("navIndex")}
           </button>
           <button
             className={!gapsView && tab === "picks" ? "nav-on" : ""}
@@ -287,20 +394,21 @@ export default function App() {
               setTab("picks");
             }}
           >
-            Daily Picks
+            {t("navPicks")}
           </button>
           <button className={gapsView ? "nav-on" : ""} onClick={() => setGapsView(true)}>
-            Gap Board
+            {t("navGaps")}
           </button>
-          <a href="#ask-ai">Ask Your AI</a>
+          <a href="#ask-ai">{t("navAsk")}</a>
+          <LanguageSelect lang={lang} setLang={setLang} label={t("language")} />
         </nav>
       </header>
 
       {!gapsView && chipFamilies.length > 0 && (
-        <div className="chip-bar" role="navigation" aria-label="Chip and board platforms">
-          <span className="chip-bar-label">MCU / Chip</span>
+        <div className="chip-bar" role="navigation" aria-label={t("chipBarLabel")}>
+          <span className="chip-bar-label">{t("chipBarLabel")}</span>
           <button className={!chip ? "chip tag-all on" : "chip tag-all"} onClick={() => setChip("")}>
-            All boards
+            {t("allBoards")}
           </button>
           {chipFamilies.map((family) => (
             <button
@@ -325,31 +433,31 @@ export default function App() {
       )}
 
       <section className="hero">
-        <p className="kicker">PURE REDIRECTION INDEX · HARDWARE · SOFTWARE · HYBRID · COMMERCIAL</p>
-        <h1>Don't burn tokens rebuilding what's already built. Check AB first.</h1>
-        <p className="slogan">Before you build anything, check AlreadyBuild.</p>
+        <p className="kicker">{t("heroKicker")}</p>
+        <h1>{t("heroTitle")}</h1>
+        <p className="slogan">{t("slogan")}</p>
         {!gapsView && (
           <>
             <label className="search">
-              <span>Search the library</span>
+              <span>{t("searchLabel")}</span>
               <input
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder="What do you want to build? Check before you burn tokens..."
+                placeholder={t("searchPlaceholder")}
                 autoFocus
               />
             </label>
             <div className="ai-bar">
               <div>
-                <strong>Add to your AI (MCP / llms.txt)</strong>
-                <span>One-click copy for agents. AlreadyBuild stays a redirection index.</span>
+                <strong>{t("aiBarTitle")}</strong>
+                <span>{t("aiBarDesc")}</span>
               </div>
               <div className="ai-bar-actions">
-                <button onClick={() => markCopied("llms-bar", CANONICAL_LLMS, "Copied for your AI ✓")}>
-                  {copied === "llms-bar" ? "Copied" : "Copy llms.txt"}
+                <button onClick={() => markCopied("llms-bar", CANONICAL_LLMS, t("copiedForAi"))}>
+                  {copied === "llms-bar" ? t("copied") : t("copyLlms")}
                 </button>
-                <button className="ghost" onClick={() => markCopied("mcp-bar", mcpConfig(), "Copied for your AI ✓")}>
-                  {copied === "mcp-bar" ? "Copied" : "Copy MCP config"}
+                <button className="ghost" onClick={() => markCopied("mcp-bar", mcpConfig(), t("copiedForAi"))}>
+                  {copied === "mcp-bar" ? t("copied") : t("copyMcp")}
                 </button>
               </div>
             </div>
@@ -358,19 +466,19 @@ export default function App() {
       </section>
 
       {gapsView ? (
-        <Gaps />
+        <Gaps lang={lang} t={t} />
       ) : (
         <>
           {searching && data && !emptyResults && (
             <section className={`viral health ${filtered.length ? "built" : "open"}`}>
               <div>
-                <p className="viral-kicker">IDEA HEALTH CHECK · 想法体检卡片</p>
+                <p className="viral-kicker">{t("healthKicker")}</p>
                 <h2>
-                  {overlapLabel(overlap)} ·{" "}
-                  {filtered.length === 1 ? "1 match" : `${filtered.length} matches`}
+                  {t(OVERLAP_KEYS[overlap] || "overlapNone")} ·{" "}
+                  {filtered.length === 1 ? t("match1") : t("matches", { n: filtered.length })}
                 </h2>
                 <p>
-                  “{query}” · Open the originals before you rebuild.
+                  “{query}” · {t("healthNote")}
                 </p>
                 {closest.length > 0 && (
                   <ol className="closest">
@@ -378,33 +486,33 @@ export default function App() {
                       <li key={project.id}>
                         <span className="ab-id">{project.ab_id}</span>
                         <a href={project.url} target="_blank" rel="noreferrer">
-                          {project.name}
+                          {pt(project).name}
                         </a>
                         <span className={`status ${project.reproducibility_status}`}>
-                          {REPRO_LABELS[project.reproducibility_status] || project.reproducibility_status}
+                          {reproLabel(project.reproducibility_status)}
                         </span>
                       </li>
                     ))}
                   </ol>
                 )}
-                {needsDisclaimer(filtered.length) && <p className="disclaimer">{DISCLAIMER}</p>}
+                {needsDisclaimer(filtered.length) && <p className="disclaimer">{t("disclaimer")}</p>}
               </div>
               <div className="viral-actions">
                 <button onClick={() => markCopied("card", shareCard())}>
-                  {copied === "card" ? "Copied" : "Copy Share Card"}
+                  {copied === "card" ? t("copied") : t("copyShare")}
                 </button>
                 <button className="ghost" onClick={() => markCopied("link", window.location.href)}>
-                  {copied === "link" ? "Copied" : "Copy Link"}
+                  {copied === "link" ? t("copied") : t("copyLink")}
                 </button>
               </div>
             </section>
           )}
 
           <section className="matrix">
-            <aside className="use-rail" aria-label="Use-case categories">
-              <p className="use-rail-label">Use case</p>
+            <aside className="use-rail" aria-label={t("useCase")}>
+              <p className="use-rail-label">{t("useCase")}</p>
               <button className={!cat ? "use-item on" : "use-item"} onClick={() => setCat("")}>
-                <span>All use cases</span>
+                <span>{t("allUseCases")}</span>
                 <em>{catCountBase.length}</em>
               </button>
               {useCases.map((family) => {
@@ -423,8 +531,7 @@ export default function App() {
                     <span className="use-item-copy">
                       <i className="cat-dot" aria-hidden="true" />
                       <span>
-                        {family.label}
-                        <small>{family.label_zh}</small>
+                        {ucLabel(family.id)}
                       </span>
                     </span>
                     <em>{family.count}</em>
@@ -433,9 +540,9 @@ export default function App() {
               })}
             </aside>
 
-            <div className="use-strip" role="navigation" aria-label="Use-case categories">
+            <div className="use-strip" role="navigation" aria-label={t("useCase")}>
               <button className={!cat ? "chip on" : "chip"} onClick={() => setCat("")}>
-                All use cases <em>{catCountBase.length}</em>
+                {t("allUseCases")} <em>{catCountBase.length}</em>
               </button>
               {useCases.map((family) => {
                 const tone = useCaseColor(family.id);
@@ -451,7 +558,7 @@ export default function App() {
                     onClick={() => selectUseCase(family.id)}
                   >
                     <i className="cat-dot" aria-hidden="true" />
-                    {family.label} <em>{family.count}</em>
+                    {ucLabel(family.id)} <em>{family.count}</em>
                   </button>
                 );
               })}
@@ -462,27 +569,27 @@ export default function App() {
               <div>
                 <h2>
                   {tab === "picks"
-                    ? "Daily Picks"
+                    ? t("dailyPicks")
                     : chip && cat
-                      ? `${chipLabel(chip)} · ${useCaseLabel(cat)}`
+                      ? `${chipLabel(chip)} · ${ucLabel(cat)}`
                       : chip
-                        ? `${chipLabel(chip)} builds`
+                        ? t("buildsSuffix", { chip: chipLabel(chip) })
                         : cat
-                          ? useCaseLabel(cat)
+                          ? ucLabel(cat)
                           : searching
-                            ? "Search results"
-                            : "Model library"}
+                            ? t("searchResults")
+                            : t("library")}
                 </h2>
                 <p>
-                  {data ? `${filtered.length} shown · ${data.count} indexed` : "Loading live index…"}
+                  {data ? t("shownIndexed", { shown: filtered.length, total: data.count }) : t("loading")}
                   {chip ? ` · ${chipLabel(chip)}` : ""}
-                  {cat ? ` · ${useCaseLabel(cat)}${useCaseLabelZh(cat) ? ` / ${useCaseLabelZh(cat)}` : ""}` : ""}
+                  {cat ? ` · ${ucLabel(cat)}` : ""}
                   {error ? ` · ${error}` : ""}
                 </p>
               </div>
               {filtersActive && (
                 <button className="clear-filters" onClick={clearFilters}>
-                  Clear filters
+                  {t("clearFilters")}
                 </button>
               )}
             </div>
@@ -490,12 +597,12 @@ export default function App() {
             <div className="quick-pills">
               {(
                 [
-                  ["all", "All"],
-                  ["Hardware", "Hardware"],
-                  ["Software", "Software"],
-                  ["Hybrid", "Hybrid"],
-                  ["commercial", "Commercial"],
-                  ["oshw", "OSHWHub 中文开源"],
+                  ["all", t("all")],
+                  ["Hardware", t("hardware")],
+                  ["Software", t("software")],
+                  ["Hybrid", t("hybrid")],
+                  ["commercial", t("commercial")],
+                  ["oshw", t("oshw")],
                 ] as [QuickFilter, string][]
               ).map(([id, label]) => (
                 <button
@@ -509,7 +616,7 @@ export default function App() {
             </div>
 
             <button className="filter-toggle" onClick={() => setFiltersOpen((value) => !value)}>
-              {filtersOpen ? "Hide filters" : "More filters"}
+              {filtersOpen ? t("hideFilters") : t("moreFilters")}
             </button>
 
             <div className={`filters ${filtersOpen ? "open" : ""}`}>
@@ -520,14 +627,14 @@ export default function App() {
                     className={`chip access ${item.toLowerCase().replace(" ", "-")} ${access === item ? "on" : ""}`}
                     onClick={() => setAccess(access === item ? "" : item)}
                   >
-                    {item === "Free" ? "FREE" : item === "Paid" ? "PAID" : item.toUpperCase()}
+                    {item === "Free" ? t("free") : item === "Paid Kit" ? t("paidKit") : item === "Freemium" ? t("freemium") : t("paid")}
                   </button>
                 ))}
               </div>
 
               <div className="selects">
                 <label>
-                  Category
+                  {t("category")}
                   <select
                     value={category}
                     onChange={(event) => {
@@ -535,39 +642,39 @@ export default function App() {
                       setSubcategory("");
                     }}
                   >
-                    <option value="">All categories</option>
+                    <option value="">{t("allCategories")}</option>
                     {taxonomy.categories.map((item) => (
                       <option key={item.id} value={item.name}>
-                        {item.name} · {item.name_zh}
+                        {lang === "zh" ? `${item.name_zh} · ${item.name}` : lang === "en" ? item.name : `${catLabel(item.name)} · ${item.name}`}
                       </option>
                     ))}
                   </select>
                 </label>
                 <label>
-                  Subcategory
+                  {t("subcategory")}
                   <select
                     value={subcategory}
                     onChange={(event) => setSubcategory(event.target.value)}
                     disabled={!selectedCategory}
                   >
-                    <option value="">All subcategories</option>
+                    <option value="">{t("allSubcategories")}</option>
                     {(selectedCategory?.subcategories || []).map((item) => (
                       <option key={item.name} value={item.name}>
-                        {item.name} · {item.name_zh}
+                        {lang === "zh" && item.name_zh ? `${item.name_zh} · ${item.name}` : item.name}
                       </option>
                     ))}
                   </select>
                 </label>
                 <label>
-                  Deliverable
+                  {t("deliverable")}
                   <select
                     value={deliverable}
                     onChange={(event) => setDeliverable(event.target.value as Deliverable | "")}
                   >
-                    <option value="">Any deliverable</option>
+                    <option value="">{t("anyDeliverable")}</option>
                     {taxonomy.deliverables.map((item) => (
                       <option key={item} value={item}>
-                        {item}
+                        {t("deliv_" + item)}
                       </option>
                     ))}
                   </select>
@@ -577,23 +684,23 @@ export default function App() {
 
             {emptyResults ? (
               <article className="claim-empty">
-                <p className="kicker">ZERO-HIT · CLAIM THE STAMP</p>
-                <h2>Not in our library yet — you might be first!</h2>
+                <p className="kicker">{t("zeroKicker")}</p>
+                <h2>{t("zeroTitle")}</h2>
                 <p>
                   {searching
-                    ? `“${query}” is not in the AlreadyBuild index.`
-                    : "This chip and use-case intersection has no indexed projects yet."}{" "}
-                  Claim a permanent Global-First Idea Stamp and post it to the Gap Board.
+                    ? t("zeroQuery", { q: query })
+                    : t("zeroIntersection")}{" "}
+                  {t("zeroBody")}
                 </p>
-                <p className="disclaimer">{DISCLAIMER}</p>
+                <p className="disclaimer">{t("disclaimer")}</p>
                 <div className="claim-empty-actions">
                   {filtersActive && (
                     <button className="ghost" onClick={clearFilters}>
-                      Clear filters
+                      {t("clearFilters")}
                     </button>
                   )}
                   <button className="claim-cta" onClick={() => setClaimOpen(true)}>
-                    Claim Global Idea Stamp (AB-#...) & Post to Gap Board
+                    {t("claimCta")}
                   </button>
                 </div>
               </article>
@@ -604,6 +711,9 @@ export default function App() {
                     key={project.id}
                     project={project}
                     copied={copied}
+                    lang={lang}
+                    t={t}
+                    text={pt(project)}
                     onOpen={() => setDetail(project)}
                     onFeed={() => feedToAi(project)}
                   />
@@ -616,8 +726,8 @@ export default function App() {
           {tab === "index" && !searching && !chip && !cat && picks.length > 0 && (
             <section className="picks">
               <div className="section-head">
-                <h2>Daily Picks</h2>
-                <p>Three standout hardware + software hooks for today's promo.</p>
+                <h2>{t("dailyPicks")}</h2>
+                <p>{t("picksDesc")}</p>
               </div>
               <div className="pick-grid">
                 {picks.map((project, index) => (
@@ -629,8 +739,8 @@ export default function App() {
                     <span>
                       0{index + 1} · {project.ab_id}
                     </span>
-                    <strong>{project.name}</strong>
-                    <em>{project.hook}</em>
+                    <strong>{pt(project).name}</strong>
+                    <em>{lang === "en" ? project.hook : pt(project).tagline}</em>
                   </button>
                 ))}
               </div>
@@ -639,27 +749,27 @@ export default function App() {
 
           <section className="ask" id="ask-ai">
             <div className="ask-head">
-              <p className="kicker">ASK YOUR AI TO CHECK AB</p>
-              <h2>Connect Your AI to AB</h2>
+              <p className="kicker">{t("askKicker")}</p>
+              <h2>{t("askTitle")}</h2>
               <p>
-                Tell your agent: “I have an idea for X — check AB first.” Copy a prompt, MCP config, or endpoint.
+                {t("askDesc")}
               </p>
             </div>
             <div className="ask-grid">
               <article>
                 <header>
-                  <h3>Universal AI Prompt</h3>
-                  <button onClick={() => markCopied("prompt", universalPrompt())}>
-                    {copied === "prompt" ? "Copied" : "Copy"}
+                  <h3>{t("universalPromptTitle")}</h3>
+                  <button onClick={() => markCopied("prompt", universalPrompt(lang))}>
+                    {copied === "prompt" ? t("copied") : t("copy")}
                   </button>
                 </header>
-                <pre>{universalPrompt()}</pre>
+                <pre>{universalPrompt(lang)}</pre>
               </article>
               <article>
                 <header>
-                  <h3>MCP Server Config</h3>
+                  <h3>{t("mcpConfigTitle")}</h3>
                   <button onClick={() => markCopied("mcp", mcpConfig())}>
-                    {copied === "mcp" ? "Copied" : "Copy"}
+                    {copied === "mcp" ? t("copied") : t("copy")}
                   </button>
                 </header>
                 <pre>{mcpConfig()}</pre>
@@ -667,12 +777,12 @@ export default function App() {
             </div>
             <div className="endpoints">
               {[
-                ["/llms.txt", "Short agent overview"],
-                ["/llms-full.txt", "Full catalog"],
-                ["/index.json", "Structured API"],
-                ["/SKILL.md", "Installable agent skill"],
-                ["/gaps", "Gap Board / Wish Wall"],
-                ["/api/gaps", "Gap Board JSON"],
+                ["/llms.txt", t("epLlms")],
+                ["/llms-full.txt", t("epLlmsFull")],
+                ["/index.json", t("epIndex")],
+                ["/SKILL.md", t("epSkill")],
+                ["/gaps", t("epGaps")],
+                ["/api/gaps", t("epGapApi")],
               ].map(([path, label]) => (
                 <div className="endpoint" key={path}>
                   <div>
@@ -681,10 +791,10 @@ export default function App() {
                   </div>
                   <div className="endpoint-actions">
                     <a href={path} target="_blank" rel="noreferrer">
-                      Open
+                      {t("open")}
                     </a>
                     <button onClick={() => markCopied(path, `${originUrl()}${path}`)}>
-                      {copied === path ? "Copied" : "Copy"}
+                      {copied === path ? t("copied") : t("copy")}
                     </button>
                   </div>
                 </div>
@@ -697,16 +807,16 @@ export default function App() {
       {detail && (
         <div className="detail-modal" role="dialog" aria-label={detail.name} onClick={() => setDetail(null)}>
           <article className={`detail-card ${DOMAIN_CLASS[detail.domain]}`} onClick={(event) => event.stopPropagation()}>
-            <Cover project={detail} />
+            <Cover project={detail} lang={lang} t={t} />
             <div className="detail-body">
               <div className="card-top">
                 <span className="ab-id">{detail.ab_id}</span>
-                <span className={`pill ${DOMAIN_CLASS[detail.domain]}`}>{detail.domain}</span>
+                <span className={`pill ${DOMAIN_CLASS[detail.domain]}`}>{t(DOMAIN_KEYS[detail.domain])}</span>
                 <span className={`status ${detail.reproducibility_status}`}>
-                  {REPRO_LABELS[detail.reproducibility_status] || "Active"}
+                  {reproLabel(detail.reproducibility_status)}
                 </span>
-                <span className="badge license">{licenseBadge(detail)}</span>
-                <span className="tokens">{tokensSavedLabel(detail)}</span>
+                <span className="badge license">{licenseBadge(detail, t)}</span>
+                <span className="tokens">{t(tokensSavedKey(detail))}</span>
                 {detail.use_case && (
                   <span
                     className="badge use-badge"
@@ -715,7 +825,7 @@ export default function App() {
                       ["--cat-soft" as string]: useCaseColor(detail.use_case).wash,
                     }}
                   >
-                    {detail.use_case_label || useCaseLabel(detail.use_case)}
+                    {ucLabel(detail.use_case)}
                   </span>
                 )}
                 {(detail.chips || []).map((id) => (
@@ -725,24 +835,27 @@ export default function App() {
                   </span>
                 ))}
               </div>
-              <h2>{detail.name}</h2>
-              {detail.name_zh && detail.name_zh !== detail.name && <p className="zh">{detail.name_zh}</p>}
-              <p>{detail.tagline}</p>
-              <p className="zh">{detail.tagline_zh}</p>
+              <h2>{pt(detail).name}</h2>
+              {pt(detail).name !== detail.name && <p className="zh orig-name">{detail.name}</p>}
+              <p><span className="fact-label">{t("solves")}</span>{pt(detail).tagline}</p>
+              {lang !== "en" && pt(detail).tagline !== detail.tagline && <p className="zh orig-tagline">{detail.tagline}</p>}
+              {chipDisplay(detail) && (
+                <p className="chip-fact"><span className="fact-label">{t("chipUsed")}</span><b>{chipDisplay(detail)}</b></p>
+              )}
               <div className="meta">
-                <span>{detail.category}</span>
+                <span>{catLabel(detail.category)}</span>
                 <span>{detail.subcategory}</span>
                 <span>★ {formatStars(detail.stars)}</span>
               </div>
               <div className="card-actions">
                 <button className="feed" onClick={() => feedToAi(detail)}>
-                  Feed to AI / 一键喂给 AI
+                  {copied === `feed-${detail.id}` ? t("copiedForAi") : t("feed")}
                 </button>
                 <a href={detail.url} target="_blank" rel="noreferrer">
-                  Source / Repo
+                  {t("sourceRepo")}
                 </a>
                 <button className="ghost" onClick={() => setDetail(null)}>
-                  Close
+                  {t("close")}
                 </button>
               </div>
             </div>
@@ -750,14 +863,14 @@ export default function App() {
         </div>
       )}
 
-      {claimOpen && <ClaimStamp query={claimQuery} onClose={() => setClaimOpen(false)} />}
+      {claimOpen && <ClaimStamp query={claimQuery} onClose={() => setClaimOpen(false)} t={t} lang={lang} />}
 
       {toast && <div className="toast">{toast}</div>}
 
       <footer>
-        <p>AlreadyBuild (AB) stores metadata only and redirects to the original URL.</p>
-        <p>Don't burn tokens rebuilding what's already built. Check AB first.</p>
-        <p>{DISCLAIMER}</p>
+        <p>{t("footer1")}</p>
+        <p>{t("footer2")}</p>
+        <p>{t("disclaimer")}</p>
       </footer>
     </div>
   );
@@ -768,40 +881,55 @@ function ProjectCard({
   copied,
   onOpen,
   onFeed,
+  lang,
+  t,
+  text,
 }: {
   project: Project;
   copied: string;
   onOpen: () => void;
   onFeed: () => void;
+  lang: Lang;
+  t: TFunc;
+  text: { name: string; tagline: string };
 }) {
+  const chip = chipDisplay(project);
+  const reproLabel = (status: string) => (status ? t(status) : t("active"));
   return (
     <article
       className={`card ${DOMAIN_CLASS[project.domain]}${project.mcu ? " tagged" : ""}`}
       style={{ ["--tag" as string]: chipBanner(project).accent }}
     >
-      <button className="card-hit" onClick={onOpen} aria-label={`Open ${project.name}`}>
-        <Cover project={project} />
+      <button className="card-hit" onClick={onOpen} aria-label={`${t("open")} ${text.name}`}>
+        <Cover project={project} lang={lang} t={t} />
       </button>
       <div className="card-body">
         <div className="card-top">
           <span className="ab-id">{project.ab_id}</span>
           <span className={`status ${project.reproducibility_status}`}>
-            {REPRO_LABELS[project.reproducibility_status] || "Active"}
+            {reproLabel(project.reproducibility_status)}
           </span>
-          <span className="badge license">{licenseBadge(project)}</span>
-          <span className="tokens">{tokensSavedLabel(project)}</span>
+          <span className="badge license">{licenseBadge(project, t)}</span>
+          <span className="tokens">{t(tokensSavedKey(project))}</span>
         </div>
         <h3>
           <button className="title-hit" onClick={onOpen}>
-            {project.name}
+            {text.name}
           </button>
         </h3>
-        {project.name_zh && project.name_zh !== project.name && <p className="zh">{project.name_zh}</p>}
-        <p className="tagline">{project.tagline}</p>
+        {text.name !== project.name && <p className="zh orig-name">{project.name}</p>}
+        <p className="tagline">
+          <span className="fact-label">{t("solves")}</span>
+          {text.tagline}
+        </p>
+        <p className={`chip-fact${chip ? "" : " chip-none"}`}>
+          <span className="fact-label">{t("chipUsed")}</span>
+          <b>{chip || (project.domain === "Software" ? t("software") : t("generalHw"))}</b>
+        </p>
         <div className="meta">
-          <span className={`pill ${DOMAIN_CLASS[project.domain]}`}>{project.domain}</span>
-          {project.commercial_product && <span className="pill commercial">Commercial</span>}
-          {project.source === "oshwhub" && <span className="status bilingual">中文 / EN</span>}
+          <span className={`pill ${DOMAIN_CLASS[project.domain]}`}>{t(DOMAIN_KEYS[project.domain])}</span>
+          {project.commercial_product && <span className="pill commercial">{t("commercial")}</span>}
+          {project.source === "oshwhub" && <span className="status bilingual">{t("bilingual")}</span>}
           {project.use_case && (
             <span
               className="badge use-badge"
@@ -810,23 +938,23 @@ function ProjectCard({
                 ["--cat-soft" as string]: useCaseColor(project.use_case).wash,
               }}
             >
-              {project.use_case_label || useCaseLabel(project.use_case)}
+              {t("uc_" + project.use_case)}
             </span>
           )}
           {project.mcu && (
             <span className="badge chip-badge" style={{ ["--tag" as string]: chipColor(project.mcu) }}>
               <i className="tag-dot" aria-hidden="true" />
-              {chipLabel(project.mcu)}
+              {chip || chipLabel(project.mcu)}
             </span>
           )}
           <span>★ {formatStars(project.stars)}</span>
         </div>
         <div className="card-actions">
           <button className="feed" onClick={onFeed}>
-            {copied === `feed-${project.id}` ? "Copied for your AI ✓" : "Feed to AI / 一键喂给 AI"}
+            {copied === `feed-${project.id}` ? t("copiedForAi") : t("feed")}
           </button>
           <a href={project.url} target="_blank" rel="noreferrer">
-            Source / Repo
+            {t("sourceRepo")}
           </a>
         </div>
       </div>

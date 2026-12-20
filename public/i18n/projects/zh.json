@@ -1,0 +1,950 @@
+{
+  "github-freecad-freecad": {
+    "name": "FreeCAD 开源三维建模",
+    "tagline": "免费开源的参数化三维 CAD 软件，用来设计和修改机械零件与 3D 模型。"
+  },
+  "github-marlinfirmware-marlin": {
+    "name": "Marlin 3D 打印机固件",
+    "tagline": "经典开源 3D 打印机固件，让打印机按切片文件稳定地打印出模型。"
+  },
+  "github-orcaslicer-orcaslicer": {
+    "name": "OrcaSlicer 3D 打印切片软件",
+    "tagline": "把 3D 模型切成打印机看得懂的指令，支持拓竹、Prusa、Voron 等多种打印机。"
+  },
+  "github-klipper3d-klipper": {
+    "name": "Klipper 3D 打印机固件",
+    "tagline": "高性能 3D 打印机固件，把运动计算交给上位机，让打印更快更稳。"
+  },
+  "github-openscad-openscad": {
+    "name": "OpenSCAD 代码式三维建模",
+    "tagline": "用写代码的方式描述和生成三维实体模型的开源 CAD 工具。"
+  },
+  "github-prusa3d-prusaslicer": {
+    "name": "PrusaSlicer 3D 打印切片软件",
+    "tagline": "Prusa 维护的开源切片软件，把 3D 模型转换成打印机可执行的 G 代码。"
+  },
+  "github-octoprint-octoprint": {
+    "name": "OctoPrint 打印机网页控制",
+    "tagline": "通过网页远程监控、管理和控制 3D 打印机。"
+  },
+  "github-ultimaker-cura": {
+    "name": "Cura 3D 打印切片软件",
+    "tagline": "广泛使用的开源 3D 打印切片软件，把模型转换成打印指令。"
+  },
+  "github-cadquery-cadquery": {
+    "name": "CadQuery Python 参数化建模",
+    "tagline": "用 Python 脚本构建参数化 CAD 模型的开源库。"
+  },
+  "github-vorondesign-voron-2": {
+    "name": "Voron 2 开源 3D 打印机",
+    "tagline": "开源 CoreXY 结构 3D 打印机设计，提供结构件与装配资料，可自己动手组装。"
+  },
+  "github-dw-0-kiauh": {
+    "name": "KIAUH Klipper 安装助手",
+    "tagline": "一键安装和更新 Klipper 及相关组件的辅助脚本，省去繁琐的手动配置。"
+  },
+  "github-mainsail-crew-mainsail": {
+    "name": "Mainsail 打印机网页界面",
+    "tagline": "在浏览器里管理和控制运行 Klipper 的 3D 打印机。"
+  },
+  "printables-396395": {
+    "name": "Goblin 全 3D 打印穿越机",
+    "tagline": "一架完全 3D 打印的 3 寸 FPV 穿越机，外形设计特别吸睛。"
+  },
+  "github-thespaghettidetective-obico-server": {
+    "name": "Obico 打印失败 AI 检测",
+    "tagline": "用 AI 自动发现 3D 打印失败，并远程监控运行 OctoPrint 或 Klipper 的打印机。"
+  },
+  "github-fluidd-core-fluidd": {
+    "name": "Fluidd Klipper 网页界面",
+    "tagline": "Klipper 3D 打印机的网页控制界面，用来查看状态和操作打印。"
+  },
+  "github-klipperscreen-klipperscreen": {
+    "name": "KlipperScreen 打印机触摸屏界面",
+    "tagline": "给 Klipper 3D 打印机用的触摸屏图形界面。"
+  },
+  "github-protoloft-klipper-z-calibration": {
+    "name": "Klipper Z 偏移自动校准",
+    "tagline": "Klipper 插件，自动校准喷嘴与热床之间的 Z 偏移，不用手动反复调试。"
+  },
+  "github-frix-x-klippain": {
+    "name": "Klippain 通用 Klipper 配置",
+    "tagline": "一套通用的 Klipper 3D 打印机配置，减少从零写配置的麻烦。"
+  },
+  "github-zimengxiong-pancakeslicer": {
+    "name": "PancakeSlicer 自建切片服务",
+    "tagline": "可自己部署、带网页界面的 3D 打印切片工具，基于 OrcaSlicer 引擎，支持非平面切片。"
+  },
+  "github-frix-x-klippain-shaketune": {
+    "name": "Klippain ShakeTune 振动校准",
+    "tagline": "简化 Klipper 输入整形的流程和校准工具，用来减少打印时的振纹。"
+  },
+  "github-mszturc-the100": {
+    "name": "THE 100 高速 3D 打印机",
+    "tagline": "号称最快的 3D 打印机之一，机身框架本身就是打印出来的。"
+  },
+  "github-bassamanator-sovol-sv06-firmware": {
+    "name": "多机型 Klipper 配置合集",
+    "tagline": "为多种 3D 打印机整理好的 Klipper 配置，拿来就能用。"
+  },
+  "printables-481521": {
+    "name": "Dragonfly 模块化 5 寸穿越机",
+    "tagline": "完全可 3D 打印、模块化的 5 寸四轴穿越机，各方面表现均衡，外形很吸睛。"
+  },
+  "printables-1068065": {
+    "name": "Wraith 全 3D 打印穿越机",
+    "tagline": "一架完全 3D 打印的 4 寸 FPV 穿越机，外形设计特别吸睛。"
+  },
+  "oshwhub-ed6510c40a904eb7989568cd8f45866c": {
+    "name": "4 轴 CNC / 3D 打印主板",
+    "tagline": "可脱机运行的 4 轴 CNC 和 3D 打印机控制主板，支持蓝牙、Wi-Fi，兼容 Grbl 和 Marlin。"
+  },
+  "printables-518729": {
+    "name": "Nighthawk & Phoenix 穿越机",
+    "tagline": "完全 3D 打印、完全模块化的 5 寸 FPV 穿越机（旧版模型）。"
+  },
+  "printables-167324": {
+    "name": "Otto 四足机器人",
+    "tagline": "把开源机器人 Otto 和 Kame 结合起来的四足机器人，能更灵活地四处走动。"
+  },
+  "printables-76672": {
+    "name": "迷你 Kame 八自由度四足机器人",
+    "tagline": "8 自由度四足机器人，改装零件以适配常见的 SG90 舵机。"
+  },
+  "printables-281059": {
+    "name": "LMN 3 合成器外壳",
+    "tagline": "LMN 3 合成器（灵感来自 OP-1 的音乐工作站）的 DIY 外壳 3D 打印文件。"
+  },
+  "commercial-bambulab": {
+    "name": "拓竹 Bambu Lab 3D 打印机",
+    "tagline": "高速封闭式 3D 打印机及配套软件，让桌面 3D 打印更省心。"
+  },
+  "commercial-onshape": {
+    "name": "Onshape 云端 CAD",
+    "tagline": "在浏览器里协作做机械设计的云端 CAD 与数据管理平台。"
+  },
+  "commercial-prusa": {
+    "name": "Prusa 3D 打印机",
+    "tagline": "对开源友好的桌面 3D 打印机、套件和 Prusa 打印生态。"
+  },
+  "commercial-formlabs": {
+    "name": "Formlabs 光固化 / 粉末 3D 打印机",
+    "tagline": "面向工程与生产的专业 SLA 光固化和 SLS 粉末 3D 打印机。"
+  },
+  "commercial-sketchup": {
+    "name": "SketchUp 三维建模",
+    "tagline": "广泛用于建筑、室内设计和制造的三维建模工具。"
+  },
+  "commercial-rhino": {
+    "name": "Rhino 犀牛三维建模",
+    "tagline": "用于工业设计、珠宝和建筑的 NURBS 曲面三维建模软件。"
+  },
+  "github-ollama-ollama": {
+    "name": "Ollama 本地大模型",
+    "tagline": "一键下载并在自己电脑上运行 DeepSeek、Qwen 等开源大模型。"
+  },
+  "github-open-webui-open-webui": {
+    "name": "Open WebUI 本地 AI 聊天界面",
+    "tagline": "好用的自建 AI 聊天网页界面，可连接 Ollama 或 OpenAI 接口的模型。"
+  },
+  "github-comfy-org-comfyui": {
+    "name": "ComfyUI 节点式 AI 绘图",
+    "tagline": "用节点连线的方式搭建 AI 图像生成流程的本地工具。"
+  },
+  "github-langchain-ai-langchain": {
+    "name": "LangChain AI 智能体开发框架",
+    "tagline": "用来开发 AI 智能体应用的工程框架。"
+  },
+  "github-ggml-org-llama-cpp": {
+    "name": "llama.cpp 本地大模型推理",
+    "tagline": "用 C/C++ 编写的大模型推理引擎，让普通电脑也能在本地跑大语言模型。"
+  },
+  "github-vllm-project-vllm": {
+    "name": "vLLM 大模型高速推理服务",
+    "tagline": "高吞吐、省显存的大语言模型推理与服务引擎。"
+  },
+  "github-nomic-ai-gpt4all": {
+    "name": "GPT4All 本地聊天模型",
+    "tagline": "在普通设备上本地运行开源聊天大模型的桌面应用。"
+  },
+  "github-crewaiinc-crewai": {
+    "name": "crewAI 多智能体协作框架",
+    "tagline": "让多个分工不同的 AI 智能体自主协作完成任务的框架。"
+  },
+  "github-ggml-org-whisper-cpp": {
+    "name": "whisper.cpp 本地语音识别",
+    "tagline": "OpenAI Whisper 语音识别模型的 C/C++ 版本，可在本地把语音转成文字。"
+  },
+  "github-mudler-localai": {
+    "name": "LocalAI 本地 AI 引擎",
+    "tagline": "开源的本地 AI 引擎，用来在自己的机器上运行各类模型。"
+  },
+  "github-aider-ai-aider": {
+    "name": "Aider 终端 AI 结对编程",
+    "tagline": "在终端里和 AI 一起改代码的结对编程助手。"
+  },
+  "github-continuedev-continue": {
+    "name": "Continue 开源编程智能体",
+    "tagline": "开源的 AI 编程智能体，帮你写代码和改代码。"
+  },
+  "github-atomicbot-ai-atomic-chat": {
+    "name": "Atomic Chat 本地 AI 应用",
+    "tagline": "面向智能体的本地 AI 应用和推理引擎。"
+  },
+  "github-sybil-solutions-inference-optimisation-skill": {
+    "name": "本地大模型推理加速技能",
+    "tagline": "给 AI 智能体用的技能，用来在各种硬件和量化方式下逐步提升本地大模型的服务速度。"
+  },
+  "github-containers-ramalama": {
+    "name": "RamaLama 本地模型运行工具",
+    "tagline": "简化在本地运行各种来源 AI 模型的开发工具，方便把模型用于推理。"
+  },
+  "oshwhub-0700077999094f5ba0b49e33a3c481d9": {
+    "name": "物联网智能家居监测控制系统",
+    "tagline": "基于 STM32 的智能家居监测控制：通过 ESP8266 上传传感器数据，支持手机小程序远程控制和近距离语音控制。"
+  },
+  "oshwhub-48e896d079644873a5f1d02b963ba564": {
+    "name": "离线 AI 语音小夜灯",
+    "tagline": "用离线语音模块控制的智能小夜灯，不用联网就能开口控制。"
+  },
+  "commercial-cursor": {
+    "name": "Cursor AI 代码编辑器",
+    "tagline": "以 AI 为核心的代码编辑器，用智能体帮你写代码、改代码和发布软件。"
+  },
+  "commercial-chatgpt": {
+    "name": "ChatGPT 对话 AI 助手",
+    "tagline": "通用的对话式 AI 助手，可用于写作、编程和研究。"
+  },
+  "commercial-github-copilot": {
+    "name": "GitHub Copilot AI 编程助手",
+    "tagline": "集成在编辑器和 GitHub 里的 AI 结对编程助手。"
+  },
+  "commercial-runway": {
+    "name": "Runway AI 视频生成",
+    "tagline": "面向创作者和工作室的 AI 视频生成与剪辑工具。"
+  },
+  "commercial-elevenlabs": {
+    "name": "ElevenLabs AI 语音",
+    "tagline": "AI 语音生成、声音克隆与语音平台。"
+  },
+  "commercial-replit": {
+    "name": "Replit 在线编程平台",
+    "tagline": "在浏览器里写代码做软件的平台，带 AI 编程智能体。"
+  },
+  "github-sonic-pi-net-sonic-pi": {
+    "name": "Sonic Pi 代码音乐",
+    "tagline": "用写代码的方式现场演奏和创作音乐，也适合音乐教学。"
+  },
+  "github-lmms-lmms": {
+    "name": "LMMS 免费编曲软件",
+    "tagline": "跨平台的免费音乐制作软件，用来编曲和做节拍。"
+  },
+  "github-mixxxdj-mixxx": {
+    "name": "Mixxx 免费 DJ 软件",
+    "tagline": "免费 DJ 软件，满足现场混音演出所需的功能。"
+  },
+  "github-supercollider-supercollider": {
+    "name": "SuperCollider 音频编程",
+    "tagline": "用于声音合成和算法作曲的音频服务器、编程语言和开发环境。"
+  },
+  "github-vcvrack-rack": {
+    "name": "VCV Rack 虚拟模块合成器",
+    "tagline": "虚拟的 Eurorack 模块合成器，把各种模块用线连起来搭建自己的音色。"
+  },
+  "github-surge-synthesizer-surge": {
+    "name": "Surge 开源合成器插件",
+    "tagline": "免费开源的混合型软合成器插件，用来制作电子音色。"
+  },
+  "github-asb2m10-dexed": {
+    "name": "Dexed DX7 调频合成器",
+    "tagline": "模仿经典 DX7 的调频（FM）合成器插件，支持多平台多格式。"
+  },
+  "github-pichenettes-eurorack": {
+    "name": "Eurorack 模块合成器开源资料",
+    "tagline": "Mutable Instruments 经典 Eurorack 模块合成器的开源固件与硬件资料。"
+  },
+  "github-distrho-cardinal": {
+    "name": "Cardinal 模块合成器插件",
+    "tagline": "以插件形式运行的虚拟模块合成器。"
+  },
+  "github-pure-data-pure-data": {
+    "name": "Pure Data 图形化音频编程",
+    "tagline": "免费的实时计算机音乐系统，用图形化连线方式做音频和互动作品。"
+  },
+  "github-daisyaudio-daisysp": {
+    "name": "DaisySP 音频处理库",
+    "tagline": "用 C++ 编写的音频数字信号处理库，适合嵌入式音频设备。"
+  },
+  "github-katef-eurorack-cpu": {
+    "name": "Eurorack CPU 模块",
+    "tagline": "用模块合成器搭出来的一台 CPU，展示模拟模块也能做计算。"
+  },
+  "github-joeseggiola-arduino-eurorack-projects": {
+    "name": "Arduino Eurorack 模块项目",
+    "tagline": "用 Arduino 和 C++ 库自制 Eurorack 模块合成器的 DIY 项目合集。"
+  },
+  "github-ctag-fh-kiel-ctag-tbd": {
+    "name": "CTAG TBD 开源 Eurorack 声音模块",
+    "tagline": "可扩展的开源 Eurorack 声音模块。"
+  },
+  "github-newdigate-teensy-eurorack": {
+    "name": "Teensy Eurorack 音频扩展板",
+    "tagline": "Teensy 4.1 的 Eurorack 扩展板硬件设计，提供 14 路输入 / 16 路输出模拟音频通道。"
+  },
+  "github-apfaudio-eurorack-pmod": {
+    "name": "Eurorack FPGA 音频前端",
+    "tagline": "适配多种 FPGA 开发板的 Eurorack 音频前端，基于 AK4619VN 音频编解码芯片。"
+  },
+  "github-dewb-monome-rack": {
+    "name": "monome rack 插件",
+    "tagline": "在 VCV Rack 里使用 monome Eurorack 模块的插件。"
+  },
+  "github-andrewbelt-waveedit": {
+    "name": "WaveEdit 波表编辑器",
+    "tagline": "为 Synthesis Technology E370 和 E352 Eurorack 模块编辑波表的软件。"
+  },
+  "github-cachefoxcool-vcv-rack": {
+    "name": "VCV Rack 虚拟 Eurorack",
+    "tagline": "虚拟 Eurorack 模块合成器环境，把模块连起来搭建和演奏自定义合成器音色。"
+  },
+  "github-spectrome-patchcab": {
+    "name": "Patchcab 网页模块合成器",
+    "tagline": "用网页音频（Web Audio）做的 Eurorack 风格模块合成器，打开浏览器就能玩。"
+  },
+  "github-mzuelch-cats-eurosynth": {
+    "name": "CATs 模拟 Eurorack 合成器模块",
+    "tagline": "模拟合成器 Eurorack 模块的设计资料。"
+  },
+  "github-fihdi-eurorack": {
+    "name": "Eurorack 模块原理图与 PCB",
+    "tagline": "作者自制 Eurorack 模块的原理图和电路板文件。"
+  },
+  "oshwhub-14d75e134bad4a9daf0ddd48eadb2245": {
+    "name": "绊倒铁盒便携合成器",
+    "tagline": "一套做成小盒子的便携电子合成器合集，方便随身演奏。"
+  },
+  "oshwhub-aad2c11fb4e8449f874e63cc1ebd4555": {
+    "name": "AD9958 直接数字频率合成器",
+    "tagline": "基于 STM32 的课程设计，驱动 AD9958 芯片做频率合成实验，可产生可调频率的信号。"
+  },
+  "tindie-45120": {
+    "name": "Drumboy Pro 开源鼓机",
+    "tagline": "Randomwaves 推出的开源硬件鼓机，用来制作节拍。"
+  },
+  "tindie-45137": {
+    "name": "Seeds 开源音频硬件",
+    "tagline": "muR Lab 推出的开源硬件产品 Seeds（音频与合成器类）。"
+  },
+  "commercial-ableton-live": {
+    "name": "Ableton Live 音乐制作软件",
+    "tagline": "用于音乐制作、现场演出和片段式编排的数字音频工作站。"
+  },
+  "commercial-logic-pro": {
+    "name": "Logic Pro 音乐制作软件",
+    "tagline": "苹果的专业数字音频工作站，用于作曲、录音和混音。"
+  },
+  "commercial-serum-2": {
+    "name": "Serum 2 波表合成器",
+    "tagline": "电子音乐制作中广泛使用的波表软合成器。"
+  },
+  "commercial-native-instruments": {
+    "name": "Native Instruments 乐器软硬件",
+    "tagline": "软硬件乐器品牌，包含 Komplete 音色库和 Maschine 打击垫控制器。"
+  },
+  "commercial-cubase": {
+    "name": "Cubase 音乐制作软件",
+    "tagline": "Steinberg 的数字音频工作站，用于录音、MIDI 制作和混音。"
+  },
+  "commercial-fl-studio": {
+    "name": "FL Studio 编曲软件",
+    "tagline": "以节奏模式为核心的数字音频工作站，广泛用于做 beat 和电子音乐。"
+  },
+  "commercial-elektron": {
+    "name": "Elektron 电子音乐硬件",
+    "tagline": "面向电子音乐的硬件鼓机、合成器和音序器。"
+  },
+  "commercial-ableton-push": {
+    "name": "Ableton Push 控制器",
+    "tagline": "可独立演奏、也能深度控制 Ableton Live 的硬件乐器。"
+  },
+  "hackaday-project-207841-merrymake-xmas-ring": {
+    "name": "遥控蜘蛛机器人",
+    "tagline": "一只动作敏捷优雅的遥控蜘蛛机器人。"
+  },
+  "hackaday-project-207784-ultronai": {
+    "name": "UltronAI 项目",
+    "tagline": "Hackaday 上的 UltronAI 项目，原页面简介只有 “Say it.”，没有更多说明。"
+  },
+  "hackaday-project-207752-holospin": {
+    "name": "HoloSpin 节日戒指",
+    "tagline": "一个集倒计时、圣诞庆祝和节礼日礼物于一体的戒指。"
+  },
+  "hackaday-project-207591-mini-jammer-5m": {
+    "name": "Mini Jammer 互动系统",
+    "tagline": "把机器人、计算机视觉和游戏策略结合在一起的完整互动系统。"
+  },
+  "hackaday-project-207441-pin16": {
+    "name": "pin16 全息 3D 显示",
+    "tagline": "基于旋转 LED 和视觉暂留原理的开源全息 3D 显示器，不用屏幕就能看到立体影像。"
+  },
+  "github-neovim-neovim": {
+    "name": "Neovim 代码编辑器",
+    "tagline": "注重可扩展性和易用性的 Vim 分支编辑器。"
+  },
+  "github-zed-industries-zed": {
+    "name": "Zed 高性能代码编辑器",
+    "tagline": "高性能、支持多人协作的代码编辑器，来自 Atom 和 Tree-sitter 的作者。"
+  },
+  "github-junegunn-fzf": {
+    "name": "fzf 命令行模糊查找",
+    "tagline": "命令行模糊查找工具，快速从大量文件、历史记录里找出想要的那一项。"
+  },
+  "github-jesseduffield-lazygit": {
+    "name": "lazygit 终端 Git 界面",
+    "tagline": "在终端里用简单界面操作 Git 的工具。"
+  },
+  "github-burntsushi-ripgrep": {
+    "name": "ripgrep 极速文本搜索",
+    "tagline": "在文件夹里按关键词极速搜索文本，并自动跳过 gitignore 忽略的文件。"
+  },
+  "github-sharkdp-bat": {
+    "name": "bat 带高亮的文件查看",
+    "tagline": "带语法高亮的 cat 替代工具，在终端里查看代码更清楚。"
+  },
+  "github-helix-editor-helix": {
+    "name": "Helix 模态文本编辑器",
+    "tagline": "后现代风格的模态文本编辑器，用来高效编辑代码。"
+  },
+  "github-kicad-kicad-source-mirror": {
+    "name": "KiCad 电路板设计",
+    "tagline": "开源的原理图与 PCB 电路板设计软件。"
+  },
+  "github-librepcb-librepcb": {
+    "name": "LibrePCB 电路板设计",
+    "tagline": "强大、易用的开源电路板设计（EDA）套件。"
+  },
+  "tindie-45115": {
+    "name": "ECM50-A 工业电脑",
+    "tagline": "luckybot 在 Tindie 上出售的 ECM50-A 系列商用工业电脑。"
+  },
+  "tindie-45116": {
+    "name": "NE2-S1W 串口转网口 / WiFi 模块",
+    "tagline": "把串口设备接入以太网或 WiFi 的贴片模块，让老设备联网。"
+  },
+  "tindie-45119": {
+    "name": "红外遥控中枢",
+    "tagline": "Lams Workshop 的开源红外遥控中枢，用来集中控制红外家电。"
+  },
+  "tindie-45124": {
+    "name": "四位数码管电子时钟套件",
+    "tagline": "DIY 电子时钟套件，4 位数码管显示，7 种颜色，适合动手焊接学习。"
+  },
+  "tindie-45125": {
+    "name": "SZ901 四通道网口 FPGA 下载器",
+    "tagline": "通过以太网连接的 4 通道 Xilinx FPGA JTAG/XVC 调试下载器。"
+  },
+  "tindie-45134": {
+    "name": "AI 智能蓝牙耳机",
+    "tagline": "Maker go 在 Tindie 上出售的 AI 智能蓝牙耳机。"
+  },
+  "commercial-figma": {
+    "name": "Figma 界面设计",
+    "tagline": "多人协作的界面设计工具，是产品 UI 设计的常用工具。"
+  },
+  "commercial-altium": {
+    "name": "Altium Designer 电路板设计",
+    "tagline": "面向商业硬件团队的专业 PCB 与电子设计套件。"
+  },
+  "commercial-linear": {
+    "name": "Linear 任务与项目管理",
+    "tagline": "为软件团队打造的问题跟踪和产品规划工具。"
+  },
+  "commercial-notion": {
+    "name": "Notion 笔记与协作空间",
+    "tagline": "集笔记、文档、数据库和团队知识库于一体的工作空间。"
+  },
+  "commercial-shopify": {
+    "name": "Shopify 开店平台",
+    "tagline": "覆盖网店、结账和商家运营的电商平台。"
+  },
+  "commercial-framer": {
+    "name": "Framer 设计即建站",
+    "tagline": "把设计直接发布成交互网站的建站工具，不用自己写整套代码。"
+  },
+  "commercial-webflow": {
+    "name": "Webflow 可视化建站",
+    "tagline": "面向正式营销网站的可视化网页开发平台。"
+  },
+  "commercial-slack": {
+    "name": "Slack 团队沟通",
+    "tagline": "软件团队广泛使用的即时通讯与工作流协作工具。"
+  },
+  "commercial-vercel": {
+    "name": "Vercel 网站部署平台",
+    "tagline": "用于部署网页应用、预览和边缘函数的前端云平台。"
+  },
+  "commercial-stripe": {
+    "name": "Stripe 在线支付",
+    "tagline": "为在线业务和平台提供收款能力的支付基础设施。"
+  },
+  "hackaday-project-207812-robot-vs-human-tic-tac-toe-mycobot-280": {
+    "name": "Solum 电子纸价签蓝牙固件",
+    "tagline": "为 Solum 电子纸标签定制的蓝牙固件，支持网页应用、NFC 控制、可选的 OpenDisplay 模式和 BTHome 广播。"
+  },
+  "github-ruvnet-ruview": {
+    "name": "RuView WiFi 感知",
+    "tagline": "用普通 WiFi 信号实时感知空间、监测生命体征和检测有没有人，完全不用摄像头。"
+  },
+  "github-raysan5-raylib": {
+    "name": "raylib 游戏编程库",
+    "tagline": "简单易用的游戏编程库，让写小游戏变得轻松。"
+  },
+  "github-78-xiaozhi-esp32": {
+    "name": "小智 ESP32 语音聊天机器人",
+    "tagline": "基于 ESP32 的语音聊天机器人，通过 MCP 接入 AI 大模型对话。"
+  },
+  "github-lvgl-lvgl": {
+    "name": "LVGL 嵌入式图形界面库",
+    "tagline": "免费且功能完整的嵌入式图形界面库，让小芯片也能显示漂亮的屏幕界面。"
+  },
+  "github-arendst-tasmota": {
+    "name": "Tasmota 智能设备固件",
+    "tagline": "ESP8266/ESP32 设备的替代固件，用网页配置、支持 OTA 升级和定时规则，完全本地控制。"
+  },
+  "github-micropython-micropython": {
+    "name": "MicroPython 单片机 Python",
+    "tagline": "能在单片机上运行的精简 Python，用 Python 就能控制硬件。"
+  },
+  "github-espressif-esp-idf": {
+    "name": "ESP-IDF 乐鑫官方开发框架",
+    "tagline": "乐鑫 ESP32 系列芯片的官方物联网开发框架。"
+  },
+  "github-wled-wled": {
+    "name": "WLED 炫彩灯带控制",
+    "tagline": "用 ESP32 通过 WiFi 控制 WS2812B 等彩色灯带，做出各种灯光效果。"
+  },
+  "github-tinygo-org-tinygo": {
+    "name": "TinyGo 小型设备 Go 语言",
+    "tagline": "面向单片机等小型设备的 Go 语言编译器。"
+  },
+  "github-espressif-arduino-esp32": {
+    "name": "Arduino ESP32 开发包",
+    "tagline": "让 ESP32 系列芯片能用 Arduino 方式编程的核心库。"
+  },
+  "github-zephyrproject-rtos-zephyr": {
+    "name": "Zephyr 物联网实时系统",
+    "tagline": "面向资源受限设备的可扩展开源实时操作系统。"
+  },
+  "github-arduino-arduino": {
+    "name": "Arduino IDE 编程环境",
+    "tagline": "面向创客和嵌入式入门的开源编程环境（1.x 版）。"
+  },
+  "github-justcallmekoko-esp32marauder": {
+    "name": "ESP32 Marauder WiFi / 蓝牙工具箱",
+    "tagline": "ESP32 上的 WiFi 和蓝牙攻防测试工具套件。"
+  },
+  "github-makerspet-oomwoo": {
+    "name": "OOMWOO 开源扫地机器人",
+    "tagline": "开源的扫地机器人项目，可以自己动手做一台。"
+  },
+  "github-platformio-platformio-core": {
+    "name": "PlatformIO 嵌入式开发工具",
+    "tagline": "跨平台的嵌入式开发命令行工具，统一管理各种开发板的编译和上传。"
+  },
+  "github-meshtastic-firmware": {
+    "name": "Meshtastic 离网组网通信",
+    "tagline": "基于 LoRa 的离网网状通信固件，用便宜的开发板就能互相发消息，不依赖手机网络。"
+  },
+  "github-raspberrypi-pico-sdk": {
+    "name": "Pico SDK 树莓派官方开发包",
+    "tagline": "树莓派 Pico 与 RP2040 的官方 C/C++ 开发包。"
+  },
+  "github-adafruit-circuitpython": {
+    "name": "CircuitPython 单片机 Python",
+    "tagline": "面向编程教学和创客硬件的 Python 固件，插上电脑就能写代码控制硬件。"
+  },
+  "oshwhub-7e33b3d823c843ea892ce166af009ef0": {
+    "name": "ESP32 WiFi / 蓝牙网关",
+    "tagline": "自制 ESP32 网关，把家里的 WiFi 和蓝牙设备连接起来。"
+  },
+  "oshwhub-be6abadb0d3844bdba921357906fd7bd": {
+    "name": "ESP32 数控可调电源",
+    "tagline": "便携式数控可调电源，输出 2.5–50V / 0–8A，支持 USB-C PD 输入。"
+  },
+  "oshwhub-2e07c2fa32384ef393686dfa7c7222f6": {
+    "name": "ESP32 多模遥控器",
+    "tagline": "ESP32 遥控器，可通过 LoRa、WiFi 或蓝牙控制自制机器人和小车。"
+  },
+  "oshwhub-307cd160b4974a22864ae28fca2f51ef": {
+    "name": "3D 打印耗材干燥箱",
+    "tagline": "加热烘干耗材的干燥箱，实时显示温度和湿度，温度可调 45–70°C，定时 0–72 小时。"
+  },
+  "oshwhub-03be80023e84401085de81dabfe0e2f5": {
+    "name": "ESP32 3D 打印笔",
+    "tagline": "ESP32 控制的手持 3D 打印笔，可立体绘图，温度 50–220°C，支持 USB-C 或 DC 供电。"
+  },
+  "commercial-arduino-store": {
+    "name": "Arduino 官方开发板与套件",
+    "tagline": "Arduino 官方开发板、套件和教育硬件商店。"
+  },
+  "commercial-labview": {
+    "name": "LabVIEW 图形化测控软件",
+    "tagline": "用于测试、测量和控制系统的图形化工程软件。"
+  },
+  "commercial-seeed": {
+    "name": "Seeed Studio 硬件平台",
+    "tagline": "提供物联网模块、套件和定制电路板的硬件平台与制造商。"
+  },
+  "github-home-assistant-core": {
+    "name": "Home Assistant 智能家居中枢",
+    "tagline": "开源智能家居中枢，把各种品牌的设备统一到本地控制，注重隐私。"
+  },
+  "github-blakeblackshear-frigate": {
+    "name": "Frigate AI 摄像头录像",
+    "tagline": "带本地实时目标识别的网络摄像头录像系统，能自动识别人和车。"
+  },
+  "github-community-scripts-proxmoxve": {
+    "name": "Proxmox VE 助手脚本",
+    "tagline": "社区版 Proxmox VE 辅助脚本合集，简化虚拟化和自建服务的安装。"
+  },
+  "github-homebridge-homebridge": {
+    "name": "Homebridge 接入苹果家庭",
+    "tagline": "让原本不支持 HomeKit 的设备接入苹果家庭 App。"
+  },
+  "github-node-red-node-red": {
+    "name": "Node-RED 可视化自动化",
+    "tagline": "用拖拽连线的方式把硬件、API 和在线服务连起来做自动化。"
+  },
+  "github-mikeroyal-self-hosting-guide": {
+    "name": "自建服务指南",
+    "tagline": "Self-Hosting Guide：指导如何在自己的服务器上部署和托管服务。"
+  },
+  "github-xiaomi-ha-xiaomi-home": {
+    "name": "米家接入 Home Assistant",
+    "tagline": "小米官方的 Home Assistant 米家集成，把米家设备接进 Home Assistant。"
+  },
+  "github-ersinkoc-phonebox": {
+    "name": "PhoneBox 旧手机变桌面控制台",
+    "tagline": "把旧安卓手机变成电脑的桌面面板和触控控制台，提供 160 多个小组件显示电脑状态等信息。"
+  },
+  "github-koenkk-zigbee2mqtt": {
+    "name": "Zigbee2MQTT 智能家居桥接",
+    "tagline": "把 Zigbee 设备接入 MQTT 的开源桥接，摆脱各品牌专用网关。"
+  },
+  "github-alexxit-go2rtc": {
+    "name": "go2rtc 摄像头低延迟串流",
+    "tagline": "摄像头串流工具和通用低延迟媒体网关，让监控画面更快地在各平台播放。"
+  },
+  "github-esphome-esphome": {
+    "name": "ESPHome 智能家居固件",
+    "tagline": "用简单的配置文件控制 ESP32、ESP8266 等设备，并接入 Home Assistant 等智能家居系统。"
+  },
+  "github-home-assistant-home-assistant-io": {
+    "name": "Home Assistant 官方文档",
+    "tagline": "Home Assistant 的用户文档。"
+  },
+  "github-francescopace-espectre": {
+    "name": "ESPectre ESP32 WiFi 人体移动感知",
+    "tagline": "用 ESP32 的 WiFi 信号感知屋里有没有人在移动，不用摄像头。"
+  },
+  "oshwhub-e12eda4617914363ac17c52020ec85b8": {
+    "name": "全志 T113-S3 智能家居 86 屏",
+    "tagline": "基于全志 T113-S3 的壁挂式 86 型智能家居控制面板。"
+  },
+  "tindie-45128": {
+    "name": "BP-2HA Home Assistant 蓝牙代理",
+    "tagline": "为 Home Assistant 扩展蓝牙覆盖范围的蓝牙代理设备。"
+  },
+  "tindie-45130": {
+    "name": "Home Assistant Voice PE 音箱底座",
+    "tagline": "Home Assistant Voice PE 语音助手的配套音箱底座。"
+  },
+  "github-yt-dlp-yt-dlp": {
+    "name": "yt-dlp 音视频下载",
+    "tagline": "功能丰富的命令行音视频下载工具。"
+  },
+  "github-immich-app-immich": {
+    "name": "Immich 自建相册",
+    "tagline": "高性能的自建照片和视频管理工具，可替代云相册备份手机照片。"
+  },
+  "github-obsproject-obs-studio": {
+    "name": "OBS Studio 直播录屏",
+    "tagline": "免费开源的直播和屏幕录制软件。"
+  },
+  "github-ffmpeg-ffmpeg": {
+    "name": "FFmpeg 音视频处理",
+    "tagline": "处理音视频录制、格式转换和推流的基础工具集。"
+  },
+  "github-jellyfin-jellyfin": {
+    "name": "Jellyfin 自建影音库",
+    "tagline": "自建的开源媒体服务器，把家里的电影音乐变成自己的流媒体。"
+  },
+  "github-handbrake-handbrake": {
+    "name": "HandBrake 视频压缩转码",
+    "tagline": "开源视频转码工具，用来压缩视频和转换格式。"
+  },
+  "github-blender-blender": {
+    "name": "Blender 三维创作",
+    "tagline": "开源三维创作软件，覆盖建模、动画和渲染。"
+  },
+  "github-mltframework-shotcut": {
+    "name": "Shotcut 视频剪辑",
+    "tagline": "跨平台的开源视频剪辑软件。"
+  },
+  "commercial-davinci-resolve": {
+    "name": "DaVinci Resolve 专业剪辑调色",
+    "tagline": "专业剪辑、调色、特效和音频后期套件，提供免费版。"
+  },
+  "commercial-final-cut": {
+    "name": "Final Cut Pro 苹果剪辑软件",
+    "tagline": "苹果 Mac 上的专业非线性视频剪辑软件。"
+  },
+  "commercial-unity": {
+    "name": "Unity 游戏引擎",
+    "tagline": "用于游戏、仿真和交互体验的实时三维引擎。"
+  },
+  "commercial-cinema-4d": {
+    "name": "Cinema 4D 三维动画",
+    "tagline": "Maxon 的三维建模、动画和动态图形设计套件。"
+  },
+  "github-flipperdevices-flipperzero-firmware": {
+    "name": "Flipper Zero 固件",
+    "tagline": "Flipper Zero 多功能极客掌上工具的官方固件源码。"
+  },
+  "github-libretro-retroarch": {
+    "name": "RetroArch 复古游戏模拟器",
+    "tagline": "跨平台的模拟器前端，统一运行各种复古游戏。"
+  },
+  "github-retropie-retropie-setup": {
+    "name": "RetroPie 树莓派复古游戏机",
+    "tagline": "把树莓派等设备装成复古游戏机的安装配置脚本，搭配 RetroArch 模拟器。"
+  },
+  "github-infinitimeorg-infinitime": {
+    "name": "InfiniTime PineTime 手表固件",
+    "tagline": "PineTime 智能手表的开源固件。"
+  },
+  "github-sqfmi-watchy": {
+    "name": "Watchy 开源墨水屏手表",
+    "tagline": "基于 ESP32 的开源墨水屏手表，软件和硬件都可以自己定制。"
+  },
+  "github-mentra-community-opensourcesmartglasses": {
+    "name": "开源智能眼镜",
+    "tagline": "开源智能眼镜设计项目。"
+  },
+  "github-espruino-bangleapps": {
+    "name": "Bangle.js 手表应用",
+    "tagline": "Bangle.js 开源智能手表的应用商店和应用源码。"
+  },
+  "github-cis-c0-rfsentinel": {
+    "name": "RFSentinel 安卓射频探测",
+    "tagline": "免费开源的安卓应用，用来探测周围的警用无线电信号。"
+  },
+  "github-rayl15-openvision": {
+    "name": "OpenVision 智能眼镜 AI 助手",
+    "tagline": "把 Meta Ray-Ban 智能眼镜接入 AI 的开源 iOS 应用，支持 5 种 AI 后端和本地神经语音。"
+  },
+  "github-i-soxi-even-g2-protocol": {
+    "name": "Even G2 眼镜协议逆向",
+    "tagline": "逆向分析 Even Realities G2 智能眼镜通信协议的项目。"
+  },
+  "github-zero2005x-rokidaiassistant": {
+    "name": "Rokid 眼镜 AI 助手",
+    "tagline": "为 Rokid 眼镜打造的智能助手应用。"
+  },
+  "commercial-vision-pro": {
+    "name": "Apple Vision Pro 空间计算设备",
+    "tagline": "具备高清透视和眼动、手势操作的空间计算头显。"
+  },
+  "commercial-xreal": {
+    "name": "XREAL AR 眼镜",
+    "tagline": "面向观影、游戏和大屏显示的消费级 AR 眼镜。"
+  },
+  "commercial-flipper-zero": {
+    "name": "Flipper Zero 极客多功能工具",
+    "tagline": "集门禁卡、无线电、GPIO 和硬件探索于一体的便携多功能工具。"
+  },
+  "hackaday-project-207536-limonos-my-hobbyos-new-os": {
+    "name": "ESP32 + NRF24 信号干扰测试",
+    "tagline": "ESP32 WROOM 加 NRF24 的干扰测试项目，说明它会影响哪些 2.4GHz 设备（WiFi、蓝牙、ZigBee、无人机）。"
+  },
+  "github-ardupilot-ardupilot": {
+    "name": "ArduPilot 开源自动驾驶",
+    "tagline": "支持多旋翼、固定翼、无人车和无人船的成熟开源自动驾驶系统。"
+  },
+  "github-px4-px4-autopilot": {
+    "name": "PX4 开源飞控",
+    "tagline": "面向无人机和无人车的开源飞控与自动驾驶软件。"
+  },
+  "github-betaflight-betaflight": {
+    "name": "Betaflight 穿越机飞控固件",
+    "tagline": "开源穿越机飞控固件，用来调参和提升飞行性能。"
+  },
+  "github-gyroflow-gyroflow": {
+    "name": "Gyroflow 视频防抖",
+    "tagline": "利用拍摄时的陀螺仪数据给视频做稳定防抖。"
+  },
+  "github-cartographer-project-cartographer": {
+    "name": "Cartographer 激光建图定位",
+    "tagline": "实时二维 / 三维 SLAM 系统，用激光雷达等传感器建图并定位。"
+  },
+  "github-ros2-ros2": {
+    "name": "ROS 2 机器人操作系统",
+    "tagline": "机器人操作系统 ROS 2，为机器人开发提供通信和工具框架。"
+  },
+  "github-petoicamp-opencat-quadruped-robot": {
+    "name": "OpenCat 开源机器猫 / 机器狗",
+    "tagline": "开源四足机器宠物平台，用来开发波士顿动力风格的四足机器人，适合编程和机器人教学。"
+  },
+  "github-expresslrs-expresslrs": {
+    "name": "ExpressLRS 开源遥控链路",
+    "tagline": "高性能开源遥控链路，低延迟，广泛用于穿越机和固定翼。"
+  },
+  "github-dorianborian-sesame-robot": {
+    "name": "Sesame 迷你四足机器人",
+    "tagline": "基于 ESP32 的开源低价迷你四足机器人。"
+  },
+  "github-mavlink-qgroundcontrol": {
+    "name": "QGroundControl 无人机地面站",
+    "tagline": "跨平台无人机地面站，用来规划航线并监控 PX4 和 ArduPilot 飞行器。"
+  },
+  "github-dimensionalos-dimos": {
+    "name": "DimOS 实体空间智能体系统",
+    "tagline": "面向物理空间机器人的智能体操作系统。"
+  },
+  "github-cyberbotics-webots": {
+    "name": "Webots 机器人仿真",
+    "tagline": "开源机器人仿真软件，可建模并测试移动机器人和机械臂。"
+  },
+  "github-inavflight-inav": {
+    "name": "iNav 导航飞控",
+    "tagline": "带 GPS 导航能力的开源飞控固件，适合远航和自动返航。"
+  },
+  "github-openhd-openhd": {
+    "name": "OpenHD 开源高清图传",
+    "tagline": "面向无人机的开源高清数字图传项目。"
+  },
+  "github-nate711-stanforddoggoproject": {
+    "name": "Stanford Doggo 跳跃四足机器人",
+    "tagline": "斯坦福开源四足机器人，能跳跃、翻跟头和小跑。"
+  },
+  "github-edgetx-edgetx": {
+    "name": "EdgeTX 遥控器固件",
+    "tagline": "开源航模遥控器固件，用来升级和自定义遥控器。"
+  },
+  "github-openipc-firmware": {
+    "name": "OpenIPC 开源网络摄像头固件",
+    "tagline": "社区开发的网络摄像头替代固件，让摄像头摆脱原厂限制。"
+  },
+  "github-moveit-moveit2": {
+    "name": "MoveIt 2 机械臂运动规划",
+    "tagline": "ROS 2 的机械臂运动规划框架，处理抓取、避障和动作规划。"
+  },
+  "github-skythinker616-foc-wheel-legged-robot": {
+    "name": "FOC 轮腿机器人",
+    "tagline": "一种新型结构的腿式机器人开源资料，包含机械设计、电子设计、算法仿真和软件开发。"
+  },
+  "github-s60sc-esp32-cam-mjpeg2sd": {
+    "name": "ESP32-CAM 监控录像",
+    "tagline": "ESP32 摄像头应用：检测到移动时把画面录到 SD 卡，并能在浏览器里实时查看。"
+  },
+  "github-gazebosim-gz-sim": {
+    "name": "Gazebo 机器人仿真器",
+    "tagline": "开源机器人仿真器，用来测试机器人的物理运动、传感器和场景。"
+  },
+  "github-svpcom-wfb-ng": {
+    "name": "WFB-ng 远距离 WiFi 图传链路",
+    "tagline": "基于原始 WiFi 无线电的远距离数据和图传链路。"
+  },
+  "github-bitcraze-crazyflie-firmware": {
+    "name": "Crazyflie 迷你无人机固件",
+    "tagline": "Crazyflie 迷你四轴无人机等产品的开源飞控固件。"
+  },
+  "github-fan-ziqi-rl-sar": {
+    "name": "rl_sar 机器人强化学习部署",
+    "tagline": "机器人强化学习算法的仿真验证和实物部署，适用于四足、轮式和人形机器人。"
+  },
+  "github-droninflight-dronin": {
+    "name": "dRonin 飞控软件",
+    "tagline": "dRonin 开源飞行控制器软件。"
+  },
+  "github-toantech-py-apple-quadruped-robot": {
+    "name": "低成本大型四足机器人",
+    "tagline": "低成本、全套软硬件开源的大型四足机器人项目。"
+  },
+  "github-curieuxjy-awesome-quadrupedal-robots": {
+    "name": "四足机器人资源合集",
+    "tagline": "精选的四足机器人开源项目资源列表。"
+  },
+  "oshwhub-cd09eebd01364c4ab1f46f6f895d3466": {
+    "name": "ESP32 迷你无人机",
+    "tagline": "基于 ESP32 的迷你四轴小飞机，使用 MPU6500 或 MPU6050 姿态传感器和 8520 电机。"
+  },
+  "oshwhub-30d060bce30149299a4f00a36afe2df5": {
+    "name": "小型搬运四轴无人机",
+    "tagline": "小巧的四轴无人机，主要用于短距离搬运小物件或局部监控。"
+  },
+  "github-nicrusso7-rex-gym": {
+    "name": "rex-gym 四足机器人强化学习环境",
+    "tagline": "为开源四足机器人 SpotMicro 准备的强化学习训练环境。"
+  },
+  "github-ethz-adrl-towr": {
+    "name": "TOWR 腿式机器人轨迹优化",
+    "tagline": "轻量的腿式机器人轨迹优化 C++ 库，用来规划落脚和身体运动。"
+  },
+  "github-silvery107-rl-mpc-locomotion": {
+    "name": "四足机器人强化学习 + MPC 运动控制",
+    "tagline": "用深度强化学习配合模型预测控制（MPC）来控制四足机器人行走。"
+  },
+  "github-lecar-lab-dial-mpc": {
+    "name": "DIAL-MPC 腿式机器人控制",
+    "tagline": "论文官方实现：用扩散式退火的采样 MPC 做腿式机器人的力矩级运动控制。"
+  },
+  "github-dronebridge-dronebridge": {
+    "name": "DroneBridge 无人机 WiFi 数传",
+    "tagline": "基于 WiFi 广播方式的无人机数据链路系统。"
+  },
+  "oshwhub-ab14affef2cd4dd7a85cc9b1204161e0": {
+    "name": "STM32H7 无人机飞控",
+    "tagline": "基于 STM32H743 的穿越机 / 无人机飞控，可刷入多种完整固件。"
+  },
+  "oshwhub-e1510c97615d440eb2828f023ac6e88b": {
+    "name": "ESP32 迷你四足机器人",
+    "tagline": "用 ESP32-C3 做的超简单迷你四足机器人，蓝牙遥控，姿态灵活有表情。"
+  },
+  "github-sheaivey-rx5808-pro-diversity": {
+    "name": "RX5808 5.8G 图传分集接收站",
+    "tagline": "用 RX5808 接收模块自制 5.8GHz FPV 分集接收地面站，让穿越机画面更稳。"
+  },
+  "oshwhub-27a180102e9348889b15b23f8b85c532": {
+    "name": "3D 打印机械臂",
+    "tagline": "3D 打印制作的机械臂，末端负载 2.4kg，臂展 765mm，支持手机示教和联网远程监控。"
+  },
+  "oshwhub-9a235229058145ab88f9e036bb97512a": {
+    "name": "具身 AI 六轴机械臂",
+    "tagline": "采用摆线减速器和步进电机的六轴机械臂，支持多模态交互，可作为具身智能演示平台。"
+  },
+  "oshwhub-72e5daadc44b443aacdb14730e60a840": {
+    "name": "VR 体感控制机械臂",
+    "tagline": "用带姿态传感器的体感控制器来操作六轴机械臂。"
+  },
+  "oshwhub-7593fe75b81e4c1e95f35b3ffefb52b6": {
+    "name": "低成本开源四足探索机器人",
+    "tagline": "基于开源方案的低成本四足机器人，结合嵌入式控制、无线通信和仿生行走。"
+  },
+  "oshwhub-316c7f8840a74e879c907b0e89ee9a34": {
+    "name": "STC 四足机器人",
+    "tagline": "基于 STC8 单片机的四足机器人，驱动八路舵机完成行走、打招呼、亮灯和简单表演。"
+  },
+  "commercial-dji": {
+    "name": "大疆 DJI 无人机",
+    "tagline": "消费级与专业级无人机、云台和航拍系统。"
+  },
+  "commercial-unitree-go2": {
+    "name": "宇树 Go2 机器狗",
+    "tagline": "可以买到的四足机器狗，带机载传感器和开发接口。"
+  },
+  "commercial-spot": {
+    "name": "波士顿动力 Spot 机器狗",
+    "tagline": "用于巡检、建图和研究的商用敏捷四足机器人。"
+  }
+}

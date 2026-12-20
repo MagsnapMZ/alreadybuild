@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-import { mkdir, writeFile, copyFile } from "node:fs/promises";
+import { mkdir, readFile, writeFile, copyFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { assignAbIds } from "./assign-ab-ids.mjs";
@@ -12,6 +12,14 @@ const data = await readJson(join(ROOT, "data", "projects.json"));
 const taxonomy = await readJson(join(ROOT, "data", "taxonomy.json"));
 const projects = assignAbIds(data.projects || []).map((project) => assignUseCase(assignChips(project)));
 data.projects = projects;
+// Plain-Chinese names and "what problem it solves" taglines, keyed by project id.
+const zhProjects = await readJson(join(ROOT, "data", "zh-projects.json"), {});
+for (const project of projects) {
+  const zh = zhProjects[project.id];
+  if (!zh) continue;
+  if (zh.name_zh) project.name_zh = zh.name_zh;
+  if (zh.tagline_zh) project.tagline_zh = zh.tagline_zh;
+}
 const chips = chipCounts(projects);
 const useCases = useCaseCounts(projects);
 
@@ -349,6 +357,22 @@ async function main() {
   await copyFile(join(ROOT, "SKILL.md"), join(ROOT, "public", "SKILL.md"));
   await writeJson(join(ROOT, "data", "projects.json"), data);
   await copyFile(join(ROOT, "data", "projects.json"), join(ROOT, "public", "projects.json"));
+  // Per-language project card translations, lazy-loaded by the site: /i18n/projects/<lang>.json
+  const i18nDir = join(ROOT, "public", "i18n", "projects");
+  await mkdir(i18nDir, { recursive: true });
+  const zhOut = {};
+  for (const project of projects) {
+    zhOut[project.id] = { name: project.name_zh || project.name, tagline: project.tagline_zh || project.tagline };
+  }
+  await writeFile(join(i18nDir, "zh.json"), `${JSON.stringify(zhOut, null, 2)}\n`);
+  for (const lang of ["fr", "ru", "ja", "es", "de", "ko", "pt"]) {
+    const file = join(i18nDir, `${lang}.json`);
+    try {
+      await readFile(file, "utf8");
+    } catch {
+      await writeFile(file, "{}\n", "utf8");
+    }
+  }
   const gapsSeed = await readJson(join(ROOT, "data", "gaps-seed.json"));
   if (!(gapsSeed.wishes || []).every((wish) => wish.stamp_id && wish.sha256)) {
     throw new Error("Seed wishes need Idea Stamps. Run npm run stamp-seed.");

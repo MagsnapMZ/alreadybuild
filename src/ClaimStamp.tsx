@@ -1,6 +1,6 @@
 import { useState, type FormEvent } from "react";
 import IdeaStamp, { type IdeaStampData } from "./IdeaStamp";
-import { DISCLAIMER } from "./health";
+import type { Lang, TFunc } from "./i18n";
 
 function toStamp(wish: {
   stamp_id?: string;
@@ -26,9 +26,13 @@ function toStamp(wish: {
 export default function ClaimStamp({
   query,
   onClose,
+  t,
+  lang,
 }: {
   query: string;
   onClose: () => void;
+  t: TFunc;
+  lang: Lang;
 }) {
   const [idea, setIdea] = useState(query.slice(0, 120));
   const [description, setDescription] = useState("");
@@ -48,46 +52,46 @@ export default function ClaimStamp({
       });
       const payload = await response.json().catch(() => ({}));
       if (!response.ok) {
-        throw new Error(payload.error === "rate_limited" ? "Rate limited. Try again in a minute." : payload.error || "Could not claim stamp");
+        throw new Error(payload.error === "rate_limited" ? t("rateLimited") : payload.error || t("couldNotStamp"));
       }
       setStamp(payload.stamp || toStamp(payload.wish));
     } catch (err) {
-      setNotice(err instanceof Error ? err.message : "Could not claim stamp");
+      setNotice(err instanceof Error ? err.message : t("couldNotStamp"));
     } finally {
       setBusy(false);
     }
   }
 
   return (
-    <div className="stamp-modal" role="dialog" aria-label="Claim Global Idea Stamp">
+    <div className="stamp-modal" role="dialog" aria-label={t("claimStampTitle")}>
       {stamp ? (
-        <IdeaStamp stamp={stamp} onClose={onClose} />
+        <IdeaStamp stamp={stamp} onClose={onClose} t={t} lang={lang} />
       ) : (
         <form className="claim-modal" onSubmit={submit}>
-          <p className="kicker">IDEA STAMP · 创意出生证</p>
-          <h2>Claim Global Idea Stamp</h2>
-          <p>Zero login. Your search becomes a permanent AB-# record and posts to the Gap Board.</p>
-          <p className="disclaimer">{DISCLAIMER}</p>
+          <p className="kicker">{t("stampKicker")}</p>
+          <h2>{t("claimStampTitle")}</h2>
+          <p>{t("claimStampDesc")}</p>
+          <p className="disclaimer">{t("disclaimer")}</p>
           <label>
-            Idea
+            {t("ideaLabel")}
             <input value={idea} onChange={(event) => setIdea(event.target.value)} maxLength={120} required />
           </label>
           <label>
-            One-line description
+            {t("descLabel")}
             <input
               value={description}
               onChange={(event) => setDescription(event.target.value)}
-              placeholder="Optional detail for the Idea Stamp"
+              placeholder={t("descPlaceholder")}
               maxLength={120}
             />
           </label>
           {notice && <p className="notice">{notice}</p>}
           <div className="claim-actions">
             <button type="submit" disabled={busy || !idea.trim()}>
-              {busy ? "Claiming…" : "Claim Global Idea Stamp (AB-#...) & Post to Gap Board"}
+              {busy ? t("claiming") : t("claimCta")}
             </button>
             <button type="button" className="ghost" onClick={onClose}>
-              Close
+              {t("close")}
             </button>
           </div>
         </form>
