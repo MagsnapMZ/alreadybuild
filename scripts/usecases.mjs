@@ -14,6 +14,18 @@ const USE_CASE_IDS = new Set(USE_CASES.map((item) => item.id));
 
 // Explicit overrides for catalog entries whose stored taxonomy is a poor fit.
 const ID_OVERRIDES = {
+  // AB-16 additions (laser mosquito, smart planters, LiDAR scanners, FlipTrack)
+  "Laser_control (Laser Mosquito Killer)": "ai-vision",
+  "mosquito-laser (DIY Laser Mosquito Spotter)": "ai-vision",
+  "Photon Matrix": "smart-home",
+  Plantwatery: "smart-home",
+  "ESP32-S3 Smart Garden Auto-Watering": "smart-home",
+  esp_garden: "smart-home",
+  LeafyPod: "smart-home",
+  "PlantsIO Ivy Gen 2": "smart-home",
+  "3D LiDAR Scanner (single-motor spiral)": "tools-instruments",
+  OpenSimpleLidar: "robotics-drones",
+  FlipTrack: "displays-wearables",
   "MerryMake Xmas Ring": "robotics-drones",
   "UltronAI by Dr": "ai-vision",
   HoloSpin: "displays-wearables",

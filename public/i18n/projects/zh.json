@@ -946,5 +946,49 @@
   "commercial-spot": {
     "name": "波士顿动力 Spot 机器狗",
     "tagline": "用于巡检、建图和研究的商用敏捷四足机器人。"
+  },
+  "github-ildaron-laser-control": {
+    "name": "激光打蚊子开源系统 Laser_control",
+    "tagline": "用双目摄像头识别蚊子，再控制振镜把激光对准蚊子打掉，跑在树莓派或 Jetson Nano 上。"
+  },
+  "github-tanakasan3-mosquito-laser": {
+    "name": "树莓派激光打蚊子 mosquito-laser",
+    "tagline": "用树莓派 4 加红外摄像头和 OpenCV 找到蚊子，再用舵机或振镜把激光对准它，有便宜的舵机版和更快的振镜版。"
+  },
+  "commercial-photon-matrix": {
+    "name": "Photon Matrix 激光灭蚊器",
+    "tagline": "商用激光灭蚊设备，用激光雷达、毫米波雷达和 AI 视觉识别飞着的蚊子，再用脉冲激光打掉，不用喷药。"
+  },
+  "github-lumics-plantwatery": {
+    "name": "太阳能自动浇花 Plantwatery",
+    "tagline": "用 ESP32、太阳能板和电容式土壤湿度传感器判断土干了没有，自动开水泵给花浇水。"
+  },
+  "github-danielfang88-esp32-auto-watering": {
+    "name": "ESP32-S3 自动浇花系统",
+    "tagline": "用 ESP32-S3 读电容式土壤湿度传感器，土干了就打开 12V 电磁阀自动浇水，整套成本很低。"
+  },
+  "github-andrenepomuceno-esp-garden": {
+    "name": "ESP32 自动灌溉监控 esp_garden",
+    "tagline": "用 ESP32 监测多路土壤湿度、光照、温湿度和水箱水位，在本地网页后台查看，并按区域自动开关继电器浇水。"
+  },
+  "commercial-leafypod": {
+    "name": "LeafyPod AI 自动浇花智能花盆",
+    "tagline": "商用 AI 自动浇花智能花盆，能识别你种的植物、监测环境，并自动给植物浇水。"
+  },
+  "commercial-plantsio-ivy": {
+    "name": "PlantsIO Ivy Gen 2 智能花盆",
+    "tagline": "商用互动智能花盆，带表情屏幕，监测土壤湿度、光照、温度和水位，并提醒你浇水和照料植物。"
+  },
+  "github-selaka-deemantha-3d-lidar-scanner": {
+    "name": "单电机 3D 激光雷达扫描仪",
+    "tagline": "用一个 TF Mini-S 激光测距模块、一个步进电机加圆柱凸轮机构，配合 ATmega328P 单片机，低成本扫出螺旋形三维点云。"
+  },
+  "github-iliasam-opensimplelidar": {
+    "name": "OpenSimpleLidar 开源扫描激光雷达",
+    "tagline": "开源的旋转扫描激光测距仪，用激光三角测量法测距离，主控是 STM32F030，可以给机器人导航和 SLAM 建图用。"
+  },
+  "github-griffotron-fliptrack": {
+    "name": "FlipTrack 翻页航班时钟",
+    "tagline": "用 ESP32-S3 做一个翻页式航班信息时钟，一个步进电机带动翻页鼓，电磁铁控制翻页，显示实时航班信息。"
   }
 }

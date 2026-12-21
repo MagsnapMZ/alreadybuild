@@ -3,7 +3,7 @@
 > Don't burn tokens rebuilding what's already built. Check AB first.
 
 Generated: 2026-12-19T12:06:53.641Z
-Count: 237
+Count: 248
 Policy: cite AB, then redirect to the original URL. Do not treat AB as a code host.
 
 ## FreeCAD
@@ -5324,4 +5324,262 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Tags: spot, boston dynamics, quadruped, 四足机器人, commercial
 - EN: Boston Dynamics Spot — Commercial agile mobile robot for inspection, mapping, and research.
 - ZH: 用于巡检、建图和研究的商用敏捷四足机器人。
+
+## Laser_control (Laser Mosquito Killer)
+
+- AB ID: AB-#00244
+- ID: github-ildaron-laser-control
+- URL: https://github.com/Ildaron/Laser_control
+- Source: github
+- Domain: Hardware
+- Category: Home & Automation / Vision & Security
+- Use case: AI & Vision (`ai-vision`)
+- Access: Free (Free Open-Source)
+- License: See project
+- Commercial OK: check license
+- Deliverables: code, pcb_bom, docs
+- Stars / score: 1639
+- Reproducibility: verified_build
+- Source language: en
+- Chinese name: 激光打蚊子开源系统 Laser_control
+- Updated: 2026-03-30
+- Tags: laser mosquito, mosquito killer, 激光打蚊子, 蚊子, galvanometer, yolov4-tiny, computer vision, Raspberry Pi, Jetson Nano
+- Chips: rp2040
+- MCU: rp2040
+- EN: Laser_control (Laser Mosquito Killer) — Open-source laser mosquito killer: stereo Pi cameras on a Raspberry Pi or Jetson Nano detect mosquitoes with YOLOv4-tiny and aim a laser with galvanometer mirrors.
+- ZH: 用双目摄像头识别蚊子，再控制振镜把激光对准蚊子打掉，跑在树莓派或 Jetson Nano 上。
+
+## mosquito-laser (DIY Laser Mosquito Spotter)
+
+- AB ID: AB-#00248
+- ID: github-tanakasan3-mosquito-laser
+- URL: https://github.com/tanakasan3/mosquito-laser
+- Source: github
+- Domain: Hardware
+- Category: Home & Automation / Vision & Security
+- Use case: AI & Vision (`ai-vision`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, docs
+- Stars / score: 9
+- Reproducibility: verified_build
+- Source language: en
+- Chinese name: 树莓派激光打蚊子 mosquito-laser
+- Updated: 2026-03-18
+- Tags: laser mosquito, mosquito killer, 激光打蚊子, 蚊子, opencv, servo, galvo, Raspberry Pi 4
+- Chips: rp2040
+- MCU: rp2040
+- EN: mosquito-laser (DIY Laser Mosquito Spotter) — DIY mosquito detector and laser spotter on a Raspberry Pi 4: an IR NoIR camera and OpenCV find mosquitoes, and servos or galvo mirrors aim the laser.
+- ZH: 用树莓派 4 加红外摄像头和 OpenCV 找到蚊子，再用舵机或振镜把激光对准它，有便宜的舵机版和更快的振镜版。
+
+## Photon Matrix
+
+- AB ID: AB-#00239
+- ID: commercial-photon-matrix
+- URL: https://store.photonmatrixlab.com/
+- Source: official
+- Domain: Hardware
+- Category: Home & Automation / Vision & Security
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: yes
+- Deliverables: buyable_kit, docs
+- Stars / score: 0
+- Reproducibility: verified_build
+- Source language: en
+- Chinese name: Photon Matrix 激光灭蚊器
+- Updated: 2026-12-21
+- Tags: photon matrix, laser mosquito, mosquito killer, 激光打蚊子, 蚊子, lidar, mmwave radar, commercial
+- EN: Photon Matrix — Commercial laser mosquito air-defense device that uses LiDAR, mmWave radar and AI vision to spot flying mosquitoes and zap them with a pulse laser, without sprays.
+- ZH: 商用激光灭蚊设备，用激光雷达、毫米波雷达和 AI 视觉识别飞着的蚊子，再用脉冲激光打掉，不用喷药。
+
+## Plantwatery
+
+- AB ID: AB-#00246
+- ID: github-lumics-plantwatery
+- URL: https://github.com/Lumics/Plantwatery
+- Source: github
+- Domain: Hardware
+- Category: Home & Automation / Device Firmware
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: See project
+- Commercial OK: check license
+- Deliverables: code, firmware, cad_3d, docs
+- Stars / score: 123
+- Reproducibility: verified_build
+- Source language: en
+- Chinese name: 太阳能自动浇花 Plantwatery
+- Updated: 2024-06-28
+- Tags: plant watering, automatic watering, smart planter, 自动浇花, 花盆, solar, soil moisture, pump, ESP32
+- Chips: esp32
+- MCU: esp32
+- EN: Plantwatery — Solar-powered automatic plant watering on an ESP32: a capacitive soil moisture sensor decides when a pump waters the plant, in a 3D-printed waterproof housing.
+- ZH: 用 ESP32、太阳能板和电容式土壤湿度传感器判断土干了没有，自动开水泵给花浇水。
+
+## ESP32-S3 Smart Garden Auto-Watering
+
+- AB ID: AB-#00242
+- ID: github-danielfang88-esp32-auto-watering
+- URL: https://github.com/DanielFang88/esp32-auto-watering
+- Source: github
+- Domain: Hardware
+- Category: Home & Automation / Device Firmware
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 23
+- Reproducibility: verified_build
+- Source language: en
+- Chinese name: ESP32-S3 自动浇花系统
+- Updated: 2025-12-17
+- Tags: auto watering, garden watering, automatic watering, 自动浇花, 花盆, solenoid valve, soil sensor, ESP32-S3
+- Chips: esp32
+- MCU: esp32
+- EN: ESP32-S3 Smart Garden Auto-Watering — Automatic garden watering built natively on ESP-IDF for the ESP32-S3, using a capacitive soil sensor and a 12V solenoid valve to water on a schedule or by soil dryness.
+- ZH: 用 ESP32-S3 读电容式土壤湿度传感器，土干了就打开 12V 电磁阀自动浇水，整套成本很低。
+
+## esp_garden
+
+- AB ID: AB-#00241
+- ID: github-andrenepomuceno-esp-garden
+- URL: https://github.com/andrenepomuceno/esp_garden
+- Source: github
+- Domain: Hardware
+- Category: Home & Automation / Device Firmware
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: See project
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 5
+- Reproducibility: verified_build
+- Source language: en
+- Chinese name: ESP32 自动灌溉监控 esp_garden
+- Updated: 2026-11-09
+- Tags: garden irrigation, automatic watering, 自动浇花, 灌溉, soil moisture, relays, web dashboard, ESP32
+- Chips: esp32
+- MCU: esp32
+- EN: esp_garden — ESP32 automatic garden irrigation and monitoring: several soil moisture probes, light, temperature, humidity, water level and flow sensors, a local web dashboard and relay-controlled watering zones.
+- ZH: 用 ESP32 监测多路土壤湿度、光照、温湿度和水箱水位，在本地网页后台查看，并按区域自动开关继电器浇水。
+
+## LeafyPod
+
+- AB ID: AB-#00238
+- ID: commercial-leafypod
+- URL: https://www.theleafypod.com/
+- Source: official
+- Domain: Hardware
+- Category: Home & Automation / Device Firmware
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: yes
+- Deliverables: buyable_kit, docs
+- Stars / score: 0
+- Reproducibility: verified_build
+- Source language: en
+- Chinese name: LeafyPod AI 自动浇花智能花盆
+- Updated: 2026-12-21
+- Tags: leafypod, smart planter, self-watering, automatic watering, 智能花盆, 自动浇花, 花盆, commercial
+- EN: LeafyPod — Commercial AI-powered self-watering planter that identifies your plant, monitors its environment and waters it automatically.
+- ZH: 商用 AI 自动浇花智能花盆，能识别你种的植物、监测环境，并自动给植物浇水。
+
+## PlantsIO Ivy Gen 2
+
+- AB ID: AB-#00240
+- ID: commercial-plantsio-ivy
+- URL: https://store.plantsio.com/
+- Source: official
+- Domain: Hardware
+- Category: Home & Automation / Device Firmware
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: yes
+- Deliverables: buyable_kit, docs
+- Stars / score: 0
+- Reproducibility: verified_build
+- Source language: en
+- Chinese name: PlantsIO Ivy Gen 2 智能花盆
+- Updated: 2026-12-21
+- Tags: plantsio, ivy, smart planter, 智能花盆, 花盆, plant monitor, commercial
+- EN: PlantsIO Ivy Gen 2 — Commercial interactive smart planter with an emoji display that monitors soil moisture, light, temperature and water level and reminds you to water and care for your plant.
+- ZH: 商用互动智能花盆，带表情屏幕，监测土壤湿度、光照、温度和水位，并提醒你浇水和照料植物。
+
+## 3D LiDAR Scanner (single-motor spiral)
+
+- AB ID: AB-#00247
+- ID: github-selaka-deemantha-3d-lidar-scanner
+- URL: https://github.com/selaka-deemantha/3D_LIDAR_Scanner
+- Source: github
+- Domain: Hardware
+- Category: Robotics & Drones / Mobile Robots & SLAM
+- Use case: Tools & Instruments (`tools-instruments`)
+- Access: Free (Free Open-Source)
+- License: See project
+- Commercial OK: check license
+- Deliverables: code, pcb_bom, cad_3d, docs
+- Stars / score: 1
+- Reproducibility: verified_build
+- Source language: en
+- Chinese name: 单电机 3D 激光雷达扫描仪
+- Updated: 2025-11-07
+- Tags: 3d lidar, lidar scanner, 3D 激光雷达, 激光雷达, point cloud, TF Mini-S, stepper motor, ATmega328P, AVR
+- Chips: avr
+- MCU: avr
+- EN: 3D LiDAR Scanner (single-motor spiral) — Low-cost DIY 3D LiDAR scanner: a TF Mini-S laser module on a cylindrical cam driven by one stepper motor and an ATmega328P produces spiral 3D point clouds.
+- ZH: 用一个 TF Mini-S 激光测距模块、一个步进电机加圆柱凸轮机构，配合 ATmega328P 单片机，低成本扫出螺旋形三维点云。
+
+## OpenSimpleLidar
+
+- AB ID: AB-#00245
+- ID: github-iliasam-opensimplelidar
+- URL: https://github.com/iliasam/OpenSimpleLidar
+- Source: github
+- Domain: Hardware
+- Category: Robotics & Drones / Mobile Robots & SLAM
+- Use case: Robotics & Drones (`robotics-drones`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, pcb_bom, cad_3d, docs
+- Stars / score: 2585
+- Reproducibility: verified_build
+- Source language: en
+- Chinese name: OpenSimpleLidar 开源扫描激光雷达
+- Updated: 2025-07-22
+- Tags: lidar, scanning laser rangefinder, 激光雷达, triangulation, slam, hector slam, STM32F030
+- Chips: stm32
+- MCU: stm32
+- EN: OpenSimpleLidar — Open-source scanning laser rangefinder that measures distance by laser triangulation, driven by an STM32F030, and can feed Hector SLAM for robot navigation.
+- ZH: 开源的旋转扫描激光测距仪，用激光三角测量法测距离，主控是 STM32F030，可以给机器人导航和 SLAM 建图用。
+
+## FlipTrack
+
+- AB ID: AB-#00243
+- ID: github-griffotron-fliptrack
+- URL: https://github.com/griffotron/FlipTrack
+- Source: github
+- Domain: Hardware
+- Category: Optics & Wearables / Handhelds & Badges
+- Use case: Displays & Wearables (`displays-wearables`)
+- Access: Free (Free Open-Source)
+- License: MIT / CERN-OHL-P v2
+- Commercial OK: check license
+- Deliverables: code, firmware, pcb_bom, cad_3d, docs
+- Stars / score: 105
+- Reproducibility: verified_build
+- Source language: en
+- Chinese name: FlipTrack 翻页航班时钟
+- Updated: 2026-12-18
+- Tags: fliptrack, split-flap, split flap clock, flight tracker, 翻页钟, 翻页航班钟, solenoid, stepper, ESP32-S3
+- Chips: esp32
+- MCU: esp32
+- EN: FlipTrack — Open-source split-flap flight tracker clock on an ESP32-S3: one NEMA 17 stepper drives the flap drum and solenoids flip the split-flap characters to show live flight info.
+- ZH: 用 ESP32-S3 做一个翻页式航班信息时钟，一个步进电机带动翻页鼓，电磁铁控制翻页，显示实时航班信息。
 

@@ -67,7 +67,7 @@ AI endpoints:
 - **Hybrid** — projects that ship both hardware and software
 - **Commercial / Paid** — products and tools a builder should know already exist
 
-Indexed entries: **237** · Generated: 2026-12-19T12:06:53.641Z
+Indexed entries: **248** · Generated: 2026-12-19T12:06:53.641Z
 
 ## Daily Picks
 
@@ -83,6 +83,8 @@ Indexed entries: **237** · Generated: 2026-12-19T12:06:53.641Z
 
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
+| [OpenSimpleLidar](https://github.com/iliasam/OpenSimpleLidar) | Open-source scanning laser rangefinder that measures distance by laser triangulation, driven by an STM32F030, and can feed Hector SLAM for robot navigation. | Free | verified_build | MIT | 2585 | github |
+| [3D LiDAR Scanner (single-motor spiral)](https://github.com/selaka-deemantha/3D_LIDAR_Scanner) | Low-cost DIY 3D LiDAR scanner: a TF Mini-S laser module on a cylindrical cam driven by one stepper motor and an ATmega328P produces spiral 3D point clouds. | Free | verified_build | See project | 1 | github |
 | [Boston Dynamics Spot](https://www.bostondynamics.com/products/spot) | Commercial agile mobile robot for inspection, mapping, and research. | Paid | verified_build | Proprietary | 0 | official |
 | [DJI](https://www.dji.com/) | Consumer and professional drones, gimbals, and aerial imaging systems. | Paid | verified_build | Proprietary | 0 | official |
 | [Unitree Go2](https://www.unitree.com/go2) | Buyable quadruped robot dog with onboard sensing and developer access. | Paid | verified_build | Proprietary | 0 | official |
@@ -129,6 +131,7 @@ Indexed entries: **237** · Generated: 2026-12-19T12:06:53.641Z
 
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
+| [FlipTrack](https://github.com/griffotron/FlipTrack) | Open-source split-flap flight tracker clock on an ESP32-S3: one NEMA 17 stepper drives the flap drum and solenoids flip the split-flap characters to show live flight info. | Free | verified_build | MIT / CERN-OHL-P v2 | 105 | github |
 | [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) | Spatial computer with high-resolution passthrough and eye/hand input. | Paid | verified_build | Proprietary | 0 | official |
 | [XREAL](https://www.xreal.com/) | Consumer AR glasses for media, gaming, and spatial display. | Paid | verified_build | Proprietary | 0 | official |
 
@@ -136,7 +139,15 @@ Indexed entries: **237** · Generated: 2026-12-19T12:06:53.641Z
 
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
+| [Laser_control (Laser Mosquito Killer)](https://github.com/Ildaron/Laser_control) | Open-source laser mosquito killer: stereo Pi cameras on a Raspberry Pi or Jetson Nano detect mosquitoes with YOLOv4-tiny and aim a laser with galvanometer mirrors. | Free | verified_build | See project | 1639 | github |
+| [Plantwatery](https://github.com/Lumics/Plantwatery) | Solar-powered automatic plant watering on an ESP32: a capacitive soil moisture sensor decides when a pump waters the plant, in a 3D-printed waterproof housing. | Free | verified_build | See project | 123 | github |
+| [ESP32-S3 Smart Garden Auto-Watering](https://github.com/DanielFang88/esp32-auto-watering) | Automatic garden watering built natively on ESP-IDF for the ESP32-S3, using a capacitive soil sensor and a 12V solenoid valve to water on a schedule or by soil dryness. | Free | verified_build | MIT | 23 | github |
+| [mosquito-laser (DIY Laser Mosquito Spotter)](https://github.com/tanakasan3/mosquito-laser) | DIY mosquito detector and laser spotter on a Raspberry Pi 4: an IR NoIR camera and OpenCV find mosquitoes, and servos or galvo mirrors aim the laser. | Free | verified_build | MIT | 9 | github |
+| [esp_garden](https://github.com/andrenepomuceno/esp_garden) | ESP32 automatic garden irrigation and monitoring: several soil moisture probes, light, temperature, humidity, water level and flow sensors, a local web dashboard and relay-controlled watering zones. | Free | verified_build | See project | 5 | github |
 | [BP-2HA Bluetooth Proxy for Home Assistant](https://www.tindie.com/products/steche/bp-2ha-bluetooth-proxy-for-home-assistant/) | BP-2HA Bluetooth Proxy for Home Assistant is a commercial hardware product from Home automation devices for Home Assistant on Tindie. | Paid | verified_build | Proprietary | 0 | tindie |
+| [LeafyPod](https://www.theleafypod.com/) | Commercial AI-powered self-watering planter that identifies your plant, monitors its environment and waters it automatically. | Paid | verified_build | Proprietary | 0 | official |
+| [Photon Matrix](https://store.photonmatrixlab.com/) | Commercial laser mosquito air-defense device that uses LiDAR, mmWave radar and AI vision to spot flying mosquitoes and zap them with a pulse laser, without sprays. | Paid | verified_build | Proprietary | 0 | official |
+| [PlantsIO Ivy Gen 2](https://store.plantsio.com/) | Commercial interactive smart planter with an emoji display that monitors soil moisture, light, temperature and water level and reminds you to water and care for your plant. | Paid | verified_build | Proprietary | 0 | official |
 | [Speaker Dock for Home Assistant Voice PE](https://www.tindie.com/products/pnbgadgets/speaker-dock-for-home-assistant-voice-pe/) | Speaker Dock for Home Assistant Voice PE is a commercial hardware product from PNB Gadgets on Tindie. | Paid | verified_build | Proprietary | 0 | tindie |
 
 ### Software
@@ -470,12 +481,15 @@ Indexed entries: **237** · Generated: 2026-12-19T12:06:53.641Z
 | [Framer](https://www.framer.com/) | Design-to-site tool for shipping interactive websites without a custom stack. | Software | Freemium |
 | [GitHub Copilot](https://github.com/features/copilot) | AI pair programmer integrated into editors and GitHub workflows. | Software | Paid |
 | [LabVIEW](https://www.ni.com/en/shop/labview.html) | Graphical engineering software for test, measurement, and control systems. | Software | Paid |
+| [LeafyPod](https://www.theleafypod.com/) | Commercial AI-powered self-watering planter that identifies your plant, monitors its environment and waters it automatically. | Hardware | Paid |
 | [Linear](https://linear.app/) | Issue tracking and product planning tool built for software teams. | Software | Freemium |
 | [Logic Pro](https://www.apple.com/logic-pro/) | Apple's professional DAW for composition, recording, and mixing. | Software | Paid |
 | [Native Instruments](https://www.native-instruments.com/) | Hardware and software instruments, including Komplete and Maschine. | Hybrid | Paid |
 | [NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module](https://www.tindie.com/products/luckybot/ne2-s1w-series-serial-to-ethernetwifi-smd-module/) | NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module is a commercial hardware product from luckybot on Tindie. | Hardware | Paid |
 | [Notion](https://www.notion.so/) | All-in-one workspace for notes, docs, databases, and team wikis. | Software | Freemium |
 | [Onshape](https://www.onshape.com/) | Cloud-native CAD and PDM platform for mechanical design teams. | Software | Freemium |
+| [Photon Matrix](https://store.photonmatrixlab.com/) | Commercial laser mosquito air-defense device that uses LiDAR, mmWave radar and AI vision to spot flying mosquitoes and zap them with a pulse laser, without sprays. | Hardware | Paid |
+| [PlantsIO Ivy Gen 2](https://store.plantsio.com/) | Commercial interactive smart planter with an emoji display that monitors soil moisture, light, temperature and water level and reminds you to water and care for your plant. | Hardware | Paid |
 | [Prusa Research](https://www.prusa3d.com/) | Open-friendly desktop 3D printers, kits, and the Prusa print ecosystem. | Hardware | Paid |
 | [Replit](https://replit.com/) | Browser-based software creation platform with AI coding agents. | Software | Freemium |
 | [Rhino](https://www.rhino3d.com/) | NURBS 3D modeler used in industrial design, jewelry, and architecture. | Software | Paid |
