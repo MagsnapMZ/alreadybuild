@@ -157,7 +157,10 @@
     "tc_optics": "Optics & Wearables",
     "tc_home": "Home & Automation",
     "tc_media": "Media & Video",
-    "seeProject": "See project"
+    "seeProject": "See project",
+    "rebuildBadge": "Est. rebuild: ~{tokens} tokens (~{usd}) · FREE",
+    "rebuildTotal": "~{tokens} tokens of build work indexed · 100% Free",
+    "rebuildHint": "Estimate only: rough AI tokens (and blended USD at ~$15 per 1M tokens) to design, code, debug and verify this from scratch. Free on AlreadyBuild."
   },
   "zh": {
     "navIndex": "项目库",
@@ -317,7 +320,10 @@
     "tc_optics": "光学与可穿戴",
     "tc_home": "家居与自动化",
     "tc_media": "媒体与视频",
-    "seeProject": "见原项目"
+    "seeProject": "见原项目",
+    "rebuildBadge": "估重做 ~{tokens} tokens (~{usd}) · 免费",
+    "rebuildTotal": "已收录约 {tokens} tokens 的重做工作量 · 100% 免费",
+    "rebuildHint": "仅为估算：从零设计、编码、调试并验证该项目大约需要的 AI token 数（按每 100 万 token 约 $15 折算美元）。在 AlreadyBuild 免费。"
   },
   "fr": {
     "navIndex": "Index",
@@ -477,7 +483,10 @@
     "tc_optics": "Optique et objets portables",
     "tc_home": "Maison et automatisation",
     "tc_media": "Média et vidéo",
-    "seeProject": "Voir le projet"
+    "seeProject": "Voir le projet",
+    "rebuildBadge": "Estim. ~{tokens} tokens (~{usd}) · GRATUIT",
+    "rebuildTotal": "~{tokens} tokens de travail de création indexés · 100 % gratuit",
+    "rebuildHint": "Estimation seulement : tokens IA approximatifs (et USD à ~15 $ par million de tokens) pour concevoir, coder, déboguer et vérifier ceci de zéro. Gratuit sur AlreadyBuild."
   },
   "ru": {
     "navIndex": "Каталог",
@@ -637,7 +646,10 @@
     "tc_optics": "Оптика и носимые устройства",
     "tc_home": "Дом и автоматизация",
     "tc_media": "Медиа и видео",
-    "seeProject": "См. проект"
+    "seeProject": "См. проект",
+    "rebuildBadge": "Оценка ~{tokens} токенов (~{usd}) · БЕСПЛАТНО",
+    "rebuildTotal": "~{tokens} токенов работы по созданию в индексе · 100% бесплатно",
+    "rebuildHint": "Только оценка: примерное число токенов ИИ (и USD из расчёта ~$15 за 1 млн токенов), чтобы спроектировать, написать, отладить и проверить это с нуля. Бесплатно на AlreadyBuild."
   },
   "ja": {
     "navIndex": "プロジェクト一覧",
@@ -797,7 +809,10 @@
     "tc_optics": "光学・ウェアラブル",
     "tc_home": "家庭・自動化",
     "tc_media": "メディア・動画",
-    "seeProject": "プロジェクト参照"
+    "seeProject": "プロジェクト参照",
+    "rebuildBadge": "再構築目安 ~{tokens} tokens (~{usd}) · 無料",
+    "rebuildTotal": "収録済みの構築作業 約{tokens} tokens · 100% 無料",
+    "rebuildHint": "あくまで目安です。ゼロから設計・実装・デバッグ・検証するのに必要な AI トークン数（100 万トークンあたり約 $15 で換算）の概算です。AlreadyBuild では無料。"
   },
   "es": {
     "navIndex": "Índice",
@@ -957,7 +972,10 @@
     "tc_optics": "Óptica y wearables",
     "tc_home": "Hogar y automatización",
     "tc_media": "Medios y vídeo",
-    "seeProject": "Ver proyecto"
+    "seeProject": "Ver proyecto",
+    "rebuildBadge": "Est. ~{tokens} tokens (~{usd}) · GRATIS",
+    "rebuildTotal": "~{tokens} tokens de trabajo de construcción indexados · 100 % gratis",
+    "rebuildHint": "Solo una estimación: tokens de IA aproximados (y USD a ~$15 por millón de tokens) para diseñar, programar, depurar y verificar esto desde cero. Gratis en AlreadyBuild."
   },
   "de": {
     "navIndex": "Index",
@@ -1117,7 +1135,10 @@
     "tc_optics": "Optik & Wearables",
     "tc_home": "Haus & Automatisierung",
     "tc_media": "Medien & Video",
-    "seeProject": "Siehe Projekt"
+    "seeProject": "Siehe Projekt",
+    "rebuildBadge": "Geschätzt ~{tokens} Tokens (~{usd}) · KOSTENLOS",
+    "rebuildTotal": "~{tokens} Tokens an Bauarbeit indexiert · 100 % kostenlos",
+    "rebuildHint": "Nur eine Schätzung: ungefähre KI-Tokens (und USD bei ~15 $ pro 1 Mio. Tokens), um dies von Grund auf zu entwerfen, zu programmieren, zu debuggen und zu prüfen. Kostenlos auf AlreadyBuild."
   },
   "ko": {
     "navIndex": "프로젝트 목록",
@@ -1277,7 +1298,10 @@
     "tc_optics": "광학 및 웨어러블",
     "tc_home": "홈 및 자동화",
     "tc_media": "미디어 및 동영상",
-    "seeProject": "프로젝트 참조"
+    "seeProject": "프로젝트 참조",
+    "rebuildBadge": "재구축 추정 ~{tokens} tokens (~{usd}) · 무료",
+    "rebuildTotal": "색인된 구축 작업 약 {tokens} tokens · 100% 무료",
+    "rebuildHint": "추정치입니다. 처음부터 설계, 코딩, 디버깅, 검증하는 데 드는 AI 토큰 수(100만 토큰당 약 $15 기준 USD)의 대략적인 값입니다. AlreadyBuild에서는 무료입니다."
   },
   "pt": {
     "navIndex": "Índice",
@@ -1437,6 +1461,9 @@
     "tc_optics": "Óptica e wearables",
     "tc_home": "Casa e automação",
     "tc_media": "Mídia e vídeo",
-    "seeProject": "Ver projeto"
+    "seeProject": "Ver projeto",
+    "rebuildBadge": "Est. ~{tokens} tokens (~{usd}) · GRÁTIS",
+    "rebuildTotal": "~{tokens} tokens de trabalho de construção indexados · 100% grátis",
+    "rebuildHint": "Apenas uma estimativa: tokens de IA aproximados (e USD a ~$15 por milhão de tokens) para projetar, programar, depurar e verificar isto do zero. Grátis no AlreadyBuild."
   }
 }

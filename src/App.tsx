@@ -3,6 +3,14 @@ import taxonomyJson from "../data/taxonomy.json";
 import ClaimStamp from "./ClaimStamp";
 import { chipBanner, chipColor, chipLabel, liveChipFamilies, projectHasChip, showcaseChipOrder } from "./chips";
 import Cover from "./cover";
+import {
+  estimateRebuild,
+  formatMillions,
+  formatTotalTokens,
+  formatTotalUsd,
+  formatUsd,
+  totalRebuildMillions,
+} from "./rebuildCost";
 import { chipShortLabel } from "./chips";
 import {
   CANONICAL_LLMS,
@@ -10,7 +18,6 @@ import {
   feedPrompt,
   mcpConfig,
   originUrl,
-  tokensSavedKey,
   universalPrompt,
 } from "./feed";
 import Gaps from "./Gaps";
@@ -436,6 +443,14 @@ export default function App() {
         <p className="kicker">{t("heroKicker")}</p>
         <h1>{t("heroTitle")}</h1>
         <p className="slogan">{t("slogan")}</p>
+        {projects.length > 0 && (
+          <p className="rebuild-total" title={t("rebuildHint")}>
+            {t("rebuildTotal", {
+              tokens: formatTotalTokens(totalRebuildMillions(projects)),
+              usd: formatTotalUsd(totalRebuildMillions(projects)),
+            })}
+          </p>
+        )}
         {!gapsView && (
           <>
             <label className="search">
@@ -816,7 +831,7 @@ export default function App() {
                   {reproLabel(detail.reproducibility_status)}
                 </span>
                 <span className="badge license">{licenseBadge(detail, t)}</span>
-                <span className="tokens">{t(tokensSavedKey(detail))}</span>
+                <RebuildBadge project={detail} t={t} />
                 {detail.use_case && (
                   <span
                     className="badge use-badge"
@@ -876,7 +891,17 @@ export default function App() {
   );
 }
 
+function RebuildBadge({ project, t }: { project: Project; t: TFunc }) {
+  const estimate = estimateRebuild(project);
+  return (
+    <span className="tokens rebuild-badge" title={t("rebuildHint")}>
+      {t("rebuildBadge", { tokens: formatMillions(estimate.millions), usd: formatUsd(estimate.usd) })}
+    </span>
+  );
+}
+
 function ProjectCard({
+
   project,
   copied,
   onOpen,
@@ -910,7 +935,7 @@ function ProjectCard({
             {reproLabel(project.reproducibility_status)}
           </span>
           <span className="badge license">{licenseBadge(project, t)}</span>
-          <span className="tokens">{t(tokensSavedKey(project))}</span>
+          <RebuildBadge project={project} t={t} />
         </div>
         <h3>
           <button className="title-hit" onClick={onOpen}>
