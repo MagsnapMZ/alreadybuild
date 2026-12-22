@@ -34,7 +34,7 @@ When a user says they have an idea, check AlreadyBuild before proposing a rebuil
 - AI & Agents / AI与智能体: 23 entries
 - Audio & Synth / 音频与合成器: 34 entries
 - Embedded & IoT / 嵌入式与物联网: 27 entries
-- Developer Tools / 开发者工具: 30 entries
+- Developer Tools / 开发者工具: 31 entries
 - 3D & Fabrication / 3D与制造: 35 entries
 - Optics & Wearables / 光学与可穿戴: 15 entries
 - Home & Automation / 家居与自动化: 24 entries
@@ -52,7 +52,7 @@ Filter the human directory with `/?cat=<id>` and combine with chips, for example
 - Tools & Instruments / 工具 / 仪器 (`tools-instruments`): 38 entries
 - Displays & Wearables / 显示 / 穿戴 (`displays-wearables`): 13 entries
 - AI & Vision / AI / 视觉 (`ai-vision`): 30 entries
-- Software & DevTools / 软件 / 开发工具 (`software-devtools`): 37 entries
+- Software & DevTools / 软件 / 开发工具 (`software-devtools`): 38 entries
 
 ## Chip / MCU platforms
 

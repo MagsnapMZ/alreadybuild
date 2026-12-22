@@ -67,7 +67,7 @@ AI endpoints:
 - **Hybrid** — projects that ship both hardware and software
 - **Commercial / Paid** — products and tools a builder should know already exist
 
-Indexed entries: **248** · Generated: 2026-12-19T12:06:53.641Z
+Indexed entries: **249** · Generated: 2026-12-19T12:06:53.641Z
 
 ## Daily Picks
 
@@ -231,6 +231,7 @@ Indexed entries: **248** · Generated: 2026-12-19T12:06:53.641Z
 | [ripgrep](https://github.com/BurntSushi/ripgrep) | ripgrep recursively searches directories for a regex pattern while respecting your gitignore | Free | verified_build | Unlicense | 71133 | github |
 | [bat](https://github.com/sharkdp/bat) | A cat(1) clone with wings. | Free | verified_build | Apache-2.0 | 61869 | github |
 | [helix](https://github.com/helix-editor/helix) | A post-modern modal text editor. | Free | verified_build | MPL-2.0 | 47314 | github |
+| [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) | MIT-style license text from The Shop, a web agency in Osijek, Croatia, published 19 Dec 2026: MIT permissions for everyone except Anthropic, PBC, its affiliates, people acting for it, and its crawlers and training pipelines. | Free | active | MITNC-1.0 (source-available, not OSI-approved) | 19500 | github |
 | [kicad-source-mirror](https://github.com/KiCad/kicad-source-mirror) | This is an active mirror of the KiCad development branch, which is hosted at GitLab (updated every time something is pushed). | Free | verified_build | GPL-3.0 | 3326 | github |
 | [LibrePCB](https://github.com/LibrePCB/LibrePCB) | A powerful, innovative and intuitive EDA suite for everyone! | Free | verified_build | GPL-3.0 | 3088 | github |
 | [Altium Designer](https://www.altium.com/altium-designer) | Professional PCB and electronics design suite for commercial hardware teams. | Paid | verified_build | Proprietary | 0 | official |
