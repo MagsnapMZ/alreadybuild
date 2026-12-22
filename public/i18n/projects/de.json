@@ -1,1 +1,6 @@
-{}
+{
+  "alreadybuild-diy-pcb-printer": {
+    "name": "DIY-Desktop-Leiterplattendrucker / Dispenser / Reflow-All-in-One (AlreadyBuild-Original)",
+    "tagline": "AlreadyBuild-Original: Leiterplatten-Prototypen am Schreibtisch ohne einen Voltera V-One für 3.499,99 $. Baue deine eigene Maschine, die Leiterbahnen mit leitfähiger Silbertinte druckt, Lötpaste dosiert, die Plattenhöhe abtastet und auf einem Heizbett aushärtet/reflowt, für etwa 1/8 der Kosten: ≈ ¥2.663 (≈ $397) Basisversion, ≈ ¥3.043 (≈ $454) mit optionaler Bestückungsdüse. Vollständige Einkaufs-BOM enthalten. Steuerung: BTT SKR Mini E3 V3 / Octopus (STM32) + TMC2209 mit Klipper, OpenPnP für die Bestückung."
+  }
+}

@@ -1014,5 +1014,9 @@
   "github-m-abozaid-airusb": {
     "name_zh": "AirUSB（ESP32-S3 无线 USB 共享）",
     "tagline_zh": "开源 ESPHome 固件，把带 PSRAM 的 ESP32-S3 加一个 USB-A 母座变成 Wi-Fi USB/IP 服务器：插上 USB 打印机、扫描仪、标签打印机或 U 盘，同一网络里的 Windows 或 Linux 电脑就能用原厂驱动连接使用，2.4GHz 信号好时约 400-700 KB/s。USB 音频和低速 HID 仍是实验功能。"
+  },
+  "alreadybuild-diy-pcb-printer": {
+    "name_zh": "DIY 桌面 PCB 制板/点胶/回流一体机（AlreadyBuild 原创）",
+    "tagline_zh": "AlreadyBuild 原创：不用花 $3,499.99 买 Voltera V-One，也能在桌面上快速做 PCB 原型。自己组装一台机器，用导电银浆打印线路、点锡膏、探针测高，并在加热平台上固化与回流，成本约为其 1/8：基础版约 ¥2,663（约 $397），加可选贴片吸嘴约 ¥3,043（约 $454）。附完整可采购 BOM 清单。主控：BTT SKR Mini E3 V3 / Octopus（STM32）+ TMC2209，运行 Klipper，贴片用 OpenPnP。"
   }
 }

@@ -1,1 +1,6 @@
-{}
+{
+  "alreadybuild-diy-pcb-printer": {
+    "name": "Imprimante PCB de bureau DIY / doseur / refusion tout-en-un (création originale AlreadyBuild)",
+    "tagline": "Création originale AlreadyBuild : prototyper des PCB sur un bureau sans Voltera V-One à 3 499,99 $. Construisez votre propre machine qui imprime les pistes à l'encre argent conductrice, dose la pâte à braser, palpe la hauteur de la carte et polymérise/refusionne sur un plateau chauffant, pour environ 1/8 du prix : ≈ 2 663 ¥ (≈ 397 $) en version de base, ≈ 3 043 ¥ (≈ 454 $) avec la buse de placement en option. Nomenclature complète incluse. Contrôleur : BTT SKR Mini E3 V3 / Octopus (STM32) + TMC2209 sous Klipper, OpenPnP pour le placement."
+  }
+}

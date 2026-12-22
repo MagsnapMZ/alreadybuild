@@ -1,1 +1,6 @@
-{}
+{
+  "alreadybuild-diy-pcb-printer": {
+    "name": "DIY デスクトップ PCB プリント／ディスペンス／リフロー一体機（AlreadyBuild オリジナル）",
+    "tagline": "AlreadyBuild オリジナル：$3,499.99 の Voltera V-One を買わずに卓上で PCB を試作。導電性銀インクで回路を印刷し、はんだペーストを塗布し、プローブで基板高さを測定し、加熱ベッドで硬化・リフローするマシンを自分で組み立てられます。コストは約 1/8：基本構成で約 ¥2,663（約 $397）、オプションの部品実装ノズル付きで約 ¥3,043（約 $454）。購入できる完全な BOM チェックリスト付き。コントローラー：BTT SKR Mini E3 V3 / Octopus（STM32）+ TMC2209、Klipper で動作、実装は OpenPnP。"
+  }
+}

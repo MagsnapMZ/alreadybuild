@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DIY Desktop PCB Printer / Dispenser / Reflow All-in-One — BOM | AlreadyBuild</title>
+<meta name="description" content="AlreadyBuild Original: build a desktop conductive-silver PCB printer, solder-paste dispenser, Z-probe and reflow machine for about 1/8 the cost of a Voltera V-One. Full interactive BOM with reference prices." />
+<link rel="canonical" href="https://alreadybuild.com/projects/diy-pcb-printer/" />
+<link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+<style>
+:root{--bg:#f4f6f8;--paper:#fff;--ink:#111827;--muted:#6b7280;--line:#e5e7eb;--hw:#ff4d00;--ok:#059669;--sans:"IBM Plex Sans","Helvetica Neue",Arial,"PingFang SC","Noto Sans SC",sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.5}
+a{color:var(--ink)}
+.wrap{max-width:1080px;margin:0 auto;padding:16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:8px 0 16px}
+.brand{font-weight:700;text-decoration:none;font-size:18px}
+.brand span{color:var(--muted);font-weight:400;margin-left:4px}
+.lang button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit}
+.lang button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.hero{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:22px}
+.kicker{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--hw);text-transform:uppercase}
+h1{font-size:clamp(24px,4vw,36px);line-height:1.15;margin:8px 0 10px}
+.lead{color:#374151;margin:0 0 16px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px}
+.stat{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fafafa}
+.stat b{display:block;font-size:22px}
+.stat small{color:var(--muted)}
+.note{font-size:13px;color:var(--muted);margin:12px 0 0}
+section{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:16px}
+h2{font-size:20px;margin:0 0 6px}
+h3{font-size:16px;margin:0}
+.sub{color:var(--muted);font-size:14px;margin:0 0 12px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0 14px}
+.toolbar label{display:inline-flex;gap:6px;align-items:center;font-size:14px}
+.btn{border:1px solid var(--line);background:#fff;border-radius:10px;padding:6px 10px;cursor:pointer;font:inherit;font-size:14px}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:10px;margin-bottom:8px}
+.calc div{border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.calc b{display:block;font-size:20px;font-variant-numeric:tabular-nums}
+.calc small{color:var(--muted)}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 14px}
+.bar i{display:block;height:100%;width:0;background:var(--ok);transition:width .2s}
+.mod{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.modhead{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.modhead .ms{font-family:var(--mono);font-size:14px;white-space:nowrap}
+.modnote{color:var(--muted);font-size:14px;margin:4px 0 8px}
+.opt{font-size:11px;border:1px solid var(--line);border-radius:99px;padding:1px 7px;color:var(--muted);margin-left:6px;vertical-align:middle}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--muted);font-weight:600}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.ck{width:34px}
+td input{width:18px;height:18px;accent-color:var(--ok);cursor:pointer}
+tr.done td{color:var(--muted)}
+tr.done td.name{text-decoration:line-through}
+.spec{color:#4b5563;font-size:13px}
+.kw{font-family:var(--mono);font-size:12px;color:#374151}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.card{border:1px solid var(--line);border-radius:12px;padding:12px}
+.card b{display:block;margin-bottom:4px}
+.card p{margin:0;font-size:14px;color:#374151}
+ol.refs{padding-left:22px;margin:8px 0 0}
+ol.refs li{margin:8px 0}
+ol.refs .site{color:var(--muted);font-size:13px}
+ol.pit{padding-left:0;list-style:none;margin:8px 0 0;display:grid;gap:10px}
+ol.pit li{border-left:3px solid var(--hw);padding:4px 0 4px 12px}
+ol.pit p{margin:4px 0 0;font-size:14px;color:#374151}
+footer{color:var(--muted);font-size:13px;text-align:center;padding:22px 0}
+@media (max-width:700px){
+ table,thead,tbody,tr,td{display:block}
+ thead{display:none}
+ tr{border:1px solid var(--line);border-radius:10px;padding:6px 8px;margin:8px 0;position:relative}
+ td{border:0;padding:2px 0 2px 30px}
+ td.ck{position:absolute;left:8px;top:8px;padding:0;width:auto}
+ td.n{text-align:left}
+ td.n::before{content:attr(data-l) " ";color:var(--muted);font-size:12px}
+}
+@media print{.toolbar,.top .lang{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="https://alreadybuild.com">← AlreadyBuild<span>AB</span></a>
+    <div class="lang"><button id="langEn" type="button">EN</button> <button id="langZh" type="button">中文</button></div>
+  </div>
+
+  <div class="hero">
+    <div class="kicker" data-t="kicker"></div>
+    <h1 data-t="title"></h1>
+    <p class="lead" data-t="lead"></p>
+    <div class="stats">
+      <div class="stat"><small data-t="sBase"></small><b>≈ ¥2,663 · ≈ $397</b><small data-t="sBaseN"></small></div>
+      <div class="stat"><small data-t="sPnp"></small><b>≈ ¥3,043 · ≈ $454</b><small data-t="sPnpN"></small></div>
+      <div class="stat"><small data-t="sVol"></small><b>$3,499.99+</b><small data-t="sVolN"></small></div>
+    </div>
+    <p class="note" data-t="priceNote"></p>
+  </div>
+
+  <section id="overview">
+    <h2 data-t="ovH"></h2>
+    <p class="sub" data-t="ovP"></p>
+    <div class="cards">
+      <div class="card"><b data-t="why1T"></b><p data-t="why1"></p></div>
+      <div class="card"><b data-t="why2T"></b><p data-t="why2"></p></div>
+      <div class="card"><b data-t="why3T"></b><p data-t="why3"></p></div>
+    </div>
+  </section>
+
+  <section id="bom">
+    <h2 data-t="bomH"></h2>
+    <p class="sub" data-t="bomP"></p>
+    <div class="toolbar">
+      <label><input type="checkbox" id="pnp" checked /> <span data-t="incPnp"></span></label>
+      <button class="btn" id="reset" type="button" data-t="reset"></button>
+    </div>
+    <div class="calc">
+      <div><small data-t="cScope"></small><b id="scope">—</b></div>
+      <div><small data-t="cBought"></small><b id="bought">—</b></div>
+      <div><small data-t="cLeft"></small><b id="left">—</b></div>
+      <div><small data-t="cCount"></small><b id="count">—</b></div>
+    </div>
+    <div class="bar"><i id="prog"></i></div>
+    <div id="mods"></div>
+    <p class="note" data-t="pneu"></p>
+  </section>
+
+  <section id="pitfalls">
+    <h2 data-t="pitH"></h2>
+    <ol class="pit" id="pit"></ol>
+  </section>
+
+  <section id="refs">
+    <h2 data-t="refH"></h2>
+    <p class="sub" data-t="refP"></p>
+    <ol class="refs" id="reflist"></ol>
+  </section>
+
+  <footer><a href="https://alreadybuild.com" data-t="back"></a> · AlreadyBuild Original · AB-#00255</footer>
+</div>
+
+<script>
+const FX = 6.71;
+const MODS = [
+ {id:"m1",en:"1. Frame & high-precision motion",zh:"1. 机架与高精度运动系统",ne:"A small, rigid CoreXY cube in the 150×150 mm class (Voron V0.2 level), MGN linear rails, Z lead-screw lifting heated bed. Or buy a Voron V0.2 kit and convert it.",nz:"推荐 150×150 mm 级小型刚性 CoreXY 方盒（Voron V0.2 级别），MGN 直线导轨，Z 轴丝杆升降加热平台。也可直接买 Voron V0.2 套件改造。"},
+ {id:"m2",en:"2. Core: precision conductive-silver / solder-paste dispenser head",zh:"2. 核心：精密导电银浆 / 锡膏点胶头",ne:"A stepper + lead-screw plunger pushes the syringe piston directly and can retract precisely to stop dripping. Swap the syringe in the same holder to switch between silver ink and solder paste.",nz:"步进电机 + 丝杆推杆直接推针筒活塞，可精确回抽防滴漏；同一夹具换针筒即可在银浆和锡膏之间切换。"},
+ {id:"m3",en:"3. High-precision Z-height probe",zh:"3. 高精度 Z 轴测高探针",ne:"A contact probe samples the PCB surface point by point to build a height map. Voltera prints conductive ink at 80 µm and solder paste at 100 µm, so the probe needs micron-level repeatability.",nz:"接触式探针逐点测 PCB 表面，生成高度网格；Voltera 导电墨水打印高度为 80 µm、锡膏 100 µm，所以探针重复精度要到微米级。"},
+ {id:"m4",en:"4. Heated reflow & curing bed",zh:"4. 加热回流与固化平台",ne:"One heated aluminium plate both cures the silver ink (up to about 200 °C) and reflows solder. The mainboard controls temperature directly; no separate controller needed.",nz:"同一块加热铝板既做银浆固化（最高约 200 °C）又做回流焊；主板直接控温即可，不必另配控制器。"},
+ {id:"m5",en:"5. Controller, drivers & vision",zh:"5. 主控、驱动与视觉",ne:"Klipper handles motion, the bed_mesh height map and heating profiles. A downward USB macro camera aligns the board and inspects traces.",nz:"Klipper 负责运动、bed_mesh 高度网格和加热曲线；下视 USB 微距摄像头用于对准基板和检查走线。"},
+ {id:"m6",en:"6. Essential consumables",zh:"6. 必备耗材",ne:"Silver ink and solder paste are ongoing consumables whose prices vary a lot by brand and size; estimated for the first batch only.",nz:"银浆和锡膏是持续消耗品，价格随品牌和规格浮动大，这里只按首批用量估算。"},
+ {id:"m7",en:"7. Optional: pick-and-place nozzle on the same machine",zh:"7. 可选扩展：同机加装贴片吸嘴",ne:"Add a hollow-shaft motor + vacuum nozzle on the same gantry and switch the software to OpenPnP. You can skip this in phase one.",nz:"在同一龙门上加装空心轴电机 + 真空吸嘴，软件换到 OpenPnP；第一阶段可以先不买。",opt:true}
+];
+const ITEMS = [
+ {id:"a1",mod:"m1",qty:1,unit:150,zh:"2020 铝型材框架套件",en:"2020 aluminium extrusion frame kit",sz:"2020 型材 + 角码 + T 型螺母，外框约 250×250×250 mm",se:"2020 extrusion + brackets + T-nuts, outer frame about 250×250×250 mm",kz:"2020铝型材 套件",ke:"2020 aluminum extrusion kit"},
+ {id:"a2",mod:"m1",qty:3,unit:70,zh:"MGN12H 直线导轨",en:"MGN12H linear rail",sz:"MGN12H 导轨 200–250 mm 含滑块，X/Y 各用",se:"MGN12H rail 200–250 mm with carriage, for X/Y",kz:"MGN12H 直线导轨",ke:"MGN12H linear rail"},
+ {id:"a3",mod:"m1",qty:4,unit:55,zh:"0.9° 步进电机 NEMA17",en:"0.9° NEMA17 stepper motor",sz:"0.9° 步距角，X/Y/Z 及备用",se:"0.9° step angle, for X/Y/Z plus spare",kz:"42步进电机 0.9度",ke:"0.9 degree NEMA17"},
+ {id:"a4",mod:"m1",qty:1,unit:60,zh:"GT2 同步带与带轮套件",en:"GT2 belt & pulley kit",sz:"GT2 6 mm 带、20 齿带轮、惰轮、张紧件",se:"GT2 6 mm belt, 20T pulleys, idlers, tensioners",kz:"GT2 同步带 套件",ke:"GT2 belt pulley kit"},
+ {id:"a5",mod:"m1",qty:1,unit:45,zh:"Z 轴 T8 丝杆套件",en:"Z-axis T8 lead-screw kit",sz:"T8 丝杆 + 消隙螺母 + 联轴器，平台升降",se:"T8 lead screw + anti-backlash nut + coupler, lifts the bed",kz:"T8丝杆 消隙螺母",ke:"T8 lead screw anti-backlash"},
+ {id:"a6",mod:"m1",qty:1,unit:80,zh:"轴承、紧固件与拖链",en:"Bearings, fasteners & cable chain",sz:"轴承、螺丝、角码、拖链一批",se:"Bearings, screws, brackets and cable chain, one lot",kz:"3D打印机 螺丝 轴承 拖链",ke:"printer hardware kit"},
+ {id:"a7",mod:"m1",qty:1,unit:30,zh:"PETG 打印结构件",en:"PETG printed parts",sz:"电机座、滑块座、工具座，自家 X2D 打印",se:"Motor mounts, carriage mounts, tool mounts; printed in-house on an X2D",kz:"PETG 耗材",ke:"PETG filament"},
+ {id:"b1",mod:"m2",qty:1,unit:90,zh:"NEMA17 行星减速步进电机",en:"NEMA17 planetary geared stepper",sz:"减速比约 5:1，推力大、低速平稳",se:"About 5:1 reduction, high thrust, smooth at low speed",kz:"42行星减速步进电机",ke:"NEMA17 planetary geared stepper"},
+ {id:"b2",mod:"m2",qty:1,unit:40,zh:"T8×2 丝杆 + 消隙螺母",en:"T8×2 lead screw + anti-backlash nut",sz:"导程 2 mm，配减速电机得到微米级推进行程",se:"2 mm lead; with the geared motor gives micron-scale plunger travel",kz:"T8 导程2 丝杆",ke:"T8x2 lead screw"},
+ {id:"b3",mod:"m2",qty:1,unit:45,zh:"MGN9 直线导轨",en:"MGN9 linear rail",sz:"约 150 mm，给推杆导向，防止活塞侧向受力",se:"About 150 mm, guides the plunger so the piston takes no side load",kz:"MGN9 导轨",ke:"MGN9 linear rail"},
+ {id:"b4",mod:"m2",qty:2,unit:8,zh:"推力轴承",en:"Thrust bearing",sz:"承受丝杆轴向推力",se:"Takes the axial thrust of the lead screw",kz:"推力球轴承",ke:"thrust bearing"},
+ {id:"b5",mod:"m2",qty:10,unit:3,zh:"3cc / 5cc Luer Lock 针筒",en:"3cc / 5cc Luer Lock syringe",sz:"点胶专用针筒，带活塞",se:"Dispensing syringe with piston",kz:"点胶针筒 3cc 螺口",ke:"3cc luer lock syringe"},
+ {id:"b6",mod:"m2",qty:1,unit:30,zh:"针筒夹具与推杆连接五金",en:"Syringe clamp & plunger hardware",sz:"夹具、推杆接头、弹簧；夹具本体打印",se:"Clamp, plunger coupling, spring; clamp body is printed",kz:"点胶 针筒 夹具",ke:"syringe holder"},
+ {id:"b7",mod:"m2",qty:1,unit:40,zh:"快换工具座（磁吸 + 定位销）",en:"Quick-change tool mount (magnets + dowel pins)",sz:"点胶头、探针、吸嘴共用一个接口，磁铁面对面吸合",se:"One interface shared by dispenser, probe and nozzle; face-to-face magnets",kz:"磁吸 快换 工具头",ke:"magnetic tool changer"},
+ {id:"c1",mod:"m3",qty:1,unit:80,zh:"接触式探针",en:"Contact probe",sz:"探针或微动开关方案；参考 Jubilee 银浆项目改用 BLTouch 替代误差约 1 mm 的限位开关",se:"Probe or microswitch design; the Jubilee silver-ink project switched to BLTouch to replace an endstop with about 1 mm error",kz:"BLTouch 探针",ke:"3D touch probe"},
+ {id:"c2",mod:"m3",qty:1,unit:10,zh:"Z 向固定基准开关",en:"Fixed Z reference switch",sz:"Voltera 每次动作前先让针头碰底部 Z 开关作为 Z=0 基准",se:"Before each action Voltera touches the tip to a bottom Z switch as the Z=0 reference",kz:"微动开关 限位",ke:"microswitch endstop"},
+ {id:"c3",mod:"m3",qty:1,unit:10,zh:"探针安装座",en:"Probe mount",sz:"打印件 + 螺丝",se:"Printed part + screws",kz:"探针 支架",ke:"probe mount"},
+ {id:"d1",mod:"m4",qty:1,unit:120,zh:"铸铝加热板 + 加热片",en:"Cast aluminium hot plate + heater",sz:"约 150×150 mm 铝板，硅胶加热片或 PTC，耐温 ≥250 °C，24 V 或 220 V",se:"About 150×150 mm aluminium plate, silicone heater or PTC, rated ≥250 °C, 24 V or mains",kz:"铝加热板 硅胶加热片",ke:"aluminum hot plate silicone heater"},
+ {id:"d2",mod:"m4",qty:1,unit:25,zh:"SSR 固态继电器",en:"SSR solid-state relay",sz:"SSR-25DA，直流控交流",se:"SSR-25DA, DC-controlled AC switching",kz:"SSR-25DA 固态继电器",ke:"solid state relay 25A"},
+ {id:"d3",mod:"m4",qty:1,unit:35,zh:"K 型热电偶 + MAX6675",en:"K-type thermocouple + MAX6675",sz:"或 PT100 + MAX31865，测加热板温度",se:"Or PT100 + MAX31865, measures plate temperature",kz:"K型热电偶 MAX6675",ke:"K type thermocouple MAX6675"},
+ {id:"d4",mod:"m4",qty:4,unit:8,zh:"磁吸 PCB 压板夹",en:"Magnetic PCB hold-down clamp",sz:"把基板压平贴紧加热板，固化时防止翘起",se:"Presses the board flat onto the hot plate so it doesn't lift during curing",kz:"磁吸 压板 夹具",ke:"magnetic PCB clamp"},
+ {id:"d5",mod:"m4",qty:1,unit:20,zh:"隔热板与支架",en:"Insulation plate & supports",sz:"加热板与机架之间隔热",se:"Insulates the hot plate from the frame",kz:"隔热板",ke:"thermal insulation plate"},
+ {id:"e1",mod:"m5",qty:1,unit:180,zh:"主控板",en:"Main controller board",sz:"BTT SKR Mini E3 V3 或 BTT Octopus，支持 Klipper",se:"BTT SKR Mini E3 V3 or BTT Octopus, Klipper-compatible",kz:"BTT SKR mini E3 / Octopus 主板",ke:"BTT SKR Mini E3 / Octopus board"},
+ {id:"e2",mod:"m5",qty:5,unit:25,zh:"TMC2209 步进驱动",en:"TMC2209 stepper driver",sz:"静音，支持细分",se:"Silent, supports microstepping",kz:"TMC2209 驱动",ke:"TMC2209 driver"},
+ {id:"e3",mod:"m5",qty:1,unit:220,zh:"Klipper 上位机",en:"Klipper host",sz:"树莓派或兼容小板 + TF 卡",se:"Raspberry Pi or compatible small board + microSD card",kz:"树莓派 Klipper",ke:"Raspberry Pi"},
+ {id:"e4",mod:"m5",qty:1,unit:60,zh:"24 V 电源",en:"24 V power supply",sz:"24 V 开关电源，按加热方式选功率",se:"24 V switching supply, wattage depends on heater choice",kz:"24V 开关电源",ke:"24V power supply"},
+ {id:"e5",mod:"m5",qty:1,unit:90,zh:"下视 USB 微距摄像头",en:"Downward USB macro camera",sz:"装在工具头旁，用于对准和检查走线",se:"Mounted beside the toolhead for alignment and trace inspection",kz:"USB 显微镜 摄像头",ke:"USB microscope camera"},
+ {id:"e6",mod:"m5",qty:1,unit:50,zh:"限位开关、线材与接插件",en:"Endstops, wiring & connectors",sz:"一批",se:"One lot",kz:"限位开关 杜邦线 接插件",ke:"endstop wire kit"},
+ {id:"f1",mod:"m6",qty:1,unit:300,zh:"低温固化导电银浆",en:"Low-temperature-cure conductive silver ink",sz:"Voltera Conductor 系列或国产低温纳米银浆，按厂家固化曲线",se:"Voltera Conductor series or a domestic low-temp nano-silver ink; follow the maker's cure profile",kz:"低温固化 导电银浆 纳米银",ke:"conductive silver ink"},
+ {id:"f2",mod:"m6",qty:1,unit:60,zh:"Sn42Bi58 低温锡膏",en:"Sn42Bi58 low-temperature solder paste",sz:"熔点 138 °C，针筒装；Voltera 自家用 Sn42/Bi57.6/Ag0.4",se:"Melts at 138 °C, syringe packed; Voltera itself uses Sn42/Bi57.6/Ag0.4",kz:"Sn42Bi58 低温锡膏 针筒",ke:"low temp solder paste syringe"},
+ {id:"f3",mod:"m6",qty:1,unit:30,zh:"25G / 27G 精密点胶针头",en:"25G / 27G precision dispensing needles",sz:"Luer Lock 不锈钢或锥形针头",se:"Luer Lock stainless or tapered tips",kz:"点胶针头 25G 27G",ke:"dispensing needle 25G"},
+ {id:"f4",mod:"m6",qty:10,unit:4,zh:"FR4 空白基板",en:"Blank FR4 board",sz:"1.6 mm，小板若干",se:"1.6 mm, several small boards",kz:"FR4 空白板",ke:"FR4 blank board"},
+ {id:"f5",mod:"m6",qty:1,unit:90,zh:"过孔铜铆钉 + 铆接工具",en:"Via copper rivets + riveting tool",sz:"双面板过孔用空心铜铆钉",se:"Hollow copper rivets for vias on double-sided boards",kz:"PCB过孔铆钉 工具",ke:"PCB via rivet tool"},
+ {id:"g1",mod:"m7",qty:1,unit:70,opt:true,zh:"NEMA8 空心轴步进电机",en:"NEMA8 hollow-shaft stepper",sz:"中空轴通气，带动吸嘴旋转",se:"Hollow shaft carries vacuum and rotates the nozzle",kz:"NEMA8 空心轴步进电机",ke:"NEMA8 hollow shaft stepper"},
+ {id:"g2",mod:"m7",qty:1,unit:80,opt:true,zh:"Juki 吸嘴座 + 502/503 吸嘴",en:"Juki nozzle holder + 502/503 nozzles",sz:"快换吸嘴",se:"Quick-change nozzles",kz:"Juki 吸嘴 502 503",ke:"Juki nozzle"},
+ {id:"g3",mod:"m7",qty:1,unit:45,opt:true,zh:"微型真空泵",en:"Mini vacuum pump",sz:"12 V / 24 V 隔膜泵",se:"12 V / 24 V diaphragm pump",kz:"微型真空泵",ke:"mini vacuum pump"},
+ {id:"g4",mod:"m7",qty:1,unit:25,opt:true,zh:"微型电磁阀",en:"Mini solenoid valve",sz:"切换吸 / 放",se:"Switches pick / release",kz:"微型电磁阀 真空",ke:"mini solenoid valve"},
+ {id:"g5",mod:"m7",qty:1,unit:20,opt:true,zh:"真空管与接头",en:"Vacuum tubing & fittings",sz:"硅胶管、快插接头",se:"Silicone tubing, push-in fittings",kz:"真空硅胶管 接头",ke:"vacuum tubing fitting"},
+ {id:"g6",mod:"m7",qty:1,unit:60,opt:true,zh:"简易料带架",en:"Simple tape feeder holder",sz:"8 mm 料带架，打印 + 五金",se:"8 mm tape holder, printed + hardware",kz:"贴片机 料架",ke:"PnP feeder holder"},
+ {id:"g7",mod:"m7",qty:1,unit:80,opt:true,zh:"上视（底部）摄像头",en:"Upward-looking (bottom) camera",sz:"OpenPnP 底部视觉校正元件角度",se:"OpenPnP bottom vision corrects part rotation",kz:"USB 摄像头 底部视觉",ke:"bottom vision camera"}
+];
+const PITS = [
+ {tz:"1. 银浆滴漏与回抽",te:"1. Silver-ink dripping and retraction",dz:"银浆黏、会挂滴和拉丝。每段走线结束要回抽一小段活塞，换针筒或停机后重新校准出胶量；浆料温度和存放时间会改变黏度，同一卷参数不能一直照搬。打印完尽快固化，Voltera 文档提醒溶剂挥发后墨会变干。",de:"Silver ink is viscous and forms drips and strings. Retract the piston a little at the end of every trace, and recalibrate the flow after changing syringes or stopping. Ink temperature and storage time change viscosity, so the same settings won't hold forever. Cure soon after printing; Voltera's docs note the ink dries as solvent evaporates."},
+ {tz:"2. FR4 翘曲与 Z 高度",te:"2. FR4 warping and Z height",dz:"导电墨水打印高度只有 80 µm（锡膏 100 µm）。Jubilee 银浆项目实测普通限位开关做 Z 归零误差约 1 mm，后来改用 BLTouch；它的作者认为针尖离板距离偏差最好控制在 20 µm 左右、不超过 50 µm。要用重复精度高的接触探针，对板面做网格测高，并用磁吸压板把基板压平；每次换针头后重新对 Z，并用固定的 Z 基准开关做参考。",de:"Conductive ink prints at only 80 µm height (solder paste 100 µm). The Jubilee silver-ink project measured about 1 mm error when homing Z with a plain endstop and later switched to BLTouch; its author suggests keeping tip-to-board deviation around 20 µm and under 50 µm. Use a contact probe with high repeatability, probe a height grid over the board, and hold the board flat with magnetic clamps. Re-zero Z after every tip change, using a fixed Z reference switch."},
+ {tz:"3. 锡膏必须用低温合金",te:"3. Solder paste must be a low-temperature alloy",dz:"Voltera 官方说明 Sn63/Pb37 不适合印在银浆线路上，推荐 Sn42/Bi57.6/Ag0.4 这类低温铋锡合金。它给的自动回流曲线是保温 140 °C、45 秒，峰值 190 °C、30 秒；普通无铅锡膏峰值 220 °C 以上，容易伤银线。",de:"Voltera states Sn63/Pb37 is not suitable on silver-ink traces and recommends low-temperature bismuth alloys such as Sn42/Bi57.6/Ag0.4. Its automatic reflow profile soaks at 140 °C for 45 s and peaks at 190 °C for 30 s; ordinary lead-free paste peaks above 220 °C and can damage the silver traces."},
+ {tz:"4. 固化曲线要按银浆型号走",te:"4. Follow the cure profile for your silver ink",dz:"Voltera 文档：Conductor 3 先 90 °C 烘干 5 分钟，再 170 °C 烘 15 分钟；Conductor 2 在 FR4 上 200 °C、30 分钟。固化不足会导致导电差、附着力差、难焊。FR4 不要超过 240 °C。国产银浆按厂家给出的曲线，先用废板试。",de:"Voltera docs: Conductor 3 dries at 90 °C for 5 min, then cures at 170 °C for 15 min; Conductor 2 on FR4 cures at 200 °C for 30 min. Under-curing gives poor conductivity, weak adhesion and hard soldering. Don't exceed 240 °C on FR4. For other inks follow the maker's profile and test on scrap boards first."}
+];
+const REFS = [
+ {te:"Jubilee 10cc Syringe Tool: quick-change syringe dispenser driven by a lead screw; officially under $150 per tool",tz:"Jubilee 10cc Syringe Tool：丝杆推针筒的快换点胶头，官方称单个成本低于 $150",site:"GitHub · machineagency",href:"https://github.com/machineagency/jubilee_syringe_tool"},
+ {te:"Jubilee 10cc Syringe Tool assembly and parameters page (8000 steps/mm at 16 microsteps)",tz:"Jubilee 10cc Syringe Tool 装配与参数页（8000 步/mm @16 细分）",site:"Jubilee Wiki",href:"https://jubilee3d.com/index.php?title=10cc_Syringe_Tool"},
+ {te:"Multi-tool circuit printer: open-source silver-ink circuit printer based on Jubilee, documenting syringe extrusion, Z homing and the BLTouch mod",tz:"Multi-tool circuit printer：基于 Jubilee 的开源银浆电路打印机，记录了针筒挤出、Z 归零和 BLTouch 改造",site:"Hackaday.io",href:"https://hackaday.io/project/170177-multi-tool-circuit-printer"},
+ {te:"Jubilee multi-tool motion platform (CoreXY + automatic tool changing)",tz:"Jubilee 多工具运动平台（CoreXY + 自动换头）",site:"GitHub · machineagency",href:"https://github.com/machineagency/jubilee"},
+ {te:"The Allstruder: open-source syringe extruder for most 3D printers, about $50",tz:"The Allstruder：适配多数 3D 打印机的开源针筒挤出头，约 $50",site:"Shiwarski Lab",href:"https://shiwarskilab.com/allstruder/"},
+ {te:"Low cost solder paste dispenser: 3cc Luer Lock syringe + geared motor + M3 lead screw, firmware retracts to prevent leaks",tz:"Low cost solder paste dispenser：3cc 螺口针筒 + 减速电机 + M3 丝杆，固件带回抽防漏",site:"Hackaday.io",href:"https://hackaday.io/project/169748-low-cost-solder-paste-dispenser"},
+ {te:"puzrin/dispenser: SMT solder paste and flux dispenser, with PCB and enclosure files",tz:"puzrin/dispenser：SMT 锡膏与助焊剂点胶器，含 PCB 与外壳文件",site:"GitHub",href:"https://github.com/puzrin/dispenser"},
+ {te:"minimal-Reflow-Plate: reflow hot plate with ESP32 + SSR + MAX6675 thermocouple, about $25 in parts",tz:"minimal-Reflow-Plate：ESP32 + SSR + MAX6675 热电偶的回流加热板，零件约 $25",site:"GitHub",href:"https://github.com/tux-friend/minimal-Reflow-Plate"},
+ {te:"Klipper Bed Mesh: height-map compensation documentation",tz:"Klipper Bed Mesh：高度网格补偿文档",site:"Klipper",href:"https://www.klipper3d.org/Bed_Mesh.html"},
+ {te:"bCNC AutoLevel: surface height probing for PCB milling",tz:"bCNC AutoLevel：PCB 铣削用的表面测高",site:"GitHub · bCNC Wiki",href:"https://github.com/vlachoudis/bCNC/wiki/AutoLevel"},
+ {te:"OpenPnP: open-source pick-and-place software and hardware",tz:"OpenPnP：开源贴片机软件与硬件",site:"GitHub",href:"https://github.com/openpnp/openpnp"},
+ {te:"Voron V0: small CoreXY cube design files",tz:"Voron V0：小型 CoreXY 方盒设计文件",site:"GitHub · VoronDesign",href:"https://github.com/VoronDesign/Voron-0"},
+ {te:"Voltera official: print height and probe explanation (conductive ink 80 µm, solder paste 100 µm)",tz:"Voltera 官方：打印高度与探针测高说明（导电墨水 80 µm，锡膏 100 µm）",site:"Voltera Docs",href:"https://docs.voltera.io/docs/v-one/learn-v-one/hardware-overview/understanding-print-height"},
+ {te:"Voltera official: conductive ink curing profiles",tz:"Voltera 官方：导电墨水固化曲线",site:"Voltera Docs",href:"https://docs.voltera.io/docs/v-one/learn-v-one/v-one-materials/conductor-3-and-custom-inks/curing-conductive-ink"}
+];
+const T = {
+ en:{kicker:"AlreadyBuild Original · AB-#00255",title:"DIY Desktop PCB Printer / Dispenser / Reflow All-in-One",
+  lead:"Buy the parts and build a small desktop machine yourself: print circuits with conductive silver ink, dispense solder paste, probe the board height, then cure and reflow on a heated bed. A pick-and-place nozzle can be added later. About 1/8 the cost of a Voltera V-One.",
+  sBase:"DIY base build",sBaseN:"Silver-ink printing + solder paste + Z probing + reflow (modules 1–6)",
+  sPnp:"DIY base + pick-and-place",sPnpN:"Adds the PnP nozzle extension (modules 1–7)",
+  sVol:"Voltera V-One (finished product)",sVolN:"Official starting price, excl. shipping & tax",
+  priceNote:"All prices are reference estimates from common retail channels compiled in December 2026, excluding shipping; USD converted at 1 USD ≈ 6.71 CNY. Swings of 20–30% are normal, especially for silver ink and the mainboard. If you already own a Raspberry Pi, camera, power supply or PETG filament, the real cost is lower.",
+  ovH:"How it works",ovP:"Recommended layout: a rigid CoreXY cube with a magnetic quick-change tool mount that takes the silver-ink / solder-paste syringe dispenser and the contact height probe, with the PnP nozzle added later. The bed is an aluminium plate that heats above 200 °C for ink curing and reflow.",
+  why1T:"Gantry, not a robot arm",why1:"A gantry is rigid with consistent accuracy across the travel, and every part is off the shelf. A multi-joint arm costs far more for the same accuracy and suits later steps like flipping boards or assembly.",
+  why2T:"Lead-screw plunger, not air pressure",why2:"The Hackaday multi-tool silver-ink circuit printer compared both: pneumatic (time-pressure) needs an air pump, while a lead-screw plunger must retract the piston to a known position after printing. The lead screw retracts precisely, which is better against dripping.",
+  why3T:"Software split",why3:"Klipper runs motion, the bed_mesh height map and heating profiles; OpenPnP is for later pick-and-place. The OpenPnP wiki says paste dispensing was removed in 2.0, so run dispensing from Klipper G-code.",
+  bomH:"Full buyable BOM checklist",bomP:"Grouped by module. Tick “Bought” as you shop; totals update live. Your ticks are saved in this browser.",
+  incPnp:"Include optional pick-and-place extension (module 7)",reset:"Clear ticks",
+  cScope:"Estimated total for current scope",cBought:"Marked as bought",cLeft:"Still to buy (estimate)",cCount:"Items bought",
+  thCk:"Bought",thName:"Part",thSpec:"Key spec / model",thQty:"Qty",thUnit:"Est. unit",thSub:"Est. subtotal",thKw:"Sourcing keywords (Taobao / LCSC / global)",
+  subtotal:"Subtotal",optional:"optional",
+  pneu:"Alternative: pneumatic dispensing. A pneumatic valve + precision regulator + small air pump can also dispense silver ink, but it needs an air source, retraction is less controllable than a lead screw, and it usually costs more. Not included in the totals.",
+  pitH:"4 pitfalls when building it yourself",refH:"Open-source projects you can copy from",refP:"All links were opened and verified on 22 December 2026.",
+  back:"← Back to alreadybuild.com"},
+ zh:{kicker:"AlreadyBuild 原创 · AB-#00255",title:"DIY 桌面 PCB 制板 / 点胶 / 回流一体机",
+  lead:"自己采购零件组装一台小型桌面机：导电银浆打印线路、点锡膏、探针测高、加热平台固化与回流，后续可加贴片吸嘴。成本约为 Voltera V-One 的 1/8。",
+  sBase:"DIY 基础版",sBaseN:"银浆制板 + 点锡膏 + 测高 + 回流（模块 1–6）",
+  sPnp:"DIY 基础版 + 贴片扩展",sPnpN:"加贴片吸嘴扩展（模块 1–7）",
+  sVol:"Voltera V-One（成品）",sVolN:"官方起价，不含运费和税费",
+  priceNote:"所有价格均为按国内常见零售渠道的参考估算（2026 年 12 月整理），未含运费；美元按 1 USD ≈ 6.71 CNY 换算。估算上下浮动约 20–30% 很正常，尤其是银浆和主板。自家已有的树莓派、摄像头、电源、PETG 耗材可以不买，实际花费会更低。",
+  ovH:"总体架构",ovP:"推荐结构是小型刚性 CoreXY 方盒，上面做磁吸快换工具座，依次装银浆 / 锡膏针筒点胶头、接触式测高探针，后期再加贴片吸嘴；平台是一块可加热到 200 °C 以上的铝板，负责银浆固化和回流焊。",
+  why1T:"为什么选方盒龙门而不是机械臂",why1:"龙门刚性好、全行程精度一致，零件全是现成的；多关节机械臂要达到同样精度成本高得多，适合后期做翻板、装壳。",
+  why2T:"点胶方式选丝杆推杆，不选气动",why2:"Hackaday 上基于 Jubilee 的银浆电路打印机项目对比过两种方式：气动（时间-压力）需要气泵，丝杆推杆则要解决打印结束后把活塞回抽到确定位置的问题。丝杆可以精确回抽，更适合防滴漏。",
+  why3T:"软件分工",why3:"Klipper 做运动、bed_mesh 高度网格和加热曲线；OpenPnP 留给后期贴片。注意 OpenPnP 官方 Wiki 说明点锡膏功能已在 2.0 中移除，所以点胶流程建议走 Klipper G 代码。",
+  bomH:"完整可采购 BOM 清单",bomP:"按模块分组。边买边勾选「已买」，下方自动统计；勾选状态会保存在本浏览器。",
+  incPnp:"计入可选的贴片扩展（模块 7）",reset:"清空勾选",
+  cScope:"当前范围估算合计",cBought:"已标记买到",cLeft:"还需采购（按估算价）",cCount:"已买项数",
+  thCk:"已买",thName:"零件名称",thSpec:"关键规格 / 型号",thQty:"数量",thUnit:"估算单价",thSub:"估算小计",thKw:"采购关键词（淘宝 / 立创 / 国际）",
+  subtotal:"小计",optional:"可选",
+  pneu:"对比方案：气动点胶。气动点胶阀 + 精密调压 + 小型气泵也能点银浆，但需要额外气源，回抽不如丝杆可控，预算通常更高，这里不计入合计。",
+  pitH:"自己攒机最容易踩的 4 个坑",refH:"可直接照抄的开源参考项目",refP:"以下链接均在 2026 年 12 月 22 日打开验证过。",
+  back:"← 返回 alreadybuild.com"}
+};
+const KEY="ab-diy-pcb-printer-bom";
+let lang = (new URLSearchParams(location.search).get("lang")) || (localStorage.getItem("ab-lang")||"").replace(/"/g,"") || ((navigator.language||"").toLowerCase().startsWith("zh") ? "zh" : "en");
+if(!T[lang]) lang="en";
+let state={bought:{},pnp:true};
+try{const s=JSON.parse(localStorage.getItem(KEY)||"null"); if(s) state=Object.assign(state,s);}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state));}catch(e){}};
+const rmb=n=>"¥"+Math.round(n).toLocaleString("en-US");
+const usd=n=>"$"+Math.round(n/FX).toLocaleString("en-US");
+const both=n=>rmb(n)+" · "+usd(n);
+const sub=i=>i.qty*i.unit;
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function render(){
+  const t=T[lang];
+  document.documentElement.lang = lang==="zh" ? "zh-Hans" : "en";
+  document.querySelectorAll("[data-t]").forEach(el=>{el.textContent=t[el.dataset.t];});
+  document.getElementById("langEn").classList.toggle("on",lang==="en");
+  document.getElementById("langZh").classList.toggle("on",lang==="zh");
+  document.getElementById("pnp").checked=state.pnp;
+  const root=document.getElementById("mods"); root.innerHTML="";
+  for(const m of MODS){
+    if(m.opt && !state.pnp) continue;
+    const its=ITEMS.filter(i=>i.mod===m.id);
+    const ms=its.reduce((s,i)=>s+sub(i),0);
+    const sec=document.createElement("div"); sec.className="mod";
+    sec.innerHTML='<div class="modhead"><h3>'+esc(lang==="zh"?m.zh:m.en)+(m.opt?'<span class="opt">'+t.optional+'</span>':'')+'</h3><span class="ms">'+t.subtotal+' '+both(ms)+'</span></div>'
+      +'<p class="modnote">'+esc(lang==="zh"?m.nz:m.ne)+'</p>'
+      +'<table><thead><tr><th>'+t.thCk+'</th><th>'+t.thName+'</th><th>'+t.thSpec+'</th><th class="n">'+t.thQty+'</th><th class="n">'+t.thUnit+'</th><th class="n">'+t.thSub+'</th><th>'+t.thKw+'</th></tr></thead><tbody>'
+      +its.map(i=>'<tr data-id="'+i.id+'" class="'+(state.bought[i.id]?'done':'')+'"><td class="ck"><input type="checkbox" aria-label="'+esc(lang==="zh"?i.zh:i.en)+'" '+(state.bought[i.id]?'checked':'')+' /></td>'
+        +'<td class="name">'+esc(lang==="zh"?i.zh:i.en)+'</td><td class="spec">'+esc(lang==="zh"?i.sz:i.se)+'</td>'
+        +'<td class="n" data-l="'+t.thQty+'">'+i.qty+'</td><td class="n" data-l="'+t.thUnit+'">'+rmb(i.unit)+'</td><td class="n" data-l="'+t.thSub+'">'+rmb(sub(i))+'</td>'
+        +'<td class="kw">'+esc(i.kz)+' / '+esc(i.ke)+'</td></tr>').join("")
+      +'</tbody></table>';
+    root.appendChild(sec);
+  }
+  root.querySelectorAll('input[type=checkbox]').forEach(cb=>cb.addEventListener("change",()=>{
+    const id=cb.closest("tr").dataset.id; state.bought[id]=cb.checked; cb.closest("tr").classList.toggle("done",cb.checked); save(); calc();
+  }));
+  document.getElementById("pit").innerHTML=PITS.map(p=>'<li><b>'+esc(lang==="zh"?p.tz:p.te)+'</b><p>'+esc(lang==="zh"?p.dz:p.de)+'</p></li>').join("");
+  document.getElementById("reflist").innerHTML=REFS.map(r=>'<li><a href="'+r.href+'" target="_blank" rel="noopener">'+esc(lang==="zh"?r.tz:r.te)+'</a> <span class="site">· '+esc(r.site)+'</span></li>').join("");
+  calc();
+}
+function calc(){
+  const scope=ITEMS.filter(i=>state.pnp||!i.opt);
+  const total=scope.reduce((s,i)=>s+sub(i),0);
+  const b=scope.filter(i=>state.bought[i.id]);
+  const bt=b.reduce((s,i)=>s+sub(i),0);
+  document.getElementById("scope").textContent=both(total);
+  document.getElementById("bought").textContent=both(bt);
+  document.getElementById("left").textContent=both(total-bt);
+  document.getElementById("count").textContent=b.length+" / "+scope.length;
+  document.getElementById("prog").style.width=(scope.length?Math.round(100*b.length/scope.length):0)+"%";
+}
+document.getElementById("pnp").addEventListener("change",e=>{state.pnp=e.target.checked; save(); render();});
+document.getElementById("reset").addEventListener("click",()=>{state.bought={}; save(); render();});
+document.getElementById("langEn").addEventListener("click",()=>{lang="en"; render();});
+document.getElementById("langZh").addEventListener("click",()=>{lang="zh"; render();});
+render();
+</script>
+</body>
+</html>

@@ -1,1 +1,6 @@
-{}
+{
+  "alreadybuild-diy-pcb-printer": {
+    "name": "Impressora de PCB de mesa DIY / dispensador / refluxo tudo-em-um (original AlreadyBuild)",
+    "tagline": "Original AlreadyBuild: prototipe PCBs na mesa sem uma Voltera V-One de US$ 3.499,99. Monte sua própria máquina que imprime trilhas com tinta de prata condutiva, dispensa pasta de solda, mede a altura da placa com sonda e cura/faz refluxo em uma mesa aquecida, por cerca de 1/8 do custo: ≈ ¥2.663 (≈ US$ 397) na versão básica, ≈ ¥3.043 (≈ US$ 454) com o bocal de pick-and-place opcional. Lista completa de materiais para compra incluída. Controlador: BTT SKR Mini E3 V3 / Octopus (STM32) + TMC2209 rodando Klipper, OpenPnP para pick-and-place."
+  }
+}

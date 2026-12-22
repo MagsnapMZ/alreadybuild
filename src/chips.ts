@@ -120,6 +120,8 @@ const PINNED_LEAD_IDS = [
   "github-twotoz-c5vrx",
   "github-mediacutlet-pocket-tank",
   "github-m-abozaid-airusb",
+  // AlreadyBuild Original flagship (2026-12-22): DIY desktop PCB printer BOM, right after the daily hot picks.
+  "alreadybuild-diy-pcb-printer",
   "github-the-shop-mitnc",
 ];
 

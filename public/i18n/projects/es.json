@@ -1,1 +1,6 @@
-{}
+{
+  "alreadybuild-diy-pcb-printer": {
+    "name": "Impresora de PCB de escritorio DIY / dispensador / refusión todo en uno (original de AlreadyBuild)",
+    "tagline": "Original de AlreadyBuild: prototipa PCB en el escritorio sin una Voltera V-One de 3.499,99 $. Construye tu propia máquina que imprime pistas con tinta de plata conductora, dispensa pasta de soldadura, sondea la altura de la placa y cura/refusiona en una cama caliente, por aproximadamente 1/8 del coste: ≈ ¥2.663 (≈ $397) en la versión básica, ≈ ¥3.043 (≈ $454) con la boquilla de pick-and-place opcional. Incluye la lista de materiales completa para comprar. Controlador: BTT SKR Mini E3 V3 / Octopus (STM32) + TMC2209 con Klipper, OpenPnP para pick-and-place."
+  }
+}

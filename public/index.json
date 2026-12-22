@@ -5,7 +5,7 @@
   "hook": "Don't burn tokens rebuilding what's already built. Check AB first.",
   "policy": "Pure redirection index. Metadata only. Always open the original URL.",
   "generated_at": "2026-12-19T12:06:53.641Z",
-  "count": 254,
+  "count": 255,
   "daily_picks": [
     "github-petoicamp-opencat-quadruped-robot",
     "github-meshtastic-firmware",
@@ -150,13 +150,13 @@
         "id": "stm32",
         "label": "STM32",
         "color": "#3B82F6",
-        "count": 10
+        "count": 11
       },
       {
         "id": "esp32",
         "label": "ESP32",
         "color": "#F97316",
-        "count": 33
+        "count": 37
       },
       {
         "id": "rp2040",
@@ -230,7 +230,7 @@
         "id": "comms-rf",
         "label": "Comms & RF",
         "label_zh": "通讯",
-        "count": 15
+        "count": 17
       },
       {
         "id": "music-audio",
@@ -254,13 +254,13 @@
         "id": "smart-home",
         "label": "Smart Home & IoT",
         "label_zh": "智能家居",
-        "count": 21
+        "count": 22
       },
       {
         "id": "tools-instruments",
         "label": "Tools & Instruments",
         "label_zh": "工具 / 仪器",
-        "count": 38
+        "count": 40
       },
       {
         "id": "displays-wearables",
@@ -272,7 +272,7 @@
         "id": "ai-vision",
         "label": "AI & Vision",
         "label_zh": "AI / 视觉",
-        "count": 30
+        "count": 31
       },
       {
         "id": "software-devtools",
@@ -12212,6 +12212,70 @@
       "mcu": "esp32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT"
+    },
+    {
+      "id": "alreadybuild-diy-pcb-printer",
+      "name": "DIY Desktop PCB Printer / Dispenser / Reflow All-in-One (AlreadyBuild Original)",
+      "tagline": "AlreadyBuild Original: solve desktop PCB prototyping without a $3,499.99 Voltera V-One. Build your own machine that prints circuits with conductive silver ink, dispenses solder paste, probes board height and cures/reflows on a heated bed, for about 1/8 the cost: ≈ ¥2,663 (≈ $397) base, ≈ ¥3,043 (≈ $454) with an optional pick-and-place nozzle. Full buyable BOM checklist included. Controller: BTT SKR Mini E3 V3 / Octopus (STM32) + TMC2209 running Klipper, OpenPnP for pick-and-place.",
+      "tagline_zh": "AlreadyBuild 原创：不用花 $3,499.99 买 Voltera V-One，也能在桌面上快速做 PCB 原型。自己组装一台机器，用导电银浆打印线路、点锡膏、探针测高，并在加热平台上固化与回流，成本约为其 1/8：基础版约 ¥2,663（约 $397），加可选贴片吸嘴约 ¥3,043（约 $454）。附完整可采购 BOM 清单。主控：BTT SKR Mini E3 V3 / Octopus（STM32）+ TMC2209，运行 Klipper，贴片用 OpenPnP。",
+      "url": "https://alreadybuild.com/projects/diy-pcb-printer/",
+      "source": "alreadybuild",
+      "domain": "Hardware",
+      "category": "3D & Fabrication",
+      "subcategory": "Printers & Motion",
+      "tags": [
+        "AlreadyBuild Original",
+        "diy pcb printer",
+        "pcb printer",
+        "conductive silver ink",
+        "solder paste dispenser",
+        "reflow",
+        "voltera",
+        "voltera v-one",
+        "bom",
+        "corexy",
+        "klipper",
+        "openpnp",
+        "STM32",
+        "BTT SKR Mini E3",
+        "TMC2209",
+        "AlreadyBuild 原创",
+        "DIY PCB 制板机",
+        "桌面 PCB 打印机",
+        "导电银浆",
+        "点锡膏",
+        "回流焊",
+        "采购清单",
+        "Printers & Motion",
+        "3D & Fabrication"
+      ],
+      "pricing": "Free Open-Source",
+      "license": "AlreadyBuild Original BOM (reference design; linked open-source references keep their own licenses)",
+      "commercial_ok": true,
+      "deliverables": [
+        "pcb_bom",
+        "docs"
+      ],
+      "stars": 0,
+      "updated_at": "2026-12-22",
+      "featured": false,
+      "hook": "AlreadyBuild Original: desktop silver-ink PCB printing, solder-paste dispensing, Z-probing and reflow at about 1/8 the cost of a Voltera V-One.",
+      "verified_at": "2026-12-22T04:10:00.000Z",
+      "source_id": "alreadybuild/diy-pcb-printer",
+      "access": "Free",
+      "commercial_product": false,
+      "source_language": "bilingual",
+      "reproducibility_status": "schematics_only",
+      "difficulty": "Hard",
+      "name_zh": "DIY 桌面 PCB 制板/点胶/回流一体机（AlreadyBuild 原创）",
+      "ab_id": "AB-#00255",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32",
+      "use_case": "tools-instruments",
+      "use_case_label": "Tools & Instruments",
+      "author": "AlreadyBuild Original"
     }
   ]
 }

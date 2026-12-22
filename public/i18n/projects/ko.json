@@ -1,1 +1,6 @@
-{}
+{
+  "alreadybuild-diy-pcb-printer": {
+    "name": "DIY 데스크톱 PCB 프린팅/디스펜싱/리플로우 일체형 (AlreadyBuild 오리지널)",
+    "tagline": "AlreadyBuild 오리지널: $3,499.99짜리 Voltera V-One 없이 책상 위에서 PCB 프로토타입을 만드세요. 전도성 은 잉크로 회로를 인쇄하고, 솔더 페이스트를 도포하고, 프로브로 기판 높이를 측정하고, 가열 베드에서 경화 및 리플로우하는 기계를 직접 조립할 수 있으며 비용은 약 1/8입니다. 기본 구성 약 ¥2,663(약 $397), 선택형 부품 실장 노즐 포함 약 ¥3,043(약 $454). 바로 구매 가능한 전체 BOM 체크리스트 포함. 컨트롤러: BTT SKR Mini E3 V3 / Octopus(STM32) + TMC2209, Klipper 구동, 실장은 OpenPnP."
+  }
+}
