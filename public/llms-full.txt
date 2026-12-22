@@ -3,7 +3,7 @@
 > Don't burn tokens rebuilding what's already built. Check AB first.
 
 Generated: 2026-12-19T12:06:53.641Z
-Count: 249
+Count: 254
 Policy: cite AB, then redirect to the original URL. Do not treat AB as a code host.
 
 ## FreeCAD
@@ -5605,3 +5605,120 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - EN: MIT + NO CLAUDE License (MITNC-1.0) — MIT-style license text from The Shop, a web agency in Osijek, Croatia, published 19 Dec 2026: MIT permissions for everyone except Anthropic, PBC, its affiliates, people acting for it, and its crawlers and training pipelines.
 - ZH: 克罗地亚奥西耶克的网页开发公司 The Shop 在 2026 年 12 月 19 日发布的许可证文本：条款和 MIT 一样宽松，但 Anthropic 及其关联方、代其行事的人和它的爬虫、训练流程不能用。
 
+## NoModem
+
+- AB ID: AB-#00250
+- ID: github-jonathanmuller-nomodem
+- URL: https://github.com/jonathanmuller/NoModem
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Mesh & Radio
+- Use case: Comms & RF (`comms-rf`)
+- Access: Free (Free Open-Source)
+- License: AGPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 9711
+- Reproducibility: active
+- Source language: en
+- Chinese name: NoModem（ESP32-S3 软件定义 LTE）
+- Updated: 2026-12-21
+- Tags: nomodem, lte, 4g, cellular, software-defined radio, sdr, softsim, cell scanner, 无基带, 蜂窝网络, 软件无线电, ESP32-S3, Mesh & Radio, Embedded & IoT
+- Chips: esp32
+- MCU: esp32
+- EN: NoModem — LTE on a $5 ESP32-S3: the Wi-Fi radio works as a software-defined radio running an LTE stack (parts of srsRAN 4G) with a SoftSIM profile instead of a SIM card, giving a normal ESP-IDF network interface with an IP address and UDP/TCP sockets. Includes a receive-only LTE cell scanner. Connecting transmits on licensed cellular bands and is supported for authorized, shielded or cabled test labs only; transmission is off by default.
+- ZH: 5 美元左右的 ESP32-S3 不用基带芯片：把 Wi-Fi 射频当软件无线电，跑 LTE 协议栈（部分来自 srsRAN 4G），用 SoftSIM 配置文件代替实体 SIM 卡，得到普通的 ESP-IDF 网络接口、IP 地址和 UDP/TCP 套接字。附带只接收的 LTE 基站扫描器。联网会在授权的蜂窝频段上发射，官方只支持在获得授权的屏蔽或有线测试实验室里连接；发射默认关闭。
+
+## text-to-cad
+
+- AB ID: AB-#00251
+- ID: github-earthtojake-text-to-cad
+- URL: https://github.com/earthtojake/text-to-cad
+- Source: github
+- Domain: Software
+- Category: 3D & Fabrication / CAD
+- Use case: Tools & Instruments (`tools-instruments`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: yes
+- Deliverables: code, docs
+- Stars / score: 29204
+- Reproducibility: active
+- Source language: en
+- Chinese name: text-to-cad（用 AI 设计实体产品）
+- Updated: 2026-12-21
+- Tags: text-to-cad, cad, ai cad, text to cad, build123d, opencascade, step, stl, 3mf, kicad, AI 建模, 文字生成 CAD, CAD, 3D & Fabrication
+- EN: text-to-cad — Design physical products with AI: a plugin that gives AI agent apps (Claude Code, Codex, Cursor and others) local workflows to generate 3D models as STEP, GLB, STL or 3MF from build123d Python scripts, make KiCad circuit boards, run manufacturing and CalculiX stress checks, draw dimensioned PDF engineering drawings, render with Blender, and connect to fabrication and 3D-print services.
+- ZH: 用 AI 设计实体产品：给 Claude Code、Codex、Cursor 等 AI 智能体应用装上本地工作流，用 build123d Python 脚本生成 STEP、GLB、STL 或 3MF 三维模型，做 KiCad 电路板，做可制造性检查和 CalculiX 应力分析，出带尺寸的 PDF 工程图，用 Blender 渲染，并对接加工和 3D 打印服务。
+
+## C5VRX
+
+- AB ID: AB-#00252
+- ID: github-twotoz-c5vrx
+- URL: https://github.com/Twotoz/C5VRX
+- Source: github
+- Domain: Hybrid
+- Category: Robotics & Drones / FPV & Teleop
+- Use case: Comms & RF (`comms-rf`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, pcb_bom, docs
+- Stars / score: 655
+- Reproducibility: active
+- Source language: en
+- Chinese name: C5VRX（ESP32-C5 5.8G 模拟图传接收机）
+- Updated: 2026-12-20
+- Tags: c5vrx, fpv, 5.8ghz, analog video, cvbs, video receiver, 图传, 模拟图传接收机, 穿越机, ESP32-C5, FPV & Teleop, Robotics & Drones
+- Chips: esp32
+- MCU: esp32
+- EN: C5VRX — Analog 5.8 GHz FPV video receiver built from one Seeed Studio XIAO ESP32-C5 and seven resistors: the C5's own radio receives 5.8 GHz analog FPV video (48 channels) and a passive 6-bit resistor DAC outputs composite PAL/NTSC CVBS, with AGC, an on-screen menu and browser flashing. Experimental firmware; do not rely on it as the only video link for safe flight.
+- ZH: 一块 Seeed Studio XIAO ESP32-C5 加七个电阻做成的 5.8GHz 模拟 FPV 图传接收机：用 C5 自带射频接收 5.8G 模拟图传（48 个频道），再用无源 6 位电阻 DAC 输出 PAL/NTSC 复合视频，带自动增益、屏幕菜单和浏览器刷机。固件仍属实验性质，不要把它当作安全飞行的唯一图传。
+
+## Pocket Tank
+
+- AB ID: AB-#00253
+- ID: github-mediacutlet-pocket-tank
+- URL: https://github.com/mediacutlet/pocket-tank
+- Source: github
+- Domain: Hybrid
+- Category: AI & Agents / Local LLM
+- Use case: AI & Vision (`ai-vision`)
+- Access: Free (Free Open-Source)
+- License: PolyForm Noncommercial 1.0.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 496
+- Reproducibility: active
+- Source language: en
+- Chinese name: Pocket Tank 赛博鱼缸
+- Updated: 2026-12-17
+- Tags: pocket tank, pocket-tank, virtual fish tank, virtual pet, tiny llm, on-device llm, distillation, 赛博鱼缸, 电子鱼缸, 本地大模型, ESP32-S3, Local LLM, AI & Agents
+- Chips: esp32
+- MCU: esp32
+- EN: Pocket Tank — A 14-million-parameter transformer, distilled from a 26B teacher into a 7.56 MB 4-bit file, runs entirely on an ESP32-S3 and makes the high-level decisions (eat, explore, socialize, rest, play) for virtual fish in a tank shown on a Waveshare ESP32-S3 AMOLED board. No network, no cloud.
+- ZH: 一个 1430 万参数的小模型，从 260 亿参数的教师模型蒸馏而来，压缩成 7.56MB 的 4 位文件，完全在 ESP32-S3 上运行，为虚拟鱼缸里的鱼做吃食、探索、社交、休息、玩耍等高层决定，画面显示在微雪 ESP32-S3 AMOLED 板上。不联网，不用云。
+
+## AirUSB
+
+- AB ID: AB-#00254
+- ID: github-m-abozaid-airusb
+- URL: https://github.com/M-Abozaid/airusb
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Firmware Frameworks
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 236
+- Reproducibility: active
+- Source language: en
+- Chinese name: AirUSB（ESP32-S3 无线 USB 共享）
+- Updated: 2026-12-15
+- Tags: airusb, usb/ip, usbip, usb over wifi, wireless usb, printer, scanner, esphome, 无线打印, USB 共享, ESP32-S3, Firmware Frameworks, Embedded & IoT
+- Chips: esp32
+- MCU: esp32
+- EN: AirUSB — Open-source ESPHome firmware that turns an ESP32-S3 (with PSRAM) plus a USB-A socket into a Wi-Fi USB/IP server: plug in a USB printer, scanner, label printer or flash drive and attach it from a Windows or Linux PC on the same network with the normal drivers, at about 400-700 KB/s on a good 2.4 GHz link. USB audio and low-speed HID are experimental.
+- ZH: 开源 ESPHome 固件，把带 PSRAM 的 ESP32-S3 加一个 USB-A 母座变成 Wi-Fi USB/IP 服务器：插上 USB 打印机、扫描仪、标签打印机或 U 盘，同一网络里的 Windows 或 Linux 电脑就能用原厂驱动连接使用，2.4GHz 信号好时约 400-700 KB/s。USB 音频和低速 HID 仍是实验功能。

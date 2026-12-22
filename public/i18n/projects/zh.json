@@ -994,5 +994,25 @@
   "github-the-shop-mitnc": {
     "name": "MITNC-1.0（MIT + 不用 Claude 许可证）",
     "tagline": "克罗地亚奥西耶克的网页开发公司 The Shop 在 2026 年 12 月 19 日发布的许可证文本：条款和 MIT 一样宽松，但 Anthropic 及其关联方、代其行事的人和它的爬虫、训练流程不能用。"
+  },
+  "github-jonathanmuller-nomodem": {
+    "name": "NoModem（ESP32-S3 软件定义 LTE）",
+    "tagline": "5 美元左右的 ESP32-S3 不用基带芯片：把 Wi-Fi 射频当软件无线电，跑 LTE 协议栈（部分来自 srsRAN 4G），用 SoftSIM 配置文件代替实体 SIM 卡，得到普通的 ESP-IDF 网络接口、IP 地址和 UDP/TCP 套接字。附带只接收的 LTE 基站扫描器。联网会在授权的蜂窝频段上发射，官方只支持在获得授权的屏蔽或有线测试实验室里连接；发射默认关闭。"
+  },
+  "github-earthtojake-text-to-cad": {
+    "name": "text-to-cad（用 AI 设计实体产品）",
+    "tagline": "用 AI 设计实体产品：给 Claude Code、Codex、Cursor 等 AI 智能体应用装上本地工作流，用 build123d Python 脚本生成 STEP、GLB、STL 或 3MF 三维模型，做 KiCad 电路板，做可制造性检查和 CalculiX 应力分析，出带尺寸的 PDF 工程图，用 Blender 渲染，并对接加工和 3D 打印服务。"
+  },
+  "github-twotoz-c5vrx": {
+    "name": "C5VRX（ESP32-C5 5.8G 模拟图传接收机）",
+    "tagline": "一块 Seeed Studio XIAO ESP32-C5 加七个电阻做成的 5.8GHz 模拟 FPV 图传接收机：用 C5 自带射频接收 5.8G 模拟图传（48 个频道），再用无源 6 位电阻 DAC 输出 PAL/NTSC 复合视频，带自动增益、屏幕菜单和浏览器刷机。固件仍属实验性质，不要把它当作安全飞行的唯一图传。"
+  },
+  "github-mediacutlet-pocket-tank": {
+    "name": "Pocket Tank 赛博鱼缸",
+    "tagline": "一个 1430 万参数的小模型，从 260 亿参数的教师模型蒸馏而来，压缩成 7.56MB 的 4 位文件，完全在 ESP32-S3 上运行，为虚拟鱼缸里的鱼做吃食、探索、社交、休息、玩耍等高层决定，画面显示在微雪 ESP32-S3 AMOLED 板上。不联网，不用云。"
+  },
+  "github-m-abozaid-airusb": {
+    "name": "AirUSB（ESP32-S3 无线 USB 共享）",
+    "tagline": "开源 ESPHome 固件，把带 PSRAM 的 ESP32-S3 加一个 USB-A 母座变成 Wi-Fi USB/IP 服务器：插上 USB 打印机、扫描仪、标签打印机或 U 盘，同一网络里的 Windows 或 Linux 电脑就能用原厂驱动连接使用，2.4GHz 信号好时约 400-700 KB/s。USB 音频和低速 HID 仍是实验功能。"
   }
 }

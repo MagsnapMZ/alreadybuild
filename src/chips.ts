@@ -113,7 +113,15 @@ export function projectHasChip(project: Project, chip: string) {
   return (project.chips || []).includes(chip) || project.mcu === chip;
 }
 
-const PINNED_LEAD_ID = "github-the-shop-mitnc";
+// Pinned lead cards (2026-12-22 daily hot picks, hottest first), then MITNC-1.0.
+const PINNED_LEAD_IDS = [
+  "github-earthtojake-text-to-cad",
+  "github-jonathanmuller-nomodem",
+  "github-twotoz-c5vrx",
+  "github-mediacutlet-pocket-tank",
+  "github-m-abozaid-airusb",
+  "github-the-shop-mitnc",
+];
 
 export function showcaseChipOrder(projects: Project[]) {
   const buckets = new Map<string, Project[]>();
@@ -145,7 +153,9 @@ export function showcaseChipOrder(projects: Project[]) {
   }
   const ordered = [...mixed, ...rest];
   // Pinned lead card (2026-12-22, Max): MITNC-1.0 shows first on the homepage.
-  const pinned = ordered.findIndex((project) => project.id === PINNED_LEAD_ID);
-  if (pinned > 0) ordered.unshift(...ordered.splice(pinned, 1));
-  return ordered;
+  const lead = PINNED_LEAD_IDS.map((id) => ordered.find((project) => project.id === id)).filter(
+    (project): project is Project => Boolean(project),
+  );
+  const leadIds = new Set(lead.map((project) => project.id));
+  return [...lead, ...ordered.filter((project) => !leadIds.has(project.id))];
 }

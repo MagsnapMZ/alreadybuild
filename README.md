@@ -67,7 +67,7 @@ AI endpoints:
 - **Hybrid** — projects that ship both hardware and software
 - **Commercial / Paid** — products and tools a builder should know already exist
 
-Indexed entries: **249** · Generated: 2026-12-19T12:06:53.641Z
+Indexed entries: **254** · Generated: 2026-12-19T12:06:53.641Z
 
 ## Daily Picks
 
@@ -260,6 +260,7 @@ Indexed entries: **249** · Generated: 2026-12-19T12:06:53.641Z
 | [Onshape](https://www.onshape.com/) | Cloud-native CAD and PDM platform for mechanical design teams. | Freemium | verified_build | Proprietary | 0 | official |
 | [Rhino](https://www.rhino3d.com/) | NURBS 3D modeler used in industrial design, jewelry, and architecture. | Paid | verified_build | Proprietary | 0 | official |
 | [SketchUp](https://www.sketchup.com/) | 3D modeling tool widely used for architecture, interiors, and fabrication. | Freemium | verified_build | Proprietary | 0 | official |
+| [text-to-cad](https://github.com/earthtojake/text-to-cad) | Design physical products with AI: a plugin that gives AI agent apps (Claude Code, Codex, Cursor and others) local workflows to generate 3D models as STEP, GLB, STL or 3MF from build123d Python scripts, make KiCad circuit boards, run manufacturing and CalculiX stress checks, draw dimensioned PDF engineering drawings, render with Blender, and connect to fabrication and 3D-print services. | Free | active | MIT | 29204 | github |
 
 #### Optics & Wearables / 光学与可穿戴
 
@@ -344,6 +345,7 @@ Indexed entries: **249** · Generated: 2026-12-19T12:06:53.641Z
 | [VR Motion-Controlled Robot Arm](https://oshwhub.com/tamakokirto/vr-somatosensory-robotic-arm) | Six-axis arm driven by an IMU motion controller inspired by industrial teleoperation demos. | Free | schematics_only | GPL-3.0 | 176 | oshwhub |
 | [Low-Cost Open Quadruped Explorer](https://oshwhub.com/reversed/explore-the-quadruped-robot) | Low-cost open quadruped that combines embedded control, wireless links, and bio-inspired walking. | Free | schematics_only | GPL-3.0 | 164 | oshwhub |
 | [STC Quadruped Robot](https://oshwhub.com/affinia/si-zu-ji-qi-ren-affinia) | STC8 quadruped that drives eight servos through a PCA9685 for walking, waving, lights, and simple shows. | Free | schematics_only | GPL-3.0 | 140 | oshwhub |
+| [C5VRX](https://github.com/Twotoz/C5VRX) | Analog 5.8 GHz FPV video receiver built from one Seeed Studio XIAO ESP32-C5 and seven resistors: the C5's own radio receives 5.8 GHz analog FPV video (48 channels) and a passive 6-bit resistor DAC outputs composite PAL/NTSC CVBS, with AGC, an on-screen menu and browser flashing. Experimental firmware; do not rely on it as the only video link for safe flight. | Free | active | GPL-3.0 | 655 | github |
 
 #### AI & Agents / AI与智能体
 
@@ -351,6 +353,7 @@ Indexed entries: **249** · Generated: 2026-12-19T12:06:53.641Z
 | --- | --- | --- | --- | --- | ---: | --- |
 | [IoT Smart-Home Monitor and Control System](https://oshwhub.com/edcullen/SMART_HOME) | STM32 smart-home monitor that uploads sensor data through ESP8266 and supports remote app plus local voice control. | Free | schematics_only | CC0-1.0 | 389 | oshwhub |
 | [Offline AI Voice Night Light](https://oshwhub.com/course-examples/zhi-neng-jia-ju-zhi-nengai-yu-yin-xiao-ye-deng) | Smart night light built around the Chipintelli C1122 offline voice module for local spoken control. | Free | schematics_only | GPL-3.0 | 373 | oshwhub |
+| [Pocket Tank](https://github.com/mediacutlet/pocket-tank) | A 14-million-parameter transformer, distilled from a 26B teacher into a 7.56 MB 4-bit file, runs entirely on an ESP32-S3 and makes the high-level decisions (eat, explore, socialize, rest, play) for virtual fish in a tank shown on a Waveshare ESP32-S3 AMOLED board. No network, no cloud. | Free | active | PolyForm Noncommercial 1.0.0 | 496 | github |
 
 #### Audio & Synth / 音频与合成器
 
@@ -397,6 +400,8 @@ Indexed entries: **249** · Generated: 2026-12-19T12:06:53.641Z
 | [ESP32 Digital Bench Power Supply](https://oshwhub.com/FJ956391150/esp32-shuo-kong-dian-yuan) | Portable ESP32 programmable supply with 2.5–50 V / 0–8 A output and USB-C PD input. | Free | schematics_only | CC-BY 3.0 | 437 | oshwhub |
 | [ESP32 LoRa / Wi-Fi / Bluetooth Remote](https://oshwhub.com/bhwj/esp32-yao-kong) | ESP32 remote that controls DIY robots and cars over LoRa, Wi-Fi, or Bluetooth. | Free | schematics_only | CC0-1.0 | 431 | oshwhub |
 | [ESP32 3D Printing Pen](https://oshwhub.com/TXdodo/406ab6851e9b4259a4a71824e5da5786) | Handheld 3D printing pen with ESP32 control, 50–220°C heat range, and USB-C or DC power. | Free | schematics_only | GPL-3.0 | 224 | oshwhub |
+| [NoModem](https://github.com/jonathanmuller/NoModem) | LTE on a $5 ESP32-S3: the Wi-Fi radio works as a software-defined radio running an LTE stack (parts of srsRAN 4G) with a SoftSIM profile instead of a SIM card, giving a normal ESP-IDF network interface with an IP address and UDP/TCP sockets. Includes a receive-only LTE cell scanner. Connecting transmits on licensed cellular bands and is supported for authorized, shielded or cabled test labs only; transmission is off by default. | Free | active | AGPL-3.0 | 9711 | github |
+| [AirUSB](https://github.com/M-Abozaid/airusb) | Open-source ESPHome firmware that turns an ESP32-S3 (with PSRAM) plus a USB-A socket into a Wi-Fi USB/IP server: plug in a USB printer, scanner, label printer or flash drive and attach it from a Windows or Linux PC on the same network with the normal drivers, at about 400-700 KB/s on a good 2.4 GHz link. USB audio and low-speed HID are experimental. | Free | active | GPL-3.0 | 236 | github |
 
 #### Developer Tools / 开发者工具
 
