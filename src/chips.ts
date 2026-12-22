@@ -113,6 +113,8 @@ export function projectHasChip(project: Project, chip: string) {
   return (project.chips || []).includes(chip) || project.mcu === chip;
 }
 
+const PINNED_LEAD_ID = "github-the-shop-mitnc";
+
 export function showcaseChipOrder(projects: Project[]) {
   const buckets = new Map<string, Project[]>();
   const rest: Project[] = [];
@@ -141,5 +143,9 @@ export function showcaseChipOrder(projects: Project[]) {
       added = true;
     }
   }
-  return [...mixed, ...rest];
+  const ordered = [...mixed, ...rest];
+  // Pinned lead card (2026-12-22, Max): MITNC-1.0 shows first on the homepage.
+  const pinned = ordered.findIndex((project) => project.id === PINNED_LEAD_ID);
+  if (pinned > 0) ordered.unshift(...ordered.splice(pinned, 1));
+  return ordered;
 }
