@@ -160,7 +160,14 @@
     "seeProject": "See project",
     "rebuildBadge": "Est. rebuild: ~{tokens} tokens (~{usd}) · FREE",
     "rebuildTotal": "~{tokens} tokens of build work indexed · 100% Free",
-    "rebuildHint": "Estimate only: rough AI tokens (and blended USD at ~$15 per 1M tokens) to design, code, debug and verify this from scratch. Free on AlreadyBuild."
+    "rebuildHint": "Estimate only: rough AI tokens (and blended USD at ~$15 per 1M tokens) to design, code, debug and verify this from scratch. Free on AlreadyBuild.",
+    "pricePollTitle": "How much would you pay?",
+    "pricePollHint": "Vote to see results",
+    "pricePollTotal": "{total} votes",
+    "priceTier20": "$20 — buy now",
+    "priceTier40": "$40 — maybe",
+    "priceTier80": "$80 — too much",
+    "priceTier0": "Won't buy"
   },
   "zh": {
     "navIndex": "项目库",
@@ -323,7 +330,14 @@
     "seeProject": "见原项目",
     "rebuildBadge": "估重做 ~{tokens} tokens (~{usd}) · 免费",
     "rebuildTotal": "已收录约 {tokens} tokens 的重做工作量 · 100% 免费",
-    "rebuildHint": "仅为估算：从零设计、编码、调试并验证该项目大约需要的 AI token 数（按每 100 万 token 约 $15 折算美元）。在 AlreadyBuild 免费。"
+    "rebuildHint": "仅为估算：从零设计、编码、调试并验证该项目大约需要的 AI token 数（按每 100 万 token 约 $15 折算美元）。在 AlreadyBuild 免费。",
+    "pricePollTitle": "多少钱你愿意买？",
+    "pricePollHint": "投票看结果",
+    "pricePollTotal": "共 {total} 票",
+    "priceTier20": "$20 立刻买",
+    "priceTier40": "$40 考虑",
+    "priceTier80": "$80 太贵",
+    "priceTier0": "不买，白嫖"
   },
   "fr": {
     "navIndex": "Index",
@@ -486,7 +500,14 @@
     "seeProject": "Voir le projet",
     "rebuildBadge": "Estim. ~{tokens} tokens (~{usd}) · GRATUIT",
     "rebuildTotal": "~{tokens} tokens de travail de création indexés · 100 % gratuit",
-    "rebuildHint": "Estimation seulement : tokens IA approximatifs (et USD à ~15 $ par million de tokens) pour concevoir, coder, déboguer et vérifier ceci de zéro. Gratuit sur AlreadyBuild."
+    "rebuildHint": "Estimation seulement : tokens IA approximatifs (et USD à ~15 $ par million de tokens) pour concevoir, coder, déboguer et vérifier ceci de zéro. Gratuit sur AlreadyBuild.",
+    "pricePollTitle": "How much would you pay?",
+    "pricePollHint": "Vote to see results",
+    "pricePollTotal": "{total} votes",
+    "priceTier20": "$20 — buy now",
+    "priceTier40": "$40 — maybe",
+    "priceTier80": "$80 — too much",
+    "priceTier0": "Won't buy"
   },
   "ru": {
     "navIndex": "Каталог",
@@ -649,7 +670,14 @@
     "seeProject": "См. проект",
     "rebuildBadge": "Оценка ~{tokens} токенов (~{usd}) · БЕСПЛАТНО",
     "rebuildTotal": "~{tokens} токенов работы по созданию в индексе · 100% бесплатно",
-    "rebuildHint": "Только оценка: примерное число токенов ИИ (и USD из расчёта ~$15 за 1 млн токенов), чтобы спроектировать, написать, отладить и проверить это с нуля. Бесплатно на AlreadyBuild."
+    "rebuildHint": "Только оценка: примерное число токенов ИИ (и USD из расчёта ~$15 за 1 млн токенов), чтобы спроектировать, написать, отладить и проверить это с нуля. Бесплатно на AlreadyBuild.",
+    "pricePollTitle": "How much would you pay?",
+    "pricePollHint": "Vote to see results",
+    "pricePollTotal": "{total} votes",
+    "priceTier20": "$20 — buy now",
+    "priceTier40": "$40 — maybe",
+    "priceTier80": "$80 — too much",
+    "priceTier0": "Won't buy"
   },
   "ja": {
     "navIndex": "プロジェクト一覧",
@@ -812,7 +840,14 @@
     "seeProject": "プロジェクト参照",
     "rebuildBadge": "再構築目安 ~{tokens} tokens (~{usd}) · 無料",
     "rebuildTotal": "収録済みの構築作業 約{tokens} tokens · 100% 無料",
-    "rebuildHint": "あくまで目安です。ゼロから設計・実装・デバッグ・検証するのに必要な AI トークン数（100 万トークンあたり約 $15 で換算）の概算です。AlreadyBuild では無料。"
+    "rebuildHint": "あくまで目安です。ゼロから設計・実装・デバッグ・検証するのに必要な AI トークン数（100 万トークンあたり約 $15 で換算）の概算です。AlreadyBuild では無料。",
+    "pricePollTitle": "How much would you pay?",
+    "pricePollHint": "Vote to see results",
+    "pricePollTotal": "{total} votes",
+    "priceTier20": "$20 — buy now",
+    "priceTier40": "$40 — maybe",
+    "priceTier80": "$80 — too much",
+    "priceTier0": "Won't buy"
   },
   "es": {
     "navIndex": "Índice",
@@ -975,7 +1010,14 @@
     "seeProject": "Ver proyecto",
     "rebuildBadge": "Est. ~{tokens} tokens (~{usd}) · GRATIS",
     "rebuildTotal": "~{tokens} tokens de trabajo de construcción indexados · 100 % gratis",
-    "rebuildHint": "Solo una estimación: tokens de IA aproximados (y USD a ~$15 por millón de tokens) para diseñar, programar, depurar y verificar esto desde cero. Gratis en AlreadyBuild."
+    "rebuildHint": "Solo una estimación: tokens de IA aproximados (y USD a ~$15 por millón de tokens) para diseñar, programar, depurar y verificar esto desde cero. Gratis en AlreadyBuild.",
+    "pricePollTitle": "How much would you pay?",
+    "pricePollHint": "Vote to see results",
+    "pricePollTotal": "{total} votes",
+    "priceTier20": "$20 — buy now",
+    "priceTier40": "$40 — maybe",
+    "priceTier80": "$80 — too much",
+    "priceTier0": "Won't buy"
   },
   "de": {
     "navIndex": "Index",
@@ -1138,7 +1180,14 @@
     "seeProject": "Siehe Projekt",
     "rebuildBadge": "Geschätzt ~{tokens} Tokens (~{usd}) · KOSTENLOS",
     "rebuildTotal": "~{tokens} Tokens an Bauarbeit indexiert · 100 % kostenlos",
-    "rebuildHint": "Nur eine Schätzung: ungefähre KI-Tokens (und USD bei ~15 $ pro 1 Mio. Tokens), um dies von Grund auf zu entwerfen, zu programmieren, zu debuggen und zu prüfen. Kostenlos auf AlreadyBuild."
+    "rebuildHint": "Nur eine Schätzung: ungefähre KI-Tokens (und USD bei ~15 $ pro 1 Mio. Tokens), um dies von Grund auf zu entwerfen, zu programmieren, zu debuggen und zu prüfen. Kostenlos auf AlreadyBuild.",
+    "pricePollTitle": "How much would you pay?",
+    "pricePollHint": "Vote to see results",
+    "pricePollTotal": "{total} votes",
+    "priceTier20": "$20 — buy now",
+    "priceTier40": "$40 — maybe",
+    "priceTier80": "$80 — too much",
+    "priceTier0": "Won't buy"
   },
   "ko": {
     "navIndex": "프로젝트 목록",
@@ -1301,7 +1350,14 @@
     "seeProject": "프로젝트 참조",
     "rebuildBadge": "재구축 추정 ~{tokens} tokens (~{usd}) · 무료",
     "rebuildTotal": "색인된 구축 작업 약 {tokens} tokens · 100% 무료",
-    "rebuildHint": "추정치입니다. 처음부터 설계, 코딩, 디버깅, 검증하는 데 드는 AI 토큰 수(100만 토큰당 약 $15 기준 USD)의 대략적인 값입니다. AlreadyBuild에서는 무료입니다."
+    "rebuildHint": "추정치입니다. 처음부터 설계, 코딩, 디버깅, 검증하는 데 드는 AI 토큰 수(100만 토큰당 약 $15 기준 USD)의 대략적인 값입니다. AlreadyBuild에서는 무료입니다.",
+    "pricePollTitle": "How much would you pay?",
+    "pricePollHint": "Vote to see results",
+    "pricePollTotal": "{total} votes",
+    "priceTier20": "$20 — buy now",
+    "priceTier40": "$40 — maybe",
+    "priceTier80": "$80 — too much",
+    "priceTier0": "Won't buy"
   },
   "pt": {
     "navIndex": "Índice",
@@ -1464,6 +1520,13 @@
     "seeProject": "Ver projeto",
     "rebuildBadge": "Est. ~{tokens} tokens (~{usd}) · GRÁTIS",
     "rebuildTotal": "~{tokens} tokens de trabalho de construção indexados · 100% grátis",
-    "rebuildHint": "Apenas uma estimativa: tokens de IA aproximados (e USD a ~$15 por milhão de tokens) para projetar, programar, depurar e verificar isto do zero. Grátis no AlreadyBuild."
+    "rebuildHint": "Apenas uma estimativa: tokens de IA aproximados (e USD a ~$15 por milhão de tokens) para projetar, programar, depurar e verificar isto do zero. Grátis no AlreadyBuild.",
+    "pricePollTitle": "How much would you pay?",
+    "pricePollHint": "Vote to see results",
+    "pricePollTotal": "{total} votes",
+    "priceTier20": "$20 — buy now",
+    "priceTier40": "$40 — maybe",
+    "priceTier80": "$80 — too much",
+    "priceTier0": "Won't buy"
   }
 }

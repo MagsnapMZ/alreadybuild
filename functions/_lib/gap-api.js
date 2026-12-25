@@ -5,6 +5,7 @@ import {
   parseStampId,
   publicStamp,
 } from "./stamp.js";
+import { handlePriceVotes } from "./price-votes.js";
 
 const RATE_LIMIT = 20;
 const WINDOW_MS = 60_000;
@@ -178,6 +179,8 @@ function aggregateZeroHits(logs) {
 }
 
 export async function handleGapApi(request, env = {}, seed = { wishes: [], zero_hit_queries: [] }) {
+  const priceVotes = await handlePriceVotes(request, env);
+  if (priceVotes) return priceVotes;
   const url = new URL(request.url);
   const path = url.pathname.replace(/\/$/, "") || "/";
   const loaded = await loadState(env, seed);

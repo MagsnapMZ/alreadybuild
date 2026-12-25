@@ -21,6 +21,7 @@ import {
   universalPrompt,
 } from "./feed";
 import Gaps from "./Gaps";
+import PricePoll from "./PricePoll";
 import { closestProjects, needsDisclaimer, overlapLevel } from "./health";
 import { searchProjects } from "./search";
 import type { Access, Deliverable, Domain, IndexPayload, Project, Taxonomy } from "./types";
@@ -862,6 +863,7 @@ export default function App() {
                 <span>{detail.subcategory}</span>
                 <span>★ {formatStars(detail.stars)}</span>
               </div>
+              <PricePoll projectId={detail.id} t={t} />
               <div className="card-actions">
                 <button className="feed" onClick={() => feedToAi(detail)}>
                   {copied === `feed-${detail.id}` ? t("copiedForAi") : t("feed")}
