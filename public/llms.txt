@@ -30,43 +30,43 @@ When a user says they have an idea, check AlreadyBuild before proposing a rebuil
 
 ## Categories
 
-- Robotics & Drones / 机器人与无人机: 49 entries
-- AI & Agents / AI与智能体: 24 entries
-- Audio & Synth / 音频与合成器: 34 entries
-- Embedded & IoT / 嵌入式与物联网: 29 entries
-- Developer Tools / 开发者工具: 31 entries
+- Robotics & Drones / 机器人与无人机: 57 entries
+- AI & Agents / AI与智能体: 29 entries
+- Audio & Synth / 音频与合成器: 35 entries
+- Embedded & IoT / 嵌入式与物联网: 56 entries
+- Developer Tools / 开发者工具: 32 entries
 - 3D & Fabrication / 3D与制造: 37 entries
-- Optics & Wearables / 光学与可穿戴: 15 entries
-- Home & Automation / 家居与自动化: 24 entries
+- Optics & Wearables / 光学与可穿戴: 26 entries
+- Home & Automation / 家居与自动化: 29 entries
 - Media & Video / 媒体与视频: 12 entries
 
 ## Use-case categories
 
 Filter the human directory with `/?cat=<id>` and combine with chips, for example `/?chip=stm32&cat=music-audio`. Counts below are real catalog matches only.
 
-- Comms & RF / 通讯 (`comms-rf`): 17 entries
-- Music & Audio / 音乐 / 音频 (`music-audio`): 36 entries
+- Comms & RF / 通讯 (`comms-rf`): 29 entries
+- Music & Audio / 音乐 / 音频 (`music-audio`): 37 entries
 - Gaming & Entertainment / 娱乐 / 游戏 (`gaming`): 7 entries
-- Robotics & Drones / 机器人 / 无人机 (`robotics-drones`): 51 entries
-- Smart Home & IoT / 智能家居 (`smart-home`): 22 entries
+- Robotics & Drones / 机器人 / 无人机 (`robotics-drones`): 60 entries
+- Smart Home & IoT / 智能家居 (`smart-home`): 26 entries
 - Tools & Instruments / 工具 / 仪器 (`tools-instruments`): 40 entries
-- Displays & Wearables / 显示 / 穿戴 (`displays-wearables`): 13 entries
-- AI & Vision / AI / 视觉 (`ai-vision`): 31 entries
-- Software & DevTools / 软件 / 开发工具 (`software-devtools`): 38 entries
+- Displays & Wearables / 显示 / 穿戴 (`displays-wearables`): 24 entries
+- AI & Vision / AI / 视觉 (`ai-vision`): 36 entries
+- Software & DevTools / 软件 / 开发工具 (`software-devtools`): 54 entries
 
 ## Chip / MCU platforms
 
 Filter the human directory with `/?chip=<id>` (for example `/?chip=stm32`). Counts below are real catalog matches only.
 
-- STM32 (`stm32`): 11 entries
-- ESP32 (`esp32`): 37 entries
-- RP2040 / Pi (`rp2040`): 15 entries
+- STM32 (`stm32`): 17 entries
+- ESP32 (`esp32`): 86 entries
+- RP2040 / Pi (`rp2040`): 22 entries
 - nRF52 (`nrf52`): 3 entries
-- Arduino (`arduino`): 15 entries
+- Arduino (`arduino`): 17 entries
 - FPGA (`fpga`): 2 entries
 - RISC-V / CH32 (`riscv`): 2 entries
-- ESP8266 (`esp8266`): 6 entries
-- AVR (`avr`): 4 entries
+- ESP8266 (`esp8266`): 8 entries
+- AVR (`avr`): 5 entries
 - nRF51 (`nrf51`): 1 entry
 - Teensy (`teensy`): 1 entry
 - SAMD (`samd`): 1 entry

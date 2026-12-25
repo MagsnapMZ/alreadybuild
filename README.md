@@ -67,7 +67,7 @@ AI endpoints:
 - **Hybrid** — projects that ship both hardware and software
 - **Commercial / Paid** — products and tools a builder should know already exist
 
-Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
+Indexed entries: **313** · Generated: 2026-12-25T00:32:00.000Z
 
 ## Daily Picks
 
@@ -83,24 +83,48 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
+| [Dummy-Robot](https://github.com/peng-zhihui/Dummy-Robot) | Ultra-compact six-axis desktop robot arm by peng-zhihui, STM32 based. | Free | active | See original source | 15900 | github |
+| [ElectronBot](https://github.com/peng-zhihui/ElectronBot) | Desktop mini robot by peng-zhihui with expressive display face. | Free | active | See original source | 9639 | github |
+| [ESP-Drone](https://github.com/espressif/esp-drone) | ESP32 Wi-Fi mini quadcopter drone by Espressif. | Free | active | See original source | 2706 | github |
 | [OpenSimpleLidar](https://github.com/iliasam/OpenSimpleLidar) | Open-source scanning laser rangefinder that measures distance by laser triangulation, driven by an STM32F030, and can feed Hector SLAM for robot navigation. | Free | verified_build | MIT | 2585 | github |
+| [Stack-chan](https://github.com/stack-chan/stack-chan) | M5Stack-based desktop robot that moves and talks. | Free | active | See original source | 1972 | github |
+| [StackChan (M5Stack版)](https://github.com/m5stack/StackChan) | M5Stack official AI desktop robot, buyable ready-made. | Free | active | See original source | 1690 | github |
+| [tiny-engineer](https://github.com/jamro/tiny-engineer) | 3D-printed desktop robot that acts out AI coding status. | Free | active | See original source | 1334 | github |
 | [3D LiDAR Scanner (single-motor spiral)](https://github.com/selaka-deemantha/3D_LIDAR_Scanner) | Low-cost DIY 3D LiDAR scanner: a TF Mini-S laser module on a cylindrical cam driven by one stepper motor and an ATmega328P produces spiral 3D point clouds. | Free | verified_build | See project | 1 | github |
 | [Boston Dynamics Spot](https://www.bostondynamics.com/products/spot) | Commercial agile mobile robot for inspection, mapping, and research. | Paid | verified_build | Proprietary | 0 | official |
 | [DJI](https://www.dji.com/) | Consumer and professional drones, gimbals, and aerial imaging systems. | Paid | verified_build | Proprietary | 0 | official |
+| [Domino四足机器人狗](https://www.hackster.io/news/unleashing-an-esp32-powered-quadruped-efdd946d4300) | ESP32 quadruped robot dog with desktop calibration software. | Free | active | See original source | 0 | official |
 | [Unitree Go2](https://www.unitree.com/go2) | Buyable quadruped robot dog with onboard sensing and developer access. | Paid | verified_build | Proprietary | 0 | official |
+
+#### AI & Agents / AI与智能体
+
+| Project | Summary | Access | Status | License | Stars | Source |
+| --- | --- | --- | --- | --- | ---: | --- |
+| [Proton AI Core Vision+](https://hackaday.io/project/206475-proton-ai-core-vision/details) | ESP32-S3 vision coprocessor giving RP2040/STM32 eyes. | Free | active | See original source | 0 | hackaday |
 
 #### Audio & Synth / 音频与合成器
 
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
+| [CoyoPedal](https://github.com/dashersw/coyopedal) | ESP32-S3 guitar amp/effects pedal running NAM models. | Free | active | See original source | 333 | github |
 | [Elektron](https://www.elektron.se/) | Hardware grooveboxes, synthesizers, and sequencers for electronic music. | Paid | verified_build | Proprietary | 0 | official |
 
 #### Embedded & IoT / 嵌入式与物联网
 
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
+| [PLFM_RADAR / AERIS-10](https://github.com/NawfalMotii79/PLFM_RADAR) | Open-source 10.5 GHz phased-array radar (AERIS-10), 3 km and 20 km versions. | Free | active | See original source | 27734 | github |
+| [Cheap Yellow Display CYD](https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display) | The Cheap Yellow Display: low-cost ESP32 touchscreen board and its community projects. | Free | active | See original source | 4718 | github |
+| [FlopperZiro](https://github.com/lraton/FlopperZiro) | Cheapest DIY Flipper Zero clone. | Free | active | See original source | 2146 | github |
+| [TOTEM键盘](https://github.com/GEIGEIGEIST/TOTEM) | 38-key split keyboard with XIAO RP2040 / BLE. | Free | active | See original source | 2107 | github |
+| [Peak](https://github.com/peng-zhihui/Peak) | Mini mobile terminal kit by peng-zhihui. | Free | active | See original source | 1850 | github |
+| [Bitaxe](https://github.com/skot/bitaxe) | Open-source single-chip Bitcoin miner with ESP32-S3 controller. | Free | active | See original source | 1382 | github |
 | [3D Printer Filament Dryer](https://oshwhub.com/double_mumu/3d-printing-consumables-drying-b) | Heated filament dry box with live temperature and humidity readout, 45–70°C range, and 0–72 hour timers. | Free | archived | CC BY-NC-SA 3.0 | 270 | oshwhub |
+| [AstroNav Nano](https://github.com/YoupSpace/AstroNav-Nano) | RP2350A model-rocket flight recorder. | Free | active | See original source | 23 | github |
 | [Arduino](https://store.arduino.cc/) | Official Arduino boards, kits, and education hardware storefront. | Paid Kit | verified_build | See project | 0 | official |
+| [LilyGO T-Deck / Plus](https://atomiccreations.co/blogs/news/pocket-computers) | BlackBerry-style keyboard + trackball LoRa handheld, Meshtastic favorite. | Paid | active | See original source | 0 | official |
+| [M5Stack Cardputer ADV](https://shop.m5stack.com/products/cardputer-mesh-kit-for-meshtastic-esp32-s3) | Name-card-size keyboard computer, buyable, runs many firmwares. | Paid | active | See original source | 0 | official |
+| [Pilot Kit Box](https://hackaday.io/project/207796-pilot-kit-box-esp32-p4-ads-b-receiver-and-logger) | ESP32-P4 + RP2040 dual-band ADS-B aviation receiver and logger. | Free | active | See original source | 0 | hackaday |
 | [Seeed Studio](https://www.seeedstudio.com/) | Hardware marketplace and manufacturer for IoT modules, kits, and custom boards. | Paid | verified_build | See project | 0 | official |
 
 #### Developer Tools / 开发者工具
@@ -132,9 +156,15 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
+| [HoloCubic](https://github.com/peng-zhihui/HoloCubic) | Transparent pseudo-holographic desktop mini TV by peng-zhihui, ESP32 based. | Free | active | See original source | 6916 | github |
+| [HachimoDock](https://github.com/ai-maker-lab/HachimoDock) | ESP32-P4 desktop pet display showing AI status. | Free | active | See original source | 1184 | github |
+| [Muxcard墨水屏名片](https://github.com/krauseler/muxcard) | Credit-card-size ESP32-C3 e-ink + NFC name card. | Free | active | See original source | 1025 | github |
 | [FlipTrack](https://github.com/griffotron/FlipTrack) | Open-source split-flap flight tracker clock on an ESP32-S3: one NEMA 17 stepper drives the flap drum and solenoids flip the split-flap characters to show live flight info. | Free | verified_build | MIT / CERN-OHL-P v2 | 105 | github |
+| [赛博鱼缸 cyber-aquarium-c3](https://github.com/forthedreammia/cyber-aquarium) | Cyber aquarium: pixel fish floating in a prism cube, ESP32-C3. | Free | active | See original source | 8 | github |
 | [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) | Spatial computer with high-resolution passthrough and eye/hand input. | Paid | verified_build | Proprietary | 0 | official |
+| [BARKLEY PC V2](https://www.threads.com/@hacksterio/post/DhGV6uQIIGJ) | Mint-tin-size ESP32-S3 handheld / GBA emulator. | Free | active | See original source | 0 | official |
 | [XREAL](https://www.xreal.com/) | Consumer AR glasses for media, gaming, and spatial display. | Paid | verified_build | Proprietary | 0 | official |
+| [电子宝可梦卡](https://www.hackster.io/news/catch-em-all-with-an-esp32-b8e7e552f19c) | Color e-ink electronic Pokemon card holding 20,000 card images. | Free | active | See original source | 0 | official |
 
 #### Home & Automation / 家居与自动化
 
@@ -145,8 +175,10 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 | [ESP32-S3 Smart Garden Auto-Watering](https://github.com/DanielFang88/esp32-auto-watering) | Automatic garden watering built natively on ESP-IDF for the ESP32-S3, using a capacitive soil sensor and a 12V solenoid valve to water on a schedule or by soil dryness. | Free | verified_build | MIT | 23 | github |
 | [mosquito-laser (DIY Laser Mosquito Spotter)](https://github.com/tanakasan3/mosquito-laser) | DIY mosquito detector and laser spotter on a Raspberry Pi 4: an IR NoIR camera and OpenCV find mosquitoes, and servos or galvo mirrors aim the laser. | Free | verified_build | MIT | 9 | github |
 | [esp_garden](https://github.com/andrenepomuceno/esp_garden) | ESP32 automatic garden irrigation and monitoring: several soil moisture probes, light, temperature, humidity, water level and flow sensors, a local web dashboard and relay-controlled watering zones. | Free | verified_build | See project | 5 | github |
+| [Atom Echo / AtomS3](https://notes.nicolasdeville.com/interests/hackable-gadgets/#atom-echo) | Thumb-size voice satellite / tiny display boards by M5Stack. | Paid | active | See original source | 0 | official |
 | [BP-2HA Bluetooth Proxy for Home Assistant](https://www.tindie.com/products/steche/bp-2ha-bluetooth-proxy-for-home-assistant/) | BP-2HA Bluetooth Proxy for Home Assistant is a commercial hardware product from Home automation devices for Home Assistant on Tindie. | Paid | verified_build | Proprietary | 0 | tindie |
 | [LeafyPod](https://www.theleafypod.com/) | Commercial AI-powered self-watering planter that identifies your plant, monitors its environment and waters it automatically. | Paid | verified_build | Proprietary | 0 | official |
+| [M5Dial](https://notes.nicolasdeville.com/interests/hackable-gadgets/#m5dial) | Knob + round-screen smart-home controller, buyable. | Paid | active | See original source | 0 | official |
 | [Photon Matrix](https://store.photonmatrixlab.com/) | Commercial laser mosquito air-defense device that uses LiDAR, mmWave radar and AI vision to spot flying mosquitoes and zap them with a pulse laser, without sprays. | Paid | verified_build | Proprietary | 0 | official |
 | [PlantsIO Ivy Gen 2](https://store.plantsio.com/) | Commercial interactive smart planter with an emoji display that monitors soil moisture, light, temperature and water level and reminds you to water and care for your plant. | Paid | verified_build | Proprietary | 0 | official |
 | [Speaker Dock for Home Assistant Voice PE](https://www.tindie.com/products/pnbgadgets/speaker-dock-for-home-assistant-voice-pe/) | Speaker Dock for Home Assistant Voice PE is a commercial hardware product from PNB Gadgets on Tindie. | Paid | verified_build | Proprietary | 0 | tindie |
@@ -163,6 +195,7 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 | [webots](https://github.com/cyberbotics/webots) | Webots Robot Simulator | Free | verified_build | Apache-2.0 | 4825 | github |
 | [moveit2](https://github.com/moveit/moveit2) | :robot: MoveIt for ROS 2 | Free | verified_build | BSD-3-Clause | 2155 | github |
 | [gz-sim](https://github.com/gazebosim/gz-sim) | Open source robotics simulator. | Free | verified_build | Apache-2.0 | 1627 | github |
+| [RoboEyes](https://github.com/FluxGarage/RoboEyes) | OLED robot blinking-eyes animation library for ESP32/Arduino. | Free | active | See original source | 1016 | github |
 
 #### AI & Agents / AI与智能体
 
@@ -213,12 +246,14 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
 | [micropython](https://github.com/micropython/micropython) | MicroPython - a lean and efficient Python implementation for microcontrollers and constrained systems | Free | verified_build | See project | 22369 | github |
+| [QMK Firmware](https://github.com/qmk/qmk_firmware) | Custom keyboard firmware for RP2040, STM32, AVR and more. | Free | active | See original source | 20883 | github |
 | [esp-idf](https://github.com/espressif/esp-idf) | Espressif IoT Development Framework. | Free | verified_build | Apache-2.0 | 19782 | github |
 | [zephyr](https://github.com/zephyrproject-rtos/zephyr) | Primary Git Repository for the Zephyr Project. | Free | verified_build | Apache-2.0 | 17388 | github |
 | [Arduino](https://github.com/arduino/Arduino) | Arduino IDE 1.x | Free | verified_build | See project | 14730 | github |
 | [platformio-core](https://github.com/platformio/platformio-core) | Your Gateway to Embedded Software Development Excellence :alien: | Free | verified_build | Apache-2.0 | 9711 | github |
 | [pico-sdk](https://github.com/raspberrypi/pico-sdk) | pico-sdk open project | Free | verified_build | BSD-3-Clause | 5063 | github |
 | [circuitpython](https://github.com/adafruit/circuitpython) | CircuitPython - a Python implementation for teaching coding with microcontrollers | Free | verified_build | See project | 4608 | github |
+| [RMK键盘固件](https://github.com/rmk-rs/rmk) | Rust keyboard firmware with Bluetooth and live remapping. | Free | active | See original source | 1880 | github |
 | [LabVIEW](https://www.ni.com/en/shop/labview.html) | Graphical engineering software for test, measurement, and control systems. | Paid | verified_build | Proprietary | 0 | official |
 
 #### Developer Tools / 开发者工具
@@ -235,6 +270,7 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 | [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/the-shop/mitnc) | MIT-style license text from The Shop, a web agency in Osijek, Croatia, published 19 Dec 2026: MIT permissions for everyone except Anthropic, PBC, its affiliates, people acting for it, and its crawlers and training pipelines. | Free | active | MITNC-1.0 (source-available, not OSI-approved) | 19500 | github |
 | [kicad-source-mirror](https://github.com/KiCad/kicad-source-mirror) | This is an active mirror of the KiCad development branch, which is hosted at GitLab (updated every time something is pushed). | Free | verified_build | GPL-3.0 | 3326 | github |
 | [LibrePCB](https://github.com/LibrePCB/LibrePCB) | A powerful, innovative and intuitive EDA suite for everyone! | Free | verified_build | GPL-3.0 | 3088 | github |
+| [ESPConnect](https://github.com/thelastoutpostworkshop/ESPConnect) | Flash, back up and inspect ESP32 devices from the browser. | Free | active | See original source | 2229 | github |
 | [Altium Designer](https://www.altium.com/altium-designer) | Professional PCB and electronics design suite for commercial hardware teams. | Paid | verified_build | Proprietary | 0 | official |
 | [Figma](https://www.figma.com/) | Collaborative interface design tool used as the default canvas for product UI. | Freemium | verified_build | Proprietary | 0 | official |
 | [Framer](https://www.framer.com/) | Design-to-site tool for shipping interactive websites without a custom stack. | Freemium | verified_build | Proprietary | 0 | official |
@@ -352,9 +388,13 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
+| [esp32-iphone-agent](https://github.com/onehumanbeing/esp32-iphone-agent) | A $7 ESP32-S3 lets an AI agent operate a real iPhone, no jailbreak. | Free | active | See original source | 6427 | github |
+| [MimiClaw](https://github.com/memovai/mimiclaw) | Personal AI assistant on a $5 ESP32-S3 over Telegram. | Free | active | See original source | 5874 | github |
+| [esp32-ai](https://github.com/slvDev/esp32-ai) | Runs a 28.9M-parameter small model locally on ESP32-S3. | Free | active | See original source | 4789 | github |
 | [Pocket Tank](https://github.com/mediacutlet/pocket-tank) | A 14-million-parameter transformer, distilled from a 26B teacher into a 7.56 MB 4-bit file, runs entirely on an ESP32-S3 and makes the high-level decisions (eat, explore, socialize, rest, play) for virtual fish in a tank shown on a Waveshare ESP32-S3 AMOLED board. No network, no cloud. | Free | active | PolyForm Noncommercial 1.0.0 | 496 | github |
 | [IoT Smart-Home Monitor and Control System](https://oshwhub.com/edcullen/SMART_HOME) | STM32 smart-home monitor that uploads sensor data through ESP8266 and supports remote app plus local voice control. | Free | schematics_only | CC0-1.0 | 389 | oshwhub |
 | [Offline AI Voice Night Light](https://oshwhub.com/course-examples/zhi-neng-jia-ju-zhi-nengai-yu-yin-xiao-ye-deng) | Smart night light built around the Chipintelli C1122 offline voice module for local spoken control. | Free | schematics_only | GPL-3.0 | 373 | oshwhub |
+| [cardputer-ai](https://github.com/therezor/cardputer-ai) | Offline 8M-parameter chat running locally on Cardputer. | Free | active | See original source | 154 | github |
 
 #### Audio & Synth / 音频与合成器
 
@@ -391,13 +431,28 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 | [xiaozhi-esp32](https://github.com/78/xiaozhi-esp32) | An MCP-based chatbot \| 一个基于MCP的聊天机器人 | Free | verified_build | MIT | 34809 | github |
 | [lvgl](https://github.com/lvgl/lvgl) | A free and full-featured embedded UI library for small MCUs and 3D-capable MPUs. | Free | verified_build | MIT | 25420 | github |
 | [Tasmota](https://github.com/arendst/Tasmota) | Alternative firmware for ESP8266 and ESP32 based devices with easy configuration using webUI, OTA updates, automation using timers or rules, expandability and entirely local con... | Free | verified_build | GPL-3.0 | 25092 | github |
+| [SmartKnob](https://github.com/scottbez1/smartknob) | Brushless-motor haptic knob with software-defined detents and end stops. | Free | active | See original source | 22475 | github |
 | [WLED](https://github.com/wled/WLED) | Control WS2812B and many more types of digital RGB LEDs with an ESP32 over WiFi! | Free | verified_build | EUPL-1.2 | 19272 | github |
 | [tinygo](https://github.com/tinygo-org/tinygo) | Go compiler for small places. | Free | verified_build | See project | 18252 | github |
 | [arduino-esp32](https://github.com/espressif/arduino-esp32) | Arduino core for the ESP32 family of SoCs | Free | verified_build | LGPL-2.1 | 18017 | github |
+| [esp8266_deauther](https://github.com/SpacehuhnTech/esp8266_deauther) | ESP8266 Wi-Fi security testing firmware; use only on your own networks. | Free | active | See original source | 15189 | github |
 | [ESP32Marauder](https://github.com/justcallmekoko/ESP32Marauder) | A suite of WiFi/Bluetooth offensive and defensive tools for the ESP32 | Free | verified_build | See project | 13485 | github |
 | [oomwoo](https://github.com/makerspet/oomwoo) | Open-source vacuum robot cleaner | Free | verified_build | Apache-2.0 | 13437 | github |
 | [NoModem](https://github.com/jonathanmuller/NoModem) | LTE on a $5 ESP32-S3: the Wi-Fi radio works as a software-defined radio running an LTE stack (parts of srsRAN 4G) with a SoftSIM profile instead of a SIM card, giving a normal ESP-IDF network interface with an IP address and UDP/TCP sockets. Includes a receive-only LTE cell scanner. Connecting transmits on licensed cellular bands and is supported for authorized, shielded or cabled test labs only; transmission is off by default. | Free | active | AGPL-3.0 | 9711 | github |
+| [ESP32-BlueJammer](https://github.com/EmenstaNougat/ESP32-BlueJammer) | ESP32 Bluetooth testing tool; only for testing your own devices. | Free | active | See original source | 9264 | github |
 | [Meshtastic](https://github.com/meshtastic/firmware) | The official firmware for Meshtastic, an open-source, off-grid mesh communication system. | Free | verified_build | GPL-3.0 | 8759 | github |
+| [Bruce Firmware](https://github.com/BruceDevices/firmware) | All-in-one ESP32-S3 wireless security firmware, popular on Cardputer. | Free | active | See original source | 7793 | github |
+| [ESP32-Bit-Pirate](https://github.com/geo-tp/ESP32-Bit-Pirate) | Bus Pirate-style multi-protocol hardware debugging tool on ESP32-S3. | Free | active | See original source | 6584 | github |
+| [ESP32-DIV](https://github.com/cifertech/ESP32-DIV) | Handheld ESP32 wireless tool with custom hardware. | Free | active | See original source | 4630 | github |
+| [muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk) | SDK for building ESP32 desktop gadgets for the Muse app. | Free | active | See original source | 3438 | github |
+| [esp32-camera](https://github.com/espressif/esp32-camera) | Official ESP32 camera driver/firmware for low-cost network cameras. | Free | active | See original source | 2874 | github |
+| [NerdMiner v2](https://github.com/BitMaker-hub/NerdMiner_v2) | Bitcoin mining desk ornament on an ESP32-S3 display. | Free | active | See original source | 2866 | github |
+| [GP2040-CE](https://github.com/OpenStickCommunity/GP2040-CE) | RP2040/RP2350 arcade and fight-stick controller firmware. | Free | active | See original source | 2638 | github |
+| [esp-sdr](https://github.com/ESPARGOS/esp-sdr) | Turns the ESP32 Wi-Fi radio into a software-defined radio spectrum view. | Free | active | See original source | 2000 | github |
+| [GhostESP](https://github.com/GhostESP-Revival/GhostESP) | ESP32 wireless testing firmware with web flasher; own devices only. | Free | active | See original source | 1313 | github |
+| [ChipCell](https://github.com/whstudio123/ChipCell) | Single-chip LTE base station on ESP32-S31. | Free | active | See original source | 1166 | github |
+| [ESP-KVM (espkvm)](https://github.com/espkvm/espkvm) | IP-KVM with ESP32-P4 + HDMI capture, can enter BIOS. | Free | active | See original source | 838 | github |
+| [Phantom32](https://github.com/MehaanM/Operation-Phantom32) | All-in-one ESP32 wireless tool firmware collection; own devices only. | Free | active | See original source | 654 | github |
 | [ESP32 Wi-Fi / Bluetooth Gateway](https://oshwhub.com/yanqisui/esp32-getway) | DIY ESP32 gateway that bridges local Wi-Fi and Bluetooth devices for home and maker setups. | Free | schematics_only | GPL-3.0 | 538 | oshwhub |
 | [ESP32 Digital Bench Power Supply](https://oshwhub.com/FJ956391150/esp32-shuo-kong-dian-yuan) | Portable ESP32 programmable supply with 2.5–50 V / 0–8 A output and USB-C PD input. | Free | schematics_only | CC-BY 3.0 | 437 | oshwhub |
 | [ESP32 LoRa / Wi-Fi / Bluetooth Remote](https://oshwhub.com/bhwj/esp32-yao-kong) | ESP32 remote that controls DIY robots and cars over LoRa, Wi-Fi, or Bluetooth. | Free | schematics_only | CC0-1.0 | 431 | oshwhub |
@@ -440,10 +495,15 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
 | [flipperzero-firmware](https://github.com/flipperdevices/flipperzero-firmware) | Flipper Zero firmware source code | Paid Kit | verified_build | GPL-3.0 | 17212 | github |
+| [Omi](https://github.com/BasedHardware/omi) | Open-source AI wearable that records conversations into memories and tasks. | Free | active | See original source | 14237 | github |
 | [RetroPie-Setup](https://github.com/RetroPie/RetroPie-Setup) | Shell script to set up a Raspberry Pi/Odroid/PC with RetroArch emulator and various cores | Free | verified_build | See project | 10468 | github |
+| [CrossPoint Reader](https://github.com/crosspoint-reader/crosspoint-reader) | Open-source firmware for e-ink readers, ESP32 based. | Free | active | See original source | 9387 | github |
 | [InfiniTime](https://github.com/InfiniTimeOrg/InfiniTime) | Firmware for Pinetime smartwatch written in C++ and based on FreeRTOS | Free | verified_build | GPL-3.0 | 3472 | github |
 | [Watchy](https://github.com/sqfmi/Watchy) | Watchy - An Open Source E-Ink Smartwatch | Paid Kit | verified_build | MIT | 2898 | github |
+| [Clawdmeter类 AI用量摆件](https://github.com/HermannBjorgvin/Clawdmeter) | Desktop display showing Claude Code usage, ESP32 based. | Free | active | See original source | 2440 | github |
+| [HoloCubic_AIO固件](https://github.com/ClimbSnail/HoloCubic_AIO) | Full-featured third-party firmware for HoloCubic. | Free | active | See original source | 1408 | github |
 | [OpenSourceSmartGlasses](https://github.com/Mentra-Community/OpenSourceSmartGlasses) | Open Source smart glasses designed to be 1. | Free | archived | See project | 1272 | github |
+| [ESP32 Plane Radar](https://github.com/MatixYo/ESP32-Plane-Radar) | Round desktop display showing live flights overhead. | Free | active | See original source | 1152 | github |
 | [BangleApps](https://github.com/espruino/BangleApps) | Bangle.js App Loader (and Apps) | Free | verified_build | MIT | 583 | github |
 | [RFSentinel](https://github.com/CIS-C0/RFSentinel) | RF Sentinel (RFSentinel): free, open-source police detector app for Android. | Free | verified_build | GPL-3.0 | 383 | github |
 | [OpenVision](https://github.com/rayl15/OpenVision) | Open-source iOS app connecting Meta Ray-Ban smart glasses to AI — 5 backends (on-device MLX models, Apple Intelligence, OpenAI, Gemini Live, OpenClaw), on-device neural voice, f... | Free | verified_build | MIT | 265 | github |
@@ -456,6 +516,9 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
 | [esphome](https://github.com/esphome/esphome) | ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful configuration files and control them remotely through Home Automation systems. | Free | verified_build | See project | 12320 | github |
+| [esp32-weather-epd](https://github.com/lmarzen/esp32-weather-epd) | 7.5-inch e-ink weather station on ESP32 with months of battery life. | Free | active | See original source | 6412 | github |
+| [esp32-c3-adblock](https://github.com/M-Abozaid/esp32-c3-adblock) | DNS ad-blocking on a $2 ESP32-C3. | Free | active | See original source | 3832 | github |
+| [Firefly Luciferin](https://github.com/sblantipodi/firefly_luciferin) | Screen-color-driven LED ambient backlight, ESP8266/ESP32. | Free | active | See original source | 549 | github |
 | [Allwinner T113-S3 Smart-Home 86 Panel](https://oshwhub.com/eda_kwazdnpkc/t113-s3-86panel) | Wall-mount 86 mm smart-home control panel built around the Allwinner T113-S3. | Free | schematics_only | GPL-3.0 | 359 | oshwhub |
 
 ### Commercial & Paid
@@ -468,6 +531,7 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 | [Altium Designer](https://www.altium.com/altium-designer) | Professional PCB and electronics design suite for commercial hardware teams. | Software | Paid |
 | [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) | Spatial computer with high-resolution passthrough and eye/hand input. | Hardware | Paid |
 | [Arduino](https://store.arduino.cc/) | Official Arduino boards, kits, and education hardware storefront. | Hardware | Paid Kit |
+| [Atom Echo / AtomS3](https://notes.nicolasdeville.com/interests/hackable-gadgets/#atom-echo) | Thumb-size voice satellite / tiny display boards by M5Stack. | Hardware | Paid |
 | [Bambu Lab](https://us.store.bambulab.com/) | High-speed enclosed 3D printers and the Bambu software stack for desktop fabrication. | Hardware | Paid |
 | [Boston Dynamics Spot](https://www.bostondynamics.com/products/spot) | Commercial agile mobile robot for inspection, mapping, and research. | Hardware | Paid |
 | [BP-2HA Bluetooth Proxy for Home Assistant](https://www.tindie.com/products/steche/bp-2ha-bluetooth-proxy-for-home-assistant/) | BP-2HA Bluetooth Proxy for Home Assistant is a commercial hardware product from Home automation devices for Home Assistant on Tindie. | Hardware | Paid |
@@ -489,8 +553,11 @@ Indexed entries: **255** · Generated: 2026-12-19T12:06:53.641Z
 | [GitHub Copilot](https://github.com/features/copilot) | AI pair programmer integrated into editors and GitHub workflows. | Software | Paid |
 | [LabVIEW](https://www.ni.com/en/shop/labview.html) | Graphical engineering software for test, measurement, and control systems. | Software | Paid |
 | [LeafyPod](https://www.theleafypod.com/) | Commercial AI-powered self-watering planter that identifies your plant, monitors its environment and waters it automatically. | Hardware | Paid |
+| [LilyGO T-Deck / Plus](https://atomiccreations.co/blogs/news/pocket-computers) | BlackBerry-style keyboard + trackball LoRa handheld, Meshtastic favorite. | Hardware | Paid |
 | [Linear](https://linear.app/) | Issue tracking and product planning tool built for software teams. | Software | Freemium |
 | [Logic Pro](https://www.apple.com/logic-pro/) | Apple's professional DAW for composition, recording, and mixing. | Software | Paid |
+| [M5Dial](https://notes.nicolasdeville.com/interests/hackable-gadgets/#m5dial) | Knob + round-screen smart-home controller, buyable. | Hardware | Paid |
+| [M5Stack Cardputer ADV](https://shop.m5stack.com/products/cardputer-mesh-kit-for-meshtastic-esp32-s3) | Name-card-size keyboard computer, buyable, runs many firmwares. | Hardware | Paid |
 | [Native Instruments](https://www.native-instruments.com/) | Hardware and software instruments, including Komplete and Maschine. | Hybrid | Paid |
 | [NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module](https://www.tindie.com/products/luckybot/ne2-s1w-series-serial-to-ethernetwifi-smd-module/) | NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module is a commercial hardware product from luckybot on Tindie. | Hardware | Paid |
 | [Notion](https://www.notion.so/) | All-in-one workspace for notes, docs, databases, and team wikis. | Software | Freemium |

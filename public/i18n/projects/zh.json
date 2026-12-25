@@ -1018,5 +1018,237 @@
   "alreadybuild-diy-pcb-printer": {
     "name": "DIY 桌面 PCB 制板/点胶/回流一体机（AlreadyBuild 原创）",
     "tagline": "AlreadyBuild 原创：不用花 $3,499.99 买 Voltera V-One，也能在桌面上快速做 PCB 原型。自己组装一台机器，用导电银浆打印线路、点锡膏、探针测高，并在加热平台上固化与回流，成本约为其 1/8：基础版约 ¥2,663（约 $397），加可选贴片吸嘴约 ¥3,043（约 $454）。附完整可采购 BOM 清单。主控：BTT SKR Mini E3 V3 / Octopus（STM32）+ TMC2209，运行 Klipper，贴片用 OpenPnP。"
+  },
+  "github-plfm-radar-aeris-10": {
+    "name": "PLFM_RADAR / AERIS-10",
+    "tagline": "开源10.5GHz相控阵雷达,3/20km版。芯片：STM32类(未核实具体型号)。难度：难。"
+  },
+  "github-smartknob": {
+    "name": "SmartKnob",
+    "tagline": "无刷电机力反馈旋钮,软件定义段落感。芯片：ESP32。难度：难。"
+  },
+  "github-qmk-firmware": {
+    "name": "QMK Firmware",
+    "tagline": "客制化键盘固件,RP2040/STM32通吃。芯片：RP2040/STM32/AVR。难度：中。"
+  },
+  "github-dummy-robot": {
+    "name": "Dummy-Robot",
+    "tagline": "稚晖君超迷你六轴桌面机械臂。芯片：STM32F405+STM32F103。难度：难。"
+  },
+  "github-esp8266-deauther": {
+    "name": "esp8266_deauther",
+    "tagline": "WiFi安全测试固件鼻祖。芯片：ESP8266。难度：易。"
+  },
+  "github-omi": {
+    "name": "Omi",
+    "tagline": "开源AI穿戴,录对话转记忆/待办。芯片：nRF5340;Omi Glass版ESP32-S3。难度：中。"
+  },
+  "github-electronbot": {
+    "name": "ElectronBot",
+    "tagline": "稚晖君桌面小机器人。芯片：STM32类(未核实)。难度：难。"
+  },
+  "github-crosspoint-reader": {
+    "name": "CrossPoint Reader",
+    "tagline": "给墨水屏阅读器刷开源固件。芯片：ESP32。难度：易。"
+  },
+  "github-esp32-bluejammer": {
+    "name": "ESP32-BlueJammer",
+    "tagline": "蓝牙干扰/测试工具(仅限自有设备测试)。芯片：ESP32。难度：中。"
+  },
+  "github-bruce-firmware": {
+    "name": "Bruce Firmware",
+    "tagline": "ESP32一站式无线安全固件,Cardputer热门。芯片：ESP32-S3。难度：易。"
+  },
+  "github-holocubic": {
+    "name": "HoloCubic",
+    "tagline": "稚晖君透明伪全息桌面小电视。芯片：ESP32-PICO-D4。难度：中。"
+  },
+  "github-esp32-bit-pirate": {
+    "name": "ESP32-Bit-Pirate",
+    "tagline": "Bus Pirate式多协议硬件调试工具。芯片：ESP32-S3。难度：中。"
+  },
+  "github-esp32-weather-epd": {
+    "name": "esp32-weather-epd",
+    "tagline": "7.5寸墨水屏天气站,续航数月。芯片：ESP32。难度：中。"
+  },
+  "github-esp32-iphone-agent": {
+    "name": "esp32-iphone-agent",
+    "tagline": "$7 ESP32让AI操作真iPhone,免越狱。芯片：ESP32-S3。难度：中。"
+  },
+  "github-mimiclaw": {
+    "name": "MimiClaw",
+    "tagline": "$5 ESP32-S3跑Telegram个人AI助手。芯片：ESP32-S3。难度：中。"
+  },
+  "github-esp32-ai": {
+    "name": "esp32-ai",
+    "tagline": "ESP32-S3本地跑28.9M参数小模型。芯片：ESP32-S3。难度：难。"
+  },
+  "github-esp32-div": {
+    "name": "ESP32-DIV",
+    "tagline": "手持无线工具,自有硬件配套。芯片：ESP32。难度：中。"
+  },
+  "github-cheap-yellow-display-cyd": {
+    "name": "Cheap Yellow Display CYD",
+    "tagline": "便宜ESP32触摸屏板+社区项目群。芯片：ESP32。难度：易。"
+  },
+  "github-esp32-c3-adblock": {
+    "name": "esp32-c3-adblock",
+    "tagline": "$2 ESP32-C3做DNS去广告。芯片：ESP32-C3。难度：中。"
+  },
+  "github-muse-gadget-sdk": {
+    "name": "muse-gadget-sdk",
+    "tagline": "给Muse App做ESP32桌面小装置的SDK。芯片：ESP32。难度：中。"
+  },
+  "github-esp32-camera": {
+    "name": "esp32-camera",
+    "tagline": "几十元网络摄像头固件。芯片：ESP32-CAM。难度：易。"
+  },
+  "github-esp-drone": {
+    "name": "ESP-Drone",
+    "tagline": "ESP32 WiFi迷你四轴无人机。芯片：ESP32/S系列。难度：中。"
+  },
+  "github-gp2040-ce": {
+    "name": "GP2040-CE",
+    "tagline": "RP2040街机/格斗手柄固件。芯片：RP2040/RP2350。难度：易。"
+  },
+  "github-clawdmeter-ai": {
+    "name": "Clawdmeter类 AI用量摆件",
+    "tagline": "桌面小屏显示Claude Code用量。芯片：ESP32类(未核实)。难度：中。"
+  },
+  "github-espconnect": {
+    "name": "ESPConnect",
+    "tagline": "浏览器里刷写/备份/看ESP32信息。芯片：ESP32(工具)。难度：易。"
+  },
+  "github-flopperziro": {
+    "name": "FlopperZiro",
+    "tagline": "最便宜DIY Flipper Zero克隆。芯片：未核实(Arduino IDE)。难度：中。"
+  },
+  "github-totem": {
+    "name": "TOTEM键盘",
+    "tagline": "38键分体键盘,XIAO RP2040/BLE。芯片：RP2040。难度：中。"
+  },
+  "github-esp-sdr": {
+    "name": "esp-sdr",
+    "tagline": "ESP32 WiFi芯片变软件无线电看频谱。芯片：ESP32系列。难度：难。"
+  },
+  "github-stack-chan": {
+    "name": "Stack-chan",
+    "tagline": "M5Stack会动会说话桌面小机器人。芯片：ESP32-S3(CoreS3)。难度：易。"
+  },
+  "github-peak": {
+    "name": "Peak",
+    "tagline": "稚晖君迷你移动终端套件。芯片：ESP32类(未核实)。难度：中。"
+  },
+  "github-stackchan-m5stack": {
+    "name": "StackChan (M5Stack版)",
+    "tagline": "M5Stack官方AI桌面机器人,成品可买。芯片：ESP32-S3 CoreS3。难度：易。"
+  },
+  "github-holocubic-aio": {
+    "name": "HoloCubic_AIO固件",
+    "tagline": "HoloCubic全功能第三方固件。芯片：ESP32。难度：易。"
+  },
+  "github-bitaxe": {
+    "name": "Bitaxe",
+    "tagline": "开源单芯片比特币矿机,ESP32-S3主控。芯片：ESP32-S3+BM1366/68/70 ASIC。难度：难。"
+  },
+  "github-tiny-engineer": {
+    "name": "tiny-engineer",
+    "tagline": "3D打印桌面机器人演AI写代码状态。芯片：ESP32类(未核实)。难度：中。"
+  },
+  "github-ghostesp": {
+    "name": "GhostESP",
+    "tagline": "ESP32无线测试固件,网页刷机。芯片：ESP32。难度：易。"
+  },
+  "github-hachimodock": {
+    "name": "HachimoDock",
+    "tagline": "ESP32-P4屏桌面宠物显示AI状态。芯片：ESP32-P4。难度：中。"
+  },
+  "github-esp32-plane-radar": {
+    "name": "ESP32 Plane Radar",
+    "tagline": "桌面圆屏显示头顶实时航班。芯片：ESP32。难度：中。"
+  },
+  "github-muxcard": {
+    "name": "Muxcard墨水屏名片",
+    "tagline": "信用卡大小ESP32-C3墨水屏+NFC名片。芯片：ESP32-C3。难度：难。"
+  },
+  "github-roboeyes": {
+    "name": "RoboEyes",
+    "tagline": "OLED机器人眨眼表情库。芯片：ESP32/Arduino类。难度：易。"
+  },
+  "github-chipcell": {
+    "name": "ChipCell",
+    "tagline": "ESP32-S31单芯片LTE基站。芯片：ESP32-S31。难度：难。"
+  },
+  "github-esp-kvm-espkvm": {
+    "name": "ESP-KVM (espkvm)",
+    "tagline": "ESP32-P4+HDMI采集做IP-KVM进BIOS。芯片：ESP32-P4。难度：中。"
+  },
+  "github-phantom32": {
+    "name": "Phantom32",
+    "tagline": "ESP32一站式无线工具固件合集。芯片：ESP32。难度：易。"
+  },
+  "official-domino": {
+    "name": "Domino四足机器人狗",
+    "tagline": "ESP32机器狗+桌面校准软件。芯片：ESP32。难度：难。"
+  },
+  "official-": {
+    "name": "电子宝可梦卡",
+    "tagline": "彩色墨水屏装2万张卡图, graded卡造型。芯片：XIAO ESP32C3。难度：中。"
+  },
+  "hackaday-pilot-kit-box": {
+    "name": "Pilot Kit Box",
+    "tagline": "ESP32-P4+RP2040双频ADS-B航空接收记录仪。芯片：ESP32-P4+RP2040。难度：难。"
+  },
+  "hackaday-proton-ai-core-vision": {
+    "name": "Proton AI Core Vision+",
+    "tagline": "ESP32-S3视觉协处理器给RP2040/STM32当眼睛。芯片：ESP32-S3-WROOM-1-N16R8。难度：难。"
+  },
+  "github-rmk": {
+    "name": "RMK键盘固件",
+    "tagline": "Rust键盘固件,蓝牙实时改键。芯片：STM32/RP2040/ESP32/nRF。难度：中。"
+  },
+  "github-astronav-nano": {
+    "name": "AstroNav Nano",
+    "tagline": "RP2350A模型火箭飞行记录仪。芯片：RP2350A。难度：中。"
+  },
+  "official-barkley-pc-v2": {
+    "name": "BARKLEY PC V2",
+    "tagline": "薄荷糖盒大小ESP32-S3掌机/GBA模拟。芯片：ESP32-S3。难度：难。"
+  },
+  "official-m5stack-cardputer-adv": {
+    "name": "M5Stack Cardputer ADV",
+    "tagline": "名片大小键盘电脑,成品可买刷各种固件。芯片：ESP32-S3。难度：易。"
+  },
+  "official-lilygo-t-deck-plus": {
+    "name": "LilyGO T-Deck / Plus",
+    "tagline": "黑莓键盘+轨迹球LoRa掌机,Meshtastic热门。芯片：ESP32-S3。难度：易。"
+  },
+  "official-m5dial": {
+    "name": "M5Dial",
+    "tagline": "旋钮+圆屏智能家居控制器成品。芯片：ESP32-S3类(未核实)。难度：易。"
+  },
+  "official-atom-echo-atoms3": {
+    "name": "Atom Echo / AtomS3",
+    "tagline": "拇指大小语音卫星/小屏板。芯片：ESP32/ESP32-S3。难度：易。"
+  },
+  "github-nerdminer-v2": {
+    "name": "NerdMiner v2",
+    "tagline": "ESP32-S3屏上比特币挖矿摆件。芯片：ESP32-S3 T-Display S3。难度：易。"
+  },
+  "github-cyber-aquarium-c3": {
+    "name": "赛博鱼缸 cyber-aquarium-c3",
+    "tagline": "棱镜里悬浮游动小鱼桌面摆件。芯片：ESP32-C3 SuperMini。难度：中。"
+  },
+  "github-firefly-luciferin": {
+    "name": "Firefly Luciferin",
+    "tagline": "屏幕取色驱动LED氛围背光。芯片：ESP8266/ESP32。难度：中。"
+  },
+  "github-coyopedal": {
+    "name": "CoyoPedal",
+    "tagline": "ESP32-S3吉他音箱/效果踏板跑NAM模型。芯片：ESP32-S3。难度：难。"
+  },
+  "github-cardputer-ai": {
+    "name": "cardputer-ai",
+    "tagline": "Cardputer本地跑8M参数离线聊天。芯片：ESP32-S3。难度：中。"
   }
 }
