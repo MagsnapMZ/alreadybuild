@@ -865,6 +865,14 @@ export default function App() {
               </div>
               <PricePoll projectId={detail.id} t={t} />
               <div className="card-actions">
+                {detail.build_review?.report?.startsWith("https://") && (
+                  <a href={detail.build_review.report} target="_blank" rel="noreferrer">
+                    {lang === "zh" ? "实测报告" : "Test report"} · {detail.build_review.version}
+                  </a>
+                )}
+                {detail.id === "github-griffotron-fliptrack" && (
+                  <a href="/projects/fliptrack/?utm_source=index">{lang === "zh" ? "试试翻点屏" : "Try the display"}</a>
+                )}
                 <button className="feed" onClick={() => feedToAi(detail)}>
                   {copied === `feed-${detail.id}` ? t("copiedForAi") : t("feed")}
                 </button>

@@ -2,6 +2,7 @@
 import { readFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { gateBuild } from "./build-review.mjs";
 import { enrichProject, reproducibilityStatus } from "./enrich-lib.mjs";
 import { createMemorySeed, handleGapApi } from "../functions/_lib/gap-api.js";
 import { hashStamp, merkleRoot } from "../functions/_lib/stamp.js";
@@ -64,6 +65,17 @@ assert(
   "pcb-only entries should be schematics_only",
 );
 
+for (const domain of ["Hardware", "Hybrid"]) {
+  const candidate = { id: "test", domain, source: "github", updated_at: "2026-12-25",
+    deliverables: ["code", "firmware", "cad_3d", "pcb_bom", "buyable_kit"],
+    reproducibility_status: "verified_build", build_review: { report: "https://example.org" } };
+  const gated = gateBuild(candidate);
+  assert(!gated.build_review && gated.reproducibility_status === "active", domain + " must have approved proof");
+  for (const source of ["github", "official", "tindie"]) {
+    assert(reproducibilityStatus({ ...candidate, source }, Date.parse("2026-12-26")) === "active",
+      domain + " cannot be proved by source or files");
+  }
+}
 const enriched = enrichProject(
   {
     id: "oshwhub-ed6510c40a904eb7989568cd8f45866c",

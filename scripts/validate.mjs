@@ -2,6 +2,7 @@
 import { readFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { physical, buildReview } from "./build-review.mjs";
 import { readJson } from "./lib.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -13,6 +14,12 @@ const skill = await readFile(join(ROOT, "public", "SKILL.md"), "utf8");
 const readme = await readFile(join(ROOT, "README.md"), "utf8");
 
 const errors = [];
+for (const record of [...data.projects, ...index.projects]) {
+  if (physical(record) && record.reproducibility_status === "verified_build" &&
+      (!buildReview(record) || record.build_review?.report !== buildReview(record).report)) {
+    errors.push(record.id + " lacks a reviewed physical build report");
+  }
+}
 const domains = new Set(["Hardware", "Software", "Hybrid"]);
 const pricing = new Set(["Free Open-Source", "Open-Source + Paid Kit", "Freemium", "Paid / Commercial"]);
 const access = new Set(["Free", "Paid Kit", "Freemium", "Paid"]);

@@ -1,3 +1,4 @@
+import { physical, buildReview } from "./build-review.mjs";
 import { assignChips } from "./chips.mjs";
 import { assignUseCase } from "./usecases.mjs";
 
@@ -36,7 +37,8 @@ export function glossaryTranslate(text) {
 }
 
 export function reproducibilityStatus(project, now = Date.now()) {
-  if (project.source === "official") return "verified_build";
+  if (physical(project) && buildReview(project)) return "verified_build";
+  if (!physical(project) && project.source === "official") return "verified_build";
   const updated = Date.parse(project.updated_at || "");
   const ageDays = Number.isNaN(updated) ? 0 : (now - updated) / 86400000;
   if (ageDays > 730) return "archived";
@@ -45,7 +47,7 @@ export function reproducibilityStatus(project, now = Date.now()) {
     deliverables.has("code") || deliverables.has("firmware") || deliverables.has("buyable_kit");
   const schematics = deliverables.has("pcb_bom") || deliverables.has("cad_3d");
   if (schematics && !buildable) return "schematics_only";
-  if (buildable && ageDays <= 540) return "verified_build";
+  if (!physical(project) && buildable && ageDays <= 540) return "verified_build";
   return "active";
 }
 
