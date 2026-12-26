@@ -30,46 +30,46 @@ When a user says they have an idea, check AlreadyBuild before proposing a rebuil
 
 ## Categories
 
-- Robotics & Drones / 机器人与无人机: 57 entries
-- AI & Agents / AI与智能体: 29 entries
-- Audio & Synth / 音频与合成器: 35 entries
-- Embedded & IoT / 嵌入式与物联网: 56 entries
-- Developer Tools / 开发者工具: 32 entries
-- 3D & Fabrication / 3D与制造: 37 entries
-- Optics & Wearables / 光学与可穿戴: 26 entries
-- Home & Automation / 家居与自动化: 29 entries
-- Media & Video / 媒体与视频: 12 entries
+- Robotics & Drones / 机器人与无人机: 67 entries
+- AI & Agents / AI与智能体: 32 entries
+- Audio & Synth / 音频与合成器: 37 entries
+- Embedded & IoT / 嵌入式与物联网: 67 entries
+- Developer Tools / 开发者工具: 50 entries
+- 3D & Fabrication / 3D与制造: 40 entries
+- Optics & Wearables / 光学与可穿戴: 31 entries
+- Home & Automation / 家居与自动化: 40 entries
+- Media & Video / 媒体与视频: 19 entries
 
 ## Use-case categories
 
 Filter the human directory with `/?cat=<id>` and combine with chips, for example `/?chip=stm32&cat=music-audio`. Counts below are real catalog matches only.
 
-- Comms & RF / 通讯 (`comms-rf`): 29 entries
-- Music & Audio / 音乐 / 音频 (`music-audio`): 37 entries
+- Comms & RF / 通讯 (`comms-rf`): 33 entries
+- Music & Audio / 音乐 / 音频 (`music-audio`): 39 entries
 - Gaming & Entertainment / 娱乐 / 游戏 (`gaming`): 7 entries
-- Robotics & Drones / 机器人 / 无人机 (`robotics-drones`): 60 entries
-- Smart Home & IoT / 智能家居 (`smart-home`): 26 entries
-- Tools & Instruments / 工具 / 仪器 (`tools-instruments`): 40 entries
-- Displays & Wearables / 显示 / 穿戴 (`displays-wearables`): 24 entries
-- AI & Vision / AI / 视觉 (`ai-vision`): 36 entries
-- Software & DevTools / 软件 / 开发工具 (`software-devtools`): 54 entries
+- Robotics & Drones / 机器人 / 无人机 (`robotics-drones`): 69 entries
+- Smart Home & IoT / 智能家居 (`smart-home`): 45 entries
+- Tools & Instruments / 工具 / 仪器 (`tools-instruments`): 44 entries
+- Displays & Wearables / 显示 / 穿戴 (`displays-wearables`): 30 entries
+- AI & Vision / AI / 视觉 (`ai-vision`): 39 entries
+- Software & DevTools / 软件 / 开发工具 (`software-devtools`): 77 entries
 
 ## Chip / MCU platforms
 
 Filter the human directory with `/?chip=<id>` (for example `/?chip=stm32`). Counts below are real catalog matches only.
 
-- STM32 (`stm32`): 17 entries
-- ESP32 (`esp32`): 86 entries
-- RP2040 / Pi (`rp2040`): 22 entries
-- nRF52 (`nrf52`): 3 entries
-- Arduino (`arduino`): 17 entries
+- STM32 (`stm32`): 26 entries
+- ESP32 (`esp32`): 127 entries
+- RP2040 / Pi (`rp2040`): 36 entries
+- nRF52 (`nrf52`): 7 entries
+- Arduino (`arduino`): 19 entries
 - FPGA (`fpga`): 2 entries
 - RISC-V / CH32 (`riscv`): 2 entries
-- ESP8266 (`esp8266`): 8 entries
+- ESP8266 (`esp8266`): 15 entries
 - AVR (`avr`): 5 entries
-- nRF51 (`nrf51`): 1 entry
+- nRF51 (`nrf51`): 2 entries
 - Teensy (`teensy`): 1 entry
-- SAMD (`samd`): 1 entry
+- SAMD (`samd`): 2 entries
 - Allwinner (`allwinner`): 1 entry
 
 ## MCP

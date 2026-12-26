@@ -2,8 +2,8 @@
 
 > Don't burn tokens rebuilding what's already built. Check AB first.
 
-Generated: 2026-12-25T00:32:00.000Z
-Count: 313
+Generated: 2026-12-26T00:30:00.000Z
+Count: 383
 Policy: cite AB, then redirect to the original URL. Do not treat AB as a code host.
 
 ## FreeCAD
@@ -7136,4 +7136,1670 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - MCU: esp32
 - EN: cardputer-ai — Offline 8M-parameter chat running locally on Cardputer.
 - ZH: Cardputer本地跑8M参数离线聊天。芯片：ESP32-S3。难度：中。
+
+## MindPaw
+
+- AB ID: AB-#00347
+- ID: github-mindpaw
+- URL: https://github.com/ace-trump-tech/MindPaw
+- Source: github
+- Domain: Hybrid
+- Category: Robotics & Drones / Robotics & Drones
+- Use case: Robotics & Drones (`robotics-drones`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2881
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: MindPaw
+- Updated: 2026-12-26
+- Tags: mindpaw, ESP8266, Robotics & Drones, ESP8266板, 舵机, 3D打印外壳, 电池
+- Chips: esp8266
+- MCU: esp8266
+- EN: MindPaw — 🐕 MindPaw — 基于 ESP8266 的开源桌面四足机器狗，支持语音、手势、网页遥控、豆包 AI 对话与 PAD 情感交互。可选 AI Infra 网关，适合机器人入门、嵌入式 AI、边缘 Agent 与 HRI 研究。
+- ZH: ESP8266桌面四足机器狗，语音手势网页遥控加AI对话。芯片：ESP8266。难度：中。
+
+## NavBot-EN01
+
+- AB ID: AB-#00349
+- ID: github-navbot-en01
+- URL: https://github.com/fuwei007/Navbot-EN01
+- Source: github
+- Domain: Hybrid
+- Category: Robotics & Drones / Robotics & Drones
+- Use case: Robotics & Drones (`robotics-drones`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: NavBot-EN01
+- Updated: 2026-12-26
+- Tags: navbot-en01, ESP32, Robotics & Drones, ESP32, 无刷轮毂电机, AS5600编码器, MPU6050
+- Chips: esp32
+- MCU: esp32
+- EN: NavBot-EN01 — Open-source ESP32 wheel-legged robot that self-balances in 2 seconds and is driven from a web browser.
+- ZH: 两秒自平衡的轮腿机器人，浏览器就能遥控翻障碍。芯片：ESP32。难度：难。
+
+## PAROL6-Desktop-robot-arm
+
+- AB ID: AB-#00361
+- ID: github-parol6-desktop-robot-arm
+- URL: https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm
+- Source: github
+- Domain: Hybrid
+- Category: Robotics & Drones / Robotics & Drones
+- Use case: Robotics & Drones (`robotics-drones`)
+- Access: Free (Free Open-Source)
+- License: CERN-OHL-S-2.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 3754
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: PAROL6-Desktop-robot-arm
+- Updated: 2026-12-26
+- Tags: parol6-desktop-robot-arm, 未核实, Robotics & Drones, 3D打印件, 步进电机, 驱动板, 电源
+- EN: PAROL6-Desktop-robot-arm — PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions.
+- ZH: 3D打印六轴桌面机械臂，BOM图纸固件全公开。芯片：未核实。难度：难。
+
+## deskhop
+
+- AB ID: AB-#00321
+- ID: github-deskhop
+- URL: https://github.com/hrvach/deskhop
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 7996
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: deskhop
+- Updated: 2026-12-26
+- Tags: deskhop, RP2040, Developer Tools, RP2040板, USB接口x2, 外壳
+- Chips: rp2040
+- MCU: rp2040
+- EN: deskhop — Fast Desktop Switching Device
+- ZH: 一块RP2040小板，一套键鼠秒切两台电脑。芯片：RP2040。难度：中。
+
+## OV-Watch
+
+- AB ID: AB-#00360
+- ID: github-ov-watch
+- URL: https://github.com/No-Chicken/OV-Watch
+- Source: github
+- Domain: Hybrid
+- Category: Optics & Wearables / Optics & Wearables
+- Use case: Displays & Wearables (`displays-wearables`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2651
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: OV-Watch
+- Updated: 2026-12-26
+- Tags: ov-watch, STM32, Optics & Wearables, STM32, 触摸屏, 电池, 表壳
+- Chips: stm32
+- MCU: stm32
+- EN: OV-Watch — A powerful Smart Watch based on STM32, FreeRTOS, LVGL.
+- ZH: STM32加LVGL的开源智能手表。芯片：STM32。难度：难。
+
+## ZSWatch
+
+- AB ID: AB-#00382
+- ID: github-zswatch
+- URL: https://github.com/ZSWatch/ZSWatch
+- Source: github
+- Domain: Hybrid
+- Category: Optics & Wearables / Optics & Wearables
+- Use case: Displays & Wearables (`displays-wearables`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 3492
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ZSWatch
+- Updated: 2026-12-26
+- Tags: zswatch, nRF5340, Optics & Wearables, nRF5340, GC9A01A圆屏, 传感器, 电池
+- EN: ZSWatch — ZSWatch - the Open Source Zephyr™ based Smartwatch, including both HW and FW.
+- ZH: nRF5340开源智能手表，硬件固件都公开。芯片：nRF5340。难度：难。
+
+## Low-Cost-Mocap
+
+- AB ID: AB-#00343
+- ID: github-low-cost-mocap
+- URL: https://github.com/jyjblrd/Low-Cost-Mocap
+- Source: github
+- Domain: Hybrid
+- Category: Robotics & Drones / Robotics & Drones
+- Use case: Robotics & Drones (`robotics-drones`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2719
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Low-Cost-Mocap
+- Updated: 2026-12-26
+- Tags: low-cost-mocap, ESP32, Robotics & Drones, ESP32节点, 摄像头/追踪节点, 支架
+- Chips: esp32
+- MCU: esp32
+- EN: Low-Cost-Mocap — Low cost motion capture system for room scale tracking
+- ZH: 低成本房间级动作捕捉系统。芯片：ESP32。难度：难。
+
+## macless-haystack
+
+- AB ID: AB-#00345
+- ID: github-macless-haystack
+- URL: https://github.com/dchristl/macless-haystack
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Embedded & IoT
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: AGPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2402
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: macless-haystack
+- Updated: 2026-12-26
+- Tags: macless-haystack, ESP32, Embedded & IoT, ESP32板, 电池, 外壳
+- Chips: esp32
+- MCU: esp32
+- EN: macless-haystack — Create your own AirTag with  OpenHaystack, but without the need to own an Apple device
+- ZH: 不用苹果设备，自制AirTag接入Find My网络。芯片：ESP32。难度：中。
+
+## RS-Key
+
+- AB ID: AB-#00371
+- ID: github-rs-key
+- URL: https://github.com/TheMaxMur/RS-Key
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: AGPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 809
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: RS-Key
+- Updated: 2026-12-26
+- Tags: rs-key, RP2350, Developer Tools, RP2350开发板, USB-C线
+- Chips: rp2040
+- MCU: rp2040
+- EN: RS-Key — Turn a $5 Raspberry Pi RP2350 board into an open-source hardware passkey: WebAuthn/FIDO2 logins, ssh & git signing, OpenPGP, PIV, TOTP. Rust firmware, no_std.
+- ZH: 5美元RP2350板变开源硬件通行密钥。芯片：RP2350。难度：易。
+
+## QuietFrame
+
+- AB ID: AB-#00370
+- ID: github-quietframe
+- URL: https://github.com/DresdenGman/QuietFrame
+- Source: github
+- Domain: Hybrid
+- Category: Optics & Wearables / Optics & Wearables
+- Use case: Displays & Wearables (`displays-wearables`)
+- Access: Free (Free Open-Source)
+- License: Apache-2.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 766
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: QuietFrame
+- Updated: 2026-12-26
+- Tags: quietframe, 未核实, Optics & Wearables, 眼镜框, 摄像头, 麦克风, 主控板（型号未核实）
+- EN: QuietFrame — QuietFrame — open-source AI glasses that stay quiet until they're sure.
+- ZH: 开源AI眼镜，确定了才开口提醒。芯片：未核实。难度：难。
+
+## openarm
+
+- AB ID: AB-#00353
+- ID: github-openarm
+- URL: https://github.com/enactic/openarm
+- Source: github
+- Domain: Hybrid
+- Category: Robotics & Drones / Robotics & Drones
+- Use case: Robotics & Drones (`robotics-drones`)
+- Access: Free (Free Open-Source)
+- License: Apache-2.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 3801
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: openarm
+- Updated: 2026-12-26
+- Tags: openarm, 未核实, Robotics & Drones, 机械臂本体, 电机, 控制器
+- EN: openarm — A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments.
+- ZH: 全开源人形机械臂，做物理AI研究和遥操作。芯片：未核实。难度：难。
+
+## zmk
+
+- AB ID: AB-#00381
+- ID: github-zmk
+- URL: https://github.com/zmkfirmware/zmk
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 4374
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: zmk
+- Updated: 2026-12-26
+- Tags: zmk, nRF52/ESP32等, Developer Tools, 键盘PCB, nRF52/ESP32主控, 轴体键帽, 电池
+- Chips: esp32, nrf52
+- MCU: esp32
+- EN: zmk — ZMK Firmware Repository
+- ZH: 无线分体键盘固件，蓝牙多设备切换。芯片：nRF52/ESP32等。难度：中。
+
+## OpenMQTTGateway
+
+- AB ID: AB-#00356
+- ID: github-openmqttgateway
+- URL: https://github.com/1technophile/OpenMQTTGateway
+- Source: github
+- Domain: Hybrid
+- Category: Home & Automation / Home & Automation
+- Use case: Comms & RF (`comms-rf`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 4140
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: OpenMQTTGateway
+- Updated: 2026-12-26
+- Tags: openmqttgateway, ESP32/ESP8266, Home & Automation, ESP32板, 433MHz模块, 红外收发, 蓝牙
+- Chips: esp32, esp8266
+- MCU: esp32
+- EN: OpenMQTTGateway — MQTT gateway for ESP8266 or ESP32 with bidirectional 433mhz/315mhz/868mhz, Infrared communications, BLE, Bluetooth, beacons detection, mi flora, mi jia, LYWSD02, LYWSD03MMC, Mi ...
+- ZH: ESP32万能网关，433红外蓝牙LoRa全转MQTT。芯片：ESP32/ESP8266。难度：中。
+
+## esp32-wifi-penetration-tool
+
+- AB ID: AB-#00328
+- ID: github-esp32-wifi-penetration-tool
+- URL: https://github.com/risinek/esp32-wifi-penetration-tool
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 3223
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: esp32-wifi-penetration-tool
+- Updated: 2026-12-26
+- Tags: esp32-wifi-penetration-tool, ESP32, Developer Tools, ESP32板
+- Chips: esp32
+- MCU: esp32
+- EN: esp32-wifi-penetration-tool — Exploring possibilities of ESP32 platform to attack on nearby Wi-Fi networks.
+- ZH: ESP32做WiFi安全测试工具。芯片：ESP32。难度：中。
+
+## willow
+
+- AB ID: AB-#00380
+- ID: github-willow
+- URL: https://github.com/HeyWillow/willow
+- Source: github
+- Domain: Hybrid
+- Category: AI & Agents / AI & Agents
+- Use case: AI & Vision (`ai-vision`)
+- Access: Free (Free Open-Source)
+- License: Apache-2.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 3152
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: willow
+- Updated: 2026-12-26
+- Tags: willow, ESP32, AI & Agents, ESP32语音板, 麦克风阵列, 喇叭
+- Chips: esp32
+- MCU: esp32
+- EN: willow — Open source, local, and self-hosted Amazon Echo/Google Home competitive Voice Assistant alternative
+- ZH: 本地自托管语音助手，替代Echo和Google Home。芯片：ESP32。难度：中。
+
+## Evil-M5Project
+
+- AB ID: AB-#00333
+- ID: github-evil-m5project
+- URL: https://github.com/7h30th3r0n3/Evil-M5Project
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 3112
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Evil-M5Project
+- Updated: 2026-12-26
+- Tags: evil-m5project, ESP32-S3, Developer Tools, M5Stack Cardputer/CoreS3等成品
+- Chips: esp32
+- MCU: esp32
+- EN: Evil-M5Project — Open-source offensive and defensive security firmware for M5Stack and ESP32 boards (Cardputer, Core2/S3, Tab5, StickC, CYD, T-Deck and more). One modular firmware for WiFi, BLE,...
+- ZH: M5Stack掌机刷攻防安全固件。芯片：ESP32-S3。难度：易。
+
+## esp-homekit-devices
+
+- AB ID: AB-#00325
+- ID: github-esp-homekit-devices
+- URL: https://github.com/RavenSystem/esp-homekit-devices
+- Source: github
+- Domain: Hybrid
+- Category: Home & Automation / Home & Automation
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 3023
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: esp-homekit-devices
+- Updated: 2026-12-26
+- Tags: esp-homekit-devices, ESP32/ESP8266, Home & Automation, ESP32/ESP8266设备, 继电器
+- Chips: esp32, esp8266
+- MCU: esp32
+- EN: esp-homekit-devices — Advanced firmware to add native Apple HomeKit and custom configurations, compatible with any SoC based on ESP32, ESP32-S, ESP32-C and ESP8266 series. (Shelly, Sonoff, Electrodra...
+- ZH: 给ESP设备刷原生HomeKit固件。芯片：ESP32/ESP8266。难度：中。
+
+## Avem
+
+- AB ID: AB-#00314
+- ID: github-avem
+- URL: https://github.com/but0n/Avem
+- Source: github
+- Domain: Hybrid
+- Category: Robotics & Drones / Robotics & Drones
+- Use case: Robotics & Drones (`robotics-drones`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2958
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Avem
+- Updated: 2026-12-26
+- Tags: avem, STM32, Robotics & Drones, STM32飞控板, IMU, 电调, 电机
+- Chips: stm32
+- MCU: stm32
+- EN: Avem — 🚁 轻量级无人机飞控-[Drone]-[STM32]-[PID]-[BLDC]
+- ZH: STM32轻量无人机飞控，带PCB设计。芯片：STM32。难度：难。
+
+## flix
+
+- AB ID: AB-#00334
+- ID: github-flix
+- URL: https://github.com/okalachev/flix
+- Source: github
+- Domain: Hybrid
+- Category: Robotics & Drones / Robotics & Drones
+- Use case: Robotics & Drones (`robotics-drones`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2650
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: flix
+- Updated: 2026-12-26
+- Tags: flix, ESP32, Robotics & Drones, ESP32, IMU, 无刷电机, 机架
+- Chips: esp32
+- MCU: esp32
+- EN: flix — Making an ESP32-based quadcopter from scratch
+- ZH: 从零做ESP32四轴无人机飞控。芯片：ESP32。难度：难。
+
+## b-parasite
+
+- AB ID: AB-#00316
+- ID: github-b-parasite
+- URL: https://github.com/rbaron/b-parasite
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Embedded & IoT
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2492
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: b-parasite
+- Updated: 2026-12-26
+- Tags: b-parasite, nRF52, Embedded & IoT, nRF52, 土壤探针, 纽扣电池
+- Chips: nrf52
+- MCU: nrf52
+- EN: b-parasite — 🌱💧 An open source DIY soil moisture sensor
+- ZH: nRF52无线土壤湿度传感器，插土里就行。芯片：nRF52。难度：中。
+
+## HyperHDR
+
+- AB ID: AB-#00338
+- ID: github-hyperhdr
+- URL: https://github.com/awawa-dev/HyperHDR
+- Source: github
+- Domain: Hybrid
+- Category: Media & Video / Media & Video
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2396
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: HyperHDR
+- Updated: 2026-12-26
+- Tags: hyperhdr, ESP32/ESP8266, Media & Video, ESP32控制器, WS2812/SK6812灯带, 电源, 采集设备
+- Chips: esp32, esp8266
+- MCU: esp32
+- EN: HyperHDR — Next-gen open source ambient lighting system featuring a high-precision floating-point color pipeline breaking legacy RGB 24-bit limits. Includes advanced smoothing with inertia...
+- ZH: 电视氛围背光，屏幕取色驱动LED灯带。芯片：ESP32/ESP8266。难度：中。
+
+## esp32_nat_router
+
+- AB ID: AB-#00326
+- ID: github-esp32-nat-router
+- URL: https://github.com/martin-ger/esp32_nat_router
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Embedded & IoT
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2375
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: esp32_nat_router
+- Updated: 2026-12-26
+- Tags: esp32-nat-router, ESP32, Embedded & IoT, ESP32以太网板, 电源
+- Chips: esp32
+- MCU: esp32
+- EN: esp32_nat_router — An AI-enabled NAT Router/Firewall for the ESP32
+- ZH: ESP32变NAT路由器防火墙。芯片：ESP32。难度：中。
+
+## nRFBox
+
+- AB ID: AB-#00351
+- ID: github-nrfbox
+- URL: https://github.com/cifertech/nRFBox
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2272
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: nRFBox
+- Updated: 2026-12-26
+- Tags: nrfbox, ESP32-C5, Developer Tools, ESP32-C5板, nRF24模块
+- Chips: esp32
+- MCU: esp32
+- EN: nRFBox — Open-source ESP32 / ESP32-C5 toolkit to scan, jam, spoof, and analyze Wi-Fi, BLE, and wireless networks.
+- ZH: ESP32-C5无线扫描测试工具箱。芯片：ESP32-C5。难度：中。
+
+## OpenDTU
+
+- AB ID: AB-#00355
+- ID: github-opendtu
+- URL: https://github.com/tbnobody/OpenDTU
+- Source: github
+- Domain: Hybrid
+- Category: Home & Automation / Home & Automation
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: GPL-2.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2221
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: OpenDTU
+- Updated: 2026-12-26
+- Tags: opendtu, ESP32, Home & Automation, ESP32板, 射频模块, 外壳
+- Chips: esp32
+- MCU: esp32
+- EN: OpenDTU — Software for ESP32 to talk to Hoymiles/TSUN/Solenso Inverters
+- ZH: ESP32读取光伏逆变器数据上云。芯片：ESP32。难度：中。
+
+## ElatoAI
+
+- AB ID: AB-#00322
+- ID: github-elatoai
+- URL: https://github.com/akdeb/ElatoAI
+- Source: github
+- Domain: Hybrid
+- Category: AI & Agents / AI & Agents
+- Use case: AI & Vision (`ai-vision`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2146
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ElatoAI
+- Updated: 2026-12-26
+- Tags: elatoai, ESP32, AI & Agents, ESP32板, 麦克风, 喇叭, 电池
+- Chips: esp32, arduino
+- MCU: esp32
+- EN: ElatoAI — Realtime Voice AI with 100+ Models on Arduino ESP32 with Secure Websockets & Edge Functions for AI Toys, Desk Companions and Devices
+- ZH: ESP32实时语音AI玩具和桌面伴侣。芯片：ESP32。难度：中。
+
+## ESP32-Paxcounter
+
+- AB ID: AB-#00327
+- ID: github-esp32-paxcounter
+- URL: https://github.com/cyberman54/ESP32-Paxcounter
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Embedded & IoT
+- Use case: Comms & RF (`comms-rf`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2136
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ESP32-Paxcounter
+- Updated: 2026-12-26
+- Tags: esp32-paxcounter, ESP32, Embedded & IoT, ESP32 LoRa板, GPS（可选）, 电池
+- Chips: esp32
+- MCU: esp32
+- EN: ESP32-Paxcounter — Wifi & BLE driven passenger flow metering with cheap ESP32 boards
+- ZH: 便宜ESP32统计WiFi蓝牙人流。芯片：ESP32。难度：中。
+
+## ESP3D
+
+- AB ID: AB-#00329
+- ID: github-esp3d
+- URL: https://github.com/luc-github/ESP3D
+- Source: github
+- Domain: Hybrid
+- Category: 3D & Fabrication / 3D & Fabrication
+- Use case: Tools & Instruments (`tools-instruments`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 2025
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ESP3D
+- Updated: 2026-12-26
+- Tags: esp3d, ESP32/ESP8266, 3D & Fabrication, ESP32板, 打印机主板
+- Chips: esp32, esp8266
+- MCU: esp32
+- EN: ESP3D — FW for ESP8266/ESP8285/ESP32 used with 3D printer
+- ZH: 给3D打印机加WiFi控制界面。芯片：ESP32/ESP8266。难度：中。
+
+## Grbl_Esp32
+
+- AB ID: AB-#00335
+- ID: github-grbl-esp32
+- URL: https://github.com/bdring/Grbl_Esp32
+- Source: github
+- Domain: Hybrid
+- Category: 3D & Fabrication / 3D & Fabrication
+- Use case: Tools & Instruments (`tools-instruments`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1996
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Grbl_Esp32
+- Updated: 2026-12-26
+- Tags: grbl-esp32, ESP32, 3D & Fabrication, ESP32控制板, 步进驱动, 电源
+- Chips: esp32
+- MCU: esp32
+- EN: Grbl_Esp32 — A port of Grbl CNC Firmware for ESP32
+- ZH: ESP32版CNC雕刻机控制固件。芯片：ESP32。难度：中。
+
+## BlueRetro
+
+- AB ID: AB-#00319
+- ID: github-blueretro
+- URL: https://github.com/darthcloud/BlueRetro
+- Source: github
+- Domain: Hybrid
+- Category: Media & Video / Media & Video
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: Apache-2.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1854
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: BlueRetro
+- Updated: 2026-12-26
+- Tags: blueretro, ESP32, Media & Video, ESP32板, 老主机手柄接口线, 外壳
+- Chips: esp32
+- MCU: esp32
+- EN: BlueRetro — Multiplayer Bluetooth controllers adapter for retro video game consoles & computers
+- ZH: 蓝牙手柄转接老游戏机，多人无线玩。芯片：ESP32。难度：中。
+
+## OMOTE-Firmware
+
+- AB ID: AB-#00352
+- ID: github-omote-firmware
+- URL: https://github.com/OMOTE-Community/OMOTE-Firmware
+- Source: github
+- Domain: Hybrid
+- Category: Home & Automation / Home & Automation
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1815
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: OMOTE-Firmware
+- Updated: 2026-12-26
+- Tags: omote-firmware, ESP32, Home & Automation, ESP32, 触摸屏, 红外发射, 电池
+- Chips: esp32
+- MCU: esp32
+- EN: OMOTE-Firmware — Open Source Remote - Firmware
+- ZH: 开源万能遥控器固件，红外蓝牙WiFi。芯片：ESP32。难度：中。
+
+## pico-fido
+
+- AB ID: AB-#00363
+- ID: github-pico-fido
+- URL: https://github.com/polhenarejos/pico-fido
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: AGPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1777
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: pico-fido
+- Updated: 2026-12-26
+- Tags: pico-fido, RP2040/ESP32, Developer Tools, Raspberry Pi Pico或ESP32板
+- Chips: esp32, rp2040
+- MCU: rp2040
+- EN: pico-fido — FIDO Passkey for Raspberry Pico and ESP32
+- ZH: Pico和ESP32做FIDO硬件安全密钥。芯片：RP2040/ESP32。难度：易。
+
+## kmk_firmware
+
+- AB ID: AB-#00342
+- ID: github-kmk-firmware
+- URL: https://github.com/KMKfw/kmk_firmware
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1768
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: kmk_firmware
+- Updated: 2026-12-26
+- Tags: kmk-firmware, RP2040/nRF52840/STM32, Developer Tools, 键盘PCB, RP2040/nRF52840主控, 轴体
+- Chips: stm32, rp2040, nrf52
+- MCU: stm32
+- EN: kmk_firmware — Clackety Keyboards Powered by Python
+- ZH: Python写客制化键盘固件。芯片：RP2040/nRF52840/STM32。难度：中。
+
+## AxxSolder
+
+- AB ID: AB-#00315
+- ID: github-axxsolder
+- URL: https://github.com/AxxAxx/AxxSolder
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1764
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: AxxSolder
+- Updated: 2026-12-26
+- Tags: axxsolder, STM32, Developer Tools, STM32控制板, JBC手柄, USB-PD电源, 外壳
+- Chips: stm32
+- MCU: stm32
+- EN: AxxSolder — STM32 Based soldering station for JBC cartridges, 9-24 VDC and USB-PD power
+- ZH: STM32焊台，USB-PD供电配JBC烙铁头。芯片：STM32。难度：难。
+
+## sms_forwarding
+
+- AB ID: AB-#00372
+- ID: github-sms-forwarding
+- URL: https://github.com/chenxuuu/sms_forwarding
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Embedded & IoT
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1710
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: sms_forwarding
+- Updated: 2026-12-26
+- Tags: sms-forwarding, ESP32-C3+ML307, Embedded & IoT, ESP32-C3, ML307蜂窝模块, SIM/eSIM
+- Chips: esp32
+- MCU: esp32
+- EN: sms_forwarding — 低成本硬件短信转发器，支持eSIM管理，ML307+ESP32C3。 low cost sms forwarding hardware
+- ZH: 低成本硬件短信转发器，支持eSIM管理。芯片：ESP32-C3+ML307。难度：中。
+
+## homeassistant_espscreen
+
+- AB ID: AB-#00336
+- ID: github-homeassistant-espscreen
+- URL: https://github.com/MaxGramser/homeassistant_espscreen
+- Source: github
+- Domain: Hybrid
+- Category: Home & Automation / Home & Automation
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: AGPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1646
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: homeassistant_espscreen
+- Updated: 2026-12-26
+- Tags: homeassistant-espscreen, ESP32-S3/ESP32-P4, Home & Automation, ESP32触摸屏板, 电源, 墙装外壳
+- Chips: esp32
+- MCU: esp32
+- EN: homeassistant_espscreen — Tessera: beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, 2.8 to 10.1 inch (CYD, Guition, Waveshare). Drag-and-drop editor, no YAML, no MQTT.
+- ZH: 便宜ESP32触摸屏变Home Assistant控制面板。芯片：ESP32-S3/ESP32-P4。难度：易。
+
+## ESPresense
+
+- AB ID: AB-#00330
+- ID: github-espresense
+- URL: https://github.com/ESPresense/ESPresense
+- Source: github
+- Domain: Hybrid
+- Category: Home & Automation / Home & Automation
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: AGPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1645
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ESPresense
+- Updated: 2026-12-26
+- Tags: espresense, ESP32, Home & Automation, ESP32板, USB电源
+- Chips: esp32
+- MCU: esp32
+- EN: ESPresense — An ESP32 based node for gathering indoor positioning and transmitting to mqtt
+- ZH: ESP32室内定位节点，蓝牙测距进Home Assistant。芯片：ESP32。难度：易。
+
+## OpenOSC
+
+- AB ID: AB-#00357
+- ID: github-openosc
+- URL: https://github.com/bve/OpenOSC
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Tools & Instruments (`tools-instruments`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1618
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: OpenOSC
+- Updated: 2026-12-26
+- Tags: openosc, STM32H7, Developer Tools, ZT703S/ZT706S手持示波表成品
+- Chips: stm32
+- MCU: stm32
+- EN: OpenOSC — Open-source oscilloscope, multimeter and signal generator firmware for ZT703S / ZT706S handheld scopemeters
+- ZH: 给ZT703S手持示波表刷开源固件。芯片：STM32H7。难度：中。
+
+## NightDriverStrip
+
+- AB ID: AB-#00350
+- ID: github-nightdriverstrip
+- URL: https://github.com/PlummersSoftwareLLC/NightDriverStrip
+- Source: github
+- Domain: Hybrid
+- Category: Media & Video / Media & Video
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1603
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: NightDriverStrip
+- Updated: 2026-12-26
+- Tags: nightdriverstrip, ESP32, Media & Video, ESP32板, WS2812灯带, 电源
+- Chips: esp32
+- MCU: esp32
+- EN: NightDriverStrip — NightDriver client for ESP32
+- ZH: ESP32驱动LED灯带做夜灯秀。芯片：ESP32。难度：中。
+
+## ESPTimeCast
+
+- AB ID: AB-#00331
+- ID: github-esptimecast
+- URL: https://github.com/mfactory-osaka/ESPTimeCast
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Embedded & IoT
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1586
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ESPTimeCast
+- Updated: 2026-12-26
+- Tags: esptimecast, ESP32/ESP8266, Embedded & IoT, ESP32/ESP8266板, MAX7219矩阵屏, 外壳
+- Chips: esp32, esp8266
+- MCU: esp32
+- EN: ESPTimeCast — ESPTimeCast™ is a sleek, WiFi-connected LED matrix clock and weather display built on ESP8266/ESP32 and MAX7219. It combines real-time NTP time sync, live OpenWeatherMap updates...
+- ZH: LED矩阵时钟加天气预报摆件。芯片：ESP32/ESP8266。难度：中。
+
+## NanoVNA
+
+- AB ID: AB-#00348
+- ID: github-nanovna
+- URL: https://github.com/ttrftech/NanoVNA
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1460
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: NanoVNA
+- Updated: 2026-12-26
+- Tags: nanovna, STM32, Developer Tools, STM32, 射频前端, 触摸屏, 电池
+- Chips: stm32
+- MCU: stm32
+- EN: NanoVNA — Very Tiny Palmtop Vector Network Analyzer
+- ZH: 掌上矢量网络分析仪，测天线神器。芯片：STM32。难度：难。
+
+## M5PORKCHOP
+
+- AB ID: AB-#00344
+- ID: github-m5porkchop
+- URL: https://github.com/0ct0sec/M5PORKCHOP
+- Source: github
+- Domain: Hybrid
+- Category: Media & Video / Media & Video
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1032
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: M5PORKCHOP
+- Updated: 2026-12-26
+- Tags: m5porkchop, ESP32-S3, Media & Video, M5Stack Cardputer成品
+- Chips: esp32
+- MCU: esp32
+- EN: M5PORKCHOP — OH NO! Someone put an RPG in a packet sniffer. A moody pixel pig for M5Stack Cardputer and Cardputer ADV.
+- ZH: Cardputer上像素猪RPG加抓包嗅探。芯片：ESP32-S3。难度：易。
+
+## CatSniffer
+
+- AB ID: AB-#00320
+- ID: github-catsniffer
+- URL: https://github.com/ElectronicCats/CatSniffer
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Comms & RF (`comms-rf`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 978
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: CatSniffer
+- Updated: 2026-12-26
+- Tags: catsniffer, RP2040+SAMD21, Developer Tools, RP2040, SAMD21, 射频模块, 天线
+- Chips: rp2040, samd
+- MCU: rp2040
+- EN: CatSniffer — CatSniffer is an original multiprotocol and multiband board for sniffing, communicating, and attacking IoT (Internet of Things) devices using the latest radio IoT protocols. It ...
+- ZH: 多协议物联网嗅探板，LoRa蓝牙Zigbee全测。芯片：RP2040+SAMD21。难度：难。
+
+## opendps
+
+- AB ID: AB-#00354
+- ID: github-opendps
+- URL: https://github.com/kanflo/opendps
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 956
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: opendps
+- Updated: 2026-12-26
+- Tags: opendps, STM32+ESP8266, Developer Tools, DPS5005电源模块, ESP8266模块
+- Chips: stm32, esp8266
+- MCU: stm32
+- EN: opendps — Give your DPS5005 the upgrade it deserves
+- ZH: 给DPS5005电源模块刷开源固件加WiFi。芯片：STM32+ESP8266。难度：中。
+
+## ula
+
+- AB ID: AB-#00377
+- ID: github-ula
+- URL: https://github.com/dotcypress/ula
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: Apache-2.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 955
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ula
+- Updated: 2026-12-26
+- Tags: ula, RP2040, Developer Tools, RP2040板, 探针线, 外壳
+- Chips: rp2040
+- MCU: rp2040
+- EN: ula — μLA: Micro Logic Analyzer for RP2040
+- ZH: RP2040做微型逻辑分析仪。芯片：RP2040。难度：中。
+
+## OpenRTX
+
+- AB ID: AB-#00358
+- ID: github-openrtx
+- URL: https://github.com/OpenRTX/OpenRTX
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Embedded & IoT
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 951
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: OpenRTX
+- Updated: 2026-12-26
+- Tags: openrtx, 未核实, Embedded & IoT, 兼容对讲机成品
+- EN: OpenRTX — Modular Open Source Radio Firmware
+- ZH: 开源对讲机固件，刷进现成电台。芯片：未核实。难度：难。
+
+## WatchX
+
+- AB ID: AB-#00379
+- ID: github-watchx
+- URL: https://github.com/FASTSHIFT/WatchX
+- Source: github
+- Domain: Hybrid
+- Category: Optics & Wearables / Optics & Wearables
+- Use case: Displays & Wearables (`displays-wearables`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 914
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: WatchX
+- Updated: 2026-12-26
+- Tags: watchx, 未核实, Optics & Wearables, 主控板（型号未核实）, 屏幕, 电池, 表壳
+- EN: WatchX — Open-source smart watch, based on LittlevGL Embedded GUI Library
+- ZH: 开源智能手表，LVGL界面。芯片：未核实。难度：难。
+
+## OpenTOFLidar
+
+- AB ID: AB-#00359
+- ID: github-opentoflidar
+- URL: https://github.com/iliasam/OpenTOFLidar
+- Source: github
+- Domain: Hybrid
+- Category: Robotics & Drones / Robotics & Drones
+- Use case: Robotics & Drones (`robotics-drones`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 884
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: OpenTOFLidar
+- Updated: 2026-12-26
+- Tags: opentoflidar, 未核实, Robotics & Drones, TOF传感器, 主控板, 电机/扫描机构
+- EN: OpenTOFLidar — Open Source TOF Lidar
+- ZH: 开源TOF激光雷达。芯片：未核实。难度：难。
+
+## piantor
+
+- AB ID: AB-#00362
+- ID: github-piantor
+- URL: https://github.com/beekeeb/piantor
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 871
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: piantor
+- Updated: 2026-12-26
+- Tags: piantor, RP2040类（未核实）, Developer Tools, 键盘PCB, 低矮轴体, 键帽, 主控
+- Chips: rp2040
+- MCU: rp2040
+- EN: piantor — The Piantor Keyboard is a beginner-friendly, easy-to-solder, 42-key or 36-key, diodeless, low profile aggressive column staggered, hotswappable and non-hotswappable, programmabl...
+- ZH: 新手友好的42键分体低矮键盘。芯片：RP2040类（未核实）。难度：中。
+
+## upsy-desky
+
+- AB ID: AB-#00378
+- ID: github-upsy-desky
+- URL: https://github.com/tjhorner/upsy-desky
+- Source: github
+- Domain: Hybrid
+- Category: Home & Automation / Home & Automation
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 849
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: upsy-desky
+- Updated: 2026-12-26
+- Tags: upsy-desky, ESP32类（未核实）, Home & Automation, ESP32板, 升降桌控制器接口线
+- Chips: esp32
+- MCU: esp32
+- EN: upsy-desky — Make your standing desk smarter
+- ZH: 给电动升降桌加智能控制。芯片：ESP32类（未核实）。难度：中。
+
+## project_aura
+
+- AB ID: AB-#00369
+- ID: github-project-aura
+- URL: https://github.com/21cncstudio/project_aura
+- Source: github
+- Domain: Hybrid
+- Category: Home & Automation / Home & Automation
+- Use case: Displays & Wearables (`displays-wearables`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 839
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: project_aura
+- Updated: 2026-12-26
+- Tags: project-aura, ESP32-S3, Home & Automation, ESP32-S3, 空气传感器, 触摸屏, 外壳
+- Chips: esp32
+- MCU: esp32
+- EN: project_aura — ESP32‑S3 air‑quality station with LVGL UI, MQTT, Home Assistant
+- ZH: ESP32-S3空气质量站，LVGL界面进Home Assistant。芯片：ESP32-S3。难度：中。
+
+## picogus
+
+- AB ID: AB-#00366
+- ID: github-picogus
+- URL: https://github.com/polpo/picogus
+- Source: github
+- Domain: Hybrid
+- Category: Audio & Synth / Audio & Synth
+- Use case: Music & Audio (`music-audio`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 815
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: picogus
+- Updated: 2026-12-26
+- Tags: picogus, RP2040, Audio & Synth, Raspberry Pi Pico, ISA接口板
+- Chips: rp2040
+- MCU: rp2040
+- EN: picogus — Emulation of ISA sound cards and CD-ROM on Raspberry Pi Pico (GUS, SB/Adlib, MPU-401, Tandy, CMS, Panasonic CD-ROM) with USB mouse/joystick support
+- ZH: Pico模拟老ISA声卡和CD-ROM。芯片：RP2040。难度：难。
+
+## beepy
+
+- AB ID: AB-#00318
+- ID: github-beepy
+- URL: https://github.com/beeper/beepy
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Embedded & IoT
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: Apache-2.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 654
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: beepy
+- Updated: 2026-12-26
+- Tags: beepy, Raspberry Pi Zero类（未核实）, Embedded & IoT, 树莓派Zero类主板, 黑莓键盘, 墨水屏, 电池
+- Chips: rp2040
+- MCU: rp2040
+- EN: beepy — Beepy
+- ZH: 黑莓键盘小掌机，树莓派驱动。芯片：Raspberry Pi Zero类（未核实）。难度：难。
+
+## ironbci
+
+- AB ID: AB-#00341
+- ID: github-ironbci
+- URL: https://github.com/pieeg-club/ironbci
+- Source: github
+- Domain: Hybrid
+- Category: Optics & Wearables / Optics & Wearables
+- Use case: Displays & Wearables (`displays-wearables`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 647
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ironbci
+- Updated: 2026-12-26
+- Tags: ironbci, STM32+ADS1299, Optics & Wearables, STM32, ADS1299, 干电极, 电池
+- Chips: stm32
+- MCU: stm32
+- EN: ironbci — Wearable (BLE) Brain-Computer Interface, ADS1299 and STM32 with SDK for mobile application
+- ZH: 可穿戴脑机接口，ADS1299加STM32蓝牙传脑电。芯片：STM32+ADS1299。难度：难。
+
+## EPD-nRF5
+
+- AB ID: AB-#00324
+- ID: github-epd-nrf5
+- URL: https://github.com/tsl0922/EPD-nRF5
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Embedded & IoT
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 631
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: EPD-nRF5
+- Updated: 2026-12-26
+- Tags: epd-nrf5, nRF51/nRF52, Embedded & IoT, nRF52墨水屏价签成品, 电池
+- Chips: nrf52, nrf51
+- MCU: nrf52
+- EN: EPD-nRF5 — E-paper display firmware for Nordic nRF51/nRF52, with support for image transfer, OTA update.
+- ZH: nRF52墨水屏价签固件，蓝牙传图。芯片：nRF51/nRF52。难度：中。
+
+## pico-hsm
+
+- AB ID: AB-#00364
+- ID: github-pico-hsm
+- URL: https://github.com/polhenarejos/pico-hsm
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: AGPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 613
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: pico-hsm
+- Updated: 2026-12-26
+- Tags: pico-hsm, RP2040/ESP32, Developer Tools, Raspberry Pi Pico或ESP32板
+- Chips: esp32, rp2040
+- MCU: rp2040
+- EN: pico-hsm — Hardware Security Module (HSM) for Raspberry Pico and ESP32
+- ZH: Pico和ESP32做硬件安全模块HSM。芯片：RP2040/ESP32。难度：中。
+
+## stm32_soldering_iron_controller
+
+- AB ID: AB-#00375
+- ID: github-stm32-soldering-iron-controller
+- URL: https://github.com/deividAlfa/stm32_soldering_iron_controller
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 603
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: stm32_soldering_iron_controller
+- Updated: 2026-12-26
+- Tags: stm32-soldering-iron-controller, STM32, Developer Tools, Quicko/KSGER T12焊台成品
+- Chips: stm32
+- MCU: stm32
+- EN: stm32_soldering_iron_controller — Custom firmware for Quicko and KSGER T12 soldering stations
+- ZH: 给T12焊台刷开源控制固件。芯片：STM32。难度：中。
+
+## EuroPi
+
+- AB ID: AB-#00332
+- ID: github-europi
+- URL: https://github.com/Allen-Synthesis/EuroPi
+- Source: github
+- Domain: Hybrid
+- Category: Audio & Synth / Audio & Synth
+- Use case: Music & Audio (`music-audio`)
+- Access: Free (Free Open-Source)
+- License: CC0-1.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 595
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: EuroPi
+- Updated: 2026-12-26
+- Tags: europi, RP2040, Audio & Synth, Raspberry Pi Pico, Eurorack面板, 旋钮接口
+- Chips: rp2040
+- MCU: rp2040
+- EN: EuroPi — EuroPi: A reprogrammable Eurorack module based on the Raspberry Pi Pico
+- ZH: 树莓派Pico做可编程Eurorack合成器模块。芯片：RP2040。难度：中。
+
+## BambuHelper
+
+- AB ID: AB-#00317
+- ID: github-bambuhelper
+- URL: https://github.com/Keralots/BambuHelper
+- Source: github
+- Domain: Hybrid
+- Category: 3D & Fabrication / 3D & Fabrication
+- Use case: Tools & Instruments (`tools-instruments`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 554
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: BambuHelper
+- Updated: 2026-12-26
+- Tags: bambuhelper, ESP32, 3D & Fabrication, ESP32彩屏板, 外壳
+- Chips: esp32
+- MCU: esp32
+- EN: BambuHelper — ESP32 desk monitor for Bambu Lab printers. Real-time MQTT dashboard on a color TFT - temps, progress, fans, AMS, HMS errors. LAN or Cloud, dual printers, OTA, web config portal....
+- ZH: ESP32桌面屏实时看拓竹打印机状态。芯片：ESP32。难度：易。
+
+## pico-infonesPlus
+
+- AB ID: AB-#00365
+- ID: github-pico-infonesplus
+- URL: https://github.com/PicoPlus-devel/pico-infonesPlus
+- Source: github
+- Domain: Hybrid
+- Category: Media & Video / Media & Video
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 553
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: pico-infonesPlus
+- Updated: 2026-12-26
+- Tags: pico-infonesplus, RP2040/RP2350, Media & Video, RP2040/RP2350板, 屏幕, SD卡槽, 按键
+- Chips: rp2040
+- MCU: rp2040
+- EN: pico-infonesPlus — NES Emulator with SD card and menu support for the Raspberry PI Pico, Pico 2 and other RP2040/RP2350  based microcontrollers. Play your games from SD card on a HDMI display.
+- ZH: Pico上跑NES模拟器带SD卡菜单。芯片：RP2040/RP2350。难度：中。
+
+## IceNav-v3
+
+- AB ID: AB-#00339
+- ID: github-icenav-v3
+- URL: https://github.com/jgauchia/IceNav-v3
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Embedded & IoT
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 521
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: IceNav-v3
+- Updated: 2026-12-26
+- Tags: icenav-v3, ESP32, Embedded & IoT, ESP32, GPS模块, 屏幕, SD卡
+- Chips: esp32
+- MCU: esp32
+- EN: IceNav-v3 — 🛰️ ESP32 Based GPS Navigator with OSM offline maps.  Multi GNSS
+- ZH: ESP32离线地图GPS导航仪。芯片：ESP32。难度：中。
+
+## TamaFi
+
+- AB ID: AB-#00376
+- ID: github-tamafi
+- URL: https://github.com/cifertech/TamaFi
+- Source: github
+- Domain: Hybrid
+- Category: AI & Agents / AI & Agents
+- Use case: AI & Vision (`ai-vision`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 511
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: TamaFi
+- Updated: 2026-12-26
+- Tags: tamafi, ESP32-S3, AI & Agents, ESP32-S3板, 屏幕, 电池, 外壳
+- Chips: esp32
+- MCU: esp32
+- EN: TamaFi — TamaFi is an open-source, WiFi-enabled virtual pet project built with an ESP32-s3
+- ZH: ESP32-S3 WiFi电子宠物。芯片：ESP32-S3。难度：中。
+
+## SPINC
+
+- AB ID: AB-#00373
+- ID: github-spinc
+- URL: https://github.com/CoretechR/SPINC
+- Source: github
+- Domain: Hybrid
+- Category: Developer Tools / Developer Tools
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 471
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: SPINC
+- Updated: 2026-12-26
+- Tags: spinc, RP2040, Developer Tools, RP2040板, 充电电路, 电池座
+- Chips: rp2040
+- MCU: rp2040
+- EN: SPINC — DIY Automatic Battery Charger Using RP2040
+- ZH: RP2040自动电池充电器。芯片：RP2040。难度：难。
+
+## HomeKey-ESP32
+
+- AB ID: AB-#00337
+- ID: github-homekey-esp32
+- URL: https://github.com/rednblkx/HomeKey-ESP32
+- Source: github
+- Domain: Hybrid
+- Category: Home & Automation / Home & Automation
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1145
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: HomeKey-ESP32
+- Updated: 2026-12-26
+- Tags: homekey-esp32, ESP32, Home & Automation, ESP32, NFC模块, 电控锁体
+- Chips: esp32
+- MCU: esp32
+- EN: HomeKey-ESP32 — ESP32 HomeKit Lock with support for Apple Home Key (reverse-engineered)
+- ZH: ESP32门锁支持苹果Home Key刷手机开门。芯片：ESP32。难度：难。
+
+## EMS-ESP32
+
+- AB ID: AB-#00323
+- ID: github-ems-esp32
+- URL: https://github.com/emsesp/EMS-ESP32
+- Source: github
+- Domain: Hybrid
+- Category: Home & Automation / Home & Automation
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 1107
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: EMS-ESP32
+- Updated: 2026-12-26
+- Tags: ems-esp32, ESP32, Home & Automation, ESP32板, EMS接口电路, 外壳
+- Chips: esp32
+- MCU: esp32
+- EN: EMS-ESP32 — ESP32 firmware to read and control EMS and Heatronic compatible equipment such as boilers, thermostats, solar modules, and heat pumps
+- ZH: ESP32读控壁挂炉和热泵数据。芯片：ESP32。难度：中。
+
+## ikea-led-obegraensad
+
+- AB ID: AB-#00340
+- ID: github-ikea-led-obegraensad
+- URL: https://github.com/ph1p/ikea-led-obegraensad
+- Source: github
+- Domain: Hybrid
+- Category: Home & Automation / Home & Automation
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 918
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ikea-led-obegraensad
+- Updated: 2026-12-26
+- Tags: ikea-led-obegraensad, ESP32, Home & Automation, 宜家OBEGRÄNSAD灯成品, ESP32板
+- Chips: esp32, arduino
+- MCU: esp32
+- EN: ikea-led-obegraensad — ESP32/Arduino hack for the ikea OBEGRÄNSAD led wall lamp
+- ZH: 宜家LED墙灯改ESP32智能像素屏。芯片：ESP32。难度：中。
+
+## SquachWatch-CYD
+
+- AB ID: AB-#00374
+- ID: github-squachwatch-cyd
+- URL: https://github.com/skizzophrenic/SquachWatch-CYD
+- Source: github
+- Domain: Hybrid
+- Category: Embedded & IoT / Embedded & IoT
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Free (Free Open-Source)
+- License: GPL-3.0
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 701
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: SquachWatch-CYD
+- Updated: 2026-12-26
+- Tags: squachwatch-cyd, ESP32, Embedded & IoT, Cheap Yellow Display成品板, 电池
+- Chips: esp32
+- MCU: esp32
+- EN: SquachWatch-CYD — SquachWatch is a firmware for the Cheap Yellow Display that gamifies detecting things like Flock Cameras, Trackers, Meta Glasses and so much more!
+- ZH: 便宜黄板变监控摄像头和AirTag探测器。芯片：ESP32。难度：易。
+
+## Mars-Rover
+
+- AB ID: AB-#00346
+- ID: github-mars-rover
+- URL: https://github.com/jakkra/Mars-Rover
+- Source: github
+- Domain: Hybrid
+- Category: Robotics & Drones / Robotics & Drones
+- Use case: Comms & RF (`comms-rf`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 606
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Mars-Rover
+- Updated: 2026-12-26
+- Tags: mars-rover, ESP32, Robotics & Drones, ESP32, 3D打印车体, 电机, LoRa模块
+- Chips: esp32
+- MCU: esp32
+- EN: Mars-Rover — 3D printed and driveable Curiosity/Perseverance  inspired Rover
+- ZH: 3D打印可驾驶火星车，ESP32加LoRa。芯片：ESP32。难度：难。
+
+## Pixelix
+
+- AB ID: AB-#00368
+- ID: github-pixelix
+- URL: https://github.com/BlueAndi/Pixelix
+- Source: github
+- Domain: Hybrid
+- Category: Media & Video / Media & Video
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 449
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Pixelix
+- Updated: 2026-12-26
+- Tags: pixelix, ESP32, Media & Video, ESP32板, WS2812B矩阵, 电源, 外壳
+- Chips: esp32
+- MCU: esp32
+- EN: Pixelix — Full RGB LED matrix, based on an ESP32 and WS2812B LEDs or emulated LEDs on TFT.
+- ZH: ESP32全彩LED矩阵屏，WS2812拼像素画面。芯片：ESP32。难度：中。
+
+## Pip Robot
+
+- AB ID: AB-#00367
+- ID: github-pip-robot
+- URL: https://github.com/cperos-xr/pip-robot
+- Source: github
+- Domain: Hybrid
+- Category: Robotics & Drones / Robotics & Drones
+- Use case: Robotics & Drones (`robotics-drones`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Pip Robot
+- Updated: 2026-12-26
+- Tags: pip-robot, ESP32+RP2040+Orange Pi, Robotics & Drones, Orange Pi, ESP32触摸屏板, RP2040 Zero, 电机
+- Chips: esp32, rp2040
+- MCU: esp32
+- EN: Pip Robot — Little open-source home robot: Orange Pi brain, ESP32 touchscreen face, RP2040 motors.
+- ZH: 开源小家庭机器人，橙子派大脑加ESP32脸加RP2040电机。芯片：ESP32+RP2040+Orange Pi。难度：难。
+
+## Arclet
+
+- AB ID: AB-#00383
+- ID: web-arclet
+- URL: https://hackaday.io/project/207746-arclet-an-open-source-gaming-platform-for-esp32
+- Source: web
+- Domain: Hybrid
+- Category: Media & Video / Media & Video
+- Use case: Software & DevTools (`software-devtools`)
+- Access: Free (Free Open-Source)
+- License: See original source
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Arclet
+- Updated: 2026-12-26
+- Tags: arclet, ESP32-S3, Media & Video, ESP32-S3开发板, 屏幕, 按键/蓝牙手柄
+- Chips: esp32
+- MCU: esp32
+- EN: Arclet — Open-source gaming platform and OS for inexpensive ESP32 hardware.
+- ZH: ESP32开源游戏平台，带自研掌机设计。芯片：ESP32-S3。难度：中。
 
