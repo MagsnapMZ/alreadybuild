@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>FlipTrack · Try a mechanical message board | AlreadyBuild</title>
+<meta name="description" content="See how a clock can flip individual pixels. Try your own five-letter message and watch griffotron’s original build.">
+<link rel="icon" href="/favicon.svg">
+<style>
+*{box-sizing:border-box}body{margin:0;border-top:8px solid #ffca22;background:#f6f5ed;color:#181b18;font:17px/1.48 system-ui,sans-serif}header,main,footer{max-width:1140px;margin:auto;padding:0 5%}
+header,footer,.brand,.row,.meta,.actions{display:flex;gap:14px;align-items:center;flex-wrap:wrap}header,footer,.meta{justify-content:space-between}
+header{padding-block:22px}.brand{gap:8px;text-decoration:none;font-size:22px;letter-spacing:-1px}.brand img{width:42px;height:42px;border-radius:13px}
+a{color:inherit;text-underline-offset:4px;font-weight:700}a:hover{text-decoration-thickness:3px}button,select,input{font:inherit;color:inherit;min-height:48px;padding:11px 16px;border:1px solid #acaea6;border-radius:10px;background:white}button,select{cursor:pointer}
+button{background:#ffcf2d;border:0;font-weight:750}button:hover{background:#f3bd00}button:disabled{opacity:.65;cursor:default}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #055f93;outline-offset:4px}
+.kicker,.meta,footer{font:600 13px/1.6 ui-monospace,monospace;letter-spacing:1.2px;text-transform:uppercase}.kicker{color:#575b54}.kicker::before{content:'';display:inline-block;width:9px;height:9px;border-radius:50%;background:#ed4b18;margin-right:10px}
+h1,h2,p{margin:0}h1{font-size:clamp(46px,6vw,82px);line-height:1.01;letter-spacing:-.065em;margin:20px 0}h2{font-size:clamp(26px,3.7vw,42px);line-height:1.1;letter-spacing:-.04em;margin-bottom:14px}p{max-width:63ch}
+.lead,.survey{display:grid;grid-template-columns:.92fr 1.08fr;gap:5%;align-items:center;border-top:1px solid #bbbdb6;padding:5.4% 0 6%}.actions{margin:26px 0 0;gap:12px 23px}.meta{margin-bottom:18px;color:#52554e;font-size:12px}.case{background:linear-gradient(160deg,#3d4245,#141615);padding:7% 4% 8%;border:2px solid #373934;border-top-color:#666a64;border-radius:23px;box-shadow:0 7px 0 #0b0e0c,0 20px 19px -13px #0007;position:relative}
+.case:before,.case:after{content:'';height:6px;width:12%;position:absolute;bottom:-14px;left:8%;background:#181919;border-radius:0 0 6px 6px}.case:after{left:auto;right:8%}
+.board{display:grid;grid-template-columns:repeat(29,1fr);gap:2px;background:#0d0f0d;border-radius:9px;padding:2%;outline:2px solid #0007}.board i{display:block;aspect-ratio:1;border-radius:17%;background:linear-gradient(#424542,#262929);transform:rotateX(0);transition:transform .18s ease,background .1s step-end;transition-delay:var(--delay)}
+.board .on{background:linear-gradient(#ffbf07,#fff193);transform:rotateX(180deg)}
+.row{margin:34px 0 7px;gap:8px;flex-wrap:nowrap}.row input{flex:1;min-width:0;width:40%;text-transform:uppercase;letter-spacing:.15em;font:700 18px/1.5 monospace}
+.small{font-size:14px;color:#555a51;line-height:1.5}.survey{align-items:start}.form{display:grid;gap:12px}label{display:grid;gap:7px;font-weight:650}select{width:100%;font-weight:450;min-width:0}#response{font-weight:650;color:#1a4c41}footer{border-top:1px solid #bbbdb6;padding-block:24px;margin-bottom:15px;font-size:12px}
+[hidden]{display:none!important}@media(max-width:820px){body{font-size:16px}.lead,.survey{grid-template-columns:minmax(0,1fr);gap:28px;padding-block:32px}.lead{padding-top:21px}.actions{margin-top:16px}h1{margin-block:14px;max-width:14ch}header{padding-block:14px}.brand{font-size:20px}.brand img{width:35px;height:35px}.board{gap:1px}.meta{font-size:10px;margin-bottom:10px}select{font-size:16px}.form{min-width:0}select,label{max-width:100%;min-width:0}.row{margin-top:27px}button,input,select{padding-inline:10px}}
+@media(prefers-reduced-motion:reduce){.board i{transition:none}}
+</style>
+</head>
+<body>
+<header><a class="brand" href="/"><img src="/logo-panda.png" alt="">AlreadyBuild</a><a href="/?q=FlipTrack">Index ↗</a></header>
+<main>
+<section class="lead">
+<div>
+<div class="kicker">FlipTrack &nbsp; / &nbsp; #00243</div>
+<h1>A clock with moving pixels.</h1>
+<p>One motor moves nine tiny pushers across the board. Each one can flip a pixel. At noon it can say <strong>12:00</strong>. I’d go with <strong>LUNCH</strong>.</p>
+<div class="actions"><a href="https://youtu.be/t78lDbjub_c" rel="noreferrer">Watch the real build ↗</a><a href="https://github.com/griffotron/FlipTrack" rel="noreferrer">Creator’s files ↗</a></div>
+</div>
+<div>
+<div class="meta"><span>Try the animation</span><span>09 × 29</span></div>
+<div class="case"><div class="board" id="board" role="img" aria-label="A flip display"></div></div>
+<form id="demo" autocomplete="off">
+<div class="row"><input aria-label="Message, up to five letters or numbers" aria-describedby="hint" id="message" maxlength="5" value="HELLO" spellcheck="false" required><button type="submit">Flip it ↻</button></div>
+<p id="hint" class="small">Try 1–5 letters or numbers. Your message stays on this device.</p>
+</form>
+<noscript>Enable JavaScript for the animation. The links to the real project work without it.</noscript>
+</div>
+</section>
+<section class="survey">
+<div><h2>Would you want one?</h2>
+<p>FlipTrack is a prototype by <strong>griffotron</strong>. The parts list is incomplete. Assembly and tuning take time. AlreadyBuild hasn’t built or tested it, and there’s no kit for sale here.</p>
+<p style="margin-top:18px" class="small">The illustration shows the idea. The creator’s hardware uses an ESP32-S3, a stepper motor and nine solenoids.</p>
+</div>
+<form class="form" id="survey" hidden>
+<label>What would suit you?
+<select id="path" required><option value="">Choose a version</option><option value="buy">Same design, ready to use</option><option value="case">Same functions, custom case</option><option value="build">New functions, custom build</option><option value="pass">I’d pass</option></select></label>
+<p class="small" id="fee" hidden>A custom build could add a $100 design service fee on top of all other costs. Include that fee in your total below.</p>
+<label id="budgetLabel">Maximum delivered total in USD
+<select id="budget" required><option value="">With fees, tax and shipping</option><option value="49">$49</option><option value="99">$99</option><option value="149">$149</option><option value="199">$199</option><option value="299">$299</option><option value="more">Over $299</option><option value="unsure">Not sure</option></select></label>
+<p class="small">This optional poll sends your choices, referral channel, clip code and a random response ID. We keep the response for 30 days. No orders or payments.</p>
+<button type="submit" id="vote">Send my preference</button>
+</form>
+<p role="status" id="response" hidden></p>
+</section>
+</main>
+<footer><span>Make your dream come true.</span><a href="/">Explore AlreadyBuild ↗</a></footer>
+<script>
+'use strict';
+const font={"0":"6999996","1":"2622227","2":"691248f","3":"e11611e","4":"1399f11","5":"f88e11e","6":"688e996","7":"f112244","8":"6996996","9":"6997116","A":"699f999","B":"e99e99e","C":"7888887","D":"e99999e","E":"f88e88f","F":"f88e888","G":"788b997","H":"999f999","I":"e44444e","J":"7111196","K":"99aca99","L":"888888f","M":"9ff9999","N":"9ddbb99","O":"6999996","P":"e99e888","Q":"69999b7","R":"e99ea99","S":"788611e","T":"e444444","U":"9999996","V":"9999966","W":"9999ff9","X":"9966699","Y":"9996444","Z":"f11248f",":":"0040040","?":"6912202","!":"4444404"," ":"0000000"};
+const el=id=>document.getElementById(id);
+const slots=Array.from({length:29*9},(_,i)=>{
+  const d=document.createElement('i');
+  d.style.setProperty('--delay',(i%29)*18+'ms');
+  el('board').appendChild(d);
+  return d;
+});
+function draw(word){
+  const pixels=new Set(),offset=15-Math.ceil(5*word.length/2);
+  [...word].forEach((letter,k)=>[...font[letter]].forEach((row,y)=>{
+    for(let b=0;b<4;b++)if(parseInt(row,16)&(8>>b))pixels.add((y+1)*29+offset+k*5+b);
+  }));
+  slots.forEach((s,i)=>s.classList.toggle('on',pixels.has(i)));
+  el('board').setAttribute('aria-label','Display reads '+word);
+}
+draw('LUNCH');
+el('demo').onsubmit=e=>{
+  e.preventDefault();
+  const word=el('message').value.toUpperCase().trim();
+  if(!/^[A-Z0-9 !?:]{1,5}$/.test(word)){
+    el('hint').textContent='Try A–Z, 0–9, a space, !, ? or a colon.';
+    return;
+  }
+  el('hint').textContent='Showing '+word+'. Your message stays on this device.';
+  draw(word);
+};
+const params=new URLSearchParams(location.search);
+const pick=(key,allowed,other)=>allowed.includes(params.get(key))?params.get(key):other;
+const source=pick('utm_source',['youtube','instagram','tiktok','index'],'direct');
+const creative=pick('utm_content',['ft01a','ft01b'],'none');
+const endpoint='/api/interest/fliptrack';
+function notice(text){el('response').hidden=false;el('response').textContent=text}
+el('path').onchange=()=>{
+  const choice=el('path').value,pass=choice==='pass';
+  el('budget').disabled=pass; el('budgetLabel').hidden=pass;
+  el('budget').value=''; el('fee').hidden=choice!=='build';
+};
+async function initPoll(){
+  const unavailable='The poll is closed. You can still try a message above or watch the original build.';
+  try{
+    if(!location.protocol.startsWith('http')||!globalThis.crypto?.randomUUID)throw Error();
+    const check=await fetch(endpoint,{cache:'no-store',credentials:'omit'});
+    if(!check.ok||(await check.json()).open!==true)throw Error();
+    const id=crypto.randomUUID();
+    el('survey').hidden=false;
+    el('survey').onsubmit=async e=>{
+      e.preventDefault();
+      if(el('vote').disabled)return;
+      el('vote').disabled=true;
+      const path=el('path').value,budget=path==='pass'?'0':el('budget').value;
+      try{
+        const r=await fetch(endpoint,{method:'POST',credentials:'omit',headers:{'Content-Type':'application/json'},body:JSON.stringify({path,budget,id,source,creative})});
+        if(!r.ok||(await r.json()).saved!==true)throw Error();
+        el('survey').hidden=true;
+        notice('Thanks. We saved your preference. No order was placed.');
+      }catch{
+        el('vote').disabled=false;
+        notice('We couldn’t confirm your response. Please try again.');
+      }
+    };
+  }catch{notice(unavailable)}
+}
+initPoll();
+</script>
+</body>
+</html>

@@ -35,6 +35,7 @@ export interface Project {
   access: Access;
   commercial_product?: boolean;
   reproducibility_status: Reproducibility;
+  build_review?: { report: string; version: string; date: string; test: string };
   source_language?: SourceLanguage;
   chips?: string[];
   mcu?: string;

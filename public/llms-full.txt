@@ -42,7 +42,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 17708
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Marlin 3D 打印机固件
 - Updated: 2026-12-19
@@ -88,7 +88,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 12202
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Klipper 3D 打印机固件
 - Updated: 2026-12-14
@@ -244,7 +244,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 4631
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: KIAUH Klipper 安装助手
 - Updated: 2026-11-10
@@ -312,7 +312,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code, cad_3d
 - Stars / score: 1958
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Obico 打印失败 AI 检测
 - Updated: 2026-12-17
@@ -334,7 +334,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 1867
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Fluidd Klipper 网页界面
 - Updated: 2026-12-19
@@ -356,7 +356,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 1406
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: KlipperScreen 打印机触摸屏界面
 - Updated: 2026-12-17
@@ -378,7 +378,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 1277
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Klipper Z 偏移自动校准
 - Updated: 2026-10-05
@@ -400,7 +400,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code, cad_3d, firmware
 - Stars / score: 1213
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Klippain 通用 Klipper 配置
 - Updated: 2026-12-05
@@ -422,7 +422,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code, cad_3d
 - Stars / score: 1206
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: PancakeSlicer 自建切片服务
 - Updated: 2026-12-17
@@ -444,7 +444,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 1204
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Klippain ShakeTune 振动校准
 - Updated: 2026-04-21
@@ -488,7 +488,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code, cad_3d, firmware
 - Stars / score: 1096
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 多机型 Klipper 配置合集
 - Updated: 2026-09-25
@@ -664,7 +664,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 拓竹 Bambu Lab 3D 打印机
 - Updated: 2026-12-19
@@ -708,7 +708,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Prusa 3D 打印机
 - Updated: 2026-12-19
@@ -730,7 +730,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Formlabs 光固化 / 粉末 3D 打印机
 - Updated: 2026-12-19
@@ -1459,7 +1459,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, pcb_bom, docs
 - Stars / score: 3406
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Eurorack 模块合成器开源资料
 - Updated: 2026-10-12
@@ -1481,7 +1481,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 3313
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Cardinal 模块合成器插件
 - Updated: 2026-12-08
@@ -1525,7 +1525,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, docs, buyable_kit
 - Stars / score: 1295
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: DaisySP 音频处理库
 - Updated: 2026-09-28
@@ -1569,7 +1569,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 312
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Arduino Eurorack 模块项目
 - Updated: 2025-08-30
@@ -1593,7 +1593,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 265
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: CTAG TBD 开源 Eurorack 声音模块
 - Updated: 2026-09-19
@@ -1641,7 +1641,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code, cad_3d
 - Stars / score: 245
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Eurorack FPGA 音频前端
 - Updated: 2026-01-29
@@ -1665,7 +1665,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 242
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: monome rack 插件
 - Updated: 2025-09-22
@@ -1709,7 +1709,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 189
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: VCV Rack 虚拟 Eurorack
 - Updated: 2026-12-17
@@ -1775,7 +1775,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code, pcb_bom
 - Stars / score: 155
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Eurorack 模块原理图与 PCB
 - Updated: 2026-10-21
@@ -1843,7 +1843,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: buyable_kit, docs, code
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Drumboy Pro 开源鼓机
 - Updated: 2026-12-07
@@ -1865,7 +1865,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: buyable_kit, docs, code
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Seeds 开源音频硬件
 - Updated: 2026-12-08
@@ -1953,7 +1953,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Native Instruments 乐器软硬件
 - Updated: 2026-12-19
@@ -2019,7 +2019,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Elektron 电子音乐硬件
 - Updated: 2026-12-19
@@ -2041,7 +2041,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Ableton Push 控制器
 - Updated: 2026-12-19
@@ -2151,7 +2151,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 207441
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: pin16 全息 3D 显示
 - Updated: 2026-12-19
@@ -2371,7 +2371,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: ECM50-A 工业电脑
 - Updated: 2026-12-06
@@ -2393,7 +2393,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: NE2-S1W 串口转网口 / WiFi 模块
 - Updated: 2026-12-06
@@ -2415,7 +2415,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: buyable_kit, docs, code
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 红外遥控中枢
 - Updated: 2026-12-06
@@ -2437,7 +2437,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: buyable_kit, docs, code
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 四位数码管电子时钟套件
 - Updated: 2026-12-07
@@ -2459,7 +2459,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: buyable_kit, docs, code
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: SZ901 四通道网口 FPGA 下载器
 - Updated: 2026-12-07
@@ -2483,7 +2483,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: AI 智能蓝牙耳机
 - Updated: 2026-12-08
@@ -2725,7 +2725,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code, firmware
 - Stars / score: 207812
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Solum 电子纸价签蓝牙固件
 - Updated: 2026-12-19
@@ -2747,7 +2747,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code, firmware
 - Stars / score: 107762
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: RuView WiFi 感知
 - Updated: 2026-12-19
@@ -2771,7 +2771,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code
 - Stars / score: 36030
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: raylib 游戏编程库
 - Updated: 2026-12-19
@@ -2795,7 +2795,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code
 - Stars / score: 34809
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: bilingual
 - Chinese name: 小智 ESP32 语音聊天机器人
 - Updated: 2026-12-15
@@ -2819,7 +2819,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code
 - Stars / score: 25420
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: LVGL 嵌入式图形界面库
 - Updated: 2026-12-18
@@ -2843,7 +2843,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code, firmware
 - Stars / score: 25092
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Tasmota 智能设备固件
 - Updated: 2026-12-18
@@ -2913,7 +2913,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 19272
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: WLED 炫彩灯带控制
 - Updated: 2026-12-19
@@ -2937,7 +2937,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 18252
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: TinyGo 小型设备 Go 语言
 - Updated: 2026-12-19
@@ -2961,7 +2961,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 18017
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Arduino ESP32 开发包
 - Updated: 2026-12-19
@@ -3031,7 +3031,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code, firmware
 - Stars / score: 13485
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: ESP32 Marauder WiFi / 蓝牙工具箱
 - Updated: 2026-12-18
@@ -3055,7 +3055,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code
 - Stars / score: 13437
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: OOMWOO 开源扫地机器人
 - Updated: 2026-12-17
@@ -3103,7 +3103,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 8759
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Meshtastic 离网组网通信
 - Updated: 2026-12-19
@@ -3292,7 +3292,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Arduino 官方开发板与套件
 - Updated: 2026-12-19
@@ -3338,7 +3338,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Seeed Studio 硬件平台
 - Updated: 2026-12-19
@@ -3584,7 +3584,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 12320
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: ESPHome 智能家居固件
 - Updated: 2026-12-19
@@ -3678,7 +3678,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: BP-2HA Home Assistant 蓝牙代理
 - Updated: 2026-12-07
@@ -3700,7 +3700,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Home Assistant Voice PE 音箱底座
 - Updated: 2026-12-11
@@ -3986,7 +3986,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs, buyable_kit
 - Stars / score: 17212
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Flipper Zero 固件
 - Updated: 2026-12-16
@@ -4032,7 +4032,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, docs
 - Stars / score: 10468
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: RetroPie 树莓派复古游戏机
 - Updated: 2026-12-16
@@ -4056,7 +4056,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3472
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: InfiniTime PineTime 手表固件
 - Updated: 2026-11-24
@@ -4080,7 +4080,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: code, firmware, pcb_bom, cad_3d, docs, buyable_kit
 - Stars / score: 2898
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Watchy 开源墨水屏手表
 - Updated: 2025-08-19
@@ -4126,7 +4126,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: code, docs
 - Stars / score: 583
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Bangle.js 手表应用
 - Updated: 2026-12-18
@@ -4148,7 +4148,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 383
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: RFSentinel 安卓射频探测
 - Updated: 2026-12-19
@@ -4170,7 +4170,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code
 - Stars / score: 265
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: OpenVision 智能眼镜 AI 助手
 - Updated: 2026-12-13
@@ -4192,7 +4192,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 203
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Even G2 眼镜协议逆向
 - Updated: 2026-01-20
@@ -4214,7 +4214,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code
 - Stars / score: 115
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Rokid 眼镜 AI 助手
 - Updated: 2026-10-26
@@ -4236,7 +4236,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Apple Vision Pro 空间计算设备
 - Updated: 2026-12-19
@@ -4258,7 +4258,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: XREAL AR 眼镜
 - Updated: 2026-12-19
@@ -4280,7 +4280,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Flipper Zero 极客多功能工具
 - Updated: 2026-12-19
@@ -4326,7 +4326,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 16611
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: ArduPilot 开源自动驾驶
 - Updated: 2026-12-18
@@ -4348,7 +4348,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 13270
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: PX4 开源飞控
 - Updated: 2026-12-19
@@ -4370,7 +4370,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 11922
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Betaflight 穿越机飞控固件
 - Updated: 2026-12-18
@@ -4392,7 +4392,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 9870
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Gyroflow 视频防抖
 - Updated: 2026-12-14
@@ -4458,7 +4458,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: code, firmware, cad_3d, docs, buyable_kit
 - Stars / score: 5652
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: OpenCat 开源机器猫 / 机器狗
 - Updated: 2026-12-08
@@ -4483,7 +4483,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, pcb_bom, docs
 - Stars / score: 5579
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: ExpressLRS 开源遥控链路
 - Updated: 2026-12-18
@@ -4507,7 +4507,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code
 - Stars / score: 5366
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Sesame 迷你四足机器人
 - Updated: 2026-12-16
@@ -4553,7 +4553,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code
 - Stars / score: 4876
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: DimOS 实体空间智能体系统
 - Updated: 2026-12-19
@@ -4597,7 +4597,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 4339
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: iNav 导航飞控
 - Updated: 2026-12-16
@@ -4619,7 +4619,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 2713
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: OpenHD 开源高清图传
 - Updated: 2026-12-19
@@ -4665,7 +4665,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2520
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: EdgeTX 遥控器固件
 - Updated: 2026-12-19
@@ -4687,7 +4687,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code, firmware
 - Stars / score: 2414
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: OpenIPC 开源网络摄像头固件
 - Updated: 2026-12-19
@@ -4755,7 +4755,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 1825
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: ESP32-CAM 监控录像
 - Updated: 2026-12-16
@@ -4801,7 +4801,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 1599
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: WFB-ng 远距离 WiFi 图传链路
 - Updated: 2026-12-18
@@ -4825,7 +4825,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs, buyable_kit
 - Stars / score: 1592
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Crazyflie 迷你无人机固件
 - Updated: 2026-12-18
@@ -4847,7 +4847,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code
 - Stars / score: 1524
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: rl_sar 机器人强化学习部署
 - Updated: 2026-08-16
@@ -4869,7 +4869,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 1502
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: dRonin 飞控软件
 - Updated: 2026-03-04
@@ -4891,7 +4891,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 1372
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: bilingual
 - Chinese name: 低成本大型四足机器人
 - Updated: 2026-11-15
@@ -4913,7 +4913,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, code
 - Stars / score: 1189
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 四足机器人资源合集
 - Updated: 2026-12-06
@@ -5025,7 +5025,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: docs, code
 - Stars / score: 1037
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 四足机器人强化学习 + MPC 运动控制
 - Updated: 2026-04-26
@@ -5091,7 +5091,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, firmware
 - Stars / score: 897
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: bilingual
 - Chinese name: STM32H7 无人机飞控
 - Updated: 2026-04-25
@@ -5273,7 +5273,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 大疆 DJI 无人机
 - Updated: 2026-12-19
@@ -5295,7 +5295,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 宇树 Go2 机器狗
 - Updated: 2026-12-19
@@ -5317,7 +5317,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 波士顿动力 Spot 机器狗
 - Updated: 2026-12-19
@@ -5339,7 +5339,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, pcb_bom, docs
 - Stars / score: 1639
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 激光打蚊子开源系统 Laser_control
 - Updated: 2026-03-30
@@ -5363,7 +5363,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, docs
 - Stars / score: 9
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 树莓派激光打蚊子 mosquito-laser
 - Updated: 2026-03-18
@@ -5387,7 +5387,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: Photon Matrix 激光灭蚊器
 - Updated: 2026-12-21
@@ -5409,7 +5409,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, cad_3d, docs
 - Stars / score: 123
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 太阳能自动浇花 Plantwatery
 - Updated: 2024-06-28
@@ -5433,7 +5433,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 23
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: ESP32-S3 自动浇花系统
 - Updated: 2025-12-17
@@ -5457,7 +5457,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 5
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: ESP32 自动灌溉监控 esp_garden
 - Updated: 2026-11-09
@@ -5481,7 +5481,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: LeafyPod AI 自动浇花智能花盆
 - Updated: 2026-12-21
@@ -5503,7 +5503,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: yes
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: PlantsIO Ivy Gen 2 智能花盆
 - Updated: 2026-12-21
@@ -5525,7 +5525,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, pcb_bom, cad_3d, docs
 - Stars / score: 1
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: 单电机 3D 激光雷达扫描仪
 - Updated: 2025-11-07
@@ -5549,7 +5549,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Commercial OK: check license
 - Deliverables: code, firmware, pcb_bom, cad_3d, docs
 - Stars / score: 2585
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
 - Chinese name: OpenSimpleLidar 开源扫描激光雷达
 - Updated: 2025-07-22
@@ -5571,17 +5571,17 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Access: Free (Free Open-Source)
 - License: MIT / CERN-OHL-P v2
 - Commercial OK: check license
-- Deliverables: code, firmware, pcb_bom, cad_3d, docs
+- Deliverables: code, firmware, cad_3d, docs
 - Stars / score: 105
-- Reproducibility: verified_build
+- Reproducibility: active
 - Source language: en
-- Chinese name: FlipTrack 翻页航班时钟
+- Chinese name: FlipTrack 机械翻点显示器
 - Updated: 2026-12-18
-- Tags: fliptrack, split-flap, split flap clock, flight tracker, 翻页钟, 翻页航班钟, solenoid, stepper, ESP32-S3
+- Tags: fliptrack, mechanical display, flip pixel clock, message board, 翻点钟, 机械显示器, solenoid, stepper, ESP32-S3
 - Chips: esp32
 - MCU: esp32
-- EN: FlipTrack — Open-source split-flap flight tracker clock on an ESP32-S3: one NEMA 17 stepper drives the flap drum and solenoids flip the split-flap characters to show live flight info.
-- ZH: 用 ESP32-S3 做一个翻页式航班信息时钟，一个步进电机带动翻页鼓，电磁铁控制翻页，显示实时航班信息。
+- EN: FlipTrack — A clock and message board with moving pixels. FlipTrack uses one stepper motor, nine solenoids and an ESP32-S3. The prototype has a partial parts list.
+- ZH: 把时间和短消息显示在会翻动的像素上。一个步进电机和九个电磁铁由 ESP32-S3 控制。作者公开了原型，零件清单尚不完整。
 
 ## MIT + NO CLAUDE License (MITNC-1.0)
 
