@@ -1250,5 +1250,285 @@
   "github-cardputer-ai": {
     "name": "cardputer-ai",
     "tagline": "Cardputer本地跑8M参数离线聊天。芯片：ESP32-S3。难度：中。"
+  },
+  "github-mindpaw": {
+    "name": "MindPaw",
+    "tagline": "ESP8266桌面四足机器狗，语音手势网页遥控加AI对话。芯片：ESP8266。难度：中。"
+  },
+  "github-navbot-en01": {
+    "name": "NavBot-EN01",
+    "tagline": "两秒自平衡的轮腿机器人，浏览器就能遥控翻障碍。芯片：ESP32。难度：难。"
+  },
+  "github-parol6-desktop-robot-arm": {
+    "name": "PAROL6-Desktop-robot-arm",
+    "tagline": "3D打印六轴桌面机械臂，BOM图纸固件全公开。芯片：未核实。难度：难。"
+  },
+  "github-deskhop": {
+    "name": "deskhop",
+    "tagline": "一块RP2040小板，一套键鼠秒切两台电脑。芯片：RP2040。难度：中。"
+  },
+  "github-ov-watch": {
+    "name": "OV-Watch",
+    "tagline": "STM32加LVGL的开源智能手表。芯片：STM32。难度：难。"
+  },
+  "github-zswatch": {
+    "name": "ZSWatch",
+    "tagline": "nRF5340开源智能手表，硬件固件都公开。芯片：nRF5340。难度：难。"
+  },
+  "github-low-cost-mocap": {
+    "name": "Low-Cost-Mocap",
+    "tagline": "低成本房间级动作捕捉系统。芯片：ESP32。难度：难。"
+  },
+  "github-macless-haystack": {
+    "name": "macless-haystack",
+    "tagline": "不用苹果设备，自制AirTag接入Find My网络。芯片：ESP32。难度：中。"
+  },
+  "github-rs-key": {
+    "name": "RS-Key",
+    "tagline": "5美元RP2350板变开源硬件通行密钥。芯片：RP2350。难度：易。"
+  },
+  "github-quietframe": {
+    "name": "QuietFrame",
+    "tagline": "开源AI眼镜，确定了才开口提醒。芯片：未核实。难度：难。"
+  },
+  "github-openarm": {
+    "name": "openarm",
+    "tagline": "全开源人形机械臂，做物理AI研究和遥操作。芯片：未核实。难度：难。"
+  },
+  "github-zmk": {
+    "name": "zmk",
+    "tagline": "无线分体键盘固件，蓝牙多设备切换。芯片：nRF52/ESP32等。难度：中。"
+  },
+  "github-openmqttgateway": {
+    "name": "OpenMQTTGateway",
+    "tagline": "ESP32万能网关，433红外蓝牙LoRa全转MQTT。芯片：ESP32/ESP8266。难度：中。"
+  },
+  "github-esp32-wifi-penetration-tool": {
+    "name": "esp32-wifi-penetration-tool",
+    "tagline": "ESP32做WiFi安全测试工具。芯片：ESP32。难度：中。"
+  },
+  "github-willow": {
+    "name": "willow",
+    "tagline": "本地自托管语音助手，替代Echo和Google Home。芯片：ESP32。难度：中。"
+  },
+  "github-evil-m5project": {
+    "name": "Evil-M5Project",
+    "tagline": "M5Stack掌机刷攻防安全固件。芯片：ESP32-S3。难度：易。"
+  },
+  "github-esp-homekit-devices": {
+    "name": "esp-homekit-devices",
+    "tagline": "给ESP设备刷原生HomeKit固件。芯片：ESP32/ESP8266。难度：中。"
+  },
+  "github-avem": {
+    "name": "Avem",
+    "tagline": "STM32轻量无人机飞控，带PCB设计。芯片：STM32。难度：难。"
+  },
+  "github-flix": {
+    "name": "flix",
+    "tagline": "从零做ESP32四轴无人机飞控。芯片：ESP32。难度：难。"
+  },
+  "github-b-parasite": {
+    "name": "b-parasite",
+    "tagline": "nRF52无线土壤湿度传感器，插土里就行。芯片：nRF52。难度：中。"
+  },
+  "github-hyperhdr": {
+    "name": "HyperHDR",
+    "tagline": "电视氛围背光，屏幕取色驱动LED灯带。芯片：ESP32/ESP8266。难度：中。"
+  },
+  "github-esp32-nat-router": {
+    "name": "esp32_nat_router",
+    "tagline": "ESP32变NAT路由器防火墙。芯片：ESP32。难度：中。"
+  },
+  "github-nrfbox": {
+    "name": "nRFBox",
+    "tagline": "ESP32-C5无线扫描测试工具箱。芯片：ESP32-C5。难度：中。"
+  },
+  "github-opendtu": {
+    "name": "OpenDTU",
+    "tagline": "ESP32读取光伏逆变器数据上云。芯片：ESP32。难度：中。"
+  },
+  "github-elatoai": {
+    "name": "ElatoAI",
+    "tagline": "ESP32实时语音AI玩具和桌面伴侣。芯片：ESP32。难度：中。"
+  },
+  "github-esp32-paxcounter": {
+    "name": "ESP32-Paxcounter",
+    "tagline": "便宜ESP32统计WiFi蓝牙人流。芯片：ESP32。难度：中。"
+  },
+  "github-esp3d": {
+    "name": "ESP3D",
+    "tagline": "给3D打印机加WiFi控制界面。芯片：ESP32/ESP8266。难度：中。"
+  },
+  "github-grbl-esp32": {
+    "name": "Grbl_Esp32",
+    "tagline": "ESP32版CNC雕刻机控制固件。芯片：ESP32。难度：中。"
+  },
+  "github-blueretro": {
+    "name": "BlueRetro",
+    "tagline": "蓝牙手柄转接老游戏机，多人无线玩。芯片：ESP32。难度：中。"
+  },
+  "github-omote-firmware": {
+    "name": "OMOTE-Firmware",
+    "tagline": "开源万能遥控器固件，红外蓝牙WiFi。芯片：ESP32。难度：中。"
+  },
+  "github-pico-fido": {
+    "name": "pico-fido",
+    "tagline": "Pico和ESP32做FIDO硬件安全密钥。芯片：RP2040/ESP32。难度：易。"
+  },
+  "github-kmk-firmware": {
+    "name": "kmk_firmware",
+    "tagline": "Python写客制化键盘固件。芯片：RP2040/nRF52840/STM32。难度：中。"
+  },
+  "github-axxsolder": {
+    "name": "AxxSolder",
+    "tagline": "STM32焊台，USB-PD供电配JBC烙铁头。芯片：STM32。难度：难。"
+  },
+  "github-sms-forwarding": {
+    "name": "sms_forwarding",
+    "tagline": "低成本硬件短信转发器，支持eSIM管理。芯片：ESP32-C3+ML307。难度：中。"
+  },
+  "github-homeassistant-espscreen": {
+    "name": "homeassistant_espscreen",
+    "tagline": "便宜ESP32触摸屏变Home Assistant控制面板。芯片：ESP32-S3/ESP32-P4。难度：易。"
+  },
+  "github-espresense": {
+    "name": "ESPresense",
+    "tagline": "ESP32室内定位节点，蓝牙测距进Home Assistant。芯片：ESP32。难度：易。"
+  },
+  "github-openosc": {
+    "name": "OpenOSC",
+    "tagline": "给ZT703S手持示波表刷开源固件。芯片：STM32H7。难度：中。"
+  },
+  "github-nightdriverstrip": {
+    "name": "NightDriverStrip",
+    "tagline": "ESP32驱动LED灯带做夜灯秀。芯片：ESP32。难度：中。"
+  },
+  "github-esptimecast": {
+    "name": "ESPTimeCast",
+    "tagline": "LED矩阵时钟加天气预报摆件。芯片：ESP32/ESP8266。难度：中。"
+  },
+  "github-nanovna": {
+    "name": "NanoVNA",
+    "tagline": "掌上矢量网络分析仪，测天线神器。芯片：STM32。难度：难。"
+  },
+  "github-m5porkchop": {
+    "name": "M5PORKCHOP",
+    "tagline": "Cardputer上像素猪RPG加抓包嗅探。芯片：ESP32-S3。难度：易。"
+  },
+  "github-catsniffer": {
+    "name": "CatSniffer",
+    "tagline": "多协议物联网嗅探板，LoRa蓝牙Zigbee全测。芯片：RP2040+SAMD21。难度：难。"
+  },
+  "github-opendps": {
+    "name": "opendps",
+    "tagline": "给DPS5005电源模块刷开源固件加WiFi。芯片：STM32+ESP8266。难度：中。"
+  },
+  "github-ula": {
+    "name": "ula",
+    "tagline": "RP2040做微型逻辑分析仪。芯片：RP2040。难度：中。"
+  },
+  "github-openrtx": {
+    "name": "OpenRTX",
+    "tagline": "开源对讲机固件，刷进现成电台。芯片：未核实。难度：难。"
+  },
+  "github-watchx": {
+    "name": "WatchX",
+    "tagline": "开源智能手表，LVGL界面。芯片：未核实。难度：难。"
+  },
+  "github-opentoflidar": {
+    "name": "OpenTOFLidar",
+    "tagline": "开源TOF激光雷达。芯片：未核实。难度：难。"
+  },
+  "github-piantor": {
+    "name": "piantor",
+    "tagline": "新手友好的42键分体低矮键盘。芯片：RP2040类（未核实）。难度：中。"
+  },
+  "github-upsy-desky": {
+    "name": "upsy-desky",
+    "tagline": "给电动升降桌加智能控制。芯片：ESP32类（未核实）。难度：中。"
+  },
+  "github-project-aura": {
+    "name": "project_aura",
+    "tagline": "ESP32-S3空气质量站，LVGL界面进Home Assistant。芯片：ESP32-S3。难度：中。"
+  },
+  "github-picogus": {
+    "name": "picogus",
+    "tagline": "Pico模拟老ISA声卡和CD-ROM。芯片：RP2040。难度：难。"
+  },
+  "github-beepy": {
+    "name": "beepy",
+    "tagline": "黑莓键盘小掌机，树莓派驱动。芯片：Raspberry Pi Zero类（未核实）。难度：难。"
+  },
+  "github-ironbci": {
+    "name": "ironbci",
+    "tagline": "可穿戴脑机接口，ADS1299加STM32蓝牙传脑电。芯片：STM32+ADS1299。难度：难。"
+  },
+  "github-epd-nrf5": {
+    "name": "EPD-nRF5",
+    "tagline": "nRF52墨水屏价签固件，蓝牙传图。芯片：nRF51/nRF52。难度：中。"
+  },
+  "github-pico-hsm": {
+    "name": "pico-hsm",
+    "tagline": "Pico和ESP32做硬件安全模块HSM。芯片：RP2040/ESP32。难度：中。"
+  },
+  "github-stm32-soldering-iron-controller": {
+    "name": "stm32_soldering_iron_controller",
+    "tagline": "给T12焊台刷开源控制固件。芯片：STM32。难度：中。"
+  },
+  "github-europi": {
+    "name": "EuroPi",
+    "tagline": "树莓派Pico做可编程Eurorack合成器模块。芯片：RP2040。难度：中。"
+  },
+  "github-bambuhelper": {
+    "name": "BambuHelper",
+    "tagline": "ESP32桌面屏实时看拓竹打印机状态。芯片：ESP32。难度：易。"
+  },
+  "github-pico-infonesplus": {
+    "name": "pico-infonesPlus",
+    "tagline": "Pico上跑NES模拟器带SD卡菜单。芯片：RP2040/RP2350。难度：中。"
+  },
+  "github-icenav-v3": {
+    "name": "IceNav-v3",
+    "tagline": "ESP32离线地图GPS导航仪。芯片：ESP32。难度：中。"
+  },
+  "github-tamafi": {
+    "name": "TamaFi",
+    "tagline": "ESP32-S3 WiFi电子宠物。芯片：ESP32-S3。难度：中。"
+  },
+  "github-spinc": {
+    "name": "SPINC",
+    "tagline": "RP2040自动电池充电器。芯片：RP2040。难度：难。"
+  },
+  "github-homekey-esp32": {
+    "name": "HomeKey-ESP32",
+    "tagline": "ESP32门锁支持苹果Home Key刷手机开门。芯片：ESP32。难度：难。"
+  },
+  "github-ems-esp32": {
+    "name": "EMS-ESP32",
+    "tagline": "ESP32读控壁挂炉和热泵数据。芯片：ESP32。难度：中。"
+  },
+  "github-ikea-led-obegraensad": {
+    "name": "ikea-led-obegraensad",
+    "tagline": "宜家LED墙灯改ESP32智能像素屏。芯片：ESP32。难度：中。"
+  },
+  "github-squachwatch-cyd": {
+    "name": "SquachWatch-CYD",
+    "tagline": "便宜黄板变监控摄像头和AirTag探测器。芯片：ESP32。难度：易。"
+  },
+  "github-mars-rover": {
+    "name": "Mars-Rover",
+    "tagline": "3D打印可驾驶火星车，ESP32加LoRa。芯片：ESP32。难度：难。"
+  },
+  "github-pixelix": {
+    "name": "Pixelix",
+    "tagline": "ESP32全彩LED矩阵屏，WS2812拼像素画面。芯片：ESP32。难度：中。"
+  },
+  "github-pip-robot": {
+    "name": "Pip Robot",
+    "tagline": "开源小家庭机器人，橙子派大脑加ESP32脸加RP2040电机。芯片：ESP32+RP2040+Orange Pi。难度：难。"
+  },
+  "web-arclet": {
+    "name": "Arclet",
+    "tagline": "ESP32开源游戏平台，带自研掌机设计。芯片：ESP32-S3。难度：中。"
   }
 }
