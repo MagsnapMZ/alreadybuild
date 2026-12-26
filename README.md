@@ -4,6 +4,8 @@
 
 🌐 Live site / 官网: **https://alreadybuild.com** · 🤖 Agent skill: [`SKILL.md`](./SKILL.md) · 📄 Agent overview: https://alreadybuild.com/llms.txt
 
+🎬 [FlipTrack · A clock that can say NOPE / 让钟替你拒绝开会](./stories/fliptrack/README.md) · [What an AB kit should include / AB 套件交付标准草案](./KIT-STANDARD.md)
+
 ## Install in Your AI / 装进你的 AI
 
 Copy one of these prompts into ChatGPT, Claude, Grok, Cursor, Codex, or any AI / 复制下面任意一句发给你的 AI：
