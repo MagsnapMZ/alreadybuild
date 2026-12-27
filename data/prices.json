@@ -1,0 +1,7901 @@
+{
+  "github-freecad-freecad": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-marlinfirmware-marlin": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 183,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 183,
+        "per_set_usd": 183,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 217,
+        "per_set_usd": 108.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 251,
+        "per_set_usd": 83.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 320,
+        "per_set_usd": 64,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 495,
+        "per_set_usd": 49.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-orcaslicer-orcaslicer": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-klipper3d-klipper": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-openscad-openscad": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-prusa3d-prusaslicer": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-octoprint-octoprint": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-ultimaker-cura": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-cadquery-cadquery": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-vorondesign-voron-2": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-dw-0-kiauh": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 178,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 178,
+        "per_set_usd": 178,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 208,
+        "per_set_usd": 104,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 238,
+        "per_set_usd": 79.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 297,
+        "per_set_usd": 59.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 450,
+        "per_set_usd": 45,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-mainsail-crew-mainsail": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "printables-396395": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-thespaghettidetective-obico-server": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-fluidd-core-fluidd": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-klipperscreen-klipperscreen": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-protoloft-klipper-z-calibration": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-frix-x-klippain": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-zimengxiong-pancakeslicer": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-frix-x-klippain-shaketune": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-mszturc-the100": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-bassamanator-sovol-sv06-firmware": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "printables-481521": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "printables-1068065": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "oshwhub-ed6510c40a904eb7989568cd8f45866c": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "printables-518729": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "printables-167324": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "printables-76672": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "printables-281059": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-bambulab": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-onshape": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-prusa": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-formlabs": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-sketchup": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-rhino": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-ollama-ollama": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-open-webui-open-webui": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-comfy-org-comfyui": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-langchain-ai-langchain": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-ggml-org-llama-cpp": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-vllm-project-vllm": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-nomic-ai-gpt4all": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-crewaiinc-crewai": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-ggml-org-whisper-cpp": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-mudler-localai": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-aider-ai-aider": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-continuedev-continue": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-atomicbot-ai-atomic-chat": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-sybil-solutions-inference-optimisation-skill": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-containers-ramalama": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "oshwhub-0700077999094f5ba0b49e33a3c481d9": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 181,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 181,
+        "per_set_usd": 181,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 214,
+        "per_set_usd": 107,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 247,
+        "per_set_usd": 82.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 312,
+        "per_set_usd": 62.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 480,
+        "per_set_usd": 48,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "oshwhub-48e896d079644873a5f1d02b963ba564": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "commercial-cursor": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-chatgpt": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-github-copilot": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-runway": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-elevenlabs": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-replit": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-sonic-pi-net-sonic-pi": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-lmms-lmms": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-mixxxdj-mixxx": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-supercollider-supercollider": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-vcvrack-rack": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-surge-synthesizer-surge": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-asb2m10-dexed": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-pichenettes-eurorack": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-distrho-cardinal": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-pure-data-pure-data": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-daisyaudio-daisysp": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-katef-eurorack-cpu": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-joeseggiola-arduino-eurorack-projects": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 183,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 183,
+        "per_set_usd": 183,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 217,
+        "per_set_usd": 108.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 251,
+        "per_set_usd": 83.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 320,
+        "per_set_usd": 64,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 495,
+        "per_set_usd": 49.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-ctag-fh-kiel-ctag-tbd": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-newdigate-teensy-eurorack": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 201,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 201,
+        "per_set_usd": 201,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 253,
+        "per_set_usd": 126.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 305,
+        "per_set_usd": 101.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 410,
+        "per_set_usd": 82,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 675,
+        "per_set_usd": 67.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-apfaudio-eurorack-pmod": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-dewb-monome-rack": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-andrewbelt-waveedit": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-cachefoxcool-vcv-rack": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-spectrome-patchcab": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-mzuelch-cats-eurosynth": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-fihdi-eurorack": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "oshwhub-14d75e134bad4a9daf0ddd48eadb2245": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "oshwhub-aad2c11fb4e8449f874e63cc1ebd4555": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 181,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 181,
+        "per_set_usd": 181,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 214,
+        "per_set_usd": 107,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 247,
+        "per_set_usd": 82.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 312,
+        "per_set_usd": 62.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 480,
+        "per_set_usd": 48,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "tindie-45120": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "tindie-45137": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-ableton-live": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-logic-pro": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-serum-2": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-native-instruments": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-cubase": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-fl-studio": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-elektron": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-ableton-push": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "hackaday-project-207841-merrymake-xmas-ring": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "hackaday-project-207784-ultronai": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "hackaday-project-207752-holospin": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "hackaday-project-207591-mini-jammer-5m": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "hackaday-project-207441-pin16": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-neovim-neovim": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-zed-industries-zed": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-junegunn-fzf": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-jesseduffield-lazygit": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-burntsushi-ripgrep": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-sharkdp-bat": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-helix-editor-helix": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-kicad-kicad-source-mirror": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-librepcb-librepcb": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "tindie-45115": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "tindie-45116": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "tindie-45119": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "tindie-45124": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "tindie-45125": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "tindie-45134": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-figma": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-altium": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-linear": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-notion": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-shopify": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-framer": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-webflow": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-slack": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-vercel": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-stripe": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "hackaday-project-207812-robot-vs-human-tic-tac-toe-mycobot-280": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-ruvnet-ruview": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-raysan5-raylib": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-78-xiaozhi-esp32": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-lvgl-lvgl": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 181,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 181,
+        "per_set_usd": 181,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 214,
+        "per_set_usd": 107,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 247,
+        "per_set_usd": 82.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 312,
+        "per_set_usd": 62.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 480,
+        "per_set_usd": 48,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-arendst-tasmota": {
+    "sellable": true,
+    "status": "in_stock",
+    "sku": "tasmota-plug",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 19.99,
+    "price_delivered_usd": {
+      "US": 19.99,
+      "UK": 16.99,
+      "EU": 18.99
+    },
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 19.99,
+        "per_set_usd": 19.99
+      },
+      {
+        "qty": 2,
+        "total_usd": 39.98,
+        "per_set_usd": 19.99
+      },
+      {
+        "qty": 3,
+        "total_usd": 59.97,
+        "per_set_usd": 19.99
+      },
+      {
+        "qty": 4,
+        "total_usd": 79.96,
+        "per_set_usd": 19.99
+      },
+      {
+        "qty": 5,
+        "total_usd": 99.95,
+        "per_set_usd": 19.99
+      }
+    ]
+  },
+  "github-micropython-micropython": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-espressif-esp-idf": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-wled-wled": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-tinygo-org-tinygo": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-espressif-arduino-esp32": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-zephyrproject-rtos-zephyr": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-arduino-arduino": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-justcallmekoko-esp32marauder": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-makerspet-oomwoo": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 183,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 183,
+        "per_set_usd": 183,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 217,
+        "per_set_usd": 108.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 251,
+        "per_set_usd": 83.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 320,
+        "per_set_usd": 64,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 495,
+        "per_set_usd": 49.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-platformio-platformio-core": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-meshtastic-firmware": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 181,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 181,
+        "per_set_usd": 181,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 214,
+        "per_set_usd": 107,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 247,
+        "per_set_usd": 82.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 312,
+        "per_set_usd": 62.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 480,
+        "per_set_usd": 48,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-raspberrypi-pico-sdk": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-adafruit-circuitpython": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "oshwhub-7e33b3d823c843ea892ce166af009ef0": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "oshwhub-be6abadb0d3844bdba921357906fd7bd": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "oshwhub-2e07c2fa32384ef393686dfa7c7222f6": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "oshwhub-307cd160b4974a22864ae28fca2f51ef": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "oshwhub-03be80023e84401085de81dabfe0e2f5": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "commercial-arduino-store": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-labview": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-seeed": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-home-assistant-core": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-blakeblackshear-frigate": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-community-scripts-proxmoxve": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-homebridge-homebridge": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-node-red-node-red": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-mikeroyal-self-hosting-guide": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-xiaomi-ha-xiaomi-home": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-ersinkoc-phonebox": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-koenkk-zigbee2mqtt": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-alexxit-go2rtc": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-esphome-esphome": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-home-assistant-home-assistant-io": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-francescopace-espectre": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "oshwhub-e12eda4617914363ac17c52020ec85b8": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 198,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 198,
+        "per_set_usd": 198,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 247,
+        "per_set_usd": 123.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 296,
+        "per_set_usd": 98.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 395,
+        "per_set_usd": 79,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 645,
+        "per_set_usd": 64.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "tindie-45128": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "tindie-45130": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-yt-dlp-yt-dlp": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-immich-app-immich": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-obsproject-obs-studio": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-ffmpeg-ffmpeg": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-jellyfin-jellyfin": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-handbrake-handbrake": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-blender-blender": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-mltframework-shotcut": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-davinci-resolve": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-final-cut": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-unity": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-cinema-4d": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-flipperdevices-flipperzero-firmware": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 181,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 181,
+        "per_set_usd": 181,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 214,
+        "per_set_usd": 107,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 247,
+        "per_set_usd": 82.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 312,
+        "per_set_usd": 62.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 480,
+        "per_set_usd": 48,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-libretro-retroarch": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-retropie-retropie-setup": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-infinitimeorg-infinitime": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 184,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 184,
+        "per_set_usd": 184,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 220,
+        "per_set_usd": 110,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 256,
+        "per_set_usd": 85.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 327,
+        "per_set_usd": 65.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 510,
+        "per_set_usd": 51,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-sqfmi-watchy": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-mentra-community-opensourcesmartglasses": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-espruino-bangleapps": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-cis-c0-rfsentinel": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-rayl15-openvision": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-i-soxi-even-g2-protocol": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-zero2005x-rokidaiassistant": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "commercial-vision-pro": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-xreal": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-flipper-zero": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "hackaday-project-207536-limonos-my-hobbyos-new-os": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-ardupilot-ardupilot": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-px4-px4-autopilot": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-betaflight-betaflight": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-gyroflow-gyroflow": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-cartographer-project-cartographer": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-ros2-ros2": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-petoicamp-opencat-quadruped-robot": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 178,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 178,
+        "per_set_usd": 178,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 208,
+        "per_set_usd": 104,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 238,
+        "per_set_usd": 79.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 297,
+        "per_set_usd": 59.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 450,
+        "per_set_usd": 45,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-expresslrs-expresslrs": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-dorianborian-sesame-robot": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-mavlink-qgroundcontrol": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-dimensionalos-dimos": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-cyberbotics-webots": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-inavflight-inav": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-openhd-openhd": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 178,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 178,
+        "per_set_usd": 178,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 208,
+        "per_set_usd": 104,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 238,
+        "per_set_usd": 79.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 297,
+        "per_set_usd": 59.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 450,
+        "per_set_usd": 45,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-nate711-stanforddoggoproject": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-edgetx-edgetx": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-openipc-firmware": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-moveit-moveit2": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-skythinker616-foc-wheel-legged-robot": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 181,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 181,
+        "per_set_usd": 181,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 214,
+        "per_set_usd": 107,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 247,
+        "per_set_usd": 82.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 312,
+        "per_set_usd": 62.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 480,
+        "per_set_usd": 48,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-s60sc-esp32-cam-mjpeg2sd": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-gazebosim-gz-sim": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-svpcom-wfb-ng": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 178,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 178,
+        "per_set_usd": 178,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 208,
+        "per_set_usd": 104,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 238,
+        "per_set_usd": 79.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 297,
+        "per_set_usd": 59.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 450,
+        "per_set_usd": 45,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-bitcraze-crazyflie-firmware": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-fan-ziqi-rl-sar": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-droninflight-dronin": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-toantech-py-apple-quadruped-robot": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-curieuxjy-awesome-quadrupedal-robots": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "oshwhub-cd09eebd01364c4ab1f46f6f895d3466": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "oshwhub-30d060bce30149299a4f00a36afe2df5": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-nicrusso7-rex-gym": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-ethz-adrl-towr": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-silvery107-rl-mpc-locomotion": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-lecar-lab-dial-mpc": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-dronebridge-dronebridge": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "oshwhub-ab14affef2cd4dd7a85cc9b1204161e0": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 181,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 181,
+        "per_set_usd": 181,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 214,
+        "per_set_usd": 107,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 247,
+        "per_set_usd": 82.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 312,
+        "per_set_usd": 62.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 480,
+        "per_set_usd": 48,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "oshwhub-e1510c97615d440eb2828f023ac6e88b": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-sheaivey-rx5808-pro-diversity": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 183,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 183,
+        "per_set_usd": 183,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 217,
+        "per_set_usd": 108.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 251,
+        "per_set_usd": 83.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 320,
+        "per_set_usd": 64,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 495,
+        "per_set_usd": 49.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "oshwhub-27a180102e9348889b15b23f8b85c532": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "oshwhub-9a235229058145ab88f9e036bb97512a": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "oshwhub-72e5daadc44b443aacdb14730e60a840": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "oshwhub-7593fe75b81e4c1e95f35b3ffefb52b6": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "oshwhub-316c7f8840a74e879c907b0e89ee9a34": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "commercial-dji": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-unitree-go2": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-spot": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-ildaron-laser-control": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-tanakasan3-mosquito-laser": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 178,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 178,
+        "per_set_usd": 178,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 208,
+        "per_set_usd": 104,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 238,
+        "per_set_usd": 79.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 297,
+        "per_set_usd": 59.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 450,
+        "per_set_usd": 45,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "commercial-photon-matrix": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-lumics-plantwatery": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-danielfang88-esp32-auto-watering": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-andrenepomuceno-esp-garden": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-leafypod": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "commercial-plantsio-ivy": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-selaka-deemantha-3d-lidar-scanner": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-iliasam-opensimplelidar": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 273,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 273,
+        "per_set_usd": 273,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 324,
+        "per_set_usd": 162,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 374,
+        "per_set_usd": 124.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 475,
+        "per_set_usd": 95,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 733,
+        "per_set_usd": 73.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-griffotron-fliptrack": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-the-shop-mitnc": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-jonathanmuller-nomodem": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 270,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 270,
+        "per_set_usd": 270,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 318,
+        "per_set_usd": 159,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 366,
+        "per_set_usd": 122,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 462,
+        "per_set_usd": 92.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 706,
+        "per_set_usd": 70.6,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-earthtojake-text-to-cad": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-twotoz-c5vrx": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 270,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 270,
+        "per_set_usd": 270,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 318,
+        "per_set_usd": 159,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 366,
+        "per_set_usd": 122,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 462,
+        "per_set_usd": 92.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 706,
+        "per_set_usd": 70.6,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-mediacutlet-pocket-tank": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-m-abozaid-airusb": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "alreadybuild-diy-pcb-printer": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-plfm-radar-aeris-10": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-smartknob": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-qmk-firmware": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-dummy-robot": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp8266-deauther": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-omi": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-electronbot": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-crosspoint-reader": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp32-bluejammer": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-bruce-firmware": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-holocubic": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp32-bit-pirate": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp32-weather-epd": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp32-iphone-agent": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-mimiclaw": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp32-ai": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp32-div": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-cheap-yellow-display-cyd": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp32-c3-adblock": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-muse-gadget-sdk": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp32-camera": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp-drone": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-gp2040-ce": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-clawdmeter-ai": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-espconnect": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-flopperziro": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-totem": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp-sdr": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-stack-chan": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-peak": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-stackchan-m5stack": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-holocubic-aio": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-bitaxe": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-tiny-engineer": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-ghostesp": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-hachimodock": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp32-plane-radar": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-muxcard": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-roboeyes": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-chipcell": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp-kvm-espkvm": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-phantom32": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "official-domino": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "official-": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "hackaday-pilot-kit-box": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "hackaday-proton-ai-core-vision": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-rmk": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-astronav-nano": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "official-barkley-pc-v2": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "official-m5stack-cardputer-adv": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "official-lilygo-t-deck-plus": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "official-m5dial": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "official-atom-echo-atoms3": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-nerdminer-v2": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-cyber-aquarium-c3": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-firefly-luciferin": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-coyopedal": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-cardputer-ai": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-mindpaw": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-navbot-en01": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-parol6-desktop-robot-arm": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-deskhop": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 178,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 178,
+        "per_set_usd": 178,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 208,
+        "per_set_usd": 104,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 238,
+        "per_set_usd": 79.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 297,
+        "per_set_usd": 59.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 450,
+        "per_set_usd": 45,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-ov-watch": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 273,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 273,
+        "per_set_usd": 273,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 324,
+        "per_set_usd": 162,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 374,
+        "per_set_usd": 124.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 475,
+        "per_set_usd": 95,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 733,
+        "per_set_usd": 73.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-zswatch": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-low-cost-mocap": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 270,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 270,
+        "per_set_usd": 270,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 318,
+        "per_set_usd": 159,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 366,
+        "per_set_usd": 122,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 462,
+        "per_set_usd": 92.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 706,
+        "per_set_usd": 70.6,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-macless-haystack": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-rs-key": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 133,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 133,
+        "per_set_usd": 133,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 154,
+        "per_set_usd": 77,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 175,
+        "per_set_usd": 58.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 218,
+        "per_set_usd": 43.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 328,
+        "per_set_usd": 32.8,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-quietframe": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-openarm": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-zmk": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-openmqttgateway": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-esp32-wifi-penetration-tool": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-willow": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-evil-m5project": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-esp-homekit-devices": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-avem": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 273,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 273,
+        "per_set_usd": 273,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 324,
+        "per_set_usd": 162,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 374,
+        "per_set_usd": 124.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 475,
+        "per_set_usd": 95,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 733,
+        "per_set_usd": 73.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-flix": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-b-parasite": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-hyperhdr": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-esp32-nat-router": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-nrfbox": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-opendtu": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-elatoai": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp32-paxcounter": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-esp3d": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-grbl-esp32": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-blueretro": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-omote-firmware": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-pico-fido": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 133,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 133,
+        "per_set_usd": 133,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 154,
+        "per_set_usd": 77,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 175,
+        "per_set_usd": 58.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 218,
+        "per_set_usd": 43.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 328,
+        "per_set_usd": 32.8,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-kmk-firmware": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-axxsolder": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 273,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 273,
+        "per_set_usd": 273,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 324,
+        "per_set_usd": 162,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 374,
+        "per_set_usd": 124.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 475,
+        "per_set_usd": 95,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 733,
+        "per_set_usd": 73.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-sms-forwarding": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-homeassistant-espscreen": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-espresense": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-openosc": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 181,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 181,
+        "per_set_usd": 181,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 214,
+        "per_set_usd": 107,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 247,
+        "per_set_usd": 82.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 312,
+        "per_set_usd": 62.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 480,
+        "per_set_usd": 48,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-nightdriverstrip": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-esptimecast": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-nanovna": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-m5porkchop": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-catsniffer": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-opendps": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 181,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 181,
+        "per_set_usd": 181,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 214,
+        "per_set_usd": 107,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 247,
+        "per_set_usd": 82.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 312,
+        "per_set_usd": 62.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 480,
+        "per_set_usd": 48,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-ula": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 178,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 178,
+        "per_set_usd": 178,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 208,
+        "per_set_usd": 104,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 238,
+        "per_set_usd": 79.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 297,
+        "per_set_usd": 59.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 450,
+        "per_set_usd": 45,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-openrtx": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-watchx": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-opentoflidar": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-piantor": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 178,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 178,
+        "per_set_usd": 178,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 208,
+        "per_set_usd": 104,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 238,
+        "per_set_usd": 79.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 297,
+        "per_set_usd": 59.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 450,
+        "per_set_usd": 45,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-upsy-desky": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-project-aura": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-picogus": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-beepy": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 268,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 268,
+        "per_set_usd": 268,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 313,
+        "per_set_usd": 156.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 358,
+        "per_set_usd": 119.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 448,
+        "per_set_usd": 89.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 679,
+        "per_set_usd": 67.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-ironbci": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-epd-nrf5": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 184,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 184,
+        "per_set_usd": 184,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 220,
+        "per_set_usd": 110,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 256,
+        "per_set_usd": 85.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 327,
+        "per_set_usd": 65.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 510,
+        "per_set_usd": 51,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-pico-hsm": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 178,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 178,
+        "per_set_usd": 178,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 208,
+        "per_set_usd": 104,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 238,
+        "per_set_usd": 79.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 297,
+        "per_set_usd": 59.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 450,
+        "per_set_usd": 45,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-stm32-soldering-iron-controller": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 181,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 181,
+        "per_set_usd": 181,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 214,
+        "per_set_usd": 107,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 247,
+        "per_set_usd": 82.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 312,
+        "per_set_usd": 62.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 480,
+        "per_set_usd": 48,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-europi": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 178,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 178,
+        "per_set_usd": 178,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 208,
+        "per_set_usd": 104,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 238,
+        "per_set_usd": 79.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 297,
+        "per_set_usd": 59.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 450,
+        "per_set_usd": 45,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-bambuhelper": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-pico-infonesplus": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 178,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 178,
+        "per_set_usd": 178,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 208,
+        "per_set_usd": 104,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 238,
+        "per_set_usd": 79.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 297,
+        "per_set_usd": 59.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 450,
+        "per_set_usd": 45,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-icenav-v3": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-tamafi": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-spinc": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 268,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 268,
+        "per_set_usd": 268,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 313,
+        "per_set_usd": 156.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 358,
+        "per_set_usd": 119.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 448,
+        "per_set_usd": 89.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 679,
+        "per_set_usd": 67.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-homekey-esp32": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 270,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 270,
+        "per_set_usd": 270,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 318,
+        "per_set_usd": 159,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 366,
+        "per_set_usd": 122,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 462,
+        "per_set_usd": 92.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 706,
+        "per_set_usd": 70.6,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-ems-esp32": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-ikea-led-obegraensad": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-squachwatch-cyd": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-mars-rover": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 270,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 270,
+        "per_set_usd": 270,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 318,
+        "per_set_usd": 159,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 366,
+        "per_set_usd": 122,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 462,
+        "per_set_usd": 92.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 706,
+        "per_set_usd": 70.6,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-pixelix": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-pip-robot": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 270,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 270,
+        "per_set_usd": 270,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 318,
+        "per_set_usd": 159,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 366,
+        "per_set_usd": 122,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 462,
+        "per_set_usd": 92.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 706,
+        "per_set_usd": 70.6,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "web-arclet": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "ready-stm32f103c8t6-blue-pill": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 23,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 23,
+        "per_set_usd": 23,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 27,
+        "per_set_usd": 13.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 32,
+        "per_set_usd": 10.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 41,
+        "per_set_usd": 8.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 63,
+        "per_set_usd": 6.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-stm32f103zet6-core-board": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 30,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 30,
+        "per_set_usd": 30,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 41,
+        "per_set_usd": 20.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 53,
+        "per_set_usd": 17.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 76,
+        "per_set_usd": 15.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 132,
+        "per_set_usd": 13.2,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-stm32f407vet6-core-board": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 33,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 33,
+        "per_set_usd": 33,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 47,
+        "per_set_usd": 23.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 62,
+        "per_set_usd": 20.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 92,
+        "per_set_usd": 18.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 164,
+        "per_set_usd": 16.4,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-stm32f407zgt6-core-board": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 33,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 33,
+        "per_set_usd": 33,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 48,
+        "per_set_usd": 24,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 63,
+        "per_set_usd": 21,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 94,
+        "per_set_usd": 18.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 168,
+        "per_set_usd": 16.8,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-alientek-explorer-stm32f407": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 53,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 53,
+        "per_set_usd": 53,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 87,
+        "per_set_usd": 43.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 122,
+        "per_set_usd": 40.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 191,
+        "per_set_usd": 38.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 363,
+        "per_set_usd": 36.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-embedfire-challenger-stm32f407": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 53,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 53,
+        "per_set_usd": 53,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 87,
+        "per_set_usd": 43.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 122,
+        "per_set_usd": 40.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 191,
+        "per_set_usd": 38.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 363,
+        "per_set_usd": 36.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-stm32h750vb-board": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 43,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 43,
+        "per_set_usd": 43,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 68,
+        "per_set_usd": 34,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 94,
+        "per_set_usd": 31.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 144,
+        "per_set_usd": 28.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 269,
+        "per_set_usd": 26.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-nucleo-f446re": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 45,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 45,
+        "per_set_usd": 45,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 72,
+        "per_set_usd": 36,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 99,
+        "per_set_usd": 33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 152,
+        "per_set_usd": 30.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 285,
+        "per_set_usd": 28.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-nucleo-g071rb": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 56,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 56,
+        "per_set_usd": 56,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 94,
+        "per_set_usd": 47,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 131,
+        "per_set_usd": 43.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 207,
+        "per_set_usd": 41.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 394,
+        "per_set_usd": 39.4,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-esp32-devkit-v1": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 25,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 25,
+        "per_set_usd": 25,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 32,
+        "per_set_usd": 16,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 38,
+        "per_set_usd": 12.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 52,
+        "per_set_usd": 10.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 84,
+        "per_set_usd": 8.4,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-esp32-s3-n16r8-devkit": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 26,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 26,
+        "per_set_usd": 26,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 34,
+        "per_set_usd": 17,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 43,
+        "per_set_usd": 14.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 59,
+        "per_set_usd": 11.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 99,
+        "per_set_usd": 9.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-esp32-c3-supermini": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 22,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 22,
+        "per_set_usd": 22,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 27,
+        "per_set_usd": 13.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 31,
+        "per_set_usd": 10.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 39,
+        "per_set_usd": 7.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 59,
+        "per_set_usd": 5.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-esp32-c6-supermini": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 29,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 29,
+        "per_set_usd": 29,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 39,
+        "per_set_usd": 19.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 50,
+        "per_set_usd": 16.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 71,
+        "per_set_usd": 14.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 122,
+        "per_set_usd": 12.2,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-esp8266-nodemcu": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 23,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 23,
+        "per_set_usd": 23,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 29,
+        "per_set_usd": 14.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 34,
+        "per_set_usd": 11.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 44,
+        "per_set_usd": 8.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 69,
+        "per_set_usd": 6.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-lichuang-esp32-s3-practical-board": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 51,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 51,
+        "per_set_usd": 51,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 84,
+        "per_set_usd": 42,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 118,
+        "per_set_usd": 39.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 184,
+        "per_set_usd": 36.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 348,
+        "per_set_usd": 34.8,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-xiaozhi-ai-voice-box-ready-made": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 37,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 37,
+        "per_set_usd": 37,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 56,
+        "per_set_usd": 28,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 75,
+        "per_set_usd": 25,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 113,
+        "per_set_usd": 22.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 206,
+        "per_set_usd": 20.6,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-m5stack-cores3": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 110,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 110,
+        "per_set_usd": 110,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 203,
+        "per_set_usd": 101.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 295,
+        "per_set_usd": 98.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 480,
+        "per_set_usd": 96,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 940,
+        "per_set_usd": 94,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-seeed-xiao-esp32s3": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 32,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 32,
+        "per_set_usd": 32,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 45,
+        "per_set_usd": 22.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 58,
+        "per_set_usd": 19.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 85,
+        "per_set_usd": 17,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 151,
+        "per_set_usd": 15.1,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-seeed-xiao-esp32s3-sense": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 41,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 41,
+        "per_set_usd": 41,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 64,
+        "per_set_usd": 32,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 87,
+        "per_set_usd": 29,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 134,
+        "per_set_usd": 26.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 248,
+        "per_set_usd": 24.8,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-rp2040-zero": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 22,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 22,
+        "per_set_usd": 22,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 26,
+        "per_set_usd": 13,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 30,
+        "per_set_usd": 10,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 39,
+        "per_set_usd": 7.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 58,
+        "per_set_usd": 5.8,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-raspberry-pi-pico": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 25,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 25,
+        "per_set_usd": 25,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 33,
+        "per_set_usd": 16.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 40,
+        "per_set_usd": 13.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 55,
+        "per_set_usd": 11,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 90,
+        "per_set_usd": 9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-raspberry-pi-pico-w": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 29,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 29,
+        "per_set_usd": 29,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 40,
+        "per_set_usd": 20,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 51,
+        "per_set_usd": 17,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 73,
+        "per_set_usd": 14.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 126,
+        "per_set_usd": 12.6,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-waveshare-rp2040-plus-16mb": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 29,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 29,
+        "per_set_usd": 29,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 39,
+        "per_set_usd": 19.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 50,
+        "per_set_usd": 16.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 71,
+        "per_set_usd": 14.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 123,
+        "per_set_usd": 12.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-waveshare-rp2040-lcd-0-96": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 33,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 33,
+        "per_set_usd": 33,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 49,
+        "per_set_usd": 24.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 64,
+        "per_set_usd": 21.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 95,
+        "per_set_usd": 19,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 169,
+        "per_set_usd": 16.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-arduino-uno-r3-compatible": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 24,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 24,
+        "per_set_usd": 24,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 29,
+        "per_set_usd": 14.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 35,
+        "per_set_usd": 11.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 46,
+        "per_set_usd": 9.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 73,
+        "per_set_usd": 7.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-arduino-nano-v3-compatible": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 23,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 23,
+        "per_set_usd": 23,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 29,
+        "per_set_usd": 14.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 34,
+        "per_set_usd": 11.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 44,
+        "per_set_usd": 8.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 69,
+        "per_set_usd": 6.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-arduino-mega-2560-r3-compatible": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 25,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 25,
+        "per_set_usd": 25,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 33,
+        "per_set_usd": 16.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 40,
+        "per_set_usd": 13.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 55,
+        "per_set_usd": 11,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 90,
+        "per_set_usd": 9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-ch32v003-risc-v-board": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 23,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 23,
+        "per_set_usd": 23,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 29,
+        "per_set_usd": 14.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 34,
+        "per_set_usd": 11.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 44,
+        "per_set_usd": 8.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 69,
+        "per_set_usd": 6.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-luckfox-pico-rv1103": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 32,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 32,
+        "per_set_usd": 32,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 45,
+        "per_set_usd": 22.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 59,
+        "per_set_usd": 19.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 86,
+        "per_set_usd": 17.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 153,
+        "per_set_usd": 15.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-luckfox-pico-mini": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 30,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 30,
+        "per_set_usd": 30,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 41,
+        "per_set_usd": 20.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 53,
+        "per_set_usd": 17.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 76,
+        "per_set_usd": 15.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 132,
+        "per_set_usd": 13.2,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-luckfox-pico-plus-ethernet": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 47,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 47,
+        "per_set_usd": 47,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 76,
+        "per_set_usd": 38,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 105,
+        "per_set_usd": 35,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 163,
+        "per_set_usd": 32.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 306,
+        "per_set_usd": 30.6,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-luckfox-pico-pro-rv1106": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 63,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 63,
+        "per_set_usd": 63,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 107,
+        "per_set_usd": 53.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 152,
+        "per_set_usd": 50.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 241,
+        "per_set_usd": 48.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 462,
+        "per_set_usd": 46.2,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-air780e-4g-dev-board": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 29,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 29,
+        "per_set_usd": 29,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 39,
+        "per_set_usd": 19.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 50,
+        "per_set_usd": 16.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 71,
+        "per_set_usd": 14.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 122,
+        "per_set_usd": 12.2,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "ready-air780epm-4g-module": {
+    "sellable": true,
+    "status": "ready_made_buy_on_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 24,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 24,
+        "per_set_usd": 24,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 29,
+        "per_set_usd": 14.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 35,
+        "per_set_usd": 11.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 46,
+        "per_set_usd": 9.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 73,
+        "per_set_usd": 7.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-foostan-crkbd": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-clemenselflein-openmower": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-scottbez1-splitflap": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-ob-f-openbot": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 183,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 183,
+        "per_set_usd": 183,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 217,
+        "per_set_usd": 108.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 251,
+        "per_set_usd": 83.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 320,
+        "per_set_usd": 64,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 495,
+        "per_set_usd": 49.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-keychron-keychron-keyboards-hardware-design": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-spacehuhntech-wifiduck": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 136,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 136,
+        "per_set_usd": 136,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 161,
+        "per_set_usd": 80.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 185,
+        "per_set_usd": 61.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 234,
+        "per_set_usd": 46.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 360,
+        "per_set_usd": 36,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-scottlawsonbc-audio-reactive-led-strip": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 183,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 183,
+        "per_set_usd": 183,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 217,
+        "per_set_usd": 108.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 251,
+        "per_set_usd": 83.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 320,
+        "per_set_usd": 64,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 495,
+        "per_set_usd": 49.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-zer0-bit-gaggiuino": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-sanni-cartreader": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 183,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 183,
+        "per_set_usd": 183,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 217,
+        "per_set_usd": 108.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 251,
+        "per_set_usd": 83.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 320,
+        "per_set_usd": 64,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 495,
+        "per_set_usd": 49.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-luwudynamics-xgoduck-hardware": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-jessechale-halehound-cyd": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-mattdibi-redox-keyboard": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-lds133-weather-landscape": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-autonomous-ai-personal-ai-computer": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-hybridgroup-go-haystack": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-jstudner-jcorp-nomad": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-ducalex-retro-go": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-petoicamp-opencat-old": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-dekunukem-duckypad": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-maxritter-diy-thermocam": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-lhndo-lh-stinger": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-wagiminator-atmega-soldering-station": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-lyusupov-softrf": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 270,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 270,
+        "per_set_usd": 270,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 318,
+        "per_set_usd": 159,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 366,
+        "per_set_usd": 122,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 462,
+        "per_set_usd": 92.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 706,
+        "per_set_usd": 70.6,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-haswitchplate-openhasp": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-gliax-stethoscope": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-shorepine-tulipcc": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-wasp-os-wasp-os": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 184,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 184,
+        "per_set_usd": 184,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 220,
+        "per_set_usd": 110,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 256,
+        "per_set_usd": 85.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 327,
+        "per_set_usd": 65.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 510,
+        "per_set_usd": 51,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-hanqaqa-easyduino": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-jnthas-clockwise": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-rianadon-cosmos-keyboards": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-robotis-git-open-manipulator": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 276,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 276,
+        "per_set_usd": 276,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 329,
+        "per_set_usd": 164.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 382,
+        "per_set_usd": 127.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 489,
+        "per_set_usd": 97.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 760,
+        "per_set_usd": 76,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-mx3353672833-debug-moto-gps-waveshare": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-ffenix113-zigbee-home": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 184,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 184,
+        "per_set_usd": 184,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 220,
+        "per_set_usd": 110,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 256,
+        "per_set_usd": 85.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 327,
+        "per_set_usd": 65.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 510,
+        "per_set_usd": 51,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-s60sc-esp32-adblocker": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-inavflights-inav": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-timmbogner-farm-data-relay-system": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 183,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 183,
+        "per_set_usd": 183,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 217,
+        "per_set_usd": 108.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 251,
+        "per_set_usd": 83.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 320,
+        "per_set_usd": 64,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 495,
+        "per_set_usd": 49.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-simplefoc-arduino-simplefocshield": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 183,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 183,
+        "per_set_usd": 183,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 217,
+        "per_set_usd": 108.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 251,
+        "per_set_usd": 83.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 320,
+        "per_set_usd": 64,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 495,
+        "per_set_usd": 49.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-iandchasse-silkscreen-pcb": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-monolith3d-monolith-gantry": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-antmicro-jetson-nano-baseboard": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 281,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 281,
+        "per_set_usd": 281,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 340,
+        "per_set_usd": 170,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 399,
+        "per_set_usd": 133,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 516,
+        "per_set_usd": 103.2,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 814,
+        "per_set_usd": 81.4,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-vicharak-in-shrike": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 208,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 208,
+        "per_set_usd": 208,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 268,
+        "per_set_usd": 134,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 328,
+        "per_set_usd": 109.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 447,
+        "per_set_usd": 89.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 750,
+        "per_set_usd": 75,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-richonguzman-lora-aprs-igate": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-frameos-frameos": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-highcodeh-tentacleos": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 270,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 270,
+        "per_set_usd": 270,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 318,
+        "per_set_usd": 159,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 366,
+        "per_set_usd": 122,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 462,
+        "per_set_usd": 92.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 706,
+        "per_set_usd": 70.6,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-qqqlab-madflight": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 273,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 273,
+        "per_set_usd": 273,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 324,
+        "per_set_usd": 162,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 374,
+        "per_set_usd": 124.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 475,
+        "per_set_usd": 95,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 733,
+        "per_set_usd": 73.3,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-richonguzman-lora-aprs-tracker": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-opendrone-hw-openrx": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-camm2325-microlink": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-agamrossen-volanti": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-sundaymoments-ds5-bridge": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 133,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 133,
+        "per_set_usd": 133,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 154,
+        "per_set_usd": 77,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 175,
+        "per_set_usd": 58.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 218,
+        "per_set_usd": 43.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 328,
+        "per_set_usd": 32.8,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-heishamon-heishamon": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-amarullz-pibrick": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 268,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 268,
+        "per_set_usd": 268,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 313,
+        "per_set_usd": 156.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 358,
+        "per_set_usd": 119.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 448,
+        "per_set_usd": 89.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 679,
+        "per_set_usd": 67.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-paciente8159-ucnc": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 183,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 183,
+        "per_set_usd": 183,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 217,
+        "per_set_usd": 108.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 251,
+        "per_set_usd": 83.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 320,
+        "per_set_usd": 64,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 495,
+        "per_set_usd": 49.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-roboninecom-so-arm102": {
+    "sellable": false,
+    "reason": "software_or_no_board"
+  },
+  "github-alaltitov-guition-esp32-s3-4848s040": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-tillitis-tillitis-key1": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-batear-io-batear": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-builty-tonexonecontroller": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 180,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 180,
+        "per_set_usd": 180,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 211,
+        "per_set_usd": 105.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 242,
+        "per_set_usd": 80.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 305,
+        "per_set_usd": 61,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 465,
+        "per_set_usd": 46.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-thpoll83-polykybd": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-infinition-waveshare-watch-rs": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-no0ne-ps2x2pico": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 133,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 133,
+        "per_set_usd": 133,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 154,
+        "per_set_usd": 77,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 175,
+        "per_set_usd": 58.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 218,
+        "per_set_usd": 43.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 328,
+        "per_set_usd": 32.8,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-no-chicken-frypi": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 181,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 181,
+        "per_set_usd": 181,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 214,
+        "per_set_usd": 107,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 247,
+        "per_set_usd": 82.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 312,
+        "per_set_usd": 62.4,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 480,
+        "per_set_usd": 48,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-piersfinlayson-one-rom": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-eez-open-modular-psu": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-jblanked-picoware": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 134,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 134,
+        "per_set_usd": 134,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 156,
+        "per_set_usd": 78,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 179,
+        "per_set_usd": 59.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 223,
+        "per_set_usd": 44.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 339,
+        "per_set_usd": 33.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-aster94-logic-analyzer": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 183,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 183,
+        "per_set_usd": 183,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 217,
+        "per_set_usd": 108.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 251,
+        "per_set_usd": 83.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 320,
+        "per_set_usd": 64,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 495,
+        "per_set_usd": 49.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-opengammaproject-open-gamma-detector": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 268,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 268,
+        "per_set_usd": 268,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 313,
+        "per_set_usd": 156.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 358,
+        "per_set_usd": 119.33,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 448,
+        "per_set_usd": 89.6,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 679,
+        "per_set_usd": 67.9,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-ashisha26-orion-quadruped": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  },
+  "github-sasakaranovic-openfancontroller": {
+    "sellable": true,
+    "status": "bom_on_file",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 186,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 186,
+        "per_set_usd": 186,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 223,
+        "per_set_usd": 111.5,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 260,
+        "per_set_usd": 86.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 335,
+        "per_set_usd": 67,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 525,
+        "per_set_usd": 52.5,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-jlcjak-neurband": {
+    "sellable": false,
+    "reason": "license_needs_author_permission"
+  }
+}

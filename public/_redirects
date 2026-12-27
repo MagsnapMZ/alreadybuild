@@ -2,3 +2,7 @@
 # Rewrite Gap Board routes to / so /gaps and /gaps/ stay HTTP 200.
 /gaps    /   200
 /gaps/   /   200
+/giveaway    /   200
+/giveaway/   /   200
+/shop/tasmota-plug    /   200
+/shop/tasmota-plug/   /   200

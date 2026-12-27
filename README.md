@@ -72,7 +72,7 @@ AI endpoints:
 - **Hybrid** — projects that ship both hardware and software
 - **Commercial / Paid** — products and tools a builder should know already exist
 
-Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
+Indexed entries: **487** · Generated: 2026-12-27T08:16:00.000Z
 
 ## Daily Picks
 
@@ -92,9 +92,14 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [ElectronBot](https://github.com/peng-zhihui/ElectronBot) | Desktop mini robot by peng-zhihui with expressive display face. | Free | active | See original source | 9639 | github |
 | [ESP-Drone](https://github.com/espressif/esp-drone) | ESP32 Wi-Fi mini quadcopter drone by Espressif. | Free | active | See original source | 2706 | github |
 | [OpenSimpleLidar](https://github.com/iliasam/OpenSimpleLidar) | Open-source scanning laser rangefinder that measures distance by laser triangulation, driven by an STM32F030, and can feed Hector SLAM for robot navigation. | Free | active | MIT | 2585 | github |
+| [xgoduck_hardware](https://github.com/LuwuDynamics/xgoduck_hardware) | Build your own robot duck. XGO-Duck is a 3D-printable biped powered by Arduino UNO Q and 15 servos, adapted from Pollen Robotics' Microduck. Includes mechanical models, PCB designs, a BOM, and an assembly guide. Build it, explore its motion, and make it your own. | Free | active | See original source | 2275 | github |
 | [Stack-chan](https://github.com/stack-chan/stack-chan) | M5Stack-based desktop robot that moves and talks. | Free | active | See original source | 1972 | github |
 | [StackChan (M5Stack版)](https://github.com/m5stack/StackChan) | M5Stack official AI desktop robot, buyable ready-made. | Free | active | See original source | 1690 | github |
 | [tiny-engineer](https://github.com/jamro/tiny-engineer) | 3D-printed desktop robot that acts out AI coding status. | Free | active | See original source | 1334 | github |
+| [Arduino-SimpleFOCShield](https://github.com/simplefoc/Arduino-SimpleFOCShield) | Arduino Shiled for running Gimbal BLDC motors with FOC algorithm | Free | active | MIT | 638 | github |
+| [OpenRX](https://github.com/OpenDrone-hw/OpenRX) | OpenRX open-source ExpressLRS receiver family hub; board sources live in four dedicated hardware repositories. | Free | active | CERN-OHL-S-2.0 | 519 | github |
+| [SO-ARM102](https://github.com/roboninecom/SO-ARM102) | An open-source SO-ARM102 robot arm, successor to SO-ARM100 and SO-ARM101. LeRobot-compatible leader-follower kit for teleoperation and imitation learning, with improved rigidity, parallel gripper, STEP/STL files and BOM. | Free | active | CC-BY-4.0 | 461 | github |
+| [Orion-Quadruped](https://github.com/AshishA26/Orion-Quadruped) | 🐕 Orion is a ROS2-driven, 12-DOF quadruped robot dog that I designed, built, and programmed from scratch. | Free | active | See original source | 329 | github |
 | [3D LiDAR Scanner (single-motor spiral)](https://github.com/selaka-deemantha/3D_LIDAR_Scanner) | Low-cost DIY 3D LiDAR scanner: a TF Mini-S laser module on a cylindrical cam driven by one stepper motor and an ATmega328P produces spiral 3D point clouds. | Free | active | See project | 1 | github |
 | [Boston Dynamics Spot](https://www.bostondynamics.com/products/spot) | Commercial agile mobile robot for inspection, mapping, and research. | Paid | active | Proprietary | 0 | official |
 | [DJI](https://www.dji.com/) | Consumer and professional drones, gimbals, and aerial imaging systems. | Paid | active | Proprietary | 0 | official |
@@ -105,6 +110,8 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
+| [Personal-AI-Computer](https://github.com/autonomous-ai/Personal-AI-Computer) | Open-source AI computer builds, from 2-GPU desktops to 8-GPU servers: CAD, BOM, BIOS and build guides. Get the case kit with PCIe risers, or ask us for a free fit check. | Free | active | MIT | 1640 | github |
+| [jetson-nano-baseboard](https://github.com/antmicro/jetson-nano-baseboard) | Antmicro's open hardware baseboard for the NVIDIA Jetson Nano, TX2 NX and Xavier NX | Free | active | Apache-2.0 | 557 | github |
 | [Proton AI Core Vision+](https://hackaday.io/project/206475-proton-ai-core-vision/details) | ESP32-S3 vision coprocessor giving RP2040/STM32 eyes. | Free | active | See original source | 0 | hackaday |
 
 #### Audio & Synth / 音频与合成器
@@ -119,11 +126,33 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | Project | Summary | Access | Status | License | Stars | Source |
 | --- | --- | --- | --- | --- | ---: | --- |
 | [PLFM_RADAR / AERIS-10](https://github.com/NawfalMotii79/PLFM_RADAR) | Open-source 10.5 GHz phased-array radar (AERIS-10), 3 km and 20 km versions. | Free | active | See original source | 27734 | github |
+| [crkbd](https://github.com/foostan/crkbd) | Corne keyboard, a split keyboard with 3x6 column staggered keys and 3 thumb keys. | Free | active | CC-BY-4.0 | 7780 | github |
 | [Cheap Yellow Display CYD](https://github.com/witnessmenow/ESP32-Cheap-Yellow-Display) | The Cheap Yellow Display: low-cost ESP32 touchscreen board and its community projects. | Free | active | See original source | 4718 | github |
+| [splitflap](https://github.com/scottbez1/splitflap) | DIY split-flap display | Free | active | See original source | 4277 | github |
+| [Keychron-Keyboards-Hardware-Design](https://github.com/Keychron/Keychron-Keyboards-Hardware-Design) | Industrial design files for Keychron keyboards and mice. 100+ models with CAD assets in STEP, DXF, DWG, and PDF. Source-available, with commercial use allowed for original compatible accessories within the license terms. | Free | active | See original source | 3888 | github |
+| [cartreader](https://github.com/sanni/cartreader) | A shield for the Arduino Mega that can back up video game cartridges. | Free | active | GPL-3.0 | 2643 | github |
 | [FlopperZiro](https://github.com/lraton/FlopperZiro) | Cheapest DIY Flipper Zero clone. | Free | active | See original source | 2146 | github |
 | [TOTEM键盘](https://github.com/GEIGEIGEIST/TOTEM) | 38-key split keyboard with XIAO RP2040 / BLE. | Free | active | See original source | 2107 | github |
+| [redox-keyboard](https://github.com/mattdibi/redox-keyboard) | Ergonomic split mechanical keyboard | Free | active | MIT | 1998 | github |
 | [Peak](https://github.com/peng-zhihui/Peak) | Mini mobile terminal kit by peng-zhihui. | Free | active | See original source | 1850 | github |
 | [Bitaxe](https://github.com/skot/bitaxe) | Open-source single-chip Bitcoin miner with ESP32-S3 controller. | Free | active | See original source | 1382 | github |
+| [duckyPad](https://github.com/dekuNukem/duckyPad) | Do-It-All Mechanical Macropad | Free | active | MIT | 1329 | github |
+| [diy-thermocam](https://github.com/maxritter/diy-thermocam) | Build your own thermal camera: FLIR Lepton 3.5 or 3.1R, Teensy 4.1 and two ready-made boards, no soldering. Firmware and Studio for macOS, Windows and Linux. | Free | active | See original source | 1239 | github |
+| [ATmega-Soldering-Station](https://github.com/wagiminator/ATmega-Soldering-Station) | T12 Quick Heating Soldering Station | Free | active | See original source | 1096 | github |
+| [Stethoscope](https://github.com/GliaX/Stethoscope) | A research-validated stethoscope whose plans are available Freely and openly. The cost of the entire stethoscope is between $2.5 to $5 to produce | Free | active | See original source | 1029 | github |
+| [Easyduino](https://github.com/Hanqaqa/Easyduino) | Easily dive into different PCB KiCad designs of the most popular microcontroller devboards | Free | active | CERN-OHL-P-2.0 | 763 | github |
+| [Cosmos-Keyboards](https://github.com/rianadon/Cosmos-Keyboards) | Taking Keyboards to the Final Frontier | Free | active | AGPL-3.0 | 692 | github |
+| [silkscreen-pcb](https://github.com/iandchasse/silkscreen-pcb) | Silkscreen: open-hardware ESP32-S3 e-paper reader mainboard (KiCad 9). Formerly the de-link hub. | Free | active | CERN-OHL-S-2.0 | 618 | github |
+| [shrike](https://github.com/vicharak-in/shrike) | Low cost microcontroller + FPGA board for makers , hobbyist and student for endless possibility. | Free | active | GPL-2.0 | 552 | github |
+| [VolAnti](https://github.com/agamrossen/VolAnti) | Open-source acoustic drone detection. It hears the propellers, not the radio, so it works against fibre-optic FPV aircraft that emit no signal at all. | Free | active | See original source | 503 | github |
+| [piBrick](https://github.com/amarullz/piBrick) | piBrick Pocket-CM5 is a smartphone-sized handheld PC powered by the Raspberry Pi CM5, featuring a 3.91" AMOLED touch display and a QWERTY keyboard+trackpad from BBQ20. | Free | active | GPL-3.0 | 469 | github |
+| [tillitis-key1](https://github.com/tillitis/tillitis-key1) | FPGA verilog and firmware for TKey, the flexible and open USB security key 🔑 | Free | active | See original source | 456 | github |
+| [PolyKybd](https://github.com/thpoll83/PolyKybd) | PolyKybd | Free | active | CERN-OHL-W-2.0 | 419 | github |
+| [FryPi](https://github.com/No-Chicken/FryPi) | this is a STM32F411 development kit for AI and UI development, Cheap, small and powerful. | Free | active | GPL-3.0 | 403 | github |
+| [modular-psu](https://github.com/eez-open/modular-psu) | EEZ Bench Box 3 (BB3) Modular T&M chassis | Free | active | See original source | 401 | github |
+| [one-rom](https://github.com/piersfinlayson/one-rom) | The most flexible and powerful ROM replacement for retro systems - using a Raspberry Pi RP2350 microcontroller. | Free | active | See original source | 401 | github |
+| [Open-Gamma-Detector](https://github.com/OpenGammaProject/Open-Gamma-Detector) | ☢️👁️ Hardware for a hackable DIY gamma-ray spectrometer using a popular NaI(Tl) scintillator, SiPM and a Raspberry Pi Pico. | Free | active | GPL-3.0 | 398 | github |
+| [OpenFanController](https://github.com/SasaKaranovic/OpenFanController) | Open-source open-hardware PC fan controller for everyone! | Free | active | GPL-3.0 | 327 | github |
 | [3D Printer Filament Dryer](https://oshwhub.com/double_mumu/3d-printing-consumables-drying-b) | Heated filament dry box with live temperature and humidity readout, 45–70°C range, and 0–72 hour timers. | Free | archived | CC BY-NC-SA 3.0 | 270 | oshwhub |
 | [AstroNav Nano](https://github.com/YoupSpace/AstroNav-Nano) | RP2350A model-rocket flight recorder. | Free | active | See original source | 23 | github |
 | [Air780E 4G Dev Board](https://docs.openluat.com/faq/2026-10-27/#air780e-dev) | Luat Air780E 4G Cat.1 dev board, SIM in and online. | Paid | active | Proprietary | 0 | ready-made-cn |
@@ -180,9 +209,11 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | --- | --- | --- | --- | --- | ---: | --- |
 | [Voron-2](https://github.com/VoronDesign/Voron-2) | Voron 2 CoreXY 3D Printer design | Free | schematics_only | GPL-3.0 | 4645 | github |
 | [Goblin FPV Drone](https://www.printables.com/model/396395-goblin-fpv-drone) | A fully 3D printed 3" drone that stands out in one way and one way only: s e x i n e s s | Free | schematics_only | Creative Commons — Attribution  — Noncommercial | 1975 | printables |
+| [LH-Stinger](https://github.com/lhndo/LH-Stinger) | Fast, Precise, Cartesian, FDM 3D Printer | Free | active | See original source | 1100 | github |
 | [Dragonfly FPV Drone](https://www.printables.com/model/481521-dragonfly-fpv-drone) | A fully 3D printable and modular 5 inch quad that's quite good at everything, but most notably s e x i n e s s. | Free | schematics_only | Creative Commons — Attribution  — Noncommercial | 1016 | printables |
 | [Wraith FPV Drone](https://www.printables.com/model/1068065-wraith-fpv-drone) | A fully 3D printed 4" drone that stands out in one way and one way only: s e x i n e s s. | Free | schematics_only | Creative Commons — Attribution  — Noncommercial | 735 | printables |
 | [Nighthawk & Phoenix FPV Drone](https://www.printables.com/model/518729-nighthawk-phoenix-fpv-drone) | (Outdated model) fully 3D printed and fully modular 5" FPV drone. | Free | schematics_only | Creative Commons — Attribution  — Noncommercial | 601 | printables |
+| [Monolith_Gantry](https://github.com/Monolith3D/Monolith_Gantry) | Performance-oriented, configurable gantry platform. | Free | active | See original source | 594 | github |
 | [Otto DIY Quadruped robot](https://www.printables.com/model/167324-otto-diy-quadruped-robot) | A great mix of 2 great opensource robots Otto and Kame, giving the ability to move around in a more dynamic way. | Free | schematics_only | Creative Commons — Attribution  — Share Alike | 224 | printables |
 | [Poor Mini Kame - 8 DOF Quadruped Robot](https://www.printables.com/model/76672-poor-mini-kame-8-dof-quadruped-robot) | I modify pieces to fit Tower Pro Sg90 servos, the original pieces didn`t fir correctly. | Free | archived | Creative Commons — Attribution  — Share Alike | 41 | printables |
 | [LMN 3 - DIY Synthesizer case files](https://www.printables.com/model/281059-lmn-3-diy-synthesizer-case-files) | LMN 3 Synthesizer DAW inspired by the OP-1 See: https://github.com/FundamentalFrequency | Free | archived | Creative Commons — Attribution  — Noncommercial  —  NoDerivatives | 34 | printables |
@@ -198,7 +229,8 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [HoloCubic](https://github.com/peng-zhihui/HoloCubic) | Transparent pseudo-holographic desktop mini TV by peng-zhihui, ESP32 based. | Free | active | See original source | 6916 | github |
 | [HachimoDock](https://github.com/ai-maker-lab/HachimoDock) | ESP32-P4 desktop pet display showing AI status. | Free | active | See original source | 1184 | github |
 | [Muxcard墨水屏名片](https://github.com/krauseler/muxcard) | Credit-card-size ESP32-C3 e-ink + NFC name card. | Free | active | See original source | 1025 | github |
-| [FlipTrack](https://github.com/griffotron/FlipTrack) | A clock and message board with moving pixels. FlipTrack uses one stepper motor, nine solenoids and an ESP32-S3. The prototype has a partial parts list. | Free | active | MIT / CERN-OHL-P v2 | 105 | github |
+| [neurband](https://github.com/jlcjak/neurband) | Open, minimal sEMG wristband like the Meta Neural Band: 8-ch ADS1298 + nRF52832 BLE, dry gold electrodes on a flex, 3D-printed band. KiCad, FreeCAD, Zephyr, Python, simulations. | Free | active | See original source | 260 | github |
+| [FlipTrack](https://github.com/griffotron/FlipTrack) | Open-source split-flap flight tracker clock on an ESP32-S3: one NEMA 17 stepper drives the flap drum and solenoids flip the split-flap characters to show live flight info. | Free | active | MIT / CERN-OHL-P v2 | 105 | github |
 | [赛博鱼缸 cyber-aquarium-c3](https://github.com/forthedreammia/cyber-aquarium) | Cyber aquarium: pixel fish floating in a prism cube, ESP32-C3. | Free | active | See original source | 8 | github |
 | [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) | Spatial computer with high-resolution passthrough and eye/hand input. | Paid | active | Proprietary | 0 | official |
 | [BARKLEY PC V2](https://www.threads.com/@hacksterio/post/DhGV6uQIIGJ) | Mint-tin-size ESP32-S3 handheld / GBA emulator. | Free | active | See original source | 0 | official |
@@ -389,11 +421,13 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [PX4 Autopilot](https://github.com/PX4/PX4-Autopilot) | PX4 Autopilot Software | Free | active | BSD-3-Clause | 13270 | github |
 | [betaflight](https://github.com/betaflight/betaflight) | Open Source Flight Controller Firmware | Free | active | GPL-3.0 | 11922 | github |
 | [gyroflow](https://github.com/gyroflow/gyroflow) | Video stabilization using gyroscope data | Free | active | GPL-3.0 | 9870 | github |
+| [OpenMower](https://github.com/ClemensElflein/OpenMower) | Let's upgrade cheap off-the-shelf robotic mowers to modern, smart RTK GPS based lawn mowing robots! | Free | active | See original source | 6791 | github |
 | [OpenCat](https://github.com/PetoiCamp/OpenCat-Quadruped-Robot) | An open source quadruped robot pet framework for developing Boston Dynamics-style four-legged robots that are perfect for STEM, coding & robotics education, IoT robotics applica... | Paid Kit | active | MIT | 5652 | github |
 | [ExpressLRS](https://github.com/ExpressLRS/ExpressLRS) | High Performance Open Source Radio Control Link | Free | active | GPL-3.0 | 5579 | github |
 | [sesame-robot](https://github.com/dorianborian/sesame-robot) | An open and affordable mini quadruped robot based on ESP32. | Free | active | Apache-2.0 | 5366 | github |
 | [dimos](https://github.com/dimensionalOS/dimos) | Dimensional is the agentic operating system for physical space. | Free | active | Apache-2.0 | 4876 | github |
 | [inav](https://github.com/iNavFlight/inav) | INAV: Navigation-enabled flight control software | Free | active | GPL-3.0 | 4339 | github |
+| [OpenBot](https://github.com/ob-f/OpenBot) | OpenBot leverages smartphones as brains for low-cost robots. We have designed a small electric vehicle that costs about $50 and serves as a robot body. Our software stack for Android smartphones supports advanced robotics workloads such as person following and real-time autonomous navigation. | Free | active | MIT | 3994 | github |
 | [openarm](https://github.com/enactic/openarm) | A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments. | Free | active | Apache-2.0 | 3801 | github |
 | [PAROL6-Desktop-robot-arm](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) | PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions. | Free | active | CERN-OHL-S-2.0 | 3754 | github |
 | [Avem](https://github.com/but0n/Avem) | 🚁 轻量级无人机飞控-[Drone]-[STM32]-[PID]-[BLDC] | Free | active | MIT | 2958 | github |
@@ -410,12 +444,14 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [crazyflie-firmware](https://github.com/bitcraze/crazyflie-firmware) | The main firmware for the Crazyflie Nano Quadcopter, Crazyflie Bolt Quadcopter and Roadrunner Positioning Tag. | Paid Kit | active | GPL-3.0 | 1592 | github |
 | [rl_sar](https://github.com/fan-ziqi/rl_sar) | Simulation verification and physical deployment of robot reinforcement learning algorithms, suitable for quadruped robots, wheeled robots, and humanoid robots. | Free | active | Apache-2.0 | 1524 | github |
 | [dRonin](https://github.com/dRoninFlight/dRonin) | The dRonin flight controller software. | Free | active | See project | 1502 | github |
+| [OpenCat-Old](https://github.com/PetoiCamp/OpenCat-Old) | A programmable and highly maneuverable robotic cat for STEM education and AI-enhanced services. | Free | active | See original source | 1383 | github |
 | [py-apple-quadruped-robot](https://github.com/ToanTech/py-apple-quadruped-robot) | 一个低成本大型全套quadruped robot软硬件open-source项目 | Free | active | GPL-3.0 | 1372 | github |
 | [Awesome_Quadrupedal_Robots](https://github.com/curieuxjy/Awesome_Quadrupedal_Robots) | Awesome Quadrupedal Robots | Free | active | See project | 1189 | github |
 | [ESP32 Mini Drone](https://oshwhub.com/malagis/esp32-mini-plane) | Tiny ESP32 quadcopter using an MPU6500 or MPU6050 IMU, AO3416 drivers, and 8520 motors. | Free | schematics_only | GPL-3.0 | 1137 | oshwhub |
 | [Compact Quadcopter for Short-Range Carry](https://oshwhub.com/yyds8051/uav-quadcopter) | Small quadcopter designed for short-range light cargo transport or local monitoring. | Free | schematics_only | GPL-3.0 | 1129 | oshwhub |
 | [rex-gym](https://github.com/nicrusso7/rex-gym) | OpenAI Gym environments for an open-source quadruped robot (SpotMicro) | Free | archived | Apache-2.0 | 1108 | github |
 | [towr](https://github.com/ethz-adrl/towr) | A light-weight, Eigen-based C++ library for trajectory optimization for legged robots. | Free | archived | BSD-3-Clause | 1091 | github |
+| [SoftRF](https://github.com/lyusupov/SoftRF) | :airplane:  Multi-functional, compatible DIY general aviation proximity awareness system | Free | active | GPL-3.0 | 1050 | github |
 | [rl-mpc-locomotion](https://github.com/silvery107/rl-mpc-locomotion) | Deep RL for MPC control of Quadruped Robot Locomotion | Free | active | MIT | 1037 | github |
 | [dial-mpc](https://github.com/LeCAR-Lab/dial-mpc) | Official implementation for the paper "Full-Order Sampling-Based MPC for Torque-Level Locomotion Control via Diffusion-Style Annealing". | Free | active | Apache-2.0 | 1021 | github |
 | [DroneBridge](https://github.com/DroneBridge/DroneBridge) | DroneBridge is a system based on the WifiBroadcast approach. | Free | archived | Apache-2.0 | 962 | github |
@@ -423,9 +459,12 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [OpenTOFLidar](https://github.com/iliasam/OpenTOFLidar) | Open Source TOF Lidar | Free | active | MIT | 884 | github |
 | [ESP32 Mini Quadruped Robot](https://oshwhub.com/shukkkk/xin-xiao-si-zu-_esp32c3-ban) | Simple ESP32-C3 mini quadruped with Bluetooth remote control and expressive poses. | Free | schematics_only | GPL-3.0 | 852 | oshwhub |
 | [rx5808-pro-diversity](https://github.com/sheaivey/rx5808-pro-diversity) | DIY project to create your own 5.8ghz FPV diversity basestation - based off the rx5808 receiver module. | Free | archived | MIT | 765 | github |
+| [open_manipulator](https://github.com/ROBOTIS-GIT/open_manipulator) | AI Manipulator and Open Manipulator | Free | active | Apache-2.0 | 682 | github |
 | [C5VRX](https://github.com/Twotoz/C5VRX) | Analog 5.8 GHz FPV video receiver built from one Seeed Studio XIAO ESP32-C5 and seven resistors: the C5's own radio receives 5.8 GHz analog FPV video (48 channels) and a passive 6-bit resistor DAC outputs composite PAL/NTSC CVBS, with AGC, an on-screen menu and browser flashing. Experimental firmware; do not rely on it as the only video link for safe flight. | Free | active | GPL-3.0 | 655 | github |
+| [inav](https://github.com/INAVFlights/inav) | INAV: Navigation-enabled flight control software | Free | active | GPL-3.0 | 646 | github |
 | [Mars-Rover](https://github.com/jakkra/Mars-Rover) | 3D printed and driveable Curiosity/Perseverance  inspired Rover | Free | active | MIT | 606 | github |
 | [3D-Printed Robot Arm](https://oshwhub.com/qinzr/robot) | 3D-printed arm with 2.4 kg payload, 765 mm reach, phone teaching, and remote monitoring. | Free | schematics_only | GPL-3.0 | 555 | oshwhub |
+| [madflight](https://github.com/qqqlab/madflight) | Flight Controller for ESP32 / Raspberry Pico / STM32 | Free | active | MIT | 534 | github |
 | [Embodied-AI 6-Axis Robot Arm](https://oshwhub.com/gshaoburuchuan/project_oajuxfqg) | Six-axis arm with cycloidal reducers, stepper drives, and multimodal interaction for embodied AI demos. | Free | schematics_only | GPL-3.0 | 217 | oshwhub |
 | [VR Motion-Controlled Robot Arm](https://oshwhub.com/tamakokirto/vr-somatosensory-robotic-arm) | Six-axis arm driven by an IMU motion controller inspired by industrial teleoperation demos. | Free | schematics_only | GPL-3.0 | 176 | oshwhub |
 | [Low-Cost Open Quadruped Explorer](https://oshwhub.com/reversed/explore-the-quadruped-robot) | Low-cost open quadruped that combines embedded control, wireless links, and bio-inspired walking. | Free | schematics_only | GPL-3.0 | 164 | oshwhub |
@@ -455,8 +494,10 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [eurorack](https://github.com/pichenettes/eurorack) | Eurorack modules | Free | active | See project | 3406 | github |
 | [Cardinal](https://github.com/DISTRHO/Cardinal) | Virtual modular synthesizer plugin | Free | active | GPL-3.0 | 3313 | github |
 | [DaisySP](https://github.com/daisyaudio/DaisySP) | A Powerful DSP Library in C++ | Paid Kit | active | See project | 1295 | github |
+| [tulipcc](https://github.com/shorepine/tulipcc) | The Tulip Creative Computer and AMYboard - portable Python synthesizers | Free | active | See original source | 989 | github |
 | [picogus](https://github.com/polpo/picogus) | Emulation of ISA sound cards and CD-ROM on Raspberry Pi Pico (GUS, SB/Adlib, MPU-401, Tandy, CMS, Panasonic CD-ROM) with USB mouse/joystick support | Free | active | See original source | 815 | github |
 | [EuroPi](https://github.com/Allen-Synthesis/EuroPi) | EuroPi: A reprogrammable Eurorack module based on the Raspberry Pi Pico | Free | active | CC0-1.0 | 595 | github |
+| [TonexOneController](https://github.com/Builty/TonexOneController) | Embedded controller for the IK Multimedia Tonex One, Tonex Pedal, and Valeton GP5 guitar pedals | Free | active | Apache-2.0 | 449 | github |
 | [eurorack-cpu](https://github.com/katef/eurorack-cpu) | A CPU implemented in a modular synthesizer | Free | archived | See project | 317 | github |
 | [arduino-eurorack-projects](https://github.com/joeSeggiola/arduino-eurorack-projects) | Eurorack modular synthesizer DIY projects with Arduino and C++ libraries. | Free | active | GPL-3.0 | 312 | github |
 | [ctag-tbd](https://github.com/ctag-fh-kiel/ctag-tbd) | CTAG TBD >>to be determined<< an extendible open source Eurorack sound module | Free | active | See project | 265 | github |
@@ -499,6 +540,7 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [ESP32-Bit-Pirate](https://github.com/geo-tp/ESP32-Bit-Pirate) | Bus Pirate-style multi-protocol hardware debugging tool on ESP32-S3. | Free | active | See original source | 6584 | github |
 | [ESP32-DIV](https://github.com/cifertech/ESP32-DIV) | Handheld ESP32 wireless tool with custom hardware. | Free | active | See original source | 4630 | github |
 | [muse-gadget-sdk](https://github.com/meta/muse-gadget-sdk) | SDK for building ESP32 desktop gadgets for the Muse app. | Free | active | See original source | 3438 | github |
+| [WiFiDuck](https://github.com/SpacehuhnTech/WiFiDuck) | Wireless keystroke injection attack platform | Free | active | MIT | 3369 | github |
 | [esp32-camera](https://github.com/espressif/esp32-camera) | Official ESP32 camera driver/firmware for low-cost network cameras. | Free | active | See original source | 2874 | github |
 | [NerdMiner v2](https://github.com/BitMaker-hub/NerdMiner_v2) | Bitcoin mining desk ornament on an ESP32-S3 display. | Free | active | See original source | 2866 | github |
 | [GP2040-CE](https://github.com/OpenStickCommunity/GP2040-CE) | RP2040/RP2350 arcade and fight-stick controller firmware. | Free | active | See original source | 2638 | github |
@@ -506,21 +548,36 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [macless-haystack](https://github.com/dchristl/macless-haystack) | Create your own AirTag with  OpenHaystack, but without the need to own an Apple device | Free | active | AGPL-3.0 | 2402 | github |
 | [esp32_nat_router](https://github.com/martin-ger/esp32_nat_router) | An AI-enabled NAT Router/Firewall for the ESP32 | Free | active | See original source | 2375 | github |
 | [ESP32-Paxcounter](https://github.com/cyberman54/ESP32-Paxcounter) | Wifi & BLE driven passenger flow metering with cheap ESP32 boards | Free | active | See original source | 2136 | github |
+| [HaleHound-CYD](https://github.com/JesseCHale/HaleHound-CYD) | ESP32-DIV HaleHound Edition for Cheap Yellow Display - Multi-protocol offensive security toolkit | Free | active | See original source | 2018 | github |
 | [esp-sdr](https://github.com/ESPARGOS/esp-sdr) | Turns the ESP32 Wi-Fi radio into a software-defined radio spectrum view. | Free | active | See original source | 2000 | github |
 | [sms_forwarding](https://github.com/chenxuuu/sms_forwarding) | 低成本硬件短信转发器，支持eSIM管理，ML307+ESP32C3。 low cost sms forwarding hardware | Free | active | MIT | 1710 | github |
 | [ESPTimeCast](https://github.com/mfactory-osaka/ESPTimeCast) | ESPTimeCast™ is a sleek, WiFi-connected LED matrix clock and weather display built on ESP8266/ESP32 and MAX7219. It combines real-time NTP time sync, live OpenWeatherMap updates... | Free | active | See original source | 1586 | github |
+| [go-haystack](https://github.com/hybridgroup/go-haystack) | Track personal Bluetooth devices via Apple's "Find My" network using OpenHaystack and Macless-Haystack with tools written in Go/TinyGo. No Apple hardware required! Build your own beacon using Xiao-BLE, ESP32-C3/S3, & many other boards. | Free | active | MIT | 1563 | github |
+| [retro-go](https://github.com/ducalex/retro-go) | Retro emulation for the ODROID-GO and other ESP32 devices | Free | active | GPL-2.0 | 1476 | github |
 | [GhostESP](https://github.com/GhostESP-Revival/GhostESP) | ESP32 wireless testing firmware with web flasher; own devices only. | Free | active | See original source | 1313 | github |
 | [ChipCell](https://github.com/whstudio123/ChipCell) | Single-chip LTE base station on ESP32-S31. | Free | active | See original source | 1166 | github |
 | [OpenRTX](https://github.com/OpenRTX/OpenRTX) | Modular Open Source Radio Firmware | Free | active | See original source | 951 | github |
 | [ESP-KVM (espkvm)](https://github.com/espkvm/espkvm) | IP-KVM with ESP32-P4 + HDMI capture, can enter BIOS. | Free | active | See original source | 838 | github |
 | [SquachWatch-CYD](https://github.com/skizzophrenic/SquachWatch-CYD) | SquachWatch is a firmware for the Cheap Yellow Display that gamifies detecting things like Flock Cameras, Trackers, Meta Glasses and so much more! | Free | active | GPL-3.0 | 701 | github |
+| [moto-gps-waveshare](https://github.com/mx3353672833-debug/moto-gps-waveshare) | MOTO GPS · Waveshare ESP32-S3 1.75C 圆屏导航 + iPhone App \| Author: Maler X \| Noncommercial, attribution required \| Experimental | Free | active | See original source | 680 | github |
+| [ESP32_AdBlocker](https://github.com/s60sc/ESP32_AdBlocker) | ESP32 based DNS sinkhole for ads and trackers | Free | active | AGPL-3.0 | 660 | github |
 | [beepy](https://github.com/beeper/beepy) | Beepy | Free | active | Apache-2.0 | 654 | github |
 | [Phantom32](https://github.com/MehaanM/Operation-Phantom32) | All-in-one ESP32 wireless tool firmware collection; own devices only. | Free | active | See original source | 654 | github |
+| [Farm-Data-Relay-System](https://github.com/timmbogner/Farm-Data-Relay-System) | A system that uses ESP-NOW, LoRa, and other protocols to transport sensor data in remote areas without relying on WiFi. | Free | active | MIT | 639 | github |
 | [EPD-nRF5](https://github.com/tsl0922/EPD-nRF5) | E-paper display firmware for Nordic nRF51/nRF52, with support for image transfer, OTA update. | Free | active | GPL-3.0 | 631 | github |
+| [LoRa_APRS_iGate](https://github.com/richonguzman/LoRa_APRS_iGate) | LoRa APRS iGATE for ESP32 Based Board with Rx + Tx capabilities | Free | active | GPL-3.0 | 546 | github |
+| [TentacleOS](https://github.com/HighCodeh/TentacleOS) | Open-source firmware for High Boy, a dual-MCU cybersecurity multitool powered by ESP32-P4 and ESP32-C5. Explore Wi-Fi, BLE, NFC, RFID, infrared, and Sub-GHz in one device. | Free | active | GPL-3.0 | 539 | github |
 | [ESP32 Wi-Fi / Bluetooth Gateway](https://oshwhub.com/yanqisui/esp32-getway) | DIY ESP32 gateway that bridges local Wi-Fi and Bluetooth devices for home and maker setups. | Free | schematics_only | GPL-3.0 | 538 | oshwhub |
+| [LoRa_APRS_Tracker](https://github.com/richonguzman/LoRa_APRS_Tracker) | LoRa APRS Tracker with Tx and Rx capabilities, Messages, Wx, Winlink and more... | Free | active | GPL-3.0 | 534 | github |
 | [IceNav-v3](https://github.com/jgauchia/IceNav-v3) | 🛰️ ESP32 Based GPS Navigator with OSM offline maps.  Multi GNSS | Free | active | GPL-3.0 | 521 | github |
+| [microlink](https://github.com/CamM2325/microlink) | Tailscale-compatible VPN client for ESP32. Full ts2021 protocol support with WireGuard encryption, DERP relay, DISCO path discovery, and STUN. Connect your ESP32 devices to your tailnet and communicate securely with any peer. Production-ready, memory-optimized (~100KB SRAM). | Free | active | See original source | 517 | github |
+| [DS5_Bridge](https://github.com/SundayMoments/DS5_Bridge) | Wireless DualSense and DualSense Edge bridge for Raspberry Pi Pico 2 W, with Windows companion app for tuning haptics, audio, triggers, lighting, and bridge settings. | Free | active | AGPL-3.0 | 502 | github |
+| [batear](https://github.com/batear-io/batear) | ● batear — Ultra-low-cost, off-grid acoustic drone detector. Edge computing. Protect your airspace with a microphone. | Free | active | MIT | 451 | github |
 | [ESP32 Digital Bench Power Supply](https://oshwhub.com/FJ956391150/esp32-shuo-kong-dian-yuan) | Portable ESP32 programmable supply with 2.5–50 V / 0–8 A output and USB-C PD input. | Free | schematics_only | CC-BY 3.0 | 437 | oshwhub |
 | [ESP32 LoRa / Wi-Fi / Bluetooth Remote](https://oshwhub.com/bhwj/esp32-yao-kong) | ESP32 remote that controls DIY robots and cars over LoRa, Wi-Fi, or Bluetooth. | Free | schematics_only | CC0-1.0 | 431 | oshwhub |
+| [ps2x2pico](https://github.com/No0ne/ps2x2pico) | USB keyboard/mouse to PS/2 interface converter using a Raspberry Pi Pico | Free | active | MIT | 404 | github |
+| [Picoware](https://github.com/jblanked/Picoware) | Open-source custom firmware for PicoCalc, Cardputer ADV, Flipper Zero, POOM, and other ESP32/Raspberry Pi Pico devices | Free | active | GPL-3.0 | 400 | github |
+| [logic-analyzer](https://github.com/aster94/logic-analyzer) | Logic Analyzer, for Arduino, AVR, ESP8266 and STM32 with a very nice working processing interface, you could run it also on any Android device. | Free | active | GPL-3.0 | 398 | github |
 | [AirUSB](https://github.com/M-Abozaid/airusb) | Open-source ESPHome firmware that turns an ESP32-S3 (with PSRAM) plus a USB-A socket into a Wi-Fi USB/IP server: plug in a USB printer, scanner, label printer or flash drive and attach it from a Windows or Linux PC on the same network with the normal drivers, at about 400-700 KB/s on a good 2.4 GHz link. USB audio and low-speed HID are experimental. | Free | active | GPL-3.0 | 236 | github |
 | [ESP32 3D Printing Pen](https://oshwhub.com/TXdodo/406ab6851e9b4259a4a71824e5da5786) | Handheld 3D printing pen with ESP32 control, 50–220°C heat range, and USB-C or DC power. | Free | schematics_only | GPL-3.0 | 224 | oshwhub |
 
@@ -575,6 +632,7 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [Sovol-SV06-firmware](https://github.com/bassamanator/Sovol-SV06-firmware) | 🔥 A comprehensive Klipper configuration for a variety of 3D printers 🔥 | Free | active | AGPL-3.0 | 1096 | github |
 | [4-Axis CNC / 3D Printer Mainboard](https://oshwhub.com/renyufei/xie-zi-ji-diao-ke-ji_copy_copy_copy_copy_copy_copy_copy) | Offline-capable 4-axis CNC and 3D printer controller with Bluetooth, Wi-Fi, Grbl, and Marlin support. | Free | schematics_only | GPL-3.0 | 678 | oshwhub |
 | [BambuHelper](https://github.com/Keralots/BambuHelper) | ESP32 desk monitor for Bambu Lab printers. Real-time MQTT dashboard on a color TFT - temps, progress, fans, AMS, HMS errors. LAN or Cloud, dual printers, OTA, web config portal.... | Free | active | MIT | 554 | github |
+| [uCNC](https://github.com/Paciente8159/uCNC) | µCNC - Universal CNC firmware for microcontrollers | Free | active | GPL-3.0 | 463 | github |
 
 #### Optics & Wearables / 光学与可穿戴
 
@@ -592,10 +650,12 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [HoloCubic_AIO固件](https://github.com/ClimbSnail/HoloCubic_AIO) | Full-featured third-party firmware for HoloCubic. | Free | active | See original source | 1408 | github |
 | [OpenSourceSmartGlasses](https://github.com/Mentra-Community/OpenSourceSmartGlasses) | Open Source smart glasses designed to be 1. | Free | archived | See project | 1272 | github |
 | [ESP32 Plane Radar](https://github.com/MatixYo/ESP32-Plane-Radar) | Round desktop display showing live flights overhead. | Free | active | See original source | 1152 | github |
+| [wasp-os](https://github.com/wasp-os/wasp-os) | A MicroPython based development environment for smart watches (including Pine64 PineTime) | Free | active | GPL-3.0 | 953 | github |
 | [WatchX](https://github.com/FASTSHIFT/WatchX) | Open-source smart watch, based on LittlevGL Embedded GUI Library | Free | active | GPL-3.0 | 914 | github |
 | [QuietFrame](https://github.com/DresdenGman/QuietFrame) | QuietFrame — open-source AI glasses that stay quiet until they're sure. | Free | active | Apache-2.0 | 766 | github |
 | [ironbci](https://github.com/pieeg-club/ironbci) | Wearable (BLE) Brain-Computer Interface, ADS1299 and STM32 with SDK for mobile application | Free | active | See original source | 647 | github |
 | [BangleApps](https://github.com/espruino/BangleApps) | Bangle.js App Loader (and Apps) | Free | active | MIT | 583 | github |
+| [waveshare-watch-rs](https://github.com/infinition/waveshare-watch-rs) | 100% Rust `no_std` smartwatch firmware for the Waveshare ESP32-S3-Touch-AMOLED-2.06 | Free | active | See original source | 407 | github |
 | [RFSentinel](https://github.com/CIS-C0/RFSentinel) | RF Sentinel (RFSentinel): free, open-source police detector app for Android. | Free | active | GPL-3.0 | 383 | github |
 | [OpenVision](https://github.com/rayl15/OpenVision) | Open-source iOS app connecting Meta Ray-Ban smart glasses to AI — 5 backends (on-device MLX models, Apple Intelligence, OpenAI, Gemini Live, OpenClaw), on-device neural voice, f... | Free | active | MIT | 265 | github |
 | [even-g2-protocol](https://github.com/i-soxi/even-g2-protocol) | Let's reverse engineer the EvenRealities G2s! | Free | active | See project | 203 | github |
@@ -611,16 +671,25 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [OpenMQTTGateway](https://github.com/1technophile/OpenMQTTGateway) | MQTT gateway for ESP8266 or ESP32 with bidirectional 433mhz/315mhz/868mhz, Infrared communications, BLE, Bluetooth, beacons detection, mi flora, mi jia, LYWSD02, LYWSD03MMC, Mi ... | Free | active | GPL-3.0 | 4140 | github |
 | [esp32-c3-adblock](https://github.com/M-Abozaid/esp32-c3-adblock) | DNS ad-blocking on a $2 ESP32-C3. | Free | active | See original source | 3832 | github |
 | [esp-homekit-devices](https://github.com/RavenSystem/esp-homekit-devices) | Advanced firmware to add native Apple HomeKit and custom configurations, compatible with any SoC based on ESP32, ESP32-S, ESP32-C and ESP8266 series. (Shelly, Sonoff, Electrodra... | Free | active | See original source | 3023 | github |
+| [audio-reactive-led-strip](https://github.com/scottlawsonbc/audio-reactive-led-strip) | :musical_note: :rainbow: Real-time LED strip music visualization using Python and the ESP8266 or Raspberry Pi | Free | active | MIT | 2997 | github |
+| [gaggiuino](https://github.com/Zer0-bit/gaggiuino) | A Gaggia Classic control project using microcontrollers. | Free | active | See original source | 2728 | github |
 | [OpenDTU](https://github.com/tbnobody/OpenDTU) | Software for ESP32 to talk to Hoymiles/TSUN/Solenso Inverters | Free | active | GPL-2.0 | 2221 | github |
+| [weather_landscape](https://github.com/lds133/weather_landscape) | Visualizing Weather Forecasts Through Landscape Imagery | Free | active | MIT | 1826 | github |
 | [OMOTE-Firmware](https://github.com/OMOTE-Community/OMOTE-Firmware) | Open Source Remote - Firmware | Free | active | GPL-3.0 | 1815 | github |
 | [homeassistant_espscreen](https://github.com/MaxGramser/homeassistant_espscreen) | Tessera: beautiful, easy touch screens for Home Assistant on affordable ESP32 panels, 2.8 to 10.1 inch (CYD, Guition, Waveshare). Drag-and-drop editor, no YAML, no MQTT. | Free | active | AGPL-3.0 | 1646 | github |
 | [ESPresense](https://github.com/ESPresense/ESPresense) | An ESP32 based node for gathering indoor positioning and transmitting to mqtt | Free | active | AGPL-3.0 | 1645 | github |
 | [HomeKey-ESP32](https://github.com/rednblkx/HomeKey-ESP32) | ESP32 HomeKit Lock with support for Apple Home Key (reverse-engineered) | Free | active | MIT | 1145 | github |
 | [EMS-ESP32](https://github.com/emsesp/EMS-ESP32) | ESP32 firmware to read and control EMS and Heatronic compatible equipment such as boilers, thermostats, solar modules, and heat pumps | Free | active | GPL-3.0 | 1107 | github |
+| [openHASP](https://github.com/HASwitchPlate/openHASP) | HomeAutomation Switchplate based on lvgl for ESP32 | Free | active | MIT | 1042 | github |
 | [ikea-led-obegraensad](https://github.com/ph1p/ikea-led-obegraensad) | ESP32/Arduino hack for the ikea OBEGRÄNSAD led wall lamp | Free | active | MIT | 918 | github |
 | [upsy-desky](https://github.com/tjhorner/upsy-desky) | Make your standing desk smarter | Free | active | See original source | 849 | github |
 | [project_aura](https://github.com/21cncstudio/project_aura) | ESP32‑S3 air‑quality station with LVGL UI, MQTT, Home Assistant | Free | active | GPL-3.0 | 839 | github |
+| [clockwise](https://github.com/jnthas/clockwise) | do-it-yourself, full-featured and smart wall clock device | Free | active | MIT | 717 | github |
+| [zigbee_home](https://github.com/ffenix113/zigbee_home) | Project to provide functionality similar to ESPHome but for Zigbee instead of WiFi for nRF52, nRF53 & nRF54L | Free | active | GPL-3.0 | 673 | github |
 | [Firefly Luciferin](https://github.com/sblantipodi/firefly_luciferin) | Screen-color-driven LED ambient backlight, ESP8266/ESP32. | Free | active | See original source | 549 | github |
+| [frameos](https://github.com/FrameOS/frameos) | Operating system for single function smart frames | Free | active | AGPL-3.0 | 540 | github |
+| [HeishaMon](https://github.com/heishamon/HeishaMon) | Panasonic Aquarea air-water H, J, K, L and M series MQTT gateway | Free | active | MPL-2.0 | 469 | github |
+| [Guition-ESP32-S3-4848S040](https://github.com/alaltitov/Guition-ESP32-S3-4848S040) | LVGL ESP32-S3-4848s040 firmware | Free | active | MIT | 458 | github |
 | [Allwinner T113-S3 Smart-Home 86 Panel](https://oshwhub.com/eda_kwazdnpkc/t113-s3-86panel) | Wall-mount 86 mm smart-home control panel built around the Allwinner T113-S3. | Free | schematics_only | GPL-3.0 | 359 | oshwhub |
 
 #### Media & Video / 媒体与视频
@@ -630,6 +699,7 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [HyperHDR](https://github.com/awawa-dev/HyperHDR) | Next-gen open source ambient lighting system featuring a high-precision floating-point color pipeline breaking legacy RGB 24-bit limits. Includes advanced smoothing with inertia... | Free | active | MIT | 2396 | github |
 | [BlueRetro](https://github.com/darthcloud/BlueRetro) | Multiplayer Bluetooth controllers adapter for retro video game consoles & computers | Free | active | Apache-2.0 | 1854 | github |
 | [NightDriverStrip](https://github.com/PlummersSoftwareLLC/NightDriverStrip) | NightDriver client for ESP32 | Free | active | GPL-3.0 | 1603 | github |
+| [jcorp-nomad](https://github.com/Jstudner/jcorp-nomad) | An extremely compact offline media server for Movies, Shows, Books, and Music. | Free | active | GPL-3.0 | 1508 | github |
 | [M5PORKCHOP](https://github.com/0ct0sec/M5PORKCHOP) | OH NO! Someone put an RPG in a packet sniffer. A moody pixel pig for M5Stack Cardputer and Cardputer ADV. | Free | active | MIT | 1032 | github |
 | [pico-infonesPlus](https://github.com/PicoPlus-devel/pico-infonesPlus) | NES Emulator with SD card and menu support for the Raspberry PI Pico, Pico 2 and other RP2040/RP2350  based microcontrollers. Play your games from SD card on a HDMI display. | Free | active | GPL-3.0 | 553 | github |
 | [Pixelix](https://github.com/BlueAndi/Pixelix) | Full RGB LED matrix, based on an ESP32 and WS2812B LEDs or emulated LEDs on TFT. | Free | active | MIT | 449 | github |

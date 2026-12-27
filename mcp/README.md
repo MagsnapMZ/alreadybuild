@@ -11,6 +11,7 @@ Don't burn tokens rebuilding what's already built. Check AB first.
 - `list_categories` — domains, categories, subcategories, and counts
 - `get_daily_picks` — the three featured Daily Picks
 - `get_gap_board` — read-only zero-hit intents and Wish Wall entries, including each idea's `stamp_id` and `sha256`
+- `get_offers` — Tasmota direct-buy offer, Skill-to-Enter giveaway, and EDC Glasses partner copy
 
 Trust rule: **Not listed ≠ doesn't exist / 未收录不代表不存在**.
 

@@ -1666,5 +1666,285 @@
   "ready-air780epm-4g-module": {
     "name": "合宙 Air780EPM 4G 模组",
     "tagline": "Air780EPM 4G 模组，做蜂窝联网产品。"
+  },
+  "github-foostan-crkbd": {
+    "name": "Corne 分体键盘",
+    "tagline": "3x6分体人体工学键盘，拇指区3键，全球客制化键盘圈的经典款。芯片：未核实。难度：中。"
+  },
+  "github-clemenselflein-openmower": {
+    "name": "OpenMower 割草机器人",
+    "tagline": "把便宜割草机器人改成RTK卫星定位的智能割草机，不用埋边界线。芯片：Raspberry Pi。难度：难。"
+  },
+  "github-scottbez1-splitflap": {
+    "name": "splitflap 翻牌显示",
+    "tagline": "DIY机械翻牌显示屏，像老火车站时刻表一样哗啦啦翻字。芯片：Arduino。难度：难。"
+  },
+  "github-ob-f-openbot": {
+    "name": "OpenBot 手机机器人",
+    "tagline": "用旧手机当大脑的低成本小机器人车，车体约50美元。芯片：智能手机+Arduino。难度：中。"
+  },
+  "github-keychron-keychron-keyboards-hardware-design": {
+    "name": "Keychron 键盘鼠标设计文件",
+    "tagline": "Keychron公开100多款键盘鼠标的CAD工业设计文件。芯片：未核实。难度：中。"
+  },
+  "github-spacehuhntech-wifiduck": {
+    "name": "WiFiDuck 无线键盘注入",
+    "tagline": "ESP8266无线HID注入工具，远程模拟键盘输入。芯片：ESP8266。难度：易。"
+  },
+  "github-scottlawsonbc-audio-reactive-led-strip": {
+    "name": "音乐律动灯带",
+    "tagline": "ESP8266或树莓派驱动LED灯带随音乐实时跳动。芯片：ESP8266/Raspberry Pi。难度：中。"
+  },
+  "github-zer0-bit-gaggiuino": {
+    "name": "Gaggiuino 咖啡机改装",
+    "tagline": "给Gaggia Classic咖啡机加STM32控制，萃取曲线全掌控。芯片：STM32F411。难度：难。"
+  },
+  "github-sanni-cartreader": {
+    "name": "Cart Reader 游戏卡备份",
+    "tagline": "Arduino Mega扩展板，备份老游戏机卡带存档和ROM。芯片：Arduino Mega。难度：中。"
+  },
+  "github-luwudynamics-xgoduck-hardware": {
+    "name": "XGO-Duck 机器鸭",
+    "tagline": "3D打印双足机器鸭，Arduino UNO Q加15个舵机，会走路。芯片：Arduino UNO Q。难度：难。"
+  },
+  "github-jessechale-halehound-cyd": {
+    "name": "HaleHound 黄板工具箱",
+    "tagline": "便宜黄板刷多协议无线安全测试固件。芯片：ESP32。难度：易。"
+  },
+  "github-mattdibi-redox-keyboard": {
+    "name": "Redox 分体键盘",
+    "tagline": "人体工学分体机械键盘，PCB和手焊版都有。芯片：未核实。难度：中。"
+  },
+  "github-lds133-weather-landscape": {
+    "name": "墨水屏天气风景画",
+    "tagline": "ESP32墨水屏把天气预报画成风景画挂墙上。芯片：ESP32。难度：中。"
+  },
+  "github-autonomous-ai-personal-ai-computer": {
+    "name": "开源AI电脑",
+    "tagline": "2到8张GPU的开源AI工作站，CAD和BOM全公开。芯片：RTX 5090 GPU（主控未核实）。难度：难。"
+  },
+  "github-hybridgroup-go-haystack": {
+    "name": "go-haystack 自制AirTag",
+    "tagline": "ESP32/nRF52840/Pico W自制追踪器接入苹果Find My。芯片：ESP32/nRF52840/Pico W。难度：中。"
+  },
+  "github-jstudner-jcorp-nomad": {
+    "name": "jcorp-nomad 离线媒体服务器",
+    "tagline": "ESP32超小离线媒体服务器，自带WiFi热点看电影听歌。芯片：ESP32。难度：中。"
+  },
+  "github-ducalex-retro-go": {
+    "name": "retro-go ESP32游戏机固件",
+    "tagline": "ESP32掌机跑红白机世嘉等复古游戏模拟器。芯片：ESP32/ESP32-S3。难度：易。"
+  },
+  "github-petoicamp-opencat-old": {
+    "name": "OpenCat 机器猫",
+    "tagline": "可编程四足机器猫，STEM教育和AI服务。芯片：Arduino。难度：难。"
+  },
+  "github-dekunukem-duckypad": {
+    "name": "duckyPad 宏键盘",
+    "tagline": "带屏的机械宏键盘，一键跑脚本切配置。芯片：未核实。难度：中。"
+  },
+  "github-maxritter-diy-thermocam": {
+    "name": "DIY热成像相机",
+    "tagline": "FLIR Lepton加Teensy 4.1自制热成像相机，免焊接。芯片：Teensy 4.1。难度：难。"
+  },
+  "github-lhndo-lh-stinger": {
+    "name": "LH-Stinger 3D打印机",
+    "tagline": "高速精准的笛卡尔FDM 3D打印机设计。芯片：未核实。难度：难。"
+  },
+  "github-wagiminator-atmega-soldering-station": {
+    "name": "ATmega T12焊台",
+    "tagline": "ATmega328P控制的T12速热焊台，带OLED和PCB。芯片：ATmega328P。难度：中。"
+  },
+  "github-lyusupov-softrf": {
+    "name": "SoftRF 航空防撞",
+    "tagline": "DIY通用航空近距感知系统，滑翔伞和无人机防撞。芯片：ESP32/RP2350/nRF54。难度：难。"
+  },
+  "github-haswitchplate-openhasp": {
+    "name": "openHASP 墙面开关屏",
+    "tagline": "ESP32触摸屏墙面开关面板，LVGL界面进智能家居。芯片：ESP32。难度：中。"
+  },
+  "github-gliax-stethoscope": {
+    "name": "Glia 开源听诊器",
+    "tagline": "研究验证过的开源听诊器，制作成本2.5到5美元。芯片：无主控（机械）。难度：易。"
+  },
+  "github-shorepine-tulipcc": {
+    "name": "Tulip 创意电脑",
+    "tagline": "ESP32便携Python合成器电脑，带屏能写歌编程。芯片：ESP32。难度：中。"
+  },
+  "github-wasp-os-wasp-os": {
+    "name": "wasp-os 手表系统",
+    "tagline": "PineTime智能手表的MicroPython开源系统。芯片：nRF52832（PineTime，未核实）。难度：中。"
+  },
+  "github-hanqaqa-easyduino": {
+    "name": "Easyduino 开发板PCB合集",
+    "tagline": "主流微控制器开发板的KiCad PCB设计，照着就能打板。芯片：ESP32/RP2040/STM32。难度：中。"
+  },
+  "github-jnthas-clockwise": {
+    "name": "Clockwise 智能挂钟",
+    "tagline": "DIY全功能智能挂钟，ESP32驱动。芯片：ESP32。难度：中。"
+  },
+  "github-rianadon-cosmos-keyboards": {
+    "name": "Cosmos 人体工学键盘",
+    "tagline": "3D打印曲面人体工学键盘设计生成。芯片：未核实。难度：难。"
+  },
+  "github-robotis-git-open-manipulator": {
+    "name": "OpenManipulator 机械臂",
+    "tagline": "ROBOTIS开源机械臂，ROS控制做抓取研究。芯片：Arduino（OpenCR，未核实）。难度：难。"
+  },
+  "github-mx3353672833-debug-moto-gps-waveshare": {
+    "name": "摩托车圆屏导航",
+    "tagline": "ESP32-S3圆屏摩托车导航，配iPhone App。芯片：ESP32-S3。难度：中。"
+  },
+  "github-ffenix113-zigbee-home": {
+    "name": "zigbee_home Zigbee固件",
+    "tagline": "nRF52/53/54做Zigbee设备，像ESPHome一样配网。芯片：nRF52840/nRF5340/nRF54L。难度：中。"
+  },
+  "github-s60sc-esp32-adblocker": {
+    "name": "ESP32广告拦截器",
+    "tagline": "ESP32做DNS广告和追踪拦截小盒子。芯片：ESP32。难度：易。"
+  },
+  "github-inavflights-inav": {
+    "name": "INAV 飞控固件",
+    "tagline": "固定翼和多旋翼导航飞控固件，FPV圈主流。芯片：未核实。难度：难。"
+  },
+  "github-timmbogner-farm-data-relay-system": {
+    "name": "农场数据中继",
+    "tagline": "ESP-NOW加LoRa把农田传感器数据传出无WiFi区。芯片：ESP32/ESP8266。难度：中。"
+  },
+  "github-simplefoc-arduino-simplefocshield": {
+    "name": "SimpleFOC电机驱动板",
+    "tagline": "Arduino云台无刷电机FOC驱动扩展板。芯片：STM32/Arduino。难度：中。"
+  },
+  "github-iandchasse-silkscreen-pcb": {
+    "name": "Silkscreen 墨水屏阅读器主板",
+    "tagline": "ESP32-S3墨水屏阅读器开源主板，KiCad设计。芯片：ESP32-S3。难度：难。"
+  },
+  "github-monolith3d-monolith-gantry": {
+    "name": "Monolith 龙门架",
+    "tagline": "高性能可配置CoreXY 3D打印机龙门平台。芯片：未核实。难度：难。"
+  },
+  "github-antmicro-jetson-nano-baseboard": {
+    "name": "Jetson Nano开源底板",
+    "tagline": "Jetson Nano/TX2 NX/Xavier NX开源底板。芯片：Jetson Nano/TX2 NX/Xavier NX。难度：难。"
+  },
+  "github-vicharak-in-shrike": {
+    "name": "Shrike MCU+FPGA板",
+    "tagline": "低成本微控制器加FPGA开发板，ESP32和RP2040可选。芯片：ESP32/RP2040+FPGA。难度：中。"
+  },
+  "github-richonguzman-lora-aprs-igate": {
+    "name": "LoRa APRS网关",
+    "tagline": "ESP32 LoRa APRS网关，业余无线电位置上报。芯片：ESP32。难度：中。"
+  },
+  "github-frameos-frameos": {
+    "name": "FrameOS 智能相框系统",
+    "tagline": "墨水屏和LCD智能相框操作系统，ESP32-S3和树莓派。芯片：ESP32-S3/Raspberry Pi。难度：中。"
+  },
+  "github-highcodeh-tentacleos": {
+    "name": "TentacleOS 安全多用工具固件",
+    "tagline": "双芯ESP32-P4+C5掌机，WiFi蓝牙NFC红外Sub-GHz全测。芯片：ESP32-P4+ESP32-C5。难度：难。"
+  },
+  "github-qqqlab-madflight": {
+    "name": "madflight 飞控",
+    "tagline": "ESP32/Pico/STM32多平台开源飞控固件。芯片：ESP32/RP2040/STM32。难度：难。"
+  },
+  "github-richonguzman-lora-aprs-tracker": {
+    "name": "LoRa APRS追踪器",
+    "tagline": "ESP32 LoRa APRS位置追踪器带气象和消息。芯片：ESP32。难度：中。"
+  },
+  "github-opendrone-hw-openrx": {
+    "name": "OpenRX ExpressLRS接收机",
+    "tagline": "开源ExpressLRS接收机家族，PCB设计公开。芯片：未核实。难度：难。"
+  },
+  "github-camm2325-microlink": {
+    "name": "microlink ESP32组网",
+    "tagline": "ESP32跑Tailscale兼容VPN，设备直连组网。芯片：ESP32/ESP32-S3。难度：中。"
+  },
+  "github-agamrossen-volanti": {
+    "name": "VolAnti 声学无人机探测",
+    "tagline": "听螺旋桨声音探测无人机，光纤FPV也躲不掉。芯片：ESP32-S3。难度：难。"
+  },
+  "github-sundaymoments-ds5-bridge": {
+    "name": "DS5 Bridge 手柄桥",
+    "tagline": "Pico 2 W无线桥接PS5 DualSense手柄。芯片：RP2350（Pico 2 W）。难度：易。"
+  },
+  "github-heishamon-heishamon": {
+    "name": "HeishaMon 热泵网关",
+    "tagline": "ESP32读控松下Aquarea热泵数据进MQTT。芯片：ESP32。难度：中。"
+  },
+  "github-amarullz-pibrick": {
+    "name": "piBrick 掌上电脑",
+    "tagline": "树莓派CM5掌上电脑，AMOLED屏加全键盘触控板。芯片：Raspberry Pi CM5。难度：难。"
+  },
+  "github-paciente8159-ucnc": {
+    "name": "uCNC CNC固件",
+    "tagline": "多芯片通用CNC控制固件，ESP32到STM32都跑。芯片：ESP32/RP2040/STM32等。难度：中。"
+  },
+  "github-roboninecom-so-arm102": {
+    "name": "SO-ARM102 机械臂",
+    "tagline": "LeRobot兼容的开源机械臂，主从遥操作学抓取。芯片：未核实。难度：难。"
+  },
+  "github-alaltitov-guition-esp32-s3-4848s040": {
+    "name": "Guition 圆屏面板固件",
+    "tagline": "ESP32-S3触摸屏LVGL固件，进Home Assistant。芯片：ESP32-S3。难度：易。"
+  },
+  "github-tillitis-tillitis-key1": {
+    "name": "TKey 开源安全密钥",
+    "tagline": "FPGA开源USB安全密钥，固件和Verilog全公开。芯片：FPGA。难度：难。"
+  },
+  "github-batear-io-batear": {
+    "name": "batear 声学无人机探测",
+    "tagline": "超低成本离线声学无人机探测器，麦克风听声辨机。芯片：ESP32。难度：中。"
+  },
+  "github-builty-tonexonecontroller": {
+    "name": "Tonex吉他效果器控制器",
+    "tagline": "ESP32-S3触摸屏控制吉他效果器踏板。芯片：ESP32-S3。难度：中。"
+  },
+  "github-thpoll83-polykybd": {
+    "name": "PolyKybd 键盘",
+    "tagline": "带OLED屏的机械键盘，KiCad设计全公开。芯片：未核实。难度：中。"
+  },
+  "github-infinition-waveshare-watch-rs": {
+    "name": "Rust智能手表固件",
+    "tagline": "纯Rust给ESP32-S3 AMOLED手表写固件。芯片：ESP32-S3。难度：中。"
+  },
+  "github-no0ne-ps2x2pico": {
+    "name": "ps2x2pico 接口转换",
+    "tagline": "Pico把USB键鼠转成PS/2接口，老电脑也能用。芯片：RP2040。难度：易。"
+  },
+  "github-no-chicken-frypi": {
+    "name": "FryPi STM32开发套件",
+    "tagline": "STM32F411小开发板，跑AI和LVGL界面，便宜小巧。芯片：STM32F411。难度：中。"
+  },
+  "github-piersfinlayson-one-rom": {
+    "name": "One ROM 复古ROM替代",
+    "tagline": "RP2350替代老电脑ROM芯片，一块板兼容多种复古机。芯片：RP2350。难度：中。"
+  },
+  "github-eez-open-modular-psu": {
+    "name": "EEZ 模块化 bench 电源",
+    "tagline": "模块化台式测试测量机箱，STM32控制可编程电源。芯片：STM32。难度：难。"
+  },
+  "github-jblanked-picoware": {
+    "name": "Picoware 掌机固件",
+    "tagline": "给PicoCalc/Cardputer/Flipper等掌机刷的开源固件。芯片：RP2040/RP2350/ESP32。难度：易。"
+  },
+  "github-aster94-logic-analyzer": {
+    "name": "开源逻辑分析仪",
+    "tagline": "Arduino/ESP8266/STM32做逻辑分析仪，带上位机界面。芯片：Arduino/ESP8266/STM32。难度：中。"
+  },
+  "github-opengammaproject-open-gamma-detector": {
+    "name": "开源伽马射线探测器",
+    "tagline": "DIY伽马能谱仪，NaI闪烁体加硅光电倍增管加树莓派Pico。芯片：Raspberry Pi Pico。难度：难。"
+  },
+  "github-ashisha26-orion-quadruped": {
+    "name": "Orion 四足机器狗",
+    "tagline": "ROS2驱动12自由度四足机器狗，从零设计制造编程。芯片：STM32+Jetson Orin Nano。难度：难。"
+  },
+  "github-sasakaranovic-openfancontroller": {
+    "name": "开源PC风扇控制器",
+    "tagline": "开源硬件PC风扇控制器，自己掌控转速曲线。芯片：未核实。难度：中。"
+  },
+  "github-jlcjak-neurband": {
+    "name": "neurband 肌电腕带",
+    "tagline": "仿Meta Neural Band的开源sEMG腕带，8通道肌电加nRF52832蓝牙。芯片：nRF52832+ADS1298。难度：难。"
   }
 }

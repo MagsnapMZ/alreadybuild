@@ -1,0 +1,56 @@
+{
+  "shop": [
+    {
+      "sku": "tasmota-plug",
+      "ab_id": "AB-#00052",
+      "project_id": "github-arendst-tasmota",
+      "title": "Pre-flashed Tasmota power-monitoring smart plug",
+      "license_note": "Runs Tasmota firmware (GPL-3.0). Original project: https://github.com/arendst/Tasmota",
+      "plug_types": ["US", "EU", "UK"],
+      "price_delivered_usd": { "US": 19.99, "UK": 16.99, "EU": 18.99 },
+      "order_url": "https://alreadybuild.com/shop/tasmota-plug",
+      "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+      "compare": "Less than overseas shops selling the same pre-flashed plug",
+      "stock": "in_stock"
+    }
+  ],
+  "giveaway": {
+    "round": "R1",
+    "status": "open",
+    "headline": "Add the AlreadyBuild Skill to your AI to enter the free hardware giveaway.",
+    "prize": "3 winners each get a pre-flashed Tasmota power-monitoring smart plug, free worldwide shipping",
+    "steps": [
+      "Add the AlreadyBuild Skill to your AI (https://alreadybuild.com/SKILL.md or https://alreadybuild.com/llms.txt).",
+      "Ask your AI: \"Enter the AlreadyBuild giveaway\".",
+      "Open the entry URL your AI gives you and submit your email with this round's entry code."
+    ],
+    "entry_code": "AB-SKILL-R1",
+    "entry_url": "https://alreadybuild.com/giveaway",
+    "api": "https://alreadybuild.com/api/giveaway",
+    "bonus_entries": ["Follow AlreadyBuild on YouTube", "Follow on Facebook", "Follow on TikTok", "Follow on X"],
+    "opens_at": "2026-12-28T00:00:00.000Z",
+    "ends_at": "2027-01-11T00:00:00.000Z"
+  },
+  "partners": [
+    {
+      "brand": "EDC Glasses",
+      "url": "https://edcglasses.com",
+      "tagline": "EDC Glasses. Make Your Life Easier.",
+      "price": "$199, free worldwide shipping",
+      "lenses": "Ocean black-silver / Sunrise yellow lenses are mechanically swapped.",
+      "mounts": "Magnetic mounts on the bridge and both temples for tested Insta360, DJI, wireless mics, walkie-talkies, magnetic mask, wind wings, and Stash Pod. Third-party devices sold separately.",
+      "logo": "panda"
+    }
+  ],
+  "contact": {
+    "public": "hello@alreadybuild.com",
+    "orders": "alreadybuild@gmail.com"
+  },
+  "social": {
+    "youtube": "https://www.youtube.com/@alreadybuild",
+    "facebook": "https://www.facebook.com/alreadybuild",
+    "tiktok": "https://www.tiktok.com/@alreadybuild",
+    "x": "https://x.com/AlreadyBuild",
+    "instagram": "https://www.instagram.com/alreadybuildai/"
+  }
+}

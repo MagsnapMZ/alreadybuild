@@ -27,8 +27,8 @@ const deliverables = new Set(["code", "pcb_bom", "cad_3d", "firmware", "buyable_
 const reproducibility = new Set(["verified_build", "schematics_only", "active", "archived"]);
 const languages = new Set(["en", "zh", "bilingual"]);
 
-if (!Array.isArray(data.projects) || data.projects.length < 60) {
-  errors.push(`Expected 60+ projects, got ${data.projects?.length || 0}`);
+if (!Array.isArray(data.projects) || data.projects.length < 487) {
+  errors.push(`Expected 487+ projects, got ${data.projects?.length || 0}`);
 }
 
 const ids = new Set();
@@ -127,6 +127,44 @@ if (!Array.isArray(gaps.wishes) || gaps.wishes.length < 3) errors.push("gaps.jso
 if (!(gaps.wishes || []).every((wish) => wish.stamp_id && wish.sha256)) {
   errors.push("gaps.json wishes missing Idea Stamp fields");
 }
+const ui = await readJson(join(ROOT, "src", "i18n", "ui.json"));
+const langs = ["en", "zh", "fr", "ru", "ja", "es", "de", "ko", "pt"];
+const requiredUi = ["inStock", "customBuild", "navGiveaway", "heroBuyCta", "giveawayTitle", "orderTitle", "partnerPrice"];
+for (const lang of langs) {
+  if (!ui[lang]) errors.push(`ui.json missing language ${lang}`);
+  for (const key of requiredUi) {
+    if (!ui[lang]?.[key]) errors.push(`${lang} missing UI key ${key}`);
+  }
+}
+if (ui.en?.inStock !== "In Stock / Ready to Ship") errors.push("EN in-stock badge copy mismatch");
+if (ui.zh?.inStock !== "现货直发") errors.push("ZH in-stock badge copy mismatch");
+if (ui.zh?.customBuild !== "按需定做") errors.push("ZH custom-build badge copy mismatch");
+
+const commerce = await readJson(join(ROOT, "data", "commerce.json"));
+const tasmota = (data.projects || []).find((project) => project.id === "github-arendst-tasmota");
+if (!tasmota || tasmota.ab_id !== "AB-#00052") errors.push("Tasmota AB-#00052 missing");
+if (tasmota && tasmota.ab_shop_sku !== "tasmota-plug") errors.push("Tasmota missing ab_shop_sku");
+if (!data.offers?.giveaway?.entry_code) errors.push("projects.json missing giveaway offer");
+if (!index.offers?.shop?.length) errors.push("index.json missing shop offers");
+if (!llms.includes("AB-SKILL-R1") || !llms.includes("$19.99") || !llms.includes("EDC Glasses")) {
+  errors.push("llms.txt missing offers block");
+}
+if (!skill.includes("AB-SKILL-R1") || !skill.includes("get_offers")) errors.push("SKILL.md missing giveaway or get_offers");
+if ((commerce.shop || [])[0]?.price_delivered_usd?.US !== 19.99) errors.push("commerce.json US price must be 19.99");
+
+const publicSurfaces = [
+  ["llms.txt", llms],
+  ["SKILL.md", skill],
+  ["ui.en", JSON.stringify(ui.en || {})],
+  ["ui.zh", JSON.stringify(ui.zh || {})],
+  ["offers", JSON.stringify(data.offers || {})],
+];
+for (const [label, text] of publicSurfaces) {
+  if (/magsnap\.me|\bMagSnap\b/i.test(text)) errors.push(`${label} mentions retired brand`);
+  if (/vietnam|越南/i.test(text)) errors.push(`${label} mentions Vietnam`);
+  if (/Taobao\/1688\/Xianyu \+50%|mailto:info@/i.test(text)) errors.push(`${label} still has internal cost or retired mailto`);
+}
+
 if (!readme.includes("AlreadyBuild (AB)")) errors.push("README missing brand");
 if (!readme.includes("pure redirection index") && !readme.includes("Pure redirection index") && !readme.includes("pure redirection index".replace("pure", "Pure"))) {
   if (!/redirection index/i.test(readme)) errors.push("README missing redirection policy");

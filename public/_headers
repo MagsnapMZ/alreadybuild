@@ -26,6 +26,14 @@
   Cache-Control: no-store
   X-RateLimit-Limit: 120
 
+/api/giveaway
+  Cache-Control: no-store
+  X-RateLimit-Limit: 20
+
+/api/giveaway/*
+  Cache-Control: no-store
+  X-RateLimit-Limit: 20
+
 /api/stamps/*
   Cache-Control: public, max-age=30
   X-RateLimit-Limit: 120
