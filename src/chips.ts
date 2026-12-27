@@ -21,6 +21,8 @@ export const CHIP_LABELS: Record<string, string> = {
   teensy: "Teensy",
   samd: "SAMD",
   allwinner: "Allwinner",
+  rockchip: "Rockchip",
+  cellular: "Cellular / 4G",
 };
 
 export const CHIP_SHORT_LABELS: Record<string, string> = {
@@ -37,6 +39,8 @@ export const CHIP_SHORT_LABELS: Record<string, string> = {
   teensy: "Teensy",
   samd: "SAMD",
   allwinner: "Allwinner",
+  rockchip: "Rockchip",
+  cellular: "4G",
 };
 
 export const CHIP_COLORS: Record<string, string> = {
@@ -53,6 +57,8 @@ export const CHIP_COLORS: Record<string, string> = {
   teensy: "#D97706",
   samd: "#6366F1",
   allwinner: "#84CC16",
+  rockchip: "#0F766E",
+  cellular: "#7C3AED",
 };
 
 export const CHIP_BANNERS: Record<string, ChipBanner> = {
@@ -69,6 +75,8 @@ export const CHIP_BANNERS: Record<string, ChipBanner> = {
   teensy: { from: "#FEF3C7", to: "#FDE68A", accent: "#D97706", ink: "#92400E" },
   samd: { from: "#E0E7FF", to: "#C7D2FE", accent: "#6366F1", ink: "#3730A3" },
   allwinner: { from: "#ECFCCB", to: "#D9F99D", accent: "#84CC16", ink: "#3F6212" },
+  rockchip: { from: "#CCFBF1", to: "#99F6E4", accent: "#0F766E", ink: "#115E59" },
+  cellular: { from: "#EDE9FE", to: "#DDD6FE", accent: "#7C3AED", ink: "#5B21B6" },
 };
 
 export const STONE_BANNER: ChipBanner = { from: "#F5F5F4", to: "#E7E5E4", accent: "#78716C", ink: "#44403C" };

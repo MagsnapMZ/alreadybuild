@@ -72,7 +72,7 @@ AI endpoints:
 - **Hybrid** — projects that ship both hardware and software
 - **Commercial / Paid** — products and tools a builder should know already exist
 
-Indexed entries: **383** · Generated: 2026-12-26T00:30:00.000Z
+Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 
 ## Daily Picks
 
@@ -126,11 +126,45 @@ Indexed entries: **383** · Generated: 2026-12-26T00:30:00.000Z
 | [Bitaxe](https://github.com/skot/bitaxe) | Open-source single-chip Bitcoin miner with ESP32-S3 controller. | Free | active | See original source | 1382 | github |
 | [3D Printer Filament Dryer](https://oshwhub.com/double_mumu/3d-printing-consumables-drying-b) | Heated filament dry box with live temperature and humidity readout, 45–70°C range, and 0–72 hour timers. | Free | archived | CC BY-NC-SA 3.0 | 270 | oshwhub |
 | [AstroNav Nano](https://github.com/YoupSpace/AstroNav-Nano) | RP2350A model-rocket flight recorder. | Free | active | See original source | 23 | github |
+| [Air780E 4G Dev Board](https://docs.openluat.com/faq/2026-10-27/#air780e-dev) | Luat Air780E 4G Cat.1 dev board, SIM in and online. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Air780EPM 4G Module](https://docs.openluat.com/faq/2026-12-12/#air780epm) | Air780EPM 4G Cat.1 module for building cellular products. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [ALIENTEK Explorer STM32F407](https://www.jmylaed.com/13300.html#alientek) | ALIENTEK Explorer F407 board with TFT, SD and full Chinese tutorials. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [Arduino](https://store.arduino.cc/) | Official Arduino boards, kits, and education hardware storefront. | Paid Kit | active | See project | 0 | official |
+| [Arduino Mega 2560 R3 (compatible)](https://tw.1688.com/item/-61726475696EFC0A9D5B9B0E5.html#mega) | Mega 2560 compatible board with many more pins and memory. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Arduino Nano V3 (compatible)](https://www.spider007.com/posts/embedded-boards-guide/#nano) | Breadboard-friendly Arduino Nano compatible board. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Arduino Uno R3 (compatible)](https://tw.1688.com/item/-61726475696E6F20756E6F207233B0E5.html#uno) | CH340 Arduino Uno R3 compatible board, the teaching classic. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [CH32V003 RISC-V Board](https://www.spider007.com/posts/embedded-boards-guide/#ch32v003) | Ultra-cheap CH32V003 RISC-V board for replacing 8-bit MCUs. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [EmbedFire Challenger STM32F407](https://www.jmylaed.com/13300.html#embedfire) | EmbedFire Challenger F407 learning board with rich peripherals. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [ESP32 DevKit V1](https://www.schematik.io/blog/esp32-vs-esp8266#devkit) | Classic ESP32 WiFi+Bluetooth dev board, mass-produced. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [ESP32-C3 SuperMini](https://www.facebook.com/groups/espvietnam/permalink/1808358777268094/#c3-supermini) | Thumb-size ESP32-C3 WiFi/BLE board for sensor nodes. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [ESP32-C6 SuperMini](https://skills.cat/skills/momoq/open-hardware-bom/hardware-idea-decompose#c6) | ESP32-C6 with WiFi 6, BLE, Zigbee and Thread for Matter. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [ESP32-S3 N16R8 DevKit](https://m.zol.com.cn/article/12768124.html#s3-n16r8) | ESP32-S3 with 16MB flash + 8MB PSRAM, the AI-voice workhorse. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [ESP8266 NodeMCU](https://www.geekfan.net/news/1204365090.html#nodemcu) | NodeMCU ESP8266 WiFi board for simple smart-home nodes. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Lichuang ESP32-S3 Practical Board](https://haowenji.com/articles/x-2133116874670129152#lichuang-s3) | Lichuang all-in-one ESP32-S3 board with screen, mic and speaker. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [LilyGO T-Deck / Plus](https://atomiccreations.co/blogs/news/pocket-computers) | BlackBerry-style keyboard + trackball LoRa handheld, Meshtastic favorite. | Paid | active | See original source | 0 | official |
+| [Luckfox Pico Mini](https://www.spotpear.cn/category/LuckFox-Pico.html#pico-mini) | Cheapest Luckfox Pico Mini Linux board, RV1103. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Luckfox Pico Plus (Ethernet)](https://www.luckfox.com/Luckfox-Pico#plus) | Luckfox Pico Plus with Ethernet port for networked vision. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Luckfox Pico Pro RV1106](https://shop.aerpu.com/product/luckfox-pico-max-m/#pro) | Luckfox Pico Pro RV1106 with 128MB memory and stronger NPU. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Luckfox Pico RV1103](https://shop.aerpu.com/product/luckfox-pico-m/) | Tiny Linux board with camera input and NPU for vision projects. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [M5Stack Cardputer ADV](https://shop.m5stack.com/products/cardputer-mesh-kit-for-meshtastic-esp32-s3) | Name-card-size keyboard computer, buyable, runs many firmwares. | Paid | active | See original source | 0 | official |
+| [M5Stack CoreS3](https://haowenji.com/articles/x-2133116874670129152#cores3) | M5Stack CoreS3 with touch screen, camera, dual mic and speaker. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Nucleo-F446RE](https://www.alibaba.com/showroom/stm32-development-board_79.html#nucleo-f446) | ST official Nucleo-F446RE with onboard ST-Link debugger. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Nucleo-G071RB](https://zhuguang-zfg.github.io/BMS-Z/budget.html#nucleo-g071) | ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [Pilot Kit Box](https://hackaday.io/project/207796-pilot-kit-box-esp32-p4-ads-b-receiver-and-logger) | ESP32-P4 + RP2040 dual-band ADS-B aviation receiver and logger. | Free | active | See original source | 0 | hackaday |
+| [Raspberry Pi Pico](https://blog.csdn.net/weixin_30342363/article/details/172596605#pico) | Official Raspberry Pi Pico RP2040 board. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Raspberry Pi Pico W](https://blog.csdn.net/weixin_30342363/article/details/172596605#pico-w) | Pico W adds WiFi to the RP2040 dual-core board. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [RP2040-Zero](https://tw.1688.com/item/-7069636FD6F7B0E5.html#rp2040-zero) | Mini RP2040 board, dual-core, USB-C, mass-produced. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [Seeed Studio](https://www.seeedstudio.com/) | Hardware marketplace and manufacturer for IoT modules, kits, and custom boards. | Paid | active | See project | 0 | official |
+| [Seeed XIAO ESP32S3](https://whyzmo.ai/#xiao-s3) | Tiny XIAO ESP32S3 board that disappears into finished products. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Seeed XIAO ESP32S3 Sense](https://www.jxxy.net/ai/articles/cgnot996-esp32-ai-ecosystem-guide/#xiao-sense) | XIAO ESP32S3 Sense with camera and microphone for vision AI. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [STM32F103C8T6 Blue Pill](https://www.1688.com/chanpin/-B5A5C6ACBBFACFB5CDB3BFAAB7A2B0E5.html#blue-pill) | The classic STM32F103C8T6 minimum system board, mass-produced in Shenzhen. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [STM32F103ZET6 Core Board](https://www.efzix.com/news/ljcxmdpjcnksskfbzmxyhjbcrmlxjcqczhhkcbznxsccdkdbnlcll.html#f103ze) | STM32F103ZET6 core board with 512KB flash and far more IO than Blue Pill. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [STM32F407VET6 Core Board](https://www.alibaba.com/showroom/stm32-development-board_72.html#f407ve) | Cortex-M4 STM32F407VET6 minimum system board, ready to ship. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [STM32F407ZGT6 Core Board](https://www.alibaba.com/showroom/stm32-development-board_79.html#f407zg) | STM32F407ZGT6 core board for RTOS, camera and DSP work. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [STM32H750VB Board](https://www.accio.com/plp/stm32f407-discovery-board#h750) | High-performance STM32H750VB board for graphics and fast control. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Waveshare RP2040-LCD-0.96](https://item.szlcsc.com/6230041.html?fromZone=s_s__%2522RP2040-LCD-0.96%2522) | RP2040 board with 0.96 inch color LCD onboard. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Waveshare RP2040-Plus 16MB](https://shop.aerpu.com/product/rp2040-plus-16mb/) | Waveshare RP2040-Plus with 16MB flash and USB-C. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Xiaozhi AI Voice Box (ready-made)](https://haowenji.com/articles/x-2133116874670129152#xiaozhi-box) | Ready-made Xiaozhi AI voice box on ESP32-S3, flash and talk. | Paid | active | Proprietary | 0 | ready-made-cn |
 
 #### Developer Tools / 开发者工具
 
@@ -608,13 +642,20 @@ Indexed entries: **383** · Generated: 2026-12-26T00:30:00.000Z
 | [Ableton Live](https://www.ableton.com/en/live/) | DAW for music production, performance, and clip-based arrangement. | Software | Paid |
 | [Ableton Push](https://www.ableton.com/en/push/) | Standalone instrument and Ableton Live controller for playing and producing. | Hybrid | Paid |
 | [AI Smart Bluetooth Earphones](https://www.tindie.com/products/adz1122/ai-smart-bluetooth-earphones/) | AI Smart Bluetooth Earphones is a commercial hardware product from Maker go on Tindie. | Hardware | Paid |
+| [Air780E 4G Dev Board](https://docs.openluat.com/faq/2026-10-27/#air780e-dev) | Luat Air780E 4G Cat.1 dev board, SIM in and online. | Hardware | Paid |
+| [Air780EPM 4G Module](https://docs.openluat.com/faq/2026-12-12/#air780epm) | Air780EPM 4G Cat.1 module for building cellular products. | Hardware | Paid |
+| [ALIENTEK Explorer STM32F407](https://www.jmylaed.com/13300.html#alientek) | ALIENTEK Explorer F407 board with TFT, SD and full Chinese tutorials. | Hardware | Paid |
 | [Altium Designer](https://www.altium.com/altium-designer) | Professional PCB and electronics design suite for commercial hardware teams. | Software | Paid |
 | [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) | Spatial computer with high-resolution passthrough and eye/hand input. | Hardware | Paid |
 | [Arduino](https://store.arduino.cc/) | Official Arduino boards, kits, and education hardware storefront. | Hardware | Paid Kit |
+| [Arduino Mega 2560 R3 (compatible)](https://tw.1688.com/item/-61726475696EFC0A9D5B9B0E5.html#mega) | Mega 2560 compatible board with many more pins and memory. | Hardware | Paid |
+| [Arduino Nano V3 (compatible)](https://www.spider007.com/posts/embedded-boards-guide/#nano) | Breadboard-friendly Arduino Nano compatible board. | Hardware | Paid |
+| [Arduino Uno R3 (compatible)](https://tw.1688.com/item/-61726475696E6F20756E6F207233B0E5.html#uno) | CH340 Arduino Uno R3 compatible board, the teaching classic. | Hardware | Paid |
 | [Atom Echo / AtomS3](https://notes.nicolasdeville.com/interests/hackable-gadgets/#atom-echo) | Thumb-size voice satellite / tiny display boards by M5Stack. | Hardware | Paid |
 | [Bambu Lab](https://us.store.bambulab.com/) | High-speed enclosed 3D printers and the Bambu software stack for desktop fabrication. | Hardware | Paid |
 | [Boston Dynamics Spot](https://www.bostondynamics.com/products/spot) | Commercial agile mobile robot for inspection, mapping, and research. | Hardware | Paid |
 | [BP-2HA Bluetooth Proxy for Home Assistant](https://www.tindie.com/products/steche/bp-2ha-bluetooth-proxy-for-home-assistant/) | BP-2HA Bluetooth Proxy for Home Assistant is a commercial hardware product from Home automation devices for Home Assistant on Tindie. | Hardware | Paid |
+| [CH32V003 RISC-V Board](https://www.spider007.com/posts/embedded-boards-guide/#ch32v003) | Ultra-cheap CH32V003 RISC-V board for replacing 8-bit MCUs. | Hardware | Paid |
 | [ChatGPT](https://chatgpt.com/) | General-purpose conversational AI assistant for writing, coding, and research. | Software | Freemium |
 | [Cinema 4D](https://www.maxon.net/en/cinema-4d) | 3D modeling, animation, and motion-graphics suite from Maxon. | Software | Paid |
 | [Cubase](https://www.steinberg.net/cubase/) | Steinberg DAW for recording, MIDI production, and mixing. | Software | Paid |
@@ -624,6 +665,12 @@ Indexed entries: **383** · Generated: 2026-12-26T00:30:00.000Z
 | [ECM50-A Series Industrial Computer](https://www.tindie.com/products/luckybot/ecm50-a-series-industrial-computer/) | ECM50-A Series Industrial Computer is a commercial hardware product from luckybot on Tindie. | Hardware | Paid |
 | [Elektron](https://www.elektron.se/) | Hardware grooveboxes, synthesizers, and sequencers for electronic music. | Hardware | Paid |
 | [ElevenLabs](https://elevenlabs.io/) | AI voice generation, cloning, and speech platform. | Software | Freemium |
+| [EmbedFire Challenger STM32F407](https://www.jmylaed.com/13300.html#embedfire) | EmbedFire Challenger F407 learning board with rich peripherals. | Hardware | Paid |
+| [ESP32 DevKit V1](https://www.schematik.io/blog/esp32-vs-esp8266#devkit) | Classic ESP32 WiFi+Bluetooth dev board, mass-produced. | Hardware | Paid |
+| [ESP32-C3 SuperMini](https://www.facebook.com/groups/espvietnam/permalink/1808358777268094/#c3-supermini) | Thumb-size ESP32-C3 WiFi/BLE board for sensor nodes. | Hardware | Paid |
+| [ESP32-C6 SuperMini](https://skills.cat/skills/momoq/open-hardware-bom/hardware-idea-decompose#c6) | ESP32-C6 with WiFi 6, BLE, Zigbee and Thread for Matter. | Hardware | Paid |
+| [ESP32-S3 N16R8 DevKit](https://m.zol.com.cn/article/12768124.html#s3-n16r8) | ESP32-S3 with 16MB flash + 8MB PSRAM, the AI-voice workhorse. | Hardware | Paid |
+| [ESP8266 NodeMCU](https://www.geekfan.net/news/1204365090.html#nodemcu) | NodeMCU ESP8266 WiFi board for simple smart-home nodes. | Hardware | Paid |
 | [Figma](https://www.figma.com/) | Collaborative interface design tool used as the default canvas for product UI. | Software | Freemium |
 | [Final Cut Pro](https://www.apple.com/final-cut-pro/) | Apple's professional non-linear video editor for Mac. | Software | Paid |
 | [FL Studio](https://www.image-line.com/) | Pattern-based DAW popular for beat making and electronic production. | Software | Paid |
@@ -633,33 +680,54 @@ Indexed entries: **383** · Generated: 2026-12-26T00:30:00.000Z
 | [GitHub Copilot](https://github.com/features/copilot) | AI pair programmer integrated into editors and GitHub workflows. | Software | Paid |
 | [LabVIEW](https://www.ni.com/en/shop/labview.html) | Graphical engineering software for test, measurement, and control systems. | Software | Paid |
 | [LeafyPod](https://www.theleafypod.com/) | Commercial AI-powered self-watering planter that identifies your plant, monitors its environment and waters it automatically. | Hardware | Paid |
+| [Lichuang ESP32-S3 Practical Board](https://haowenji.com/articles/x-2133116874670129152#lichuang-s3) | Lichuang all-in-one ESP32-S3 board with screen, mic and speaker. | Hardware | Paid |
 | [LilyGO T-Deck / Plus](https://atomiccreations.co/blogs/news/pocket-computers) | BlackBerry-style keyboard + trackball LoRa handheld, Meshtastic favorite. | Hardware | Paid |
 | [Linear](https://linear.app/) | Issue tracking and product planning tool built for software teams. | Software | Freemium |
 | [Logic Pro](https://www.apple.com/logic-pro/) | Apple's professional DAW for composition, recording, and mixing. | Software | Paid |
+| [Luckfox Pico Mini](https://www.spotpear.cn/category/LuckFox-Pico.html#pico-mini) | Cheapest Luckfox Pico Mini Linux board, RV1103. | Hardware | Paid |
+| [Luckfox Pico Plus (Ethernet)](https://www.luckfox.com/Luckfox-Pico#plus) | Luckfox Pico Plus with Ethernet port for networked vision. | Hardware | Paid |
+| [Luckfox Pico Pro RV1106](https://shop.aerpu.com/product/luckfox-pico-max-m/#pro) | Luckfox Pico Pro RV1106 with 128MB memory and stronger NPU. | Hardware | Paid |
+| [Luckfox Pico RV1103](https://shop.aerpu.com/product/luckfox-pico-m/) | Tiny Linux board with camera input and NPU for vision projects. | Hardware | Paid |
 | [M5Dial](https://notes.nicolasdeville.com/interests/hackable-gadgets/#m5dial) | Knob + round-screen smart-home controller, buyable. | Hardware | Paid |
 | [M5Stack Cardputer ADV](https://shop.m5stack.com/products/cardputer-mesh-kit-for-meshtastic-esp32-s3) | Name-card-size keyboard computer, buyable, runs many firmwares. | Hardware | Paid |
+| [M5Stack CoreS3](https://haowenji.com/articles/x-2133116874670129152#cores3) | M5Stack CoreS3 with touch screen, camera, dual mic and speaker. | Hardware | Paid |
 | [Native Instruments](https://www.native-instruments.com/) | Hardware and software instruments, including Komplete and Maschine. | Hybrid | Paid |
 | [NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module](https://www.tindie.com/products/luckybot/ne2-s1w-series-serial-to-ethernetwifi-smd-module/) | NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module is a commercial hardware product from luckybot on Tindie. | Hardware | Paid |
 | [Notion](https://www.notion.so/) | All-in-one workspace for notes, docs, databases, and team wikis. | Software | Freemium |
+| [Nucleo-F446RE](https://www.alibaba.com/showroom/stm32-development-board_79.html#nucleo-f446) | ST official Nucleo-F446RE with onboard ST-Link debugger. | Hardware | Paid |
+| [Nucleo-G071RB](https://zhuguang-zfg.github.io/BMS-Z/budget.html#nucleo-g071) | ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger. | Hardware | Paid |
 | [Onshape](https://www.onshape.com/) | Cloud-native CAD and PDM platform for mechanical design teams. | Software | Freemium |
 | [Photon Matrix](https://store.photonmatrixlab.com/) | Commercial laser mosquito air-defense device that uses LiDAR, mmWave radar and AI vision to spot flying mosquitoes and zap them with a pulse laser, without sprays. | Hardware | Paid |
 | [PlantsIO Ivy Gen 2](https://store.plantsio.com/) | Commercial interactive smart planter with an emoji display that monitors soil moisture, light, temperature and water level and reminds you to water and care for your plant. | Hardware | Paid |
 | [Prusa Research](https://www.prusa3d.com/) | Open-friendly desktop 3D printers, kits, and the Prusa print ecosystem. | Hardware | Paid |
+| [Raspberry Pi Pico](https://blog.csdn.net/weixin_30342363/article/details/172596605#pico) | Official Raspberry Pi Pico RP2040 board. | Hardware | Paid |
+| [Raspberry Pi Pico W](https://blog.csdn.net/weixin_30342363/article/details/172596605#pico-w) | Pico W adds WiFi to the RP2040 dual-core board. | Hardware | Paid |
 | [Replit](https://replit.com/) | Browser-based software creation platform with AI coding agents. | Software | Freemium |
 | [Rhino](https://www.rhino3d.com/) | NURBS 3D modeler used in industrial design, jewelry, and architecture. | Software | Paid |
+| [RP2040-Zero](https://tw.1688.com/item/-7069636FD6F7B0E5.html#rp2040-zero) | Mini RP2040 board, dual-core, USB-C, mass-produced. | Hardware | Paid |
 | [Runway](https://runwayml.com/) | AI video generation and editing tools for creators and studios. | Software | Freemium |
 | [Seeed Studio](https://www.seeedstudio.com/) | Hardware marketplace and manufacturer for IoT modules, kits, and custom boards. | Hardware | Paid |
+| [Seeed XIAO ESP32S3](https://whyzmo.ai/#xiao-s3) | Tiny XIAO ESP32S3 board that disappears into finished products. | Hardware | Paid |
+| [Seeed XIAO ESP32S3 Sense](https://www.jxxy.net/ai/articles/cgnot996-esp32-ai-ecosystem-guide/#xiao-sense) | XIAO ESP32S3 Sense with camera and microphone for vision AI. | Hardware | Paid |
 | [Serum 2](https://xferrecords.com/products/serum-2) | Wavetable synthesizer widely used in electronic music production. | Software | Paid |
 | [Shopify](https://www.shopify.com/) | Commerce platform for storefronts, checkout, and merchant operations. | Software | Paid |
 | [SketchUp](https://www.sketchup.com/) | 3D modeling tool widely used for architecture, interiors, and fabrication. | Software | Freemium |
 | [Slack](https://slack.com/) | Team messaging and workflow hub used across software organizations. | Software | Freemium |
 | [Speaker Dock for Home Assistant Voice PE](https://www.tindie.com/products/pnbgadgets/speaker-dock-for-home-assistant-voice-pe/) | Speaker Dock for Home Assistant Voice PE is a commercial hardware product from PNB Gadgets on Tindie. | Hardware | Paid |
+| [STM32F103C8T6 Blue Pill](https://www.1688.com/chanpin/-B5A5C6ACBBFACFB5CDB3BFAAB7A2B0E5.html#blue-pill) | The classic STM32F103C8T6 minimum system board, mass-produced in Shenzhen. | Hardware | Paid |
+| [STM32F103ZET6 Core Board](https://www.efzix.com/news/ljcxmdpjcnksskfbzmxyhjbcrmlxjcqczhhkcbznxsccdkdbnlcll.html#f103ze) | STM32F103ZET6 core board with 512KB flash and far more IO than Blue Pill. | Hardware | Paid |
+| [STM32F407VET6 Core Board](https://www.alibaba.com/showroom/stm32-development-board_72.html#f407ve) | Cortex-M4 STM32F407VET6 minimum system board, ready to ship. | Hardware | Paid |
+| [STM32F407ZGT6 Core Board](https://www.alibaba.com/showroom/stm32-development-board_79.html#f407zg) | STM32F407ZGT6 core board for RTOS, camera and DSP work. | Hardware | Paid |
+| [STM32H750VB Board](https://www.accio.com/plp/stm32f407-discovery-board#h750) | High-performance STM32H750VB board for graphics and fast control. | Hardware | Paid |
 | [Stripe](https://stripe.com/) | Payments infrastructure for online businesses and platforms. | Software | Paid |
 | [Unitree Go2](https://www.unitree.com/go2) | Buyable quadruped robot dog with onboard sensing and developer access. | Hardware | Paid |
 | [Unity](https://unity.com/) | Real-time 3D engine for games, simulation, and interactive experiences. | Software | Freemium |
 | [VCV Rack](https://github.com/VCVRack/Rack) | The virtual Eurorack studio | Software | Freemium |
 | [Vercel](https://vercel.com/) | Frontend cloud for deploying web apps, previews, and edge functions. | Software | Freemium |
+| [Waveshare RP2040-LCD-0.96](https://item.szlcsc.com/6230041.html?fromZone=s_s__%2522RP2040-LCD-0.96%2522) | RP2040 board with 0.96 inch color LCD onboard. | Hardware | Paid |
+| [Waveshare RP2040-Plus 16MB](https://shop.aerpu.com/product/rp2040-plus-16mb/) | Waveshare RP2040-Plus with 16MB flash and USB-C. | Hardware | Paid |
 | [Webflow](https://webflow.com/) | Visual web development platform for production marketing sites. | Software | Freemium |
+| [Xiaozhi AI Voice Box (ready-made)](https://haowenji.com/articles/x-2133116874670129152#xiaozhi-box) | Ready-made Xiaozhi AI voice box on ESP32-S3, flash and talk. | Hardware | Paid |
 | [XREAL](https://www.xreal.com/) | Consumer AR glasses for media, gaming, and spatial display. | Hardware | Paid |
 
 ## Crawl & regenerate

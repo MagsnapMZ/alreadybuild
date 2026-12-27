@@ -64,6 +64,7 @@
         { "name": "MCU SDKs & RTOSes", "name_zh": "单片机与实时系统", "aliases": ["rtos", "sdk", "单片机"] },
         { "name": "Mesh & Radio", "name_zh": "组网与无线电", "aliases": ["mesh", "lora", "meshtastic", "无线电"] },
         { "name": "Dev Boards", "name_zh": "开发板", "aliases": ["dev board", "开发板", "raspberry pi"] },
+        { "name": "Ready-made Boards", "name_zh": "现成开发板", "aliases": ["ready-made", "ready made board", "现成板子", "现货开发板"] },
         { "name": "Firmware Frameworks", "name_zh": "固件框架", "aliases": ["firmware", "micropython", "固件"] }
       ]
     },

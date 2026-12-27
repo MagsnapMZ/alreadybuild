@@ -750,8 +750,12 @@ async function main() {
 
   const previous = await readJson(OUT_PATH, { projects: [] });
   const previousIds = new Map((previous.projects || []).map((project) => [project.id, project.ab_id]));
+  const crawledIds = new Set(verified.map((project) => project.id));
+  const keptReadyMade = (previous.projects || []).filter(
+    (project) => project.source === "ready-made-cn" && !crawledIds.has(project.id),
+  );
   const numbered = assignAbIds(
-    verified.map((project) => ({
+    [...verified, ...keptReadyMade].map((project) => ({
       ...project,
       ab_id: previousIds.get(project.id) || project.ab_id,
     })),
