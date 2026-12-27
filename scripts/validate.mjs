@@ -107,6 +107,9 @@ const commercial = (data.projects || []).filter((project) => project.commercial_
 if (commercial.length < 10) errors.push(`Expected commercial/paid coverage, got ${commercial.length}`);
 
 if (index.count !== data.projects.length) errors.push("index.json count mismatch");
+if (data.count !== data.projects.length) errors.push("data/projects.json count mismatch");
+if (!llmsFull.includes(`Count: ${data.projects.length}`)) errors.push("llms-full.txt count mismatch");
+if (!readme.includes(`Indexed entries: **${data.projects.length}**`)) errors.push("README indexed count mismatch");
 if (!llms.startsWith("# AlreadyBuild")) errors.push("llms.txt missing H1");
 if (!llms.includes("Don't burn tokens")) errors.push("llms.txt missing AI-era hook");
 if (!llmsFull.includes("## ")) errors.push("llms-full.txt missing entries");
