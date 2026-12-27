@@ -1,6 +1,7 @@
 export const CHIP_FAMILIES = [
   { id: "stm32", label: "STM32", color: "#3B82F6", pattern: /\bstm32[a-z0-9]*\b|\bstmicro\b|\bstm8\b/i },
   { id: "esp32", label: "ESP32", color: "#F97316", pattern: /\besp-?32[a-z0-9]*\b|\besp32[a-z0-9-]*\b/i },
+  { id: "rockchip", label: "Rockchip", color: "#0F766E", pattern: /\brockchip\b|\bluckfox\b|\brv110[36]\b/i },
   { id: "rp2040", label: "RP2040 / Pi", color: "#EC4899", pattern: /\brp2040\b|\brp2350\b|\bpico(?:-sdk)?\b|\braspberry[\s-]?pi\b|\b树莓派\b/i },
   { id: "nrf52", label: "nRF52", color: "#8B5CF6", pattern: /\bnrf52[0-9]*\b|\bnrf528(?:32|40)\b/i },
   { id: "arduino", label: "Arduino", color: "#14B8A6", pattern: /\barduino(?:-[a-z0-9]+)?\b/i },
@@ -12,6 +13,7 @@ export const CHIP_FAMILIES = [
   { id: "teensy", label: "Teensy", color: "#D97706", pattern: /\bteensy\b/i },
   { id: "samd", label: "SAMD", color: "#6366F1", pattern: /\bsamd(?:21|51)?\b/i },
   { id: "allwinner", label: "Allwinner", color: "#84CC16", pattern: /\ballwinner\b|\bt113(?:-s3)?\b/i },
+  { id: "cellular", label: "Cellular / 4G", color: "#0369A1", pattern: /\bair780e(?:pm)?\b/i },
 ];
 
 const PRIMARY_ORDER = CHIP_FAMILIES.map((family) => family.id);

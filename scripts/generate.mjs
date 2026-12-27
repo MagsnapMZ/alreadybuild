@@ -13,6 +13,7 @@ const data = await readJson(join(ROOT, "data", "projects.json"));
 const taxonomy = await readJson(join(ROOT, "data", "taxonomy.json"));
 const projects = assignAbIds(data.projects || []).map(gateBuild).map((project) => assignUseCase(assignChips(project)));
 data.projects = projects;
+data.count = projects.length;
 // Plain-Chinese names and "what problem it solves" taglines, keyed by project id.
 const zhProjects = await readJson(join(ROOT, "data", "zh-projects.json"), {});
 for (const project of projects) {
