@@ -770,7 +770,7 @@ async function main() {
     name: "AlreadyBuild",
     aka: "AB",
     slogan: "Before you build anything, check AlreadyBuild.",
-    hook: "Don't burn tokens rebuilding what's already built. Check AB first.",
+    hook: "Everyone's digging with AI. We provide the shovels.",
     generated_at: new Date().toISOString(),
     count: numbered.length,
     daily_picks: daily,

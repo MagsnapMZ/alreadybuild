@@ -2,7 +2,7 @@
 
 Read-only MCP server so Cursor, Claude Desktop, and other agents can query AlreadyBuild (AB) and cite original URLs.
 
-Don't burn tokens rebuilding what's already built. Check AB first.
+Everyone's digging with AI. We provide the shovels.
 
 ## Tools
 

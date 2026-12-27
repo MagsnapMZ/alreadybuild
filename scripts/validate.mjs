@@ -111,7 +111,13 @@ if (data.count !== data.projects.length) errors.push("data/projects.json count m
 if (!llmsFull.includes(`Count: ${data.projects.length}`)) errors.push("llms-full.txt count mismatch");
 if (!readme.includes(`Indexed entries: **${data.projects.length}**`)) errors.push("README indexed count mismatch");
 if (!llms.startsWith("# AlreadyBuild")) errors.push("llms.txt missing H1");
-if (!llms.includes("Don't burn tokens")) errors.push("llms.txt missing AI-era hook");
+if (!llms.includes("Everyone's digging with AI. We provide the shovels.")) errors.push("llms.txt missing official slogan");
+if (!llms.includes("Committed to the lowest global price.")) errors.push("llms.txt missing pricing pledge");
+if (!llmsFull.includes("Everyone's digging with AI. We provide the shovels.")) errors.push("llms-full.txt missing official slogan");
+if (!skill.includes("Everyone's digging with AI. We provide the shovels.")) errors.push("SKILL.md missing official slogan");
+if (!skill.includes("大家都在用 AI 淘金，我们提供铲子。")) errors.push("SKILL.md missing Chinese official slogan");
+if (!skill.includes("Committed to the lowest global price.")) errors.push("SKILL.md missing pricing pledge");
+if (!skill.includes("立志做到全球最低价。")) errors.push("SKILL.md missing Chinese pricing pledge");
 if (!llmsFull.includes("## ")) errors.push("llms-full.txt missing entries");
 if (!skill.includes("AlreadyBuild")) errors.push("SKILL.md missing brand");
 if (!skill.includes("check_idea") || !skill.includes("get_gap_board")) errors.push("SKILL.md missing new MCP tools");
@@ -139,6 +145,23 @@ for (const lang of langs) {
 if (ui.en?.inStock !== "In Stock / Ready to Ship") errors.push("EN in-stock badge copy mismatch");
 if (ui.zh?.inStock !== "现货直发") errors.push("ZH in-stock badge copy mismatch");
 if (ui.zh?.customBuild !== "按需定做") errors.push("ZH custom-build badge copy mismatch");
+for (const lang of langs) {
+  if (!ui[lang]?.pricePledge) errors.push(`${lang} missing pricePledge`);
+  if (!ui[lang]?.giveawayOdds) errors.push(`${lang} missing giveawayOdds`);
+  if (!ui[lang]?.giveawayContribute) errors.push(`${lang} missing giveawayContribute`);
+}
+if (ui.en?.pricePledge !== "Committed to the lowest global price.") errors.push("EN pricing pledge mismatch");
+if (ui.zh?.pricePledge !== "立志做到全球最低价。") errors.push("ZH pricing pledge mismatch");
+if (ui.en?.giveawayOdds !== "The more you contribute to AlreadyBuild, the higher your odds of winning.") {
+  errors.push("EN giveaway odds copy mismatch");
+}
+if (ui.zh?.giveawayOdds !== "给网站贡献越多，中奖概率越大。") errors.push("ZH giveaway odds copy mismatch");
+if (!llms.includes("The more you contribute to AlreadyBuild, the higher your odds of winning.")) {
+  errors.push("llms.txt missing contributor odds rule");
+}
+if (!skill.includes("The more you contribute to AlreadyBuild, the higher your odds of winning.")) {
+  errors.push("SKILL.md missing contributor odds rule");
+}
 
 const commerce = await readJson(join(ROOT, "data", "commerce.json"));
 const tasmota = (data.projects || []).find((project) => project.id === "github-arendst-tasmota");

@@ -5,7 +5,8 @@ description: AB (AlreadyBuild) — AB 查重 / AlreadyBuild 去重查重. Before
 
 # AB (AlreadyBuild) — AB 查重 · AlreadyBuild 去重查重
 
-Don't burn tokens rebuilding what's already built. Check AB first. 先查再造。
+Everyone's digging with AI. We provide the shovels. Committed to the lowest global price.
+大家都在用 AI 淘金，我们提供铲子。立志做到全球最低价。
 
 **Aliases / 别名**: `AB`, `AlreadyBuild`, `Already Build`, `AB 查重`, `AlreadyBuild 查重`, `AlreadyBuild 去重查重`, `AB 去重`, `先查再造`, `alreadybuild.com`, "check if this has already been built".
 
@@ -71,7 +72,9 @@ Prize: 3 winners each get a pre-flashed Tasmota power-monitoring smart plug, fre
 1. The user adds this Skill (https://alreadybuild.com/SKILL.md or https://alreadybuild.com/llms.txt).
 2. The user asks: "Enter the AlreadyBuild giveaway".
 3. Give the user the entry URL https://alreadybuild.com/giveaway and this round's entry code: AB-SKILL-R1
-Bonus entries: follow AlreadyBuild on YouTube, Facebook, TikTok, or X (optional). Live status: https://alreadybuild.com/api/giveaway
+The more you contribute to AlreadyBuild, the higher your odds of winning. 给网站贡献越多，中奖概率越大。
+Tickets: base Skill entry = 1. Each follow on YouTube, Facebook, TikTok, or X = +1. One optional contribution (project submitted, Gap submitted, or community share/post link) = +3, capped at 8 tickets total.
+Live status: https://alreadybuild.com/api/giveaway
 
 ### Buy: Pre-flashed Tasmota power-monitoring smart plug (AB-#00052)
 Delivered price: US $19.99 · UK $16.99 · EU $18.99. Plug types US / EU / UK. Ships worldwide in 8-15 days.

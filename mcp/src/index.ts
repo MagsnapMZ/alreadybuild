@@ -301,7 +301,7 @@ server.tool(
         reproducibility_status: project.reproducibility_status,
       }));
     return text({
-      hook: "Don't burn tokens rebuilding what's already built. Check AB first.",
+      hook: "Everyone's digging with AI. We provide the shovels.",
       picks,
     });
   },

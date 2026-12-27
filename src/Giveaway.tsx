@@ -25,6 +25,7 @@ export default function Giveaway({
   const [email, setEmail] = useState("");
   const [code, setCode] = useState("");
   const [follow, setFollow] = useState({ youtube: false, facebook: false, tiktok: false, x: false });
+  const [contribution, setContribution] = useState("");
   const [website, setWebsite] = useState("");
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
@@ -69,7 +70,7 @@ export default function Giveaway({
       const response = await fetch("/api/giveaway/enter", {
         method: "POST",
         headers: { "content-type": "application/json" },
-        body: JSON.stringify({ email: email.trim(), entry_code: code.trim(), follow, website }),
+        body: JSON.stringify({ email: email.trim(), entry_code: code.trim(), follow, contribution: contribution.trim(), website }),
       });
       const payload = await response.json().catch(() => ({}));
       if (!response.ok) {
@@ -88,6 +89,7 @@ export default function Giveaway({
       <p className="kicker">{t("giveawayKicker")}</p>
       <h2>{t("giveawayTitle")}</h2>
       <p className="inquiry-lead">{t("giveawayLead")}</p>
+      <p>{t("giveawayOdds")}</p>
       <p>{status?.prize || t("giveawayPrize")}</p>
       {status?.ends_at && <p className="muted">{t("giveawayEnds", { date: status.ends_at.slice(0, 10) })}</p>}
       <ol className="giveaway-steps">
@@ -132,6 +134,16 @@ export default function Giveaway({
             </label>
           ))}
         </fieldset>
+        <label>
+          {t("giveawayContribute")}
+          <input
+            value={contribution}
+            maxLength={500}
+            placeholder={t("giveawayContributePlaceholder")}
+            onChange={(event) => setContribution(event.target.value)}
+          />
+        </label>
+        <p className="muted">{t("giveawayContributeHint")}</p>
         <label className="inquiry-hp" aria-hidden="true">
           {t("inquiryHoneypot")}
           <input type="text" tabIndex={-1} autoComplete="off" value={website} onChange={(event) => setWebsite(event.target.value)} />

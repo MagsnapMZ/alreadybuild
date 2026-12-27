@@ -530,7 +530,7 @@ export default function App() {
       <section className="hero">
         <p className="kicker">{t("heroKicker")}</p>
         <h1>{t("heroTitle")}</h1>
-        <p className="slogan">{t("slogan")}</p>
+        <p className="slogan">{t("pricePledge")}</p>
         <p className="hero-commerce">{t("heroCommerce")}</p>
         {!gapsView && !giveawayView && (
           <div className="pillar-row">

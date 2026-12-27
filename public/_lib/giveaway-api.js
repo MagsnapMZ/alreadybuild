@@ -35,6 +35,8 @@ function publicGiveaway(meta, extras = {}) {
     ends_at: meta?.ends_at || giveaway.ends_at,
     how_to_enter: giveaway.steps,
     bonus: ["youtube", "facebook", "tiktok", "x"],
+    odds: "The more you contribute to AlreadyBuild, the higher your odds of winning.",
+    tickets: { base: 1, follow: 1, contribution: 3, max: 8 },
     entries_count: extras.entries_count ?? meta?.entries_count ?? 0,
     commitment: meta?.commitment || extras.commitment || null,
   };
@@ -82,8 +84,22 @@ async function entriesCount(env) {
   return memory.seq;
 }
 
-function ticketsOf(follow = {}) {
-  return 1 + ["youtube", "facebook", "tiktok", "x"].filter((key) => follow[key] === true).length;
+export function normalizeContribution(value) {
+  return clip(value, 500);
+}
+
+export function contributionBonus(value) {
+  const contribution = normalizeContribution(value);
+  if (!contribution) return { ok: true, contribution: "", bonus: 0 };
+  if (contribution.length < 8) return { ok: false, error: "invalid_contribution" };
+  return { ok: true, contribution, bonus: 3 };
+}
+
+export function ticketsOf(follow = {}, contribution = "") {
+  const follows = ["youtube", "facebook", "tiktok", "x"].filter((key) => follow[key] === true).length;
+  const extra = contributionBonus(contribution);
+  const tickets = 1 + follows + (extra.ok ? extra.bonus : 0);
+  return Math.min(8, tickets);
 }
 
 function roundClosed(meta) {
@@ -199,7 +215,10 @@ async function handleEnter(request, env) {
     tiktok: body.follow?.tiktok === true,
     x: body.follow?.x === true,
   };
-  const tickets = ticketsOf(follow);
+  const contributionCheck = contributionBonus(body.contribution || body.contribution_url || body.note || "");
+  if (!contributionCheck.ok) return json({ error: contributionCheck.error }, 400, { headers: rateHeaders });
+  const contribution = contributionCheck.contribution;
+  const tickets = ticketsOf(follow, contribution);
   const round = roundConfig().round || "R1";
   const emailKey = `giveaway:${round}:email:${await sha256Hex(email)}`;
   const existingNo = env?.AB_KV ? await env.AB_KV.get(emailKey) : memory.emails.get(emailKey);
@@ -214,6 +233,7 @@ async function handleEnter(request, env) {
       email,
       tickets,
       follow,
+      contribution,
       updated_at: new Date().toISOString(),
     };
     if (env?.AB_KV) await env.AB_KV.put(entryKey, JSON.stringify(updated));
@@ -239,6 +259,7 @@ async function handleEnter(request, env) {
     email,
     tickets,
     follow,
+    contribution,
     created_at: createdAt,
     ip_hash: await sha256Hex(clientHint(request)),
     ua_hash: await sha256Hex(request.headers.get("user-agent") || ""),

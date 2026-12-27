@@ -34,7 +34,7 @@ mkdir -p ~/.cursor/skills/alreadybuild && curl -fsSL https://raw.githubuserconte
 
 ## AlreadyBuild (AB)
 
-> Don't burn tokens rebuilding what's already built. Check AB first.
+> Everyone's digging with AI. We provide the shovels.
 
 **Before you build anything, check AlreadyBuild.**
 

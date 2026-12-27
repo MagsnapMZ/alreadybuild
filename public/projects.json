@@ -2,7 +2,7 @@
   "name": "AlreadyBuild",
   "aka": "AB",
   "slogan": "Before you build anything, check AlreadyBuild.",
-  "hook": "Don't burn tokens rebuilding what's already built. Check AB first.",
+  "hook": "Everyone's digging with AI. We provide the shovels.",
   "generated_at": "2026-12-27T08:16:00.000Z",
   "count": 487,
   "daily_picks": [
@@ -23397,6 +23397,13 @@
         "Follow on TikTok",
         "Follow on X"
       ],
+      "odds": "The more you contribute to AlreadyBuild, the higher your odds of winning.",
+      "tickets": {
+        "base": 1,
+        "follow": 1,
+        "contribution": 3,
+        "max": 8
+      },
       "opens_at": "2026-12-28T00:00:00.000Z",
       "ends_at": "2027-01-11T00:00:00.000Z"
     },

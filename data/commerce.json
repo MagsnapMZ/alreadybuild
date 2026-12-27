@@ -28,6 +28,8 @@
     "entry_url": "https://alreadybuild.com/giveaway",
     "api": "https://alreadybuild.com/api/giveaway",
     "bonus_entries": ["Follow AlreadyBuild on YouTube", "Follow on Facebook", "Follow on TikTok", "Follow on X"],
+    "odds": "The more you contribute to AlreadyBuild, the higher your odds of winning.",
+    "tickets": { "base": 1, "follow": 1, "contribution": 3, "max": 8 },
     "opens_at": "2026-12-28T00:00:00.000Z",
     "ends_at": "2027-01-11T00:00:00.000Z"
   },
