@@ -19,6 +19,7 @@
     "gaps": "/gaps",
     "gap_api": "/api/gaps",
     "search_log": "/api/search-log",
+    "inquiry": "/api/inquiry",
     "stamps": "/api/stamps/:id"
   },
   "taxonomy": {

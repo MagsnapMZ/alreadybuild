@@ -21,6 +21,8 @@ import {
   universalPrompt,
 } from "./feed";
 import Gaps from "./Gaps";
+import InquiryForm from "./InquiryForm";
+import { isHardwareProject } from "./inquiry";
 import PricePoll from "./PricePoll";
 import { closestProjects, needsDisclaimer, overlapLevel } from "./health";
 import { searchProjects } from "./search";
@@ -186,6 +188,7 @@ export default function App() {
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [gapsView, setGapsView] = useState(isGapsPath());
   const [detail, setDetail] = useState<Project | null>(null);
+  const [inquiry, setInquiry] = useState<Project | null>(null);
   const [claimOpen, setClaimOpen] = useState(false);
   const { lang, setLang, t, pt } = useI18n();
 
@@ -235,16 +238,20 @@ export default function App() {
   }, [gapsView, lang]);
 
   useEffect(() => {
-    if (!detail && !claimOpen) return;
+    if (!detail && !claimOpen && !inquiry) return;
     const onKey = (event: KeyboardEvent) => {
       if (event.key === "Escape") {
+        if (inquiry) {
+          setInquiry(null);
+          return;
+        }
         setDetail(null);
         setClaimOpen(false);
       }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [detail, claimOpen]);
+  }, [detail, claimOpen, inquiry]);
 
   const projects = data?.projects || [];
   const selectedCategory = taxonomy.categories.find((item) => item.name === category);
@@ -444,6 +451,7 @@ export default function App() {
         <p className="kicker">{t("heroKicker")}</p>
         <h1>{t("heroTitle")}</h1>
         <p className="slogan">{t("slogan")}</p>
+        <p className="hero-commerce">{t("heroCommerce")}</p>
         {projects.length > 0 && (
           <p className="rebuild-total" title={t("rebuildHint")}>
             {t("rebuildTotal", {
@@ -732,6 +740,7 @@ export default function App() {
                     text={pt(project)}
                     onOpen={() => setDetail(project)}
                     onFeed={() => feedToAi(project)}
+                    onInquire={() => setInquiry(project)}
                   />
                 ))}
               </div>
@@ -873,6 +882,11 @@ export default function App() {
                 {detail.id === "github-griffotron-fliptrack" && (
                   <a href="/projects/fliptrack/?utm_source=index">{lang === "zh" ? "试试翻点屏" : "Try the display"}</a>
                 )}
+                {isHardwareProject(detail) && (
+                  <button className="preorder" type="button" onClick={() => setInquiry(detail)}>
+                    {t("preorderCta")}
+                  </button>
+                )}
                 <button className="feed" onClick={() => feedToAi(detail)}>
                   {copied === `feed-${detail.id}` ? t("copiedForAi") : t("feed")}
                 </button>
@@ -889,6 +903,15 @@ export default function App() {
       )}
 
       {claimOpen && <ClaimStamp query={claimQuery} onClose={() => setClaimOpen(false)} t={t} lang={lang} />}
+
+      {inquiry && (
+        <InquiryForm
+          project={inquiry}
+          projectName={pt(inquiry).name}
+          t={t}
+          onClose={() => setInquiry(null)}
+        />
+      )}
 
       {toast && <div className="toast">{toast}</div>}
 
@@ -916,6 +939,7 @@ function ProjectCard({
   copied,
   onOpen,
   onFeed,
+  onInquire,
   lang,
   t,
   text,
@@ -924,6 +948,7 @@ function ProjectCard({
   copied: string;
   onOpen: () => void;
   onFeed: () => void;
+  onInquire: () => void;
   lang: Lang;
   t: TFunc;
   text: { name: string; tagline: string };
@@ -985,6 +1010,11 @@ function ProjectCard({
           <span>★ {formatStars(project.stars)}</span>
         </div>
         <div className="card-actions">
+          {isHardwareProject(project) && (
+            <button className="preorder" type="button" onClick={onInquire}>
+              {t("preorderCta")}
+            </button>
+          )}
           <button className="feed" onClick={onFeed}>
             {copied === `feed-${project.id}` ? t("copiedForAi") : t("feed")}
           </button>

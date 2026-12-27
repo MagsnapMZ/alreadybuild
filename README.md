@@ -40,6 +40,8 @@ mkdir -p ~/.cursor/skills/alreadybuild && curl -fsSL https://raw.githubuserconte
 
 AlreadyBuild is a **pure redirection index**. It stores structured metadata and sends every visitor to the original project or product URL. This repository does **not** host third-party source code, PCBs, firmware blobs, or binaries.
 
+Project discovery stays **free and zero-login**. For hardware and hybrid projects, AB can also collect a **Buy / Pre-order / Customize** inquiry (email, quantity, requirements) and quote China factory direct sourcing. A quote is not an order.
+
 Ask your AI: **“I have an idea for X — check AB first.”**
 
 ## Ask Your AI to Check AB
@@ -59,6 +61,7 @@ AI endpoints:
 - [`mcp/`](./mcp/) — read-only MCP server (`search_alreadybuild`, `check_idea`, `list_categories`, `get_daily_picks`, `get_gap_board`)
 - Gap Board / Wish Wall: `/gaps`
 - Search log: `POST /api/search-log` (anonymized, no login, zero PII)
+- Hardware inquiry: `POST /api/inquiry` (pre-order / customize quote request, no login)
 - Idea Stamp / 创意出生证: each Wish Wall idea gets `AB-#00042`, a UTC timestamp, and a SHA-256 hash
 - Verify a stamp: `/api/stamps/:id` · Daily Merkle anchor: `npm run anchor-stamps`
 
@@ -684,7 +687,7 @@ See [`mcp/README.md`](./mcp/README.md).
 
 - Build command: `npm run build`
 - Output directory: `dist`
-- Functions: `functions/` (`/api/search-log`, `/api/gaps`, wish submit / upvote / claim)
+- Functions: `functions/` (`/api/search-log`, `/api/gaps`, `/api/inquiry`, wish submit / upvote / claim)
 - Config: [`wrangler.toml`](./wrangler.toml) with `pages_build_output_dir = "./dist"`
 - Bind `AB_KV` (preferred) or `AB_D1` after creating the namespace/database. Without bindings, functions fall back to in-memory seed data.
 - Daily Idea Stamp anchor: `npm run anchor-stamps` writes Merkle manifests and OpenTimestamps proofs under `data/stamps/` and `public/stamps/`.
