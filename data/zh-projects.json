@@ -1018,5 +1018,141 @@
   "alreadybuild-diy-pcb-printer": {
     "name_zh": "DIY 桌面 PCB 制板/点胶/回流一体机（AlreadyBuild 原创）",
     "tagline_zh": "AlreadyBuild 原创：不用花 $3,499.99 买 Voltera V-One，也能在桌面上快速做 PCB 原型。自己组装一台机器，用导电银浆打印线路、点锡膏、探针测高，并在加热平台上固化与回流，成本约为其 1/8：基础版约 ¥2,663（约 $397），加可选贴片吸嘴约 ¥3,043（约 $454）。附完整可采购 BOM 清单。主控：BTT SKR Mini E3 V3 / Octopus（STM32）+ TMC2209，运行 Klipper，贴片用 OpenPnP。"
+  },
+  "ready-stm32f103c8t6-blue-pill": {
+    "name_zh": "STM32F103C8T6 蓝药丸最小系统板",
+    "tagline_zh": "经典 STM32F103C8T6 最小系统板，华强北量产现货。"
+  },
+  "ready-stm32f103zet6-core-board": {
+    "name_zh": "STM32F103ZET6 核心板",
+    "tagline_zh": "STM32F103ZET6 核心板，512KB Flash，引脚比蓝药丸多得多。"
+  },
+  "ready-stm32f407vet6-core-board": {
+    "name_zh": "STM32F407VET6 核心板",
+    "tagline_zh": "Cortex-M4 STM32F407VET6 最小系统板，现货直发。"
+  },
+  "ready-stm32f407zgt6-core-board": {
+    "name_zh": "STM32F407ZGT6 核心板",
+    "tagline_zh": "STM32F407ZGT6 核心板，跑 RTOS、摄像头、DSP。"
+  },
+  "ready-alientek-explorer-stm32f407": {
+    "name_zh": "正点原子探索者 STM32F407 开发板",
+    "tagline_zh": "正点原子探索者 F407，带屏接口 SD 卡，中文教程全。"
+  },
+  "ready-embedfire-challenger-stm32f407": {
+    "name_zh": "野火挑战者 STM32F407 开发板",
+    "tagline_zh": "野火挑战者 F407 学习板，外设齐全。"
+  },
+  "ready-stm32h750vb-board": {
+    "name_zh": "STM32H750VB 开发板",
+    "tagline_zh": "高性能 STM32H750VB 板，做图形和高速控制。"
+  },
+  "ready-nucleo-f446re": {
+    "name_zh": "ST Nucleo-F446RE 官方板",
+    "tagline_zh": "ST 官方 Nucleo-F446RE，板载 ST-Link 调试器。"
+  },
+  "ready-nucleo-g071rb": {
+    "name_zh": "ST Nucleo-G071RB 官方板",
+    "tagline_zh": "ST Nucleo-G071RB，新一代低成本 STM32，板载调试器。"
+  },
+  "ready-esp32-devkit-v1": {
+    "name_zh": "ESP32 DevKit V1 开发板",
+    "tagline_zh": "经典 ESP32 WiFi+蓝牙开发板，量产现货。"
+  },
+  "ready-esp32-s3-n16r8-devkit": {
+    "name_zh": "ESP32-S3 N16R8 开发板",
+    "tagline_zh": "ESP32-S3 16MB+8MB PSRAM，AI 语音主力板。"
+  },
+  "ready-esp32-c3-supermini": {
+    "name_zh": "ESP32-C3 SuperMini 开发板",
+    "tagline_zh": "拇指大小 ESP32-C3 WiFi/蓝牙板，做传感节点。"
+  },
+  "ready-esp32-c6-supermini": {
+    "name_zh": "ESP32-C6 SuperMini 开发板",
+    "tagline_zh": "ESP32-C6，WiFi6+蓝牙+Zigbee+Thread，做 Matter。"
+  },
+  "ready-esp8266-nodemcu": {
+    "name_zh": "ESP8266 NodeMCU 开发板",
+    "tagline_zh": "NodeMCU ESP8266 WiFi 板，简单智能家居节点。"
+  },
+  "ready-lichuang-esp32-s3-practical-board": {
+    "name_zh": "立创实战派 ESP32-S3 开发板",
+    "tagline_zh": "立创实战派 S3 一体板，屏幕麦克风喇叭全集成。"
+  },
+  "ready-xiaozhi-ai-voice-box-ready-made": {
+    "name_zh": "小智 AI 语音成品盒",
+    "tagline_zh": "淘宝成品小智盒，ESP32-S3，刷固件就能聊。"
+  },
+  "ready-m5stack-cores3": {
+    "name_zh": "M5Stack CoreS3 一体机",
+    "tagline_zh": "M5Stack CoreS3，触摸屏摄像头双麦喇叭一体。"
+  },
+  "ready-seeed-xiao-esp32s3": {
+    "name_zh": "Seeed XIAO ESP32S3",
+    "tagline_zh": "超小 XIAO ESP32S3，能藏进成品里。"
+  },
+  "ready-seeed-xiao-esp32s3-sense": {
+    "name_zh": "Seeed XIAO ESP32S3 Sense 摄像头版",
+    "tagline_zh": "XIAO ESP32S3 Sense 带摄像头麦克风，做视觉 AI。"
+  },
+  "ready-rp2040-zero": {
+    "name_zh": "RP2040-Zero 迷你开发板",
+    "tagline_zh": "迷你 RP2040 双核板，Type-C，量产现货。"
+  },
+  "ready-raspberry-pi-pico": {
+    "name_zh": "树莓派 Pico RP2040",
+    "tagline_zh": "树莓派官方 Pico RP2040 板。"
+  },
+  "ready-raspberry-pi-pico-w": {
+    "name_zh": "树莓派 Pico W WiFi 版",
+    "tagline_zh": "Pico W，RP2040 双核加 WiFi。"
+  },
+  "ready-waveshare-rp2040-plus-16mb": {
+    "name_zh": "微雪 RP2040-Plus 16MB",
+    "tagline_zh": "微雪 RP2040-Plus，16MB Flash，Type-C。"
+  },
+  "ready-waveshare-rp2040-lcd-0-96": {
+    "name_zh": "微雪 RP2040-LCD-0.96 彩屏板",
+    "tagline_zh": "RP2040 带 0.96 寸彩屏板。"
+  },
+  "ready-arduino-uno-r3-compatible": {
+    "name_zh": "Arduino Uno R3 兼容板 CH340",
+    "tagline_zh": "CH340 版 Arduino Uno R3 兼容板，教学经典。"
+  },
+  "ready-arduino-nano-v3-compatible": {
+    "name_zh": "Arduino Nano V3 兼容板",
+    "tagline_zh": "面包板友好的 Arduino Nano 兼容板。"
+  },
+  "ready-arduino-mega-2560-r3-compatible": {
+    "name_zh": "Arduino Mega 2560 R3 兼容板",
+    "tagline_zh": "Mega 2560 兼容板，引脚内存都多得多。"
+  },
+  "ready-ch32v003-risc-v-board": {
+    "name_zh": "CH32V003 RISC-V 开发板",
+    "tagline_zh": "超便宜 CH32V003 RISC-V 板，替代 8 位机。"
+  },
+  "ready-luckfox-pico-rv1103": {
+    "name_zh": "Luckfox Pico RV1103 Linux 板",
+    "tagline_zh": "微型 Linux 板，带摄像头接口和 NPU，做视觉项目。"
+  },
+  "ready-luckfox-pico-mini": {
+    "name_zh": "Luckfox Pico Mini Linux 板",
+    "tagline_zh": "最便宜的 Luckfox Pico Mini Linux 板，RV1103。"
+  },
+  "ready-luckfox-pico-plus-ethernet": {
+    "name_zh": "Luckfox Pico Plus 网口版",
+    "tagline_zh": "Luckfox Pico Plus 带网口，做联网视觉。"
+  },
+  "ready-luckfox-pico-pro-rv1106": {
+    "name_zh": "Luckfox Pico Pro RV1106 Linux 板",
+    "tagline_zh": "Luckfox Pico Pro RV1106，128MB 内存，NPU 更强。"
+  },
+  "ready-air780e-4g-dev-board": {
+    "name_zh": "合宙 Air780E 4G 开发板",
+    "tagline_zh": "合宙 Air780E 4G 开发板，插卡就联网。"
+  },
+  "ready-air780epm-4g-module": {
+    "name_zh": "合宙 Air780EPM 4G 模组",
+    "tagline_zh": "Air780EPM 4G 模组，做蜂窝联网产品。"
   }
 }

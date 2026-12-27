@@ -148,6 +148,9 @@ assert.match(form, /preorder_kit/);
 const app = await readFile(join(ROOT, "src", "App.tsx"), "utf8");
 assert.match(app, /isHardwareProject/);
 assert.match(app, /preorderCta/);
+const inquiryTs = await readFile(join(ROOT, "src", "inquiry.ts"), "utf8");
+assert.match(inquiryTs, /ready-made-cn/);
+assert.match(inquiryTs, /ready_made/);
 assert.doesNotMatch(app, /Vietnam|vietnam|越南/);
 
 const widget = await readFile(join(ROOT, "public", "inquiry-widget.js"), "utf8");

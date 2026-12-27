@@ -16,8 +16,13 @@ export function licenseNoticeKind(project: Pick<Project, "license" | "commercial
   return null;
 }
 
-export function isHardwareProject(project: Pick<Project, "domain">) {
-  return project.domain === "Hardware" || project.domain === "Hybrid";
+export function isHardwareProject(project: Pick<Project, "domain"> & { ready_made?: unknown; source?: string }) {
+  return (
+    project.domain === "Hardware" ||
+    project.domain === "Hybrid" ||
+    Boolean(project.ready_made) ||
+    project.source === "ready-made-cn"
+  );
 }
 
 export function isValidInquiryEmail(email: string) {

@@ -12,6 +12,8 @@ export const CHIP_FAMILIES = [
   { id: "teensy", label: "Teensy", color: "#D97706", pattern: /\bteensy\b/i },
   { id: "samd", label: "SAMD", color: "#6366F1", pattern: /\bsamd(?:21|51)?\b/i },
   { id: "allwinner", label: "Allwinner", color: "#84CC16", pattern: /\ballwinner\b|\bt113(?:-s3)?\b/i },
+  { id: "rockchip", label: "Rockchip", color: "#0F766E", pattern: /\brockchip\b|\brv110[36]\b|\bluckfox\b/i },
+  { id: "cellular", label: "Cellular / 4G", color: "#7C3AED", pattern: /\bair780e(?:pm)?\b/i },
 ];
 
 const PRIMARY_ORDER = CHIP_FAMILIES.map((family) => family.id);
@@ -47,6 +49,13 @@ export function primaryChip(project, chips = detectChips(project)) {
 }
 
 export function assignChips(project) {
+  if (project.source === "ready-made-cn" && Array.isArray(project.chips) && project.chips.length) {
+    return {
+      ...project,
+      chips: project.chips,
+      mcu: project.mcu || primaryChip(project, project.chips),
+    };
+  }
   const chips = detectChips(project);
   return {
     ...project,

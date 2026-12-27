@@ -5,7 +5,7 @@
   "hook": "Don't burn tokens rebuilding what's already built. Check AB first.",
   "policy": "Pure redirection index. Metadata only. Always open the original URL.",
   "generated_at": "2026-12-26T00:30:00.000Z",
-  "count": 383,
+  "count": 417,
   "daily_picks": [
     "github-petoicamp-opencat-quadruped-robot",
     "github-meshtastic-firmware",
@@ -86,6 +86,7 @@
           "MCU SDKs & RTOSes",
           "Mesh & Radio",
           "Dev Boards",
+          "Ready-made Boards",
           "Firmware Frameworks"
         ]
       },
@@ -151,19 +152,19 @@
         "id": "stm32",
         "label": "STM32",
         "color": "#3B82F6",
-        "count": 26
+        "count": 35
       },
       {
         "id": "esp32",
         "label": "ESP32",
         "color": "#F97316",
-        "count": 127
+        "count": 136
       },
       {
         "id": "rp2040",
         "label": "RP2040 / Pi",
         "color": "#EC4899",
-        "count": 36
+        "count": 45
       },
       {
         "id": "nrf52",
@@ -175,7 +176,7 @@
         "id": "arduino",
         "label": "Arduino",
         "color": "#14B8A6",
-        "count": 19
+        "count": 22
       },
       {
         "id": "fpga",
@@ -187,13 +188,13 @@
         "id": "riscv",
         "label": "RISC-V / CH32",
         "color": "#10B981",
-        "count": 2
+        "count": 3
       },
       {
         "id": "esp8266",
         "label": "ESP8266",
         "color": "#0EA5E9",
-        "count": 15
+        "count": 17
       },
       {
         "id": "avr",
@@ -224,6 +225,18 @@
         "label": "Allwinner",
         "color": "#84CC16",
         "count": 1
+      },
+      {
+        "id": "rockchip",
+        "label": "Rockchip",
+        "color": "#0F766E",
+        "count": 4
+      },
+      {
+        "id": "cellular",
+        "label": "Cellular / 4G",
+        "color": "#7C3AED",
+        "count": 2
       }
     ],
     "use_cases": [
@@ -231,7 +244,7 @@
         "id": "comms-rf",
         "label": "Comms & RF",
         "label_zh": "通讯",
-        "count": 33
+        "count": 34
       },
       {
         "id": "music-audio",
@@ -255,7 +268,7 @@
         "id": "smart-home",
         "label": "Smart Home & IoT",
         "label_zh": "智能家居",
-        "count": 45
+        "count": 78
       },
       {
         "id": "tools-instruments",
@@ -18343,6 +18356,1813 @@
       "mcu": "esp32",
       "use_case": "software-devtools",
       "use_case_label": "Software & DevTools"
+    },
+    {
+      "id": "ready-stm32f103c8t6-blue-pill",
+      "ab_id": "AB-#00384",
+      "name": "STM32F103C8T6 Blue Pill",
+      "name_zh": "STM32F103C8T6 蓝药丸最小系统板",
+      "tagline": "The classic STM32F103C8T6 minimum system board, mass-produced in Shenzhen.",
+      "tagline_zh": "经典 STM32F103C8T6 最小系统板，华强北量产现货。",
+      "url": "https://www.1688.com/chanpin/-B5A5C6ACBBFACFB5CDB3BFAAB7A2B0E5.html#blue-pill",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "stm32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "The classic STM32F103C8T6 minimum system board, mass-produced in Shenzhen.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-stm32f103c8t6-blue-pill",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 12,
+        "channel": "taobao",
+        "price_basis": "taobao_retail",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.1688.com/chanpin/-B5A5C6ACBBFACFB5CDB3BFAAB7A2B0E5.html#blue-pill",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-stm32f103zet6-core-board",
+      "ab_id": "AB-#00385",
+      "name": "STM32F103ZET6 Core Board",
+      "name_zh": "STM32F103ZET6 核心板",
+      "tagline": "STM32F103ZET6 core board with 512KB flash and far more IO than Blue Pill.",
+      "tagline_zh": "STM32F103ZET6 核心板，512KB Flash，引脚比蓝药丸多得多。",
+      "url": "https://www.efzix.com/news/ljcxmdpjcnksskfbzmxyhjbcrmlxjcqczhhkcbznxsccdkdbnlcll.html#f103ze",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "stm32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "STM32F103ZET6 core board with 512KB flash and far more IO than Blue Pill.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-stm32f103zet6-core-board",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 45,
+        "channel": "taobao",
+        "price_basis": "taobao_range_mid",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.efzix.com/news/ljcxmdpjcnksskfbzmxyhjbcrmlxjcqczhhkcbznxsccdkdbnlcll.html#f103ze",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-stm32f407vet6-core-board",
+      "ab_id": "AB-#00386",
+      "name": "STM32F407VET6 Core Board",
+      "name_zh": "STM32F407VET6 核心板",
+      "tagline": "Cortex-M4 STM32F407VET6 minimum system board, ready to ship.",
+      "tagline_zh": "Cortex-M4 STM32F407VET6 最小系统板，现货直发。",
+      "url": "https://www.alibaba.com/showroom/stm32-development-board_72.html#f407ve",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "stm32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Cortex-M4 STM32F407VET6 minimum system board, ready to ship.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-stm32f407vet6-core-board",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 60,
+        "channel": "1688",
+        "price_basis": "alibaba_usd_converted",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.alibaba.com/showroom/stm32-development-board_72.html#f407ve",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-stm32f407zgt6-core-board",
+      "ab_id": "AB-#00387",
+      "name": "STM32F407ZGT6 Core Board",
+      "name_zh": "STM32F407ZGT6 核心板",
+      "tagline": "STM32F407ZGT6 core board for RTOS, camera and DSP work.",
+      "tagline_zh": "STM32F407ZGT6 核心板，跑 RTOS、摄像头、DSP。",
+      "url": "https://www.alibaba.com/showroom/stm32-development-board_79.html#f407zg",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "stm32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "STM32F407ZGT6 core board for RTOS, camera and DSP work.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-stm32f407zgt6-core-board",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 62,
+        "channel": "1688",
+        "price_basis": "alibaba_usd_converted",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.alibaba.com/showroom/stm32-development-board_79.html#f407zg",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-alientek-explorer-stm32f407",
+      "ab_id": "AB-#00388",
+      "name": "ALIENTEK Explorer STM32F407",
+      "name_zh": "正点原子探索者 STM32F407 开发板",
+      "tagline": "ALIENTEK Explorer F407 board with TFT, SD and full Chinese tutorials.",
+      "tagline_zh": "正点原子探索者 F407，带屏接口 SD 卡，中文教程全。",
+      "url": "https://www.jmylaed.com/13300.html#alientek",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "stm32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "ALIENTEK Explorer F407 board with TFT, SD and full Chinese tutorials.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-alientek-explorer-stm32f407",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 155,
+        "channel": "taobao/xianyu",
+        "price_basis": "taobao_range_mid",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.jmylaed.com/13300.html#alientek",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-embedfire-challenger-stm32f407",
+      "ab_id": "AB-#00389",
+      "name": "EmbedFire Challenger STM32F407",
+      "name_zh": "野火挑战者 STM32F407 开发板",
+      "tagline": "EmbedFire Challenger F407 learning board with rich peripherals.",
+      "tagline_zh": "野火挑战者 F407 学习板，外设齐全。",
+      "url": "https://www.jmylaed.com/13300.html#embedfire",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "stm32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "EmbedFire Challenger F407 learning board with rich peripherals.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-embedfire-challenger-stm32f407",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 155,
+        "channel": "taobao/xianyu",
+        "price_basis": "taobao_range_mid",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.jmylaed.com/13300.html#embedfire",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-stm32h750vb-board",
+      "ab_id": "AB-#00390",
+      "name": "STM32H750VB Board",
+      "name_zh": "STM32H750VB 开发板",
+      "tagline": "High-performance STM32H750VB board for graphics and fast control.",
+      "tagline_zh": "高性能 STM32H750VB 板，做图形和高速控制。",
+      "url": "https://www.accio.com/plp/stm32f407-discovery-board#h750",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "stm32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "High-performance STM32H750VB board for graphics and fast control.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-stm32h750vb-board",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 110,
+        "channel": "1688",
+        "price_basis": "alibaba_range_mid",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.accio.com/plp/stm32f407-discovery-board#h750",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-nucleo-f446re",
+      "ab_id": "AB-#00391",
+      "name": "Nucleo-F446RE",
+      "name_zh": "ST Nucleo-F446RE 官方板",
+      "tagline": "ST official Nucleo-F446RE with onboard ST-Link debugger.",
+      "tagline_zh": "ST 官方 Nucleo-F446RE，板载 ST-Link 调试器。",
+      "url": "https://www.alibaba.com/showroom/stm32-development-board_79.html#nucleo-f446",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "stm32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "ST official Nucleo-F446RE with onboard ST-Link debugger.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-nucleo-f446re",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 118,
+        "channel": "taobao/xianyu",
+        "price_basis": "alibaba_usd_converted",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.alibaba.com/showroom/stm32-development-board_79.html#nucleo-f446",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-nucleo-g071rb",
+      "ab_id": "AB-#00392",
+      "name": "Nucleo-G071RB",
+      "name_zh": "ST Nucleo-G071RB 官方板",
+      "tagline": "ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger.",
+      "tagline_zh": "ST Nucleo-G071RB，新一代低成本 STM32，板载调试器。",
+      "url": "https://zhuguang-zfg.github.io/BMS-Z/budget.html#nucleo-g071",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "stm32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-nucleo-g071rb",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "stm32"
+      ],
+      "mcu": "stm32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 170,
+        "channel": "taobao/xianyu",
+        "price_basis": "rs_china_tax_included",
+        "checked_at": "2026-12-26",
+        "source_url": "https://zhuguang-zfg.github.io/BMS-Z/budget.html#nucleo-g071",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-esp32-devkit-v1",
+      "ab_id": "AB-#00393",
+      "name": "ESP32 DevKit V1",
+      "name_zh": "ESP32 DevKit V1 开发板",
+      "tagline": "Classic ESP32 WiFi+Bluetooth dev board, mass-produced.",
+      "tagline_zh": "经典 ESP32 WiFi+蓝牙开发板，量产现货。",
+      "url": "https://www.schematik.io/blog/esp32-vs-esp8266#devkit",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "esp32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Classic ESP32 WiFi+Bluetooth dev board, mass-produced.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-esp32-devkit-v1",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "esp32",
+        "esp8266"
+      ],
+      "mcu": "esp32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 22,
+        "channel": "taobao",
+        "price_basis": "taobao_retail",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.schematik.io/blog/esp32-vs-esp8266#devkit",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-esp32-s3-n16r8-devkit",
+      "ab_id": "AB-#00394",
+      "name": "ESP32-S3 N16R8 DevKit",
+      "name_zh": "ESP32-S3 N16R8 开发板",
+      "tagline": "ESP32-S3 with 16MB flash + 8MB PSRAM, the AI-voice workhorse.",
+      "tagline_zh": "ESP32-S3 16MB+8MB PSRAM，AI 语音主力板。",
+      "url": "https://m.zol.com.cn/article/12768124.html#s3-n16r8",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "esp32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "ESP32-S3 with 16MB flash + 8MB PSRAM, the AI-voice workhorse.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-esp32-s3-n16r8-devkit",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 29,
+        "channel": "taobao",
+        "price_basis": "tmall_activity",
+        "checked_at": "2026-12-26",
+        "source_url": "https://m.zol.com.cn/article/12768124.html#s3-n16r8",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-esp32-c3-supermini",
+      "ab_id": "AB-#00395",
+      "name": "ESP32-C3 SuperMini",
+      "name_zh": "ESP32-C3 SuperMini 开发板",
+      "tagline": "Thumb-size ESP32-C3 WiFi/BLE board for sensor nodes.",
+      "tagline_zh": "拇指大小 ESP32-C3 WiFi/蓝牙板，做传感节点。",
+      "url": "https://www.facebook.com/groups/espvietnam/permalink/1808358777268094/#c3-supermini",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "esp32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Thumb-size ESP32-C3 WiFi/BLE board for sensor nodes.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-esp32-c3-supermini",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 10,
+        "channel": "taobao",
+        "price_basis": "taobao_order_evidence",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.facebook.com/groups/espvietnam/permalink/1808358777268094/#c3-supermini",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-esp32-c6-supermini",
+      "ab_id": "AB-#00396",
+      "name": "ESP32-C6 SuperMini",
+      "name_zh": "ESP32-C6 SuperMini 开发板",
+      "tagline": "ESP32-C6 with WiFi 6, BLE, Zigbee and Thread for Matter.",
+      "tagline_zh": "ESP32-C6，WiFi6+蓝牙+Zigbee+Thread，做 Matter。",
+      "url": "https://skills.cat/skills/momoq/open-hardware-bom/hardware-idea-decompose#c6",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "esp32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "ESP32-C6 with WiFi 6, BLE, Zigbee and Thread for Matter.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-esp32-c6-supermini",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32",
+      "use_case": "comms-rf",
+      "use_case_label": "Comms & RF",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 40,
+        "channel": "taobao",
+        "price_basis": "taobao_range_mid",
+        "checked_at": "2026-12-26",
+        "source_url": "https://skills.cat/skills/momoq/open-hardware-bom/hardware-idea-decompose#c6",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-esp8266-nodemcu",
+      "ab_id": "AB-#00397",
+      "name": "ESP8266 NodeMCU",
+      "name_zh": "ESP8266 NodeMCU 开发板",
+      "tagline": "NodeMCU ESP8266 WiFi board for simple smart-home nodes.",
+      "tagline_zh": "NodeMCU ESP8266 WiFi 板，简单智能家居节点。",
+      "url": "https://www.geekfan.net/news/1204365090.html#nodemcu",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "esp8266",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "NodeMCU ESP8266 WiFi board for simple smart-home nodes.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-esp8266-nodemcu",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "esp8266"
+      ],
+      "mcu": "esp8266",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 15,
+        "channel": "taobao",
+        "price_basis": "taobao_retail",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.geekfan.net/news/1204365090.html#nodemcu",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-lichuang-esp32-s3-practical-board",
+      "ab_id": "AB-#00398",
+      "name": "Lichuang ESP32-S3 Practical Board",
+      "name_zh": "立创实战派 ESP32-S3 开发板",
+      "tagline": "Lichuang all-in-one ESP32-S3 board with screen, mic and speaker.",
+      "tagline_zh": "立创实战派 S3 一体板，屏幕麦克风喇叭全集成。",
+      "url": "https://haowenji.com/articles/x-2133116874670129152#lichuang-s3",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "esp32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Lichuang all-in-one ESP32-S3 board with screen, mic and speaker.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-lichuang-esp32-s3-practical-board",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 148,
+        "channel": "taobao",
+        "price_basis": "taobao_retail",
+        "checked_at": "2026-12-26",
+        "source_url": "https://haowenji.com/articles/x-2133116874670129152#lichuang-s3",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-xiaozhi-ai-voice-box-ready-made",
+      "ab_id": "AB-#00399",
+      "name": "Xiaozhi AI Voice Box (ready-made)",
+      "name_zh": "小智 AI 语音成品盒",
+      "tagline": "Ready-made Xiaozhi AI voice box on ESP32-S3, flash and talk.",
+      "tagline_zh": "淘宝成品小智盒，ESP32-S3，刷固件就能聊。",
+      "url": "https://haowenji.com/articles/x-2133116874670129152#xiaozhi-box",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "esp32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Ready-made Xiaozhi AI voice box on ESP32-S3, flash and talk.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-xiaozhi-ai-voice-box-ready-made",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 80,
+        "channel": "taobao",
+        "price_basis": "taobao_range_mid",
+        "checked_at": "2026-12-26",
+        "source_url": "https://haowenji.com/articles/x-2133116874670129152#xiaozhi-box",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-m5stack-cores3",
+      "ab_id": "AB-#00400",
+      "name": "M5Stack CoreS3",
+      "name_zh": "M5Stack CoreS3 一体机",
+      "tagline": "M5Stack CoreS3 with touch screen, camera, dual mic and speaker.",
+      "tagline_zh": "M5Stack CoreS3，触摸屏摄像头双麦喇叭一体。",
+      "url": "https://haowenji.com/articles/x-2133116874670129152#cores3",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "esp32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "M5Stack CoreS3 with touch screen, camera, dual mic and speaker.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-m5stack-cores3",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 430,
+        "channel": "taobao",
+        "price_basis": "taobao_retail",
+        "checked_at": "2026-12-26",
+        "source_url": "https://haowenji.com/articles/x-2133116874670129152#cores3",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-seeed-xiao-esp32s3",
+      "ab_id": "AB-#00401",
+      "name": "Seeed XIAO ESP32S3",
+      "name_zh": "Seeed XIAO ESP32S3",
+      "tagline": "Tiny XIAO ESP32S3 board that disappears into finished products.",
+      "tagline_zh": "超小 XIAO ESP32S3，能藏进成品里。",
+      "url": "https://whyzmo.ai/#xiao-s3",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "esp32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Tiny XIAO ESP32S3 board that disappears into finished products.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-seeed-xiao-esp32s3",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 54,
+        "channel": "taobao",
+        "price_basis": "official_usd_converted",
+        "checked_at": "2026-12-26",
+        "source_url": "https://whyzmo.ai/#xiao-s3",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-seeed-xiao-esp32s3-sense",
+      "ab_id": "AB-#00402",
+      "name": "Seeed XIAO ESP32S3 Sense",
+      "name_zh": "Seeed XIAO ESP32S3 Sense 摄像头版",
+      "tagline": "XIAO ESP32S3 Sense with camera and microphone for vision AI.",
+      "tagline_zh": "XIAO ESP32S3 Sense 带摄像头麦克风，做视觉 AI。",
+      "url": "https://www.jxxy.net/ai/articles/cgnot996-esp32-ai-ecosystem-guide/#xiao-sense",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "esp32",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "XIAO ESP32S3 Sense with camera and microphone for vision AI.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-seeed-xiao-esp32s3-sense",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 100,
+        "channel": "taobao",
+        "price_basis": "taobao_retail",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.jxxy.net/ai/articles/cgnot996-esp32-ai-ecosystem-guide/#xiao-sense",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-rp2040-zero",
+      "ab_id": "AB-#00403",
+      "name": "RP2040-Zero",
+      "name_zh": "RP2040-Zero 迷你开发板",
+      "tagline": "Mini RP2040 board, dual-core, USB-C, mass-produced.",
+      "tagline_zh": "迷你 RP2040 双核板，Type-C，量产现货。",
+      "url": "https://tw.1688.com/item/-7069636FD6F7B0E5.html#rp2040-zero",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "rp2040",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Mini RP2040 board, dual-core, USB-C, mass-produced.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-rp2040-zero",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 9.5,
+        "channel": "1688",
+        "price_basis": "1688_listing",
+        "checked_at": "2026-12-26",
+        "source_url": "https://tw.1688.com/item/-7069636FD6F7B0E5.html#rp2040-zero",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-raspberry-pi-pico",
+      "ab_id": "AB-#00404",
+      "name": "Raspberry Pi Pico",
+      "name_zh": "树莓派 Pico RP2040",
+      "tagline": "Official Raspberry Pi Pico RP2040 board.",
+      "tagline_zh": "树莓派官方 Pico RP2040 板。",
+      "url": "https://blog.csdn.net/weixin_30342363/article/details/172596605#pico",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "rp2040",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Official Raspberry Pi Pico RP2040 board.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-raspberry-pi-pico",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 25,
+        "channel": "taobao",
+        "price_basis": "taobao_range_mid",
+        "checked_at": "2026-12-26",
+        "source_url": "https://blog.csdn.net/weixin_30342363/article/details/172596605#pico",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-raspberry-pi-pico-w",
+      "ab_id": "AB-#00405",
+      "name": "Raspberry Pi Pico W",
+      "name_zh": "树莓派 Pico W WiFi 版",
+      "tagline": "Pico W adds WiFi to the RP2040 dual-core board.",
+      "tagline_zh": "Pico W，RP2040 双核加 WiFi。",
+      "url": "https://blog.csdn.net/weixin_30342363/article/details/172596605#pico-w",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "rp2040",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Pico W adds WiFi to the RP2040 dual-core board.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-raspberry-pi-pico-w",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 42,
+        "channel": "taobao",
+        "price_basis": "taobao_range_mid",
+        "checked_at": "2026-12-26",
+        "source_url": "https://blog.csdn.net/weixin_30342363/article/details/172596605#pico-w",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-waveshare-rp2040-plus-16mb",
+      "ab_id": "AB-#00406",
+      "name": "Waveshare RP2040-Plus 16MB",
+      "name_zh": "微雪 RP2040-Plus 16MB",
+      "tagline": "Waveshare RP2040-Plus with 16MB flash and USB-C.",
+      "tagline_zh": "微雪 RP2040-Plus，16MB Flash，Type-C。",
+      "url": "https://shop.aerpu.com/product/rp2040-plus-16mb/",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "rp2040",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Waveshare RP2040-Plus with 16MB flash and USB-C.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-waveshare-rp2040-plus-16mb",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 40.8,
+        "channel": "taobao",
+        "price_basis": "official_store",
+        "checked_at": "2026-12-26",
+        "source_url": "https://shop.aerpu.com/product/rp2040-plus-16mb/",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-waveshare-rp2040-lcd-0-96",
+      "ab_id": "AB-#00407",
+      "name": "Waveshare RP2040-LCD-0.96",
+      "name_zh": "微雪 RP2040-LCD-0.96 彩屏板",
+      "tagline": "RP2040 board with 0.96 inch color LCD onboard.",
+      "tagline_zh": "RP2040 带 0.96 寸彩屏板。",
+      "url": "https://item.szlcsc.com/6230041.html?fromZone=s_s__%2522RP2040-LCD-0.96%2522",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "rp2040",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "RP2040 board with 0.96 inch color LCD onboard.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-waveshare-rp2040-lcd-0-96",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "rp2040"
+      ],
+      "mcu": "rp2040",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 62.75,
+        "channel": "lcsc/taobao",
+        "price_basis": "lcsc_listing",
+        "checked_at": "2026-12-26",
+        "source_url": "https://item.szlcsc.com/6230041.html?fromZone=s_s__%2522RP2040-LCD-0.96%2522",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-arduino-uno-r3-compatible",
+      "ab_id": "AB-#00408",
+      "name": "Arduino Uno R3 (compatible)",
+      "name_zh": "Arduino Uno R3 兼容板 CH340",
+      "tagline": "CH340 Arduino Uno R3 compatible board, the teaching classic.",
+      "tagline_zh": "CH340 版 Arduino Uno R3 兼容板，教学经典。",
+      "url": "https://tw.1688.com/item/-61726475696E6F20756E6F207233B0E5.html#uno",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "arduino",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "CH340 Arduino Uno R3 compatible board, the teaching classic.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-arduino-uno-r3-compatible",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "arduino"
+      ],
+      "mcu": "arduino",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 16.66,
+        "channel": "1688",
+        "price_basis": "1688_listing",
+        "checked_at": "2026-12-26",
+        "source_url": "https://tw.1688.com/item/-61726475696E6F20756E6F207233B0E5.html#uno",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-arduino-nano-v3-compatible",
+      "ab_id": "AB-#00409",
+      "name": "Arduino Nano V3 (compatible)",
+      "name_zh": "Arduino Nano V3 兼容板",
+      "tagline": "Breadboard-friendly Arduino Nano compatible board.",
+      "tagline_zh": "面包板友好的 Arduino Nano 兼容板。",
+      "url": "https://www.spider007.com/posts/embedded-boards-guide/#nano",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "arduino",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Breadboard-friendly Arduino Nano compatible board.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-arduino-nano-v3-compatible",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "arduino"
+      ],
+      "mcu": "arduino",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 15,
+        "channel": "taobao",
+        "price_basis": "taobao_range_mid",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.spider007.com/posts/embedded-boards-guide/#nano",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-arduino-mega-2560-r3-compatible",
+      "ab_id": "AB-#00410",
+      "name": "Arduino Mega 2560 R3 (compatible)",
+      "name_zh": "Arduino Mega 2560 R3 兼容板",
+      "tagline": "Mega 2560 compatible board with many more pins and memory.",
+      "tagline_zh": "Mega 2560 兼容板，引脚内存都多得多。",
+      "url": "https://tw.1688.com/item/-61726475696EFC0A9D5B9B0E5.html#mega",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "arduino",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Mega 2560 compatible board with many more pins and memory.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-arduino-mega-2560-r3-compatible",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "arduino"
+      ],
+      "mcu": "arduino",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 25,
+        "channel": "1688",
+        "price_basis": "1688_listing",
+        "checked_at": "2026-12-26",
+        "source_url": "https://tw.1688.com/item/-61726475696EFC0A9D5B9B0E5.html#mega",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-ch32v003-risc-v-board",
+      "ab_id": "AB-#00411",
+      "name": "CH32V003 RISC-V Board",
+      "name_zh": "CH32V003 RISC-V 开发板",
+      "tagline": "Ultra-cheap CH32V003 RISC-V board for replacing 8-bit MCUs.",
+      "tagline_zh": "超便宜 CH32V003 RISC-V 板，替代 8 位机。",
+      "url": "https://www.spider007.com/posts/embedded-boards-guide/#ch32v003",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "riscv",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Ultra-cheap CH32V003 RISC-V board for replacing 8-bit MCUs.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-ch32v003-risc-v-board",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "riscv"
+      ],
+      "mcu": "riscv",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 15,
+        "channel": "taobao",
+        "price_basis": "taobao_range_mid",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.spider007.com/posts/embedded-boards-guide/#ch32v003",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-luckfox-pico-rv1103",
+      "ab_id": "AB-#00412",
+      "name": "Luckfox Pico RV1103",
+      "name_zh": "Luckfox Pico RV1103 Linux 板",
+      "tagline": "Tiny Linux board with camera input and NPU for vision projects.",
+      "tagline_zh": "微型 Linux 板，带摄像头接口和 NPU，做视觉项目。",
+      "url": "https://shop.aerpu.com/product/luckfox-pico-m/",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "rockchip",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Tiny Linux board with camera input and NPU for vision projects.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-luckfox-pico-rv1103",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "rockchip",
+        "rp2040"
+      ],
+      "mcu": "rockchip",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 55,
+        "channel": "taobao",
+        "price_basis": "official_store",
+        "checked_at": "2026-12-26",
+        "source_url": "https://shop.aerpu.com/product/luckfox-pico-m/",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-luckfox-pico-mini",
+      "ab_id": "AB-#00413",
+      "name": "Luckfox Pico Mini",
+      "name_zh": "Luckfox Pico Mini Linux 板",
+      "tagline": "Cheapest Luckfox Pico Mini Linux board, RV1103.",
+      "tagline_zh": "最便宜的 Luckfox Pico Mini Linux 板，RV1103。",
+      "url": "https://www.spotpear.cn/category/LuckFox-Pico.html#pico-mini",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "rockchip",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Cheapest Luckfox Pico Mini Linux board, RV1103.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-luckfox-pico-mini",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "rockchip",
+        "rp2040"
+      ],
+      "mcu": "rockchip",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 44.9,
+        "channel": "taobao",
+        "price_basis": "store_listing",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.spotpear.cn/category/LuckFox-Pico.html#pico-mini",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-luckfox-pico-plus-ethernet",
+      "ab_id": "AB-#00414",
+      "name": "Luckfox Pico Plus (Ethernet)",
+      "name_zh": "Luckfox Pico Plus 网口版",
+      "tagline": "Luckfox Pico Plus with Ethernet port for networked vision.",
+      "tagline_zh": "Luckfox Pico Plus 带网口，做联网视觉。",
+      "url": "https://www.luckfox.com/Luckfox-Pico#plus",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "rockchip",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Luckfox Pico Plus with Ethernet port for networked vision.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-luckfox-pico-plus-ethernet",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "rockchip",
+        "rp2040"
+      ],
+      "mcu": "rockchip",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 128,
+        "channel": "taobao",
+        "price_basis": "official_usd_converted",
+        "checked_at": "2026-12-26",
+        "source_url": "https://www.luckfox.com/Luckfox-Pico#plus",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-luckfox-pico-pro-rv1106",
+      "ab_id": "AB-#00415",
+      "name": "Luckfox Pico Pro RV1106",
+      "name_zh": "Luckfox Pico Pro RV1106 Linux 板",
+      "tagline": "Luckfox Pico Pro RV1106 with 128MB memory and stronger NPU.",
+      "tagline_zh": "Luckfox Pico Pro RV1106，128MB 内存，NPU 更强。",
+      "url": "https://shop.aerpu.com/product/luckfox-pico-max-m/#pro",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "rockchip",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Luckfox Pico Pro RV1106 with 128MB memory and stronger NPU.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-luckfox-pico-pro-rv1106",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "rockchip",
+        "rp2040"
+      ],
+      "mcu": "rockchip",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 202,
+        "channel": "taobao",
+        "price_basis": "official_store",
+        "checked_at": "2026-12-26",
+        "source_url": "https://shop.aerpu.com/product/luckfox-pico-max-m/#pro",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-air780e-4g-dev-board",
+      "ab_id": "AB-#00416",
+      "name": "Air780E 4G Dev Board",
+      "name_zh": "合宙 Air780E 4G 开发板",
+      "tagline": "Luat Air780E 4G Cat.1 dev board, SIM in and online.",
+      "tagline_zh": "合宙 Air780E 4G 开发板，插卡就联网。",
+      "url": "https://docs.openluat.com/faq/2026-10-27/#air780e-dev",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "cellular",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Luat Air780E 4G Cat.1 dev board, SIM in and online.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-air780e-4g-dev-board",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "cellular"
+      ],
+      "mcu": "cellular",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 39.9,
+        "channel": "taobao",
+        "price_basis": "official_taobao",
+        "checked_at": "2026-12-26",
+        "source_url": "https://docs.openluat.com/faq/2026-10-27/#air780e-dev",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
+    },
+    {
+      "id": "ready-air780epm-4g-module",
+      "ab_id": "AB-#00417",
+      "name": "Air780EPM 4G Module",
+      "name_zh": "合宙 Air780EPM 4G 模组",
+      "tagline": "Air780EPM 4G Cat.1 module for building cellular products.",
+      "tagline_zh": "Air780EPM 4G 模组，做蜂窝联网产品。",
+      "url": "https://docs.openluat.com/faq/2026-12-12/#air780epm",
+      "source": "ready-made-cn",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Boards",
+      "tags": [
+        "cellular",
+        "ready-made",
+        "现成板子",
+        "华强北",
+        "taobao",
+        "board"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Air780EPM 4G Cat.1 module for building cellular products.",
+      "updated_at": "2026-12-26",
+      "verified_at": "2026-12-26T12:00:00.000Z",
+      "source_id": "ready-air780epm-4g-module",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "chips": [
+        "cellular"
+      ],
+      "mcu": "cellular",
+      "use_case": "smart-home",
+      "use_case_label": "Smart Home & IoT",
+      "difficulty": "Ready-made",
+      "ready_made": {
+        "procurement_cny": 16.8,
+        "channel": "taobao",
+        "price_basis": "official_list_price",
+        "checked_at": "2026-12-26",
+        "source_url": "https://docs.openluat.com/faq/2026-12-12/#air780epm",
+        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
+      }
     }
   ]
 }

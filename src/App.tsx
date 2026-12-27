@@ -872,6 +872,17 @@ export default function App() {
                 <span>{detail.subcategory}</span>
                 <span>★ {formatStars(detail.stars)}</span>
               </div>
+              {detail.ready_made && (
+                <p className="ready-made-fact">
+                  <span className="fact-label">{t("readyMade")}</span>
+                  {detail.ready_made.procurement_cny != null
+                    ? t("readyMadePrice", {
+                        cny: detail.ready_made.procurement_cny,
+                        channel: detail.ready_made.channel || "",
+                      })
+                    : t("readyMadeHint")}
+                </p>
+              )}
               <PricePoll projectId={detail.id} t={t} />
               <div className="card-actions">
                 {detail.build_review?.report?.startsWith("https://") && (

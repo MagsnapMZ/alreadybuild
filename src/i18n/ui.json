@@ -191,7 +191,10 @@
     "inquiryLicenseNc": "The original hardware / 3D files are non-commercial. This inquiry is for sourcing or build consultation, or for license-cleared collaboration — not unauthorized commercial resale.",
     "inquiryLicenseCheck": "Check the original license before any commercial use. This inquiry is for sourcing consultation, not a license grant.",
     "inquiryPrivacy": "Zero login. We store your email and requirements only to quote this request.",
-    "inquiryHoneypot": "Company website"
+    "inquiryHoneypot": "Company website",
+    "readyMade": "Ready-made board",
+    "readyMadePrice": "Procurement ≈ ¥{cny} · {channel}",
+    "readyMadeHint": "Ready-made board with procurement notes"
   },
   "zh": {
     "navIndex": "项目库",
@@ -385,7 +388,10 @@
     "inquiryLicenseNc": "原作硬件 / 3D 文件为非商用许可。本次询价用于采购或打样咨询，或已获授权的合作，而非未经授权的商业转售。",
     "inquiryLicenseCheck": "商业使用前请核对原作许可。本次询价仅用于采购咨询，不构成授权。",
     "inquiryPrivacy": "无需登录。我们仅保存邮箱和需求，用于本次报价。",
-    "inquiryHoneypot": "公司网站"
+    "inquiryHoneypot": "公司网站",
+    "readyMade": "现成开发板",
+    "readyMadePrice": "采购参考 ≈ ¥{cny} · {channel}",
+    "readyMadeHint": "现成开发板，含采购备注"
   },
   "fr": {
     "navIndex": "Index",
@@ -579,7 +585,10 @@
     "inquiryLicenseNc": "Les fichiers matériels / 3D d'origine sont non commerciaux. Cette demande sert au sourcing ou au conseil de fabrication, ou à une collaboration sous licence — pas à une revente commerciale non autorisée.",
     "inquiryLicenseCheck": "Vérifiez la licence d'origine avant tout usage commercial. Cette demande est un conseil de sourcing, pas une concession de licence.",
     "inquiryPrivacy": "Sans compte. Nous conservons e-mail et besoins uniquement pour établir ce devis.",
-    "inquiryHoneypot": "Site de l'entreprise"
+    "inquiryHoneypot": "Site de l'entreprise",
+    "readyMade": "Carte prête à l'emploi",
+    "readyMadePrice": "Approvisionnement ≈ ¥{cny} · {channel}",
+    "readyMadeHint": "Carte prête avec notes d'achat"
   },
   "ru": {
     "navIndex": "Каталог",
@@ -773,7 +782,10 @@
     "inquiryLicenseNc": "Исходные файлы железа / 3D имеют некоммерческую лицензию. Эта заявка — для снабжения или консультации по сборке либо для сотрудничества с очищенной лицензией, а не для несанкционированной коммерческой перепродажи.",
     "inquiryLicenseCheck": "Перед коммерческим использованием проверьте исходную лицензию. Эта заявка — консультация по снабжению, а не выдача лицензии.",
     "inquiryPrivacy": "Без входа. Мы храним почту и требования только для расчёта по этой заявке.",
-    "inquiryHoneypot": "Сайт компании"
+    "inquiryHoneypot": "Сайт компании",
+    "readyMade": "Готовая плата",
+    "readyMadePrice": "Закупка ≈ ¥{cny} · {channel}",
+    "readyMadeHint": "Готовая плата с заметками по закупке"
   },
   "ja": {
     "navIndex": "プロジェクト一覧",
@@ -967,7 +979,10 @@
     "inquiryLicenseNc": "元のハードウェア / 3D ファイルは非商用ライセンスです。この問い合わせは調達・製作相談、またはライセンス許諾済みの協業向けであり、無断の商用転売ではありません。",
     "inquiryLicenseCheck": "商用利用の前に元のライセンスを確認してください。この問い合わせは調達相談であり、ライセンス許諾ではありません。",
     "inquiryPrivacy": "ログイン不要。見積もりのためだけにメールと要件を保存します。",
-    "inquiryHoneypot": "会社サイト"
+    "inquiryHoneypot": "会社サイト",
+    "readyMade": "完成ボード",
+    "readyMadePrice": "調達目安 ≈ ¥{cny} · {channel}",
+    "readyMadeHint": "調達メモ付きの完成ボード"
   },
   "es": {
     "navIndex": "Índice",
@@ -1161,7 +1176,10 @@
     "inquiryLicenseNc": "Los archivos originales de hardware / 3D son no comerciales. Esta consulta es para suministro o asesoría de fabricación, o para colaboración con licencia aclarada, no para reventa comercial no autorizada.",
     "inquiryLicenseCheck": "Revisa la licencia original antes de cualquier uso comercial. Esta consulta es asesoría de suministro, no una concesión de licencia.",
     "inquiryPrivacy": "Sin cuenta. Guardamos el correo y los requisitos solo para cotizar esta solicitud.",
-    "inquiryHoneypot": "Sitio de la empresa"
+    "inquiryHoneypot": "Sitio de la empresa",
+    "readyMade": "Placa lista",
+    "readyMadePrice": "Compra ≈ ¥{cny} · {channel}",
+    "readyMadeHint": "Placa lista con notas de compra"
   },
   "de": {
     "navIndex": "Index",
@@ -1355,7 +1373,10 @@
     "inquiryLicenseNc": "Die originalen Hardware-/3D-Dateien sind nicht kommerziell. Diese Anfrage dient der Beschaffung oder Bauberatung bzw. einer lizenzrechtlich geklärten Zusammenarbeit — nicht dem unerlaubten kommerziellen Weiterverkauf.",
     "inquiryLicenseCheck": "Prüfe die Originallizenz vor jeder kommerziellen Nutzung. Diese Anfrage ist eine Beschaffungsberatung, keine Lizenzvergabe.",
     "inquiryPrivacy": "Ohne Login. Wir speichern E-Mail und Anforderungen nur für dieses Angebot.",
-    "inquiryHoneypot": "Firmenwebsite"
+    "inquiryHoneypot": "Firmenwebsite",
+    "readyMade": "Fertige Platine",
+    "readyMadePrice": "Beschaffung ≈ ¥{cny} · {channel}",
+    "readyMadeHint": "Fertige Platine mit Beschaffungsnotiz"
   },
   "ko": {
     "navIndex": "프로젝트 목록",
@@ -1549,7 +1570,10 @@
     "inquiryLicenseNc": "원본 하드웨어 / 3D 파일은 비상업 라이선스입니다. 이 문의는 조달 또는 제작 상담, 혹은 라이선스가 정리된 협업을 위한 것이며 무단 상업 재판매가 아닙니다.",
     "inquiryLicenseCheck": "상업적 이용 전에 원본 라이선스를 확인하세요. 이 문의는 조달 상담이며 라이선스 부여가 아닙니다.",
     "inquiryPrivacy": "로그인 없음. 이번 견적을 위해서만 이메일과 요구사항을 저장합니다.",
-    "inquiryHoneypot": "회사 웹사이트"
+    "inquiryHoneypot": "회사 웹사이트",
+    "readyMade": "완제품 보드",
+    "readyMadePrice": "조달 참고 ≈ ¥{cny} · {channel}",
+    "readyMadeHint": "조달 메모가 있는 완제품 보드"
   },
   "pt": {
     "navIndex": "Índice",
@@ -1743,6 +1767,9 @@
     "inquiryLicenseNc": "Os ficheiros originais de hardware / 3D são não comerciais. Esta consulta destina-se a fornecimento ou consultoria de fabrico, ou a colaboração com licença esclarecida — não a revenda comercial não autorizada.",
     "inquiryLicenseCheck": "Verifique a licença original antes de qualquer uso comercial. Esta consulta é consultoria de fornecimento, não uma concessão de licença.",
     "inquiryPrivacy": "Sem login. Guardamos o e-mail e os requisitos apenas para orçamentar este pedido.",
-    "inquiryHoneypot": "Site da empresa"
+    "inquiryHoneypot": "Site da empresa",
+    "readyMade": "Placa pronta",
+    "readyMadePrice": "Aquisição ≈ ¥{cny} · {channel}",
+    "readyMadeHint": "Placa pronta com notas de compra"
   }
 }

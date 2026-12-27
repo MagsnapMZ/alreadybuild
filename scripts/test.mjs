@@ -21,6 +21,19 @@ const seed = await readJson(join(ROOT, "data", "gaps-seed.json"));
 const projects = data.projects || [];
 
 assert(projects.length >= 60, "expected seeded projects");
+assert(projects.length === 417, `expected 417 catalog entries after live ready-made import, got ${projects.length}`);
+const readyMade = projects.filter((project) => project.source === "ready-made-cn");
+assert(readyMade.length === 34, `expected 34 ready-made boards, got ${readyMade.length}`);
+assert(
+  readyMade.every((project) => /^AB-#00(38[4-9]|39\d|40\d|41[0-7])$/.test(project.ab_id) && project.ready_made && project.domain === "Hardware"),
+  "ready-made boards must keep AB-#00384..AB-#00417, Hardware domain, and ready_made metadata",
+);
+assert(
+  ["AB-#00384", "AB-#00393", "AB-#00404", "AB-#00412", "AB-#00416"].every((abId) =>
+    readyMade.some((project) => project.ab_id === abId),
+  ),
+  "ready-made import must keep Blue Pill, ESP32 DevKit V1, Raspberry Pi Pico, Luckfox Pico, and Air780E",
+);
 assert(projects.every((project) => /^AB-#\d{5}$/.test(project.ab_id || "")), "every project needs a permanent ab_id");
 assert(new Set(projects.map((project) => project.ab_id)).size === projects.length, "project ab_id values must be unique");
 assert(
@@ -190,6 +203,7 @@ for (let i = 0; i < 25; i += 1) {
 assert(limited, "wish API should rate-limit");
 
 const index = await readJson(join(ROOT, "public", "index.json"));
+assert(index.count === 417 && index.projects.length === 417, "index.json must keep all 417 live listings");
 assert(index.projects.every((project) => project.reproducibility_status), "index.json missing reproducibility_status");
 assert(index.projects.every((project) => /^AB-#\d{5}$/.test(project.ab_id || "")), "index.json missing ab_id");
 assert(new Set(index.projects.map((project) => project.ab_id)).size === index.projects.length, "ab_id values must be unique");

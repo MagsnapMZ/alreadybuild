@@ -156,6 +156,7 @@ a { color: inherit; }
   max-width: 24ch;
 }
 .slogan { font-size: 16px; margin: 0 0 8px; color: var(--muted); }
+.ready-made-fact { margin: 0; font-size: 14px; }
 .hero-commerce {
   width: min(760px, 100%);
   margin: 0 auto 14px;

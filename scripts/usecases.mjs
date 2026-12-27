@@ -145,6 +145,14 @@ export function detectUseCase(project) {
 }
 
 export function assignUseCase(project) {
+  if (project.source === "ready-made-cn" && project.use_case) {
+    const family = USE_CASES.find((item) => item.id === project.use_case);
+    return {
+      ...project,
+      use_case: project.use_case,
+      use_case_label: project.use_case_label || family?.label || project.use_case,
+    };
+  }
   const use_case = detectUseCase(project);
   const family = USE_CASES.find((item) => item.id === use_case);
   return {
