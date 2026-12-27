@@ -161,7 +161,7 @@ Indexed entries: **383** · Generated: 2026-12-26T00:30:00.000Z
 | [HoloCubic](https://github.com/peng-zhihui/HoloCubic) | Transparent pseudo-holographic desktop mini TV by peng-zhihui, ESP32 based. | Free | active | See original source | 6916 | github |
 | [HachimoDock](https://github.com/ai-maker-lab/HachimoDock) | ESP32-P4 desktop pet display showing AI status. | Free | active | See original source | 1184 | github |
 | [Muxcard墨水屏名片](https://github.com/krauseler/muxcard) | Credit-card-size ESP32-C3 e-ink + NFC name card. | Free | active | See original source | 1025 | github |
-| [FlipTrack](https://github.com/griffotron/FlipTrack) | A clock and message board with moving pixels. FlipTrack uses one stepper motor, nine solenoids and an ESP32-S3. The prototype has a partial parts list. | Free | active | MIT / CERN-OHL-P v2 | 105 | github |
+| [FlipTrack](https://github.com/griffotron/FlipTrack) | A clock and message board with moving pixels. FlipTrack uses one stepper motor, nine solenoids and an ESP32-S3. The prototype has a partial parts list. | Free | active | MIT (firmware and CAD), CERN-OHL-P v2 (PCB) | 105 | github |
 | [赛博鱼缸 cyber-aquarium-c3](https://github.com/forthedreammia/cyber-aquarium) | Cyber aquarium: pixel fish floating in a prism cube, ESP32-C3. | Free | active | See original source | 8 | github |
 | [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) | Spatial computer with high-resolution passthrough and eye/hand input. | Paid | active | Proprietary | 0 | official |
 | [BARKLEY PC V2](https://www.threads.com/@hacksterio/post/DhGV6uQIIGJ) | Mint-tin-size ESP32-S3 handheld / GBA emulator. | Free | active | See original source | 0 | official |
@@ -358,9 +358,9 @@ Indexed entries: **383** · Generated: 2026-12-26T00:30:00.000Z
 | [dimos](https://github.com/dimensionalOS/dimos) | Dimensional is the agentic operating system for physical space. | Free | active | Apache-2.0 | 4876 | github |
 | [inav](https://github.com/iNavFlight/inav) | INAV: Navigation-enabled flight control software | Free | active | GPL-3.0 | 4339 | github |
 | [openarm](https://github.com/enactic/openarm) | A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments. | Free | active | Apache-2.0 | 3801 | github |
-| [PAROL6-Desktop-robot-arm](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) | PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions. | Free | active | CERN-OHL-S-2.0 | 3754 | github |
+| [PAROL6-Desktop-robot-arm](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) | PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions. | Free | active | CERN-OHL-S-2.0 (hardware), GPL-3.0 (firmware), separate library terms | 3754 | github |
 | [Avem](https://github.com/but0n/Avem) | 🚁 轻量级无人机飞控-[Drone]-[STM32]-[PID]-[BLDC] | Free | active | MIT | 2958 | github |
-| [MindPaw](https://github.com/ace-trump-tech/MindPaw) | 🐕 MindPaw — 基于 ESP8266 的开源桌面四足机器狗，支持语音、手势、网页遥控、豆包 AI 对话与 PAD 情感交互。可选 AI Infra 网关，适合机器人入门、嵌入式 AI、边缘 Agent 与 HRI 研究。 | Free | active | See original source | 2881 | github |
+| [MindPaw](https://github.com/ace-trump-tech/MindPaw) | 🐕 MindPaw — 基于 ESP8266 的开源桌面四足机器狗，支持语音、手势、网页遥控、豆包 AI 对话与 PAD 情感交互。可选 AI Infra 网关，适合机器人入门、嵌入式 AI、边缘 Agent 与 HRI 研究。 | Free | active | CC BY-NC 4.0 (hardware and 3D models), MIT (software), CC BY 4.0 (original docs) | 2881 | github |
 | [Low-Cost-Mocap](https://github.com/jyjblrd/Low-Cost-Mocap) | Low cost motion capture system for room scale tracking | Free | active | MIT | 2719 | github |
 | [OpenHD](https://github.com/OpenHD/OpenHD) | OpenHD | Free | active | GPL-3.0 | 2713 | github |
 | [flix](https://github.com/okalachev/flix) | Making an ESP32-based quadcopter from scratch | Free | active | See original source | 2650 | github |
@@ -510,7 +510,7 @@ Indexed entries: **383** · Generated: 2026-12-26T00:30:00.000Z
 | [opendps](https://github.com/kanflo/opendps) | Give your DPS5005 the upgrade it deserves | Free | active | MIT | 956 | github |
 | [ula](https://github.com/dotcypress/ula) | μLA: Micro Logic Analyzer for RP2040 | Free | active | Apache-2.0 | 955 | github |
 | [piantor](https://github.com/beekeeb/piantor) | The Piantor Keyboard is a beginner-friendly, easy-to-solder, 42-key or 36-key, diodeless, low profile aggressive column staggered, hotswappable and non-hotswappable, programmabl... | Free | active | GPL-3.0 | 871 | github |
-| [RS-Key](https://github.com/TheMaxMur/RS-Key) | Turn a $5 Raspberry Pi RP2350 board into an open-source hardware passkey: WebAuthn/FIDO2 logins, ssh & git signing, OpenPGP, PIV, TOTP. Rust firmware, no_std. | Free | active | AGPL-3.0 | 809 | github |
+| [RS-Key](https://github.com/TheMaxMur/RS-Key) | Turn a $5 Raspberry Pi RP2350 board into an open-source hardware passkey: WebAuthn/FIDO2 logins, ssh & git signing, OpenPGP, PIV, TOTP. Rust firmware, no_std. | Free | active | AGPL-3.0-only | 809 | github |
 | [pico-hsm](https://github.com/polhenarejos/pico-hsm) | Hardware Security Module (HSM) for Raspberry Pico and ESP32 | Free | active | AGPL-3.0 | 613 | github |
 | [stm32_soldering_iron_controller](https://github.com/deividAlfa/stm32_soldering_iron_controller) | Custom firmware for Quicko and KSGER T12 soldering stations | Free | active | GPL-3.0 | 603 | github |
 | [SPINC](https://github.com/CoretechR/SPINC) | DIY Automatic Battery Charger Using RP2040 | Free | active | GPL-3.0 | 471 | github |

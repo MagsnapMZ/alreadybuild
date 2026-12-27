@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { applyReviewedLicense } from "./source-licenses.mjs";
 import { mkdir, readFile, writeFile, copyFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -11,7 +12,7 @@ import { readJson, writeJson } from "./lib.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const data = await readJson(join(ROOT, "data", "projects.json"));
 const taxonomy = await readJson(join(ROOT, "data", "taxonomy.json"));
-const projects = assignAbIds(data.projects || []).map(gateBuild).map((project) => assignUseCase(assignChips(project)));
+const projects = assignAbIds(data.projects || []).map(applyReviewedLicense).map(gateBuild).map((project) => assignUseCase(assignChips(project)));
 data.projects = projects;
 // Plain-Chinese names and "what problem it solves" taglines, keyed by project id.
 const zhProjects = await readJson(join(ROOT, "data", "zh-projects.json"), {});

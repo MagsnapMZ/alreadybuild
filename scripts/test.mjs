@@ -1,4 +1,5 @@
 #!/usr/bin/env node
+import { applyReviewedLicense } from "./source-licenses.mjs";
 import { readFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -19,6 +20,18 @@ const data = await readJson(join(ROOT, "data", "projects.json"));
 const translations = await readJson(join(ROOT, "data", "translations.json"));
 const seed = await readJson(join(ROOT, "data", "gaps-seed.json"));
 const projects = data.projects || [];
+
+// A software-only license must not become a kit-wide permission on recrawl.
+const mindpaw = {id:"github-mindpaw",url:"https://github.com/ace-trump-tech/MindPaw",license:"MIT",commercial_ok:true};
+const reviewed = applyReviewedLicense(mindpaw);
+assert(reviewed.license.includes("CC BY-NC 4.0") && !reviewed.commercial_ok, "MindPaw hardware scope lost");
+const moved = applyReviewedLicense({...mindpaw,url:"https://example.org/new"});
+assert(!moved.commercial_ok && moved.license === "See original source", "check rights again after a source change");
+for (const project of projects) {
+  const expected = applyReviewedLicense(project);
+  assert(expected.license === project.license && expected.commercial_ok === project.commercial_ok,
+    `stale component license for ${project.id}`);
+}
 
 assert(projects.length >= 60, "expected seeded projects");
 assert(projects.every((project) => /^AB-#\d{5}$/.test(project.ab_id || "")), "every project needs a permanent ab_id");

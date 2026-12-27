@@ -11599,7 +11599,7 @@
         "ESP32-S3"
       ],
       "pricing": "Free Open-Source",
-      "license": "MIT / CERN-OHL-P v2",
+      "license": "MIT (firmware and CAD), CERN-OHL-P v2 (PCB)",
       "commercial_ok": false,
       "deliverables": [
         "code",
@@ -14801,7 +14801,7 @@
         "电池"
       ],
       "pricing": "Free Open-Source",
-      "license": "See original source",
+      "license": "CC BY-NC 4.0 (hardware and 3D models), MIT (software), CC BY 4.0 (original docs)",
       "commercial_ok": false,
       "deliverables": [
         "code",
@@ -14897,7 +14897,7 @@
         "电源"
       ],
       "pricing": "Free Open-Source",
-      "license": "CERN-OHL-S-2.0",
+      "license": "CERN-OHL-S-2.0 (hardware), GPL-3.0 (firmware), separate library terms",
       "commercial_ok": false,
       "deliverables": [
         "code",
@@ -15176,7 +15176,7 @@
         "USB-C线"
       ],
       "pricing": "Free Open-Source",
-      "license": "AGPL-3.0",
+      "license": "AGPL-3.0-only",
       "commercial_ok": false,
       "deliverables": [
         "code",

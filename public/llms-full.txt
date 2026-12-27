@@ -5569,7 +5569,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Category: Optics & Wearables / Handhelds & Badges
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
-- License: MIT / CERN-OHL-P v2
+- License: MIT (firmware and CAD), CERN-OHL-P v2 (PCB)
 - Commercial OK: check license
 - Deliverables: code, firmware, cad_3d, docs
 - Stars / score: 105
@@ -7147,7 +7147,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Category: Robotics & Drones / Robotics & Drones
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
-- License: See original source
+- License: CC BY-NC 4.0 (hardware and 3D models), MIT (software), CC BY 4.0 (original docs)
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2881
@@ -7195,7 +7195,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Category: Robotics & Drones / Robotics & Drones
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
-- License: CERN-OHL-S-2.0
+- License: CERN-OHL-S-2.0 (hardware), GPL-3.0 (firmware), separate library terms
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3754
@@ -7335,7 +7335,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Category: Developer Tools / Developer Tools
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
-- License: AGPL-3.0
+- License: AGPL-3.0-only
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 809
