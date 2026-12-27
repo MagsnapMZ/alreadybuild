@@ -155,7 +155,14 @@ a { color: inherit; }
   margin: 0 auto 8px;
   max-width: 24ch;
 }
-.slogan { font-size: 16px; margin: 0 0 14px; color: var(--muted); }
+.slogan { font-size: 16px; margin: 0 0 8px; color: var(--muted); }
+.hero-commerce {
+  width: min(760px, 100%);
+  margin: 0 auto 14px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.45;
+}
 .search { display: grid; gap: 8px; width: min(760px, 100%); margin: 0 auto; text-align: left; }
 .search span { font-family: var(--mono); font-size: 12px; color: var(--muted); }
 .search input {
@@ -296,6 +303,69 @@ a { color: inherit; }
 .claim-modal h2 { margin: 0; }
 .claim-modal p { margin: 0; }
 .claim-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.preorder, .card-actions .preorder, .detail-body .preorder {
+  background: #111827;
+  color: #fff;
+  border: 1px solid #111827;
+  border-radius: 999px;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+.inquiry-modal {
+  position: fixed; inset: 0; background: color-mix(in srgb, #0c0c0c 55%, transparent);
+  display: grid; place-items: center; padding: 20px; z-index: 24;
+}
+.inquiry-card {
+  position: relative;
+  width: min(560px, 100%);
+  background: var(--paper);
+  border-radius: 20px;
+  padding: 22px;
+  display: grid;
+  gap: 12px;
+  box-shadow: var(--shadow);
+  max-height: min(92vh, 860px);
+  overflow: auto;
+}
+.inquiry-card h2 { margin: 0; }
+.inquiry-lead, .inquiry-privacy { margin: 0; color: var(--muted); font-size: 14px; }
+.inquiry-project { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; margin: 0; }
+.inquiry-license {
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px dashed #d97706;
+  background: #fffbeb;
+  color: #92400e;
+  font-size: 13px;
+  line-height: 1.45;
+  border-radius: 10px;
+}
+.inquiry-license.nc { border-color: #b45309; background: #fff7ed; }
+.inquiry-types { border: 0; margin: 0; padding: 0; display: grid; gap: 8px; }
+.inquiry-types legend { font-family: var(--mono); font-size: 12px; margin-bottom: 4px; }
+.inquiry-card label { display: grid; gap: 6px; font-family: var(--mono); font-size: 12px; }
+.inquiry-types label {
+  display: flex; gap: 8px; align-items: center;
+  border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; cursor: pointer;
+  font-family: var(--sans); font-size: 14px;
+}
+.inquiry-types label.on { border-color: #111827; box-shadow: inset 0 0 0 1px #111827; font-weight: 600; }
+.inquiry-card input, .inquiry-card textarea {
+  border: 1px solid var(--line); background: var(--paper); padding: 10px; border-radius: 10px; font: inherit;
+}
+.inquiry-card input[type="radio"] {
+  width: auto; padding: 0; border: 0; accent-color: #111827;
+}
+.inquiry-hp { position: absolute; left: -9999px; height: 0; overflow: hidden; }
+.inquiry-error { margin: 0; color: #b91c1c; font-size: 13px; }
+.inquiry-success { margin: 0; color: #065f46; font-weight: 600; }
+.inquiry-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+.inquiry-submit {
+  background: var(--hw); color: #fff; border: 1px solid var(--hw);
+  border-radius: 999px; padding: 10px 14px; cursor: pointer; font-weight: 600;
+}
 .claim-actions button[type="submit"], .claim-cta, .feed, .card-actions .feed, .detail-body .feed {
   background: var(--hw);
   color: #fff;

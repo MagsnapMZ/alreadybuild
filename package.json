@@ -15,7 +15,7 @@
     "assign-ab-ids": "node scripts/assign-ab-ids.mjs",
     "anchor-stamps": "node scripts/anchor-stamps.mjs",
     "validate": "node scripts/validate.mjs",
-    "test": "node scripts/test.mjs",
+    "test": "node scripts/test.mjs && node scripts/test-inquiry.mjs && node scripts/test-interest.mjs",
     "seed": "npm run crawl && npm run enrich && npm run stamp-seed && npm run generate && npm run validate && npm test",
     "mcp:install": "npm --prefix mcp install",
     "mcp:build": "npm --prefix mcp run build"

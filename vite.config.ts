@@ -4,6 +4,7 @@ import { fileURLToPath } from "node:url";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import { handleGapApi } from "./functions/_lib/gap-api.js";
+import { handleInquiryApi } from "./public/_lib/inquiry-api.js";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const RUNTIME = join(ROOT, "data", "runtime", "gap-state.json");
@@ -23,12 +24,14 @@ function gapApiPlugin(): Plugin {
       const chunks: Buffer[] = [];
       for await (const chunk of req) chunks.push(Buffer.from(chunk));
       const body = Buffer.concat(chunks);
-      const request = new Request(`http://127.0.0.1${req.url}`, {
+      const host = req.headers.host || "127.0.0.1";
+      const request = new Request(`http://${host}${req.url}`, {
         method: req.method,
         headers: req.headers as HeadersInit,
         body: req.method === "GET" || req.method === "HEAD" ? undefined : body,
       });
-      const response = await handleGapApi(request, env, seed);
+      const inquiry = await handleInquiryApi(request, env);
+      const response = inquiry || (await handleGapApi(request, env, seed));
       res.statusCode = response.status;
       response.headers.forEach((value, key) => res.setHeader(key, value));
       res.end(Buffer.from(await response.arrayBuffer()));
