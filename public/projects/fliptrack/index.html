@@ -94,7 +94,7 @@ el('demo').onsubmit=e=>{
 };
 const params=new URLSearchParams(location.search);
 const pick=(key,allowed,other)=>allowed.includes(params.get(key))?params.get(key):other;
-const source=pick('utm_source',['youtube','instagram','tiktok','index'],'direct');
+const source=pick('utm_source',['youtube','instagram','tiktok','facebook','index'],'direct');
 const creative=pick('utm_content',['ft01a','ft01b'],'none');
 const endpoint='/api/interest/fliptrack';
 function notice(text){el('response').hidden=false;el('response').textContent=text}

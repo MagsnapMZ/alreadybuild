@@ -3,7 +3,7 @@ import { mkdir, readFile, writeFile, copyFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { gateBuild } from "./build-review.mjs";
-import { assignAbIds } from "./assign-ab-ids.mjs";
+import { assignAbIds, reserveAbIds } from "./assign-ab-ids.mjs";
 import { assignChips, chipCounts } from "./chips.mjs";
 import { assignUseCase, useCaseCounts } from "./usecases.mjs";
 import { readJson, writeJson } from "./lib.mjs";
@@ -352,6 +352,7 @@ function indexJson() {
 }
 
 async function main() {
+  await reserveAbIds(projects);
   await mkdir(join(ROOT, "public"), { recursive: true });
   await writeFile(join(ROOT, "README.md"), readme(), "utf8");
   await writeFile(join(ROOT, "public", "llms.txt"), llmsTxt(), "utf8");

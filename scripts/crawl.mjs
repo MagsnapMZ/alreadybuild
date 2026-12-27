@@ -8,7 +8,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { classifyText, inferDeliverables, inferTags } from "./classify.mjs";
-import { assignAbIds } from "./assign-ab-ids.mjs";
+import { assignAbIds, reserveAbIds } from "./assign-ab-ids.mjs";
 import { enrichProject } from "./enrich-lib.mjs";
 import {
   chineseSummary,
@@ -768,6 +768,7 @@ async function main() {
     daily_picks: daily,
     projects: numbered,
   };
+  await reserveAbIds(numbered);
   await writeJson(OUT_PATH, payload);
   report.finished_at = new Date().toISOString();
   report.count = numbered.length;

@@ -1,52 +1,95 @@
 #!/usr/bin/env node
+import { readFileSync } from "node:fs";
+import { rename } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { readJson, writeJson } from "./lib.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+const LEDGER = join(ROOT, "data", "ab-ids.json");
 
 export function formatAbId(seq) {
+  if (!Number.isInteger(seq) || seq < 1 || seq > 99999) throw Error("AB number out of range");
   return `AB-#${String(seq).padStart(5, "0")}`;
 }
 
-export function assignAbIds(projects) {
-  const claimed = new Map();
+function readLedger(file = LEDGER) {
+  // Published identifiers stay reserved even when a project leaves a crawl.
+  // A missing ledger must stop the writer rather than reset numbering.
+  const ids = JSON.parse(readFileSync(file, "utf8"));
+  if (!ids || typeof ids !== "object" || Array.isArray(ids) || !Object.keys(ids).length)
+    throw Error("Invalid AB ID ledger");
+  return ids;
+}
+
+function reconcile(projects, ledger) {
+  const byId = new Map();
+  const byNumber = new Map();
+  const seen = new Set();
   let max = 0;
-  for (const project of projects) {
-    const match = String(project.ab_id || "").match(/^AB-#(\d{5})$/);
-    if (!match) continue;
-    const seq = Number(match[1]);
-    if (claimed.has(project.ab_id)) continue;
-    claimed.set(project.id, project.ab_id);
-    max = Math.max(max, seq);
+  function claim(id, number) {
+    if (!id.trim() || typeof number !== "string" || !/^AB-#\d{5}$/.test(number) || number === "AB-#00000")
+      throw Error(`Invalid AB number for ${id}`);
+    if (byId.has(id) && byId.get(id) !== number) throw Error(`Renumbering ${id} is not allowed`);
+    if (byNumber.has(number) && byNumber.get(number) !== id)
+      throw Error(`${number} already belongs to ${byNumber.get(number)}`);
+    byId.set(id, number);
+    byNumber.set(number, id);
+    max = Math.max(max, Number(number.slice(4)));
   }
-
-  const pending = projects
-    .filter((project) => !claimed.has(project.id))
-    .sort((a, b) => a.id.localeCompare(b.id));
-
-  if (!claimed.size) {
-    pending.forEach((project, index) => {
-      claimed.set(project.id, formatAbId(index + 1));
-    });
-  } else {
-    for (const project of pending) {
-      max += 1;
-      claimed.set(project.id, formatAbId(max));
-    }
+  for (const [id, number] of Object.entries(ledger)) claim(id, number);
+  for (const { id, ab_id } of projects) {
+    if (typeof id !== "string" || !id.trim() || seen.has(id)) throw Error(`Missing or duplicate project id: ${id}`);
+    seen.add(id);
+    if (ab_id !== undefined && ab_id !== null && ab_id !== "") claim(id, ab_id);
   }
+  for (const id of [...seen].sort()) {
+    if (!byId.has(id)) claim(id, formatAbId(max + 1));
+  }
+  return byId;
+}
 
-  return projects.map((project) => ({
-    ...project,
-    ab_id: claimed.get(project.id),
-  }));
+export function assignAbIds(projects, ledger = readLedger()) {
+  const ids = reconcile(projects, ledger);
+  return projects.map(project => ({ ...project, ab_id: ids.get(project.id) }));
+}
+
+// Run only from a catalog writer. Never import metadata from an external index.
+export async function reserveAbIds(projects, file = LEDGER) {
+  const ledger = readLedger(file);
+  const ids = reconcile(projects, ledger);
+  if (projects.some(p => p.ab_id !== ids.get(p.id))) throw Error("Assign AB numbers before reserving them");
+  if (ids.size === Object.keys(ledger).length) return;
+  const next = Object.fromEntries([...ids].sort((a, b) => a[1].localeCompare(b[1])));
+  const temp = file + "." + process.pid + ".tmp";
+  await writeJson(temp, next);
+  await rename(temp, file);
+}
+
+// Compare a saved catalog with the ledger offline. A mismatch requires review.
+export function checkAbIds(projects, ledger = readLedger()) {
+  if (!Array.isArray(projects) || !projects.length) throw Error("Empty catalog");
+  reconcile(projects, ledger);
+  for (const { id, ab_id } of projects) {
+    if (!Object.hasOwn(ledger, id) || ledger[id] !== ab_id) throw Error(`Unregistered AB ID for ${id}`);
+  }
 }
 
 const isDirect = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
 if (isDirect) {
-  const data = await readJson(join(ROOT, "data", "projects.json"));
-  data.projects = assignAbIds(data.projects || []);
-  data.count = data.projects.length;
-  await writeJson(join(ROOT, "data", "projects.json"), data);
-  console.log(`Assigned ab_id values through ${data.projects.map((project) => project.ab_id).sort().at(-1)}`);
+  if (process.argv[2] === "--check") {
+    if (!process.argv[3]) throw Error("Provide a saved catalog JSON path");
+    const data = JSON.parse(readFileSync(process.argv[3], "utf8"));
+    checkAbIds(data.projects);
+    console.log(`Checked ${data.projects.length} project/number pairs without writing any files`);
+  } else {
+    if (process.argv[2]) throw Error("Unknown option");
+    const file = join(ROOT, "data", "projects.json");
+    const data = await readJson(file);
+    data.projects = assignAbIds(data.projects);
+    data.count = data.projects.length;
+    await reserveAbIds(data.projects);
+    await writeJson(file, data);
+    console.log(`Assigned AB numbers to ${data.count} projects`);
+  }
 }
