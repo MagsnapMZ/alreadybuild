@@ -62,10 +62,10 @@ a { color: inherit; }
 .chip-bar {
   display: flex;
   align-items: center;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   gap: 8px;
   overflow-x: auto;
-  padding: 0 0 12px;
+  padding: 0 0 8px;
   position: sticky;
   top: 68px;
   z-index: 7;
@@ -140,7 +140,7 @@ a { color: inherit; }
   flex: 0 0 auto;
 }
 
-.hero { padding: 10px 0 4px; text-align: center; }
+.hero { padding: 4px 0 8px; text-align: center; }
 .kicker, .viral-kicker {
   font-family: var(--mono);
   font-size: 12px;
@@ -149,13 +149,13 @@ a { color: inherit; }
   margin: 0 0 10px;
 }
 .hero h1 {
-  font-size: clamp(24px, 3vw, 34px);
+  font-size: clamp(22px, 2.4vw, 30px);
   line-height: 1.08;
   letter-spacing: -0.04em;
-  margin: 0 auto 8px;
-  max-width: 24ch;
+  margin: 0 auto 4px;
+  max-width: 28ch;
 }
-.slogan { font-size: 16px; margin: 0 0 8px; color: var(--muted); }
+.slogan { font-size: 15px; margin: 0 0 10px; color: var(--muted); }
 .hero-commerce {
   width: min(760px, 100%);
   margin: 0 auto 14px;
@@ -805,19 +805,15 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; color: var(--mute
 .price-label, .price-result { position: relative; }
 .price-result { color: var(--muted); font-size: 13px; white-space: nowrap; }
 
-.giveaway-banner {
-  display: flex; justify-content: space-between; gap: 12px; align-items: center;
-  margin: 0 0 12px; padding: 10px 14px; border-radius: 14px;
-  background: #111827; color: #fff;
+.hero-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 10px; text-align: left; }
+.hero-card, .partner-card, .mission-strip, .buy-price, .giveaway-page, .giveaway-card {
+  background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 10px 12px;
 }
-.giveaway-banner a { color: #fff; text-decoration: none; font-weight: 600; }
-.pillar-row, .hero-actions { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 16px 0; }
-.hero-actions { grid-template-columns: 1.15fr 1fr; }
-.pillar-row article, .hero-card, .partner-card, .mission-strip, .buy-price, .giveaway-page, .giveaway-card {
-  background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 16px;
-}
-.hero-card.giveaway-hero { border-color: #111827; box-shadow: var(--shadow); }
-.hero-card ol, .giveaway-steps { margin: 8px 0 12px 18px; }
+.hero-card { display: grid; gap: 4px; align-content: start; }
+.hero-card h2 { margin: 0; font-size: 15px; line-height: 1.25; }
+.hero-card p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.35; }
+.hero-card .buy-cta { justify-self: start; padding: 7px 12px; font-size: 13px; }
+.hero-card.giveaway-hero { border-color: #111827; }
 .buy-cta, .inquiry-submit {
   border: 0; background: #111827; color: #fff; border-radius: 999px; padding: 10px 14px; cursor: pointer; text-decoration: none; display: inline-flex;
 }
@@ -833,14 +829,31 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; color: var(--mute
 .partner-card { display: flex; gap: 12px; margin: 20px 0; }
 .partner-card img { width: 40px; height: 40px; }
 .mission-strip { margin: 20px 0; }
-.giveaway-wrap { margin: 20px 0 40px; }
+.giveaway-wrap { margin: 12px 0 32px; }
+.giveaway-page h2, .giveaway-card h2 { margin: 0 0 6px; font-size: 22px; }
+.giveaway-lead { margin: 0 0 10px; color: var(--muted); font-size: 14px; }
+.giveaway-copy { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px; }
+.pill-btn {
+  border: 1px solid #111827; background: #111827; color: #fff; border-radius: 999px;
+  padding: 7px 12px; cursor: pointer; font: inherit; font-size: 13px;
+}
+.pill-btn.ghost { background: #fff; color: #111827; }
 .giveaway-form, .order-card { display: grid; gap: 10px; }
-.giveaway-form label, .giveaway-follow label { display: grid; gap: 6px; font-family: var(--mono); font-size: 12px; }
-.giveaway-follow label { display: flex; align-items: center; gap: 8px; font-family: var(--sans); font-size: 14px; }
-.giveaway-follow { display: grid; gap: 6px; border: 1px solid var(--line); border-radius: 12px; padding: 10px; }
+.giveaway-form label { display: grid; gap: 4px; font-size: 13px; }
+.giveaway-form input[type="email"],
+.giveaway-form input[type="text"],
+.giveaway-form input:not([type="checkbox"]) {
+  width: 100%; border: 1px solid var(--line); border-radius: 12px; padding: 9px 12px; background: #fff;
+}
+.giveaway-follow {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 12px;
+  border: 1px solid var(--line); border-radius: 12px; padding: 8px 10px; margin: 0;
+}
+.giveaway-follow legend { padding: 0 4px; font-size: 12px; color: var(--muted); }
+.giveaway-follow label { display: flex; align-items: center; gap: 8px; font-size: 14px; }
+.giveaway-footnote { margin: 10px 0 0; color: var(--muted); font-size: 12px; line-height: 1.4; word-break: break-all; }
 .footer-social { display: flex; gap: 12px; flex-wrap: wrap; }
 .price-poll summary { cursor: pointer; font-weight: 700; }
 @media (max-width: 820px) {
-  .pillar-row, .hero-actions { grid-template-columns: 1fr; }
-  .giveaway-banner { flex-direction: column; align-items: stretch; }
+  .hero-actions { grid-template-columns: 1fr; }
 }

@@ -6,7 +6,6 @@ import Cover from "./cover";
 import { estimateRebuild, formatMillions, formatUsd } from "./rebuildCost";
 import { chipShortLabel } from "./chips";
 import {
-  CANONICAL_LLMS,
   copyText,
   feedPrompt,
   mcpConfig,
@@ -206,13 +205,6 @@ export default function App() {
   const [claimOpen, setClaimOpen] = useState(false);
   const [stock, setStock] = useState<StockFilter>(initial.stock === "in_stock" || initial.stock === "custom_build" ? initial.stock : "");
   const [prices, setPrices] = useState<Record<string, PublicPrice>>({});
-  const [bannerOpen, setBannerOpen] = useState(() => {
-    try {
-      return sessionStorage.getItem("ab-giveaway-banner") !== "off";
-    } catch {
-      return true;
-    }
-  });
   const { lang, setLang, t, pt } = useI18n();
 
   useEffect(() => {
@@ -477,26 +469,43 @@ export default function App() {
         </nav>
       </header>
 
-      {bannerOpen && !gapsView && (
-        <div className="giveaway-banner">
-          <a href="/giveaway" onClick={(event) => { event.preventDefault(); goGiveaway(); }}>
-            {t("giveawayBanner")}
-          </a>
-          <button
-            type="button"
-            className="ghost"
-            onClick={() => {
-              setBannerOpen(false);
-              try {
-                sessionStorage.setItem("ab-giveaway-banner", "off");
-              } catch {
-                /* ignore */
-              }
-            }}
-          >
-            {t("close")}
-          </button>
-        </div>
+      {!gapsView && !giveawayView && (
+        <section className="hero">
+          <h1>{t("heroTitle")}</h1>
+          <p className="slogan">{t("pricePledge")}</p>
+          <div className="hero-actions">
+            <article className="hero-card giveaway-hero">
+              <h2>{t("heroGiveawayTitle")}</h2>
+              <p>{t("heroGiveawayBody")}</p>
+              <button type="button" className="buy-cta" onClick={goGiveaway}>
+                {t("heroGiveawayCta")}
+              </button>
+            </article>
+            <article className="hero-card shop-hero">
+              <h2>{t("heroBuyTitle")}</h2>
+              <p>{t("heroBuyBody")}</p>
+              <button
+                type="button"
+                className="buy-cta"
+                onClick={() => {
+                  const hero = projects.find((project) => project.id === TASMOTA_ID);
+                  if (hero) setOrderProject(hero);
+                }}
+              >
+                {t("heroBuyCta")}
+              </button>
+            </article>
+          </div>
+          <label className="search">
+            <span>{t("searchLabel")}</span>
+            <input
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder={t("searchPlaceholder")}
+              autoFocus
+            />
+          </label>
+        </section>
       )}
 
       {!gapsView && !giveawayView && chipFamilies.length > 0 && (
@@ -526,93 +535,6 @@ export default function App() {
           ))}
         </div>
       )}
-
-      <section className="hero">
-        <p className="kicker">{t("heroKicker")}</p>
-        <h1>{t("heroTitle")}</h1>
-        <p className="slogan">{t("pricePledge")}</p>
-        <p className="hero-commerce">{t("heroCommerce")}</p>
-        {!gapsView && !giveawayView && (
-          <div className="pillar-row">
-            <article>
-              <strong>{t("pillar1Title")}</strong>
-              <p>{t("pillar1Body")}</p>
-            </article>
-            <article>
-              <strong>{t("pillar2Title")}</strong>
-              <p>{t("pillar2Body")}</p>
-            </article>
-            <article>
-              <strong>{t("pillar3Title")}</strong>
-              <p>{t("pillar3Body")}</p>
-            </article>
-          </div>
-        )}
-        {!gapsView && !giveawayView && (
-          <div className="hero-actions">
-            <article className="hero-card giveaway-hero">
-              <p className="kicker">{t("giveawayKicker")}</p>
-              <h2>{t("heroGiveawayTitle")}</h2>
-              <p>{t("heroGiveawayBody")}</p>
-              <ol>
-                <li>{t("giveawayStep1")}</li>
-                <li>{t("giveawayStep2")}</li>
-                <li>{t("giveawayStep3")}</li>
-              </ol>
-              <button type="button" className="buy-cta" onClick={goGiveaway}>
-                {t("heroGiveawayCta")}
-              </button>
-            </article>
-            <article className="hero-card shop-hero">
-              <p className="kicker">{t("shopKicker")}</p>
-              <h2>{t("heroBuyTitle")}</h2>
-              <p>{t("heroBuyBody")}</p>
-              <p className="buy-hero-price">{t("heroBuyPrice")}</p>
-              <p className="muted">{t("heroBuyCompare")}</p>
-              <button
-                type="button"
-                className="buy-cta"
-                onClick={() => {
-                  const hero = projects.find((project) => project.id === TASMOTA_ID);
-                  if (hero) setOrderProject(hero);
-                }}
-              >
-                {t("heroBuyCta")}
-              </button>
-              <button type="button" className="ghost" onClick={goGiveaway}>
-                {t("heroBuyWin")}
-              </button>
-            </article>
-          </div>
-        )}
-        {!gapsView && !giveawayView && (
-          <>
-            <label className="search">
-              <span>{t("searchLabel")}</span>
-              <input
-                value={query}
-                onChange={(event) => setQuery(event.target.value)}
-                placeholder={t("searchPlaceholder")}
-                autoFocus
-              />
-            </label>
-            <div className="ai-bar">
-              <div>
-                <strong>{t("aiBarTitle")}</strong>
-                <span>{t("aiBarDesc")}</span>
-              </div>
-              <div className="ai-bar-actions">
-                <button onClick={() => markCopied("llms-bar", CANONICAL_LLMS, t("copiedForAi"))}>
-                  {copied === "llms-bar" ? t("copied") : t("copyLlms")}
-                </button>
-                <button className="ghost" onClick={() => markCopied("mcp-bar", mcpConfig(), t("copiedForAi"))}>
-                  {copied === "mcp-bar" ? t("copied") : t("copyMcp")}
-                </button>
-              </div>
-            </div>
-          </>
-        )}
-      </section>
 
       {gapsView ? (
         <Gaps lang={lang} t={t} />
