@@ -213,6 +213,14 @@ const skillLower = await readFile(join(ROOT, "public", "skill.md"), "utf8").catc
 if (skillLower !== skill) errors.push("public/skill.md must match SKILL.md");
 const bindSource = await readFile(join(ROOT, "src", "fulfillment.ts"), "utf8");
 if (!bindSource.includes(bindLine)) errors.push("homepage bind prompt mismatch");
+const appSource = await readFile(join(ROOT, "src", "App.tsx"), "utf8");
+if (appSource.includes("hero-card") || appSource.includes("heroGiveawayTitle") || appSource.includes("heroBuyTitle")) {
+  errors.push("homepage still renders the removed hero promo cards");
+}
+if (!appSource.includes("pinInStockLead")) errors.push("homepage must pin in-stock shop projects first");
+if (!bindSource.includes("AB-#00052") || !bindSource.includes("AB-#00492")) {
+  errors.push("in-stock lead order missing shop AB IDs");
+}
 if (/procurement_cny|est\. net margin/i.test(JSON.stringify(commerce))) errors.push("commerce.json exposes sourcing cost");
 
 const publicSurfaces = [
