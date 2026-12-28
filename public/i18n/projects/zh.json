@@ -1946,5 +1946,25 @@
   "github-jlcjak-neurband": {
     "name": "neurband 肌电腕带",
     "tagline": "仿Meta Neural Band的开源sEMG腕带，8通道肌电加nRF52832蓝牙。芯片：nRF52832+ADS1298。难度：难。"
+  },
+  "ab-esp32-sound-mic-array": {
+    "name": "ESP32 360° 声源定位麦克风阵列",
+    "tagline": "内置 ESP32，串口输出声源角度，360° LED 方向环，可接 ESP32、STM32、Arduino。"
+  },
+  "ab-mlx90640-thermal": {
+    "name": "MLX90640 32×24 热成像摄像头模块",
+    "tagline": "I2C / USB-C 无电池红外热成像传感板，32×24 像素。"
+  },
+  "ab-xiaozhi-s3-voice-board": {
+    "name": "小智 ESP32-S3 1.28 寸 AI 语音板（USB-C）",
+    "tagline": "ESP32-S3 圆屏 AI 语音助手模块，USB-C，无电池版。"
+  },
+  "ab-candlelight-usb-can": {
+    "name": "CANdleLight USB-CAN 总线分析仪",
+    "tagline": "STM32 SocketCAN / gs_usb 开源 CAN 抓包棒。"
+  },
+  "ab-usb-logic-analyzer": {
+    "name": "8 通道 24 MHz USB 逻辑分析仪",
+    "tagline": "CY7C68013A USB 逻辑分析仪，兼容 sigrok / PulseView。"
   }
 }

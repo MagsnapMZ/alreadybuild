@@ -27,6 +27,27 @@ function shopItem(sku) {
   return (commerce.shop || []).find((item) => item.sku === sku) || null;
 }
 
+function shopItemFor(body = {}) {
+  const sku = clip(body.sku, 64);
+  const projectId = clip(body.project_id, 128);
+  return (
+    shopItem(sku) ||
+    (projectId === "github-arendst-tasmota" ? shopItem("tasmota-plug") : null) ||
+    (commerce.shop || []).find((item) => item.project_id === projectId) ||
+    null
+  );
+}
+
+function shipRegion(value, country) {
+  const region = String(value || "").toUpperCase();
+  if (PLUG_TYPES.has(region)) return region;
+  const code = String(country || "").toUpperCase();
+  if (code === "US" || code === "USA") return "US";
+  if (code === "UK" || code === "GB") return "UK";
+  if (code === "EU" || code === "DE" || code === "FR" || code === "ES" || code === "IT" || code === "NL") return "EU";
+  return "";
+}
+
 function plugRegion(plugType, country) {
   const plug = String(plugType || "").toUpperCase();
   if (PLUG_TYPES.has(plug)) return plug;
@@ -44,18 +65,23 @@ export function quoteOrder(body = {}) {
     return { ok: false, error: "invalid_quantity" };
   }
 
-  const hero = shopItem(sku) || (projectId === "github-arendst-tasmota" ? shopItem("tasmota-plug") : null);
+  const hero = shopItemFor({ ...body, sku, project_id: projectId });
   if (hero) {
-    const region = plugRegion(body.plug_type, body.ship_to?.country || body.country);
+    const needsPlug = hero.needs_plug === true || (Array.isArray(hero.plug_types) && hero.plug_types.length > 0);
+    const region = needsPlug
+      ? plugRegion(body.plug_type, body.ship_to?.country || body.country)
+      : shipRegion(body.ship_region || body.plug_type, body.ship_to?.country || body.country);
+    if (!needsPlug && !PLUG_TYPES.has(region)) return { ok: false, error: "invalid_ship_region" };
     const unit = Number(hero.price_delivered_usd?.[region]);
-    if (!Number.isFinite(unit)) return { ok: false, error: "invalid_plug_type" };
+    if (!Number.isFinite(unit)) return { ok: false, error: needsPlug ? "invalid_plug_type" : "invalid_ship_region" };
     return {
       ok: true,
       sku: hero.sku,
       project_id: hero.project_id,
       ab_id: hero.ab_id,
       quantity,
-      plug_type: region,
+      plug_type: needsPlug ? region : null,
+      ship_region: region,
       unit_usd: unit,
       amount_usd: Math.round(unit * quantity * 100) / 100,
       fulfillment: "in_stock",
@@ -200,6 +226,10 @@ export async function handleOrdersApi(request, env = {}) {
   if (quote.sku === "tasmota-plug" && !PLUG_TYPES.has(quote.plug_type)) {
     return json({ error: "invalid_plug_type" }, 400, { headers: rateHeaders });
   }
+  const shopSku = (commerce.shop || []).some((item) => item.sku === quote.sku && item.sku !== "tasmota-plug");
+  if (shopSku && !PLUG_TYPES.has(quote.ship_region)) {
+    return json({ error: "invalid_ship_region" }, 400, { headers: rateHeaders });
+  }
 
   const createdAt = new Date().toISOString();
   const orderId = await nextOrderId(env);
@@ -214,6 +244,7 @@ export async function handleOrdersApi(request, env = {}) {
     email,
     name: clip(body.name, 200),
     plug_type: quote.plug_type,
+    ship_region: quote.ship_region || quote.plug_type,
     quantity: quote.quantity,
     unit_usd: quote.unit_usd,
     amount_usd: quote.amount_usd,

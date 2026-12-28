@@ -2,5 +2,25 @@
   "alreadybuild-diy-pcb-printer": {
     "name": "Imprimante PCB de bureau DIY / doseur / refusion tout-en-un (création originale AlreadyBuild)",
     "tagline": "Création originale AlreadyBuild : prototyper des PCB sur un bureau sans Voltera V-One à 3 499,99 $. Construisez votre propre machine qui imprime les pistes à l'encre argent conductrice, dose la pâte à braser, palpe la hauteur de la carte et polymérise/refusionne sur un plateau chauffant, pour environ 1/8 du prix : ≈ 2 663 ¥ (≈ 397 $) en version de base, ≈ 3 043 ¥ (≈ 454 $) avec la buse de placement en option. Nomenclature complète incluse. Contrôleur : BTT SKR Mini E3 V3 / Octopus (STM32) + TMC2209 sous Klipper, OpenPnP pour le placement."
+  },
+  "ab-esp32-sound-mic-array": {
+    "name": "Réseau de micros ESP32 de localisation sonore 360°",
+    "tagline": "Réseau de micros ESP32 intégré, angle UART et anneau LED 360° pour ESP32, STM32 et Arduino."
+  },
+  "ab-mlx90640-thermal": {
+    "name": "Module caméra thermique MLX90640 32×24",
+    "tagline": "Carte capteur thermique infrarouge I2C / USB-C, sans batterie, matrice 32×24."
+  },
+  "ab-xiaozhi-s3-voice-board": {
+    "name": "Carte vocale IA Xiaozhi ESP32-S3 1,28\" (USB-C)",
+    "tagline": "Module assistant vocal IA ESP32-S3 à écran rond, USB-C, version sans batterie."
+  },
+  "ab-candlelight-usb-can": {
+    "name": "Analyseur de bus USB-CAN CANdleLight",
+    "tagline": "Dongle CAN open source STM32 SocketCAN / gs_usb."
+  },
+  "ab-usb-logic-analyzer": {
+    "name": "Analyseur logique USB 8 canaux 24 MHz",
+    "tagline": "Analyseur logique USB CY7C68013A compatible sigrok / PulseView."
   }
 }

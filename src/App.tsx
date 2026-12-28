@@ -17,6 +17,7 @@ import Gaps from "./Gaps";
 import Giveaway from "./Giveaway";
 import InquiryForm from "./InquiryForm";
 import OrderForm from "./OrderForm";
+import Shop from "./Shop";
 import PartnerEdc from "./PartnerEdc";
 import { fulfillmentKind, TASMOTA_ID } from "./fulfillment";
 import { isHardwareProject } from "./inquiry";
@@ -56,8 +57,15 @@ function isGiveawayPath() {
   return currentPath() === "/giveaway";
 }
 
+function shopSkuFromPath() {
+  const path = currentPath();
+  if (path === "/shop") return "";
+  const match = path.match(/^\/shop\/([a-z0-9-]+)$/);
+  return match ? match[1] : null;
+}
+
 function isShopPath() {
-  return currentPath() === "/shop/tasmota-plug";
+  return shopSkuFromPath() !== null;
 }
 
 function readParams() {
@@ -199,6 +207,7 @@ export default function App() {
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [gapsView, setGapsView] = useState(isGapsPath());
   const [giveawayView, setGiveawayView] = useState(isGiveawayPath());
+  const [shopView, setShopView] = useState(isShopPath());
   const [detail, setDetail] = useState<Project | null>(null);
   const [inquiry, setInquiry] = useState<Project | null>(null);
   const [orderProject, setOrderProject] = useState<Project | null>(null);
@@ -225,19 +234,20 @@ export default function App() {
     const onPop = () => {
       setGapsView(isGapsPath());
       setGiveawayView(isGiveawayPath());
+      setShopView(isShopPath());
     };
     window.addEventListener("popstate", onPop);
     return () => window.removeEventListener("popstate", onPop);
   }, []);
 
   useEffect(() => {
-    if (!data || !isShopPath()) return;
-    const hero = data.projects.find((project) => project.id === TASMOTA_ID);
-    if (hero) {
-      setDetail(hero);
-      setOrderProject(hero);
-    }
-  }, [data]);
+    if (!data || !shopView) return;
+    const sku = shopSkuFromPath();
+    if (!sku) return;
+    const offer = (data.offers?.shop || []).find((item) => item.sku === sku);
+    const project = data.projects.find((item) => item.ab_shop_sku === sku || item.id === offer?.project_id);
+    if (project) setOrderProject(project);
+  }, [data, shopView]);
 
   useEffect(() => {
     if (gapsView) {
@@ -264,10 +274,16 @@ export default function App() {
       window.history.replaceState(null, "", url);
       return;
     }
-    if (isShopPath()) return;
+    if (shopView) {
+      const sku = shopSkuFromPath();
+      const path = sku ? `/shop/${sku}` : "/shop";
+      const url = next ? `${path}?${next}` : path;
+      window.history.replaceState(null, "", url);
+      return;
+    }
     const url = next ? `/?${next}` : "/";
     window.history.replaceState(null, "", url);
-  }, [query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, chip, cat, tab, gapsView, giveawayView, lang, stock]);
+  }, [query, domain, category, subcategory, access, commercialOnly, oshwOnly, deliverable, chip, cat, tab, gapsView, giveawayView, shopView, lang, stock]);
 
   useEffect(() => {
     if (!gapsView) return;
@@ -400,13 +416,22 @@ export default function App() {
   function goIndex() {
     setGapsView(false);
     setGiveawayView(false);
+    setShopView(false);
     setTab("index");
   }
 
   function goGiveaway() {
     setGapsView(false);
+    setShopView(false);
     setGiveawayView(true);
     window.history.pushState(null, "", lang !== "en" ? `/giveaway?lang=${lang}` : "/giveaway");
+  }
+
+  function goShop() {
+    setGapsView(false);
+    setGiveawayView(false);
+    setShopView(true);
+    window.history.pushState(null, "", lang !== "en" ? `/shop?lang=${lang}` : "/shop");
   }
 
   function applyQuick(next: QuickFilter) {
@@ -457,19 +482,21 @@ export default function App() {
           </span>
         </a>
         <nav>
-          <button className={!gapsView && !giveawayView && tab === "index" ? "nav-on" : ""} onClick={goIndex}>
+          <button className={!gapsView && !giveawayView && !shopView && tab === "index" ? "nav-on" : ""} onClick={goIndex}>
             {t("navIndex")}
           </button>
           <button className={giveawayView ? "nav-on" : ""} onClick={goGiveaway}>
             {t("navGiveaway")}
           </button>
-          <a href="/shop/tasmota-plug">{t("navShop")}</a>
+          <button className={shopView ? "nav-on" : ""} onClick={goShop}>
+            {t("navShop")}
+          </button>
           <a href="#ask-ai">{t("navAsk")}</a>
           <LanguageSelect lang={lang} setLang={setLang} label={t("language")} />
         </nav>
       </header>
 
-      {!gapsView && !giveawayView && (
+      {!gapsView && !giveawayView && !shopView && (
         <section className="hero">
           <h1>{t("heroTitle")}</h1>
           <p className="slogan">{t("pricePledge")}</p>
@@ -508,7 +535,7 @@ export default function App() {
         </section>
       )}
 
-      {!gapsView && !giveawayView && chipFamilies.length > 0 && (
+      {!gapsView && !giveawayView && !shopView && chipFamilies.length > 0 && (
         <div className="chip-bar" role="navigation" aria-label={t("chipBarLabel")}>
           <span className="chip-bar-label">{t("chipBarLabel")}</span>
           <button className={!chip ? "chip tag-all on" : "chip tag-all"} onClick={() => setChip("")}>
@@ -540,6 +567,22 @@ export default function App() {
         <Gaps lang={lang} t={t} />
       ) : giveawayView ? (
         <Giveaway t={t} page />
+      ) : shopView ? (
+        <Shop
+          offers={(data?.offers?.shop || []) as Array<{
+            sku?: string;
+            ab_id?: string;
+            project_id?: string;
+            title?: string;
+            summary?: string;
+            price_delivered_usd?: { US?: number; UK?: number; EU?: number };
+          }>}
+          projects={projects}
+          prices={prices}
+          t={t}
+          text={(project) => pt(project)}
+          onBuy={(project) => setOrderProject(project)}
+        />
       ) : (
         <>
           {searching && data && !emptyResults && (
@@ -1081,7 +1124,7 @@ function ProjectCard({
           </span>
           <span className="badge license">{licenseBadge(project, t)}</span>
           {stock && <span className={`stock-badge ${stock}`}>{stock === "in_stock" ? t("inStock") : t("customBuild")}</span>}
-          {project.id === TASMOTA_ID && <span className="shop-badge">{t("shopBadge")}</span>}
+          {project.ab_shop_sku && <span className="shop-badge">{t("shopBadge")}</span>}
           <RebuildBadge project={project} t={t} />
         </div>
         <h3>
@@ -1122,12 +1165,12 @@ function ProjectCard({
           <span>★ {formatStars(project.stars)}</span>
         </div>
         <div className="card-actions">
-          {project.id === TASMOTA_ID && (
+          {project.ab_shop_sku && (
             <button className="buy-cta" type="button" onClick={onOpen}>
-              {t("heroBuyCta")}
+              {t("shopBuy", { price: Number(price?.price_delivered_usd?.US || price?.price_1pc_usd || 0).toFixed(2) })}
             </button>
           )}
-          {isHardwareProject(project) && project.id !== TASMOTA_ID && price?.sellable && (
+          {isHardwareProject(project) && !project.ab_shop_sku && price?.sellable && (
             <button className="preorder" type="button" onClick={onOpen}>
               {t("buyFrom", { price: Number(price.price_1pc_usd || 0).toFixed(2) })}
             </button>

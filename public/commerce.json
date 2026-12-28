@@ -5,12 +5,132 @@
       "ab_id": "AB-#00052",
       "project_id": "github-arendst-tasmota",
       "title": "Pre-flashed Tasmota power-monitoring smart plug",
+      "summary": "Pre-flashed Tasmota plug with power monitoring. US / UK / EU.",
       "license_note": "Runs Tasmota firmware (GPL-3.0). Original project: https://github.com/arendst/Tasmota",
-      "plug_types": ["US", "EU", "UK"],
-      "price_delivered_usd": { "US": 19.99, "UK": 16.99, "EU": 18.99 },
+      "plug_types": [
+        "US",
+        "EU",
+        "UK"
+      ],
+      "price_delivered_usd": {
+        "US": 19.99,
+        "UK": 16.99,
+        "EU": 18.99
+      },
       "order_url": "https://alreadybuild.com/shop/tasmota-plug",
       "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
       "compare": "Less than overseas shops selling the same pre-flashed plug",
+      "stock": "in_stock",
+      "needs_plug": true,
+      "ship_regions": [
+        "US",
+        "UK",
+        "EU"
+      ]
+    },
+    {
+      "sku": "esp32-sound-mic",
+      "ab_id": "AB-#00488",
+      "project_id": "ab-esp32-sound-mic-array",
+      "title": "ESP32 360° sound-source localization mic array",
+      "summary": "Built-in ESP32, UART angle output, 360° LED direction ring. Works with ESP32, STM32, and Arduino.",
+      "needs_plug": false,
+      "ship_regions": [
+        "US",
+        "UK",
+        "EU"
+      ],
+      "price_delivered_usd": {
+        "US": 39.99,
+        "UK": 36.99,
+        "EU": 38.99
+      },
+      "order_url": "https://alreadybuild.com/shop/esp32-sound-mic",
+      "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+      "stock": "in_stock"
+    },
+    {
+      "sku": "mlx90640-thermal",
+      "ab_id": "AB-#00489",
+      "project_id": "ab-mlx90640-thermal",
+      "title": "MLX90640 32×24 thermal imaging camera module",
+      "summary": "I2C / USB-C non-battery infrared thermal sensor board.",
+      "needs_plug": false,
+      "ship_regions": [
+        "US",
+        "UK",
+        "EU"
+      ],
+      "price_delivered_usd": {
+        "US": 39.99,
+        "UK": 36.99,
+        "EU": 38.99
+      },
+      "order_url": "https://alreadybuild.com/shop/mlx90640-thermal",
+      "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+      "stock": "in_stock"
+    },
+    {
+      "sku": "xiaozhi-s3-voice",
+      "ab_id": "AB-#00490",
+      "project_id": "ab-xiaozhi-s3-voice-board",
+      "title": "Xiaozhi ESP32-S3 1.28\" AI voice board (USB-C)",
+      "summary": "ESP32-S3 round-display AI voice assistant module, USB-C, no-battery edition.",
+      "needs_plug": false,
+      "ship_regions": [
+        "US",
+        "UK",
+        "EU"
+      ],
+      "price_delivered_usd": {
+        "US": 34.99,
+        "UK": 31.99,
+        "EU": 33.99
+      },
+      "order_url": "https://alreadybuild.com/shop/xiaozhi-s3-voice",
+      "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+      "stock": "in_stock"
+    },
+    {
+      "sku": "candlelight-usb-can",
+      "ab_id": "AB-#00491",
+      "project_id": "ab-candlelight-usb-can",
+      "title": "CANdleLight USB-CAN bus analyzer",
+      "summary": "STM32 SocketCAN / gs_usb open-source CAN sniffer dongle.",
+      "needs_plug": false,
+      "ship_regions": [
+        "US",
+        "UK",
+        "EU"
+      ],
+      "price_delivered_usd": {
+        "US": 22.99,
+        "UK": 19.99,
+        "EU": 21.99
+      },
+      "order_url": "https://alreadybuild.com/shop/candlelight-usb-can",
+      "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+      "stock": "in_stock"
+    },
+    {
+      "sku": "usb-logic-analyzer",
+      "ab_id": "AB-#00492",
+      "project_id": "ab-usb-logic-analyzer",
+      "title": "8-channel 24 MHz USB logic analyzer",
+      "summary": "CY7C68013A, sigrok / PulseView compatible USB logic analyzer.",
+      "needs_plug": false,
+      "ship_regions": [
+        "US",
+        "UK",
+        "EU"
+      ],
+      "price_delivered_usd": {
+        "US": 21.99,
+        "UK": 18.99,
+        "EU": 20.99
+      },
+      "order_url": "https://alreadybuild.com/shop/usb-logic-analyzer",
+      "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
       "stock": "in_stock"
     }
   ],
@@ -27,9 +147,19 @@
     "entry_code": "AB-SKILL-R1",
     "entry_url": "https://alreadybuild.com/giveaway",
     "api": "https://alreadybuild.com/api/giveaway",
-    "bonus_entries": ["Follow AlreadyBuild on YouTube", "Follow on Facebook", "Follow on TikTok", "Follow on X"],
+    "bonus_entries": [
+      "Follow AlreadyBuild on YouTube",
+      "Follow on Facebook",
+      "Follow on TikTok",
+      "Follow on X"
+    ],
     "odds": "The more you contribute to AlreadyBuild, the higher your odds of winning.",
-    "tickets": { "base": 1, "follow": 1, "contribution": 3, "max": 8 },
+    "tickets": {
+      "base": 1,
+      "follow": 1,
+      "contribution": 3,
+      "max": 8
+    },
     "opens_at": "2026-12-28T00:00:00.000Z",
     "ends_at": "2027-01-11T00:00:00.000Z"
   },

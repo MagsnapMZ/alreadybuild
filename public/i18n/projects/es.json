@@ -2,5 +2,25 @@
   "alreadybuild-diy-pcb-printer": {
     "name": "Impresora de PCB de escritorio DIY / dispensador / refusión todo en uno (original de AlreadyBuild)",
     "tagline": "Original de AlreadyBuild: prototipa PCB en el escritorio sin una Voltera V-One de 3.499,99 $. Construye tu propia máquina que imprime pistas con tinta de plata conductora, dispensa pasta de soldadura, sondea la altura de la placa y cura/refusiona en una cama caliente, por aproximadamente 1/8 del coste: ≈ ¥2.663 (≈ $397) en la versión básica, ≈ ¥3.043 (≈ $454) con la boquilla de pick-and-place opcional. Incluye la lista de materiales completa para comprar. Controlador: BTT SKR Mini E3 V3 / Octopus (STM32) + TMC2209 con Klipper, OpenPnP para pick-and-place."
+  },
+  "ab-esp32-sound-mic-array": {
+    "name": "Matriz de micrófonos ESP32 de localización sonora 360°",
+    "tagline": "ESP32 integrado, ángulo por UART y anillo LED de 360° para ESP32, STM32 y Arduino."
+  },
+  "ab-mlx90640-thermal": {
+    "name": "Módulo de cámara térmica MLX90640 32×24",
+    "tagline": "Placa de sensor térmico infrarrojo I2C / USB-C, sin batería, matriz 32×24."
+  },
+  "ab-xiaozhi-s3-voice-board": {
+    "name": "Placa de voz IA Xiaozhi ESP32-S3 1,28\" (USB-C)",
+    "tagline": "Módulo asistente de voz IA ESP32-S3 con pantalla redonda, USB-C, sin batería."
+  },
+  "ab-candlelight-usb-can": {
+    "name": "Analizador de bus USB-CAN CANdleLight",
+    "tagline": "Dongle CAN de código abierto STM32 SocketCAN / gs_usb."
+  },
+  "ab-usb-logic-analyzer": {
+    "name": "Analizador lógico USB de 8 canales y 24 MHz",
+    "tagline": "Analizador lógico USB CY7C68013A compatible con sigrok / PulseView."
   }
 }

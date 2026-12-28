@@ -174,6 +174,29 @@ if (!llms.includes("AB-SKILL-R1") || !llms.includes("$19.99") || !llms.includes(
 }
 if (!skill.includes("AB-SKILL-R1") || !skill.includes("get_offers")) errors.push("SKILL.md missing giveaway or get_offers");
 if ((commerce.shop || [])[0]?.price_delivered_usd?.US !== 19.99) errors.push("commerce.json US price must be 19.99");
+if ((commerce.shop || []).length !== 6) errors.push(`commerce.json must list 6 shop SKUs, got ${(commerce.shop || []).length}`);
+const expectedShop = {
+  "tasmota-plug": { US: 19.99, UK: 16.99, EU: 18.99 },
+  "esp32-sound-mic": { US: 39.99, UK: 36.99, EU: 38.99 },
+  "mlx90640-thermal": { US: 39.99, UK: 36.99, EU: 38.99 },
+  "xiaozhi-s3-voice": { US: 34.99, UK: 31.99, EU: 33.99 },
+  "candlelight-usb-can": { US: 22.99, UK: 19.99, EU: 21.99 },
+  "usb-logic-analyzer": { US: 21.99, UK: 18.99, EU: 20.99 },
+};
+for (const [sku, prices] of Object.entries(expectedShop)) {
+  const item = (commerce.shop || []).find((row) => row.sku === sku);
+  if (!item) errors.push(`commerce.json missing ${sku}`);
+  else if (item.price_delivered_usd?.US !== prices.US || item.price_delivered_usd?.UK !== prices.UK || item.price_delivered_usd?.EU !== prices.EU) {
+    errors.push(`${sku} delivered prices mismatch`);
+  }
+  const project = (data.projects || []).find((row) => row.id === item?.project_id);
+  if (item && (!project || project.ab_id !== item.ab_id || project.ab_shop_sku !== sku)) {
+    errors.push(`${sku} catalog link missing`);
+  }
+}
+if (!llms.includes("$39.99") || !llms.includes("https://alreadybuild.com/shop")) errors.push("llms.txt missing shop SKUs");
+if (!skill.includes("esp32-sound-mic") || !skill.includes("$21.99")) errors.push("SKILL.md missing shop SKUs");
+if (/procurement_cny|est\. net margin/i.test(JSON.stringify(commerce))) errors.push("commerce.json exposes sourcing cost");
 
 const publicSurfaces = [
   ["llms.txt", llms],

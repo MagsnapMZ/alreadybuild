@@ -2,5 +2,25 @@
   "alreadybuild-diy-pcb-printer": {
     "name": "DIY デスクトップ PCB プリント／ディスペンス／リフロー一体機（AlreadyBuild オリジナル）",
     "tagline": "AlreadyBuild オリジナル：$3,499.99 の Voltera V-One を買わずに卓上で PCB を試作。導電性銀インクで回路を印刷し、はんだペーストを塗布し、プローブで基板高さを測定し、加熱ベッドで硬化・リフローするマシンを自分で組み立てられます。コストは約 1/8：基本構成で約 ¥2,663（約 $397）、オプションの部品実装ノズル付きで約 ¥3,043（約 $454）。購入できる完全な BOM チェックリスト付き。コントローラー：BTT SKR Mini E3 V3 / Octopus（STM32）+ TMC2209、Klipper で動作、実装は OpenPnP。"
+  },
+  "ab-esp32-sound-mic-array": {
+    "name": "ESP32 360°音源定位マイクアレイ",
+    "tagline": "ESP32内蔵、UARTで角度出力、360° LED方向リング。ESP32 / STM32 / Arduinoに対応。"
+  },
+  "ab-mlx90640-thermal": {
+    "name": "MLX90640 32×24 サーマルカメラモジュール",
+    "tagline": "I2C / USB-C、バッテリーなしの赤外線サーマルセンサー基板。"
+  },
+  "ab-xiaozhi-s3-voice-board": {
+    "name": "Xiaozhi ESP32-S3 1.28インチ AI音声ボード（USB-C）",
+    "tagline": "ESP32-S3丸型ディスプレイのAI音声アシスタントモジュール。USB-C、バッテリーなし。"
+  },
+  "ab-candlelight-usb-can": {
+    "name": "CANdleLight USB-CANバスアナライザ",
+    "tagline": "STM32 SocketCAN / gs_usb のオープンソースCANスニファ。"
+  },
+  "ab-usb-logic-analyzer": {
+    "name": "8チャンネル 24 MHz USBロジックアナライザ",
+    "tagline": "CY7C68013A、sigrok / PulseView対応のUSBロジックアナライザ。"
   }
 }

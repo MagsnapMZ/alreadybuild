@@ -279,7 +279,12 @@
     "giveawayOdds": "The more you contribute to AlreadyBuild, the higher your odds of winning.",
     "giveawayContribute": "Contribution link (+3)",
     "giveawayContributePlaceholder": "Project URL, Gap Board link, or community share/post",
-    "giveawayContributeHint": "One contribution counts once. Tickets: 1 base + 1 per follow + 3 for a contribution, max 8."
+    "giveawayContributeHint": "One contribution counts once. Tickets: 1 base + 1 per follow + 3 for a contribution, max 8.",
+    "shopPageTitle": "Shop",
+    "shopPageLead": "In-stock hardware, delivered price.",
+    "shopBuy": "Buy · {price}",
+    "orderShipRegion": "Shipping region",
+    "orderShopTitle": "Place an order"
   },
   "zh": {
     "navIndex": "项目库",
@@ -561,7 +566,12 @@
     "giveawayOdds": "给网站贡献越多，中奖概率越大。",
     "giveawayContribute": "贡献链接（+3）",
     "giveawayContributePlaceholder": "项目链接、缺口榜链接或社区分享/帖子",
-    "giveawayContributeHint": "贡献只计一次。票数：基础 1 张，每关注 1 个平台 +1，贡献 +3，最多 8 张。"
+    "giveawayContributeHint": "贡献只计一次。票数：基础 1 张，每关注 1 个平台 +1，贡献 +3，最多 8 张。",
+    "shopPageTitle": "商店",
+    "shopPageLead": "现货硬件，到手价。",
+    "shopBuy": "购买 · {price}",
+    "orderShipRegion": "配送地区",
+    "orderShopTitle": "下单"
   },
   "fr": {
     "navIndex": "Index",
@@ -843,7 +853,12 @@
     "giveawayOdds": "Plus vous contribuez à AlreadyBuild, plus vos chances de gagner augmentent.",
     "giveawayContribute": "Lien de contribution (+3)",
     "giveawayContributePlaceholder": "URL de projet, lien Gap Board ou partage communautaire",
-    "giveawayContributeHint": "Une contribution compte une seule fois. Tickets : 1 de base + 1 par suivi + 3 pour une contribution, maximum 8."
+    "giveawayContributeHint": "Une contribution compte une seule fois. Tickets : 1 de base + 1 par suivi + 3 pour une contribution, maximum 8.",
+    "shopPageTitle": "Boutique",
+    "shopPageLead": "Matériel en stock, prix livré.",
+    "shopBuy": "Acheter · {price}",
+    "orderShipRegion": "Zone de livraison",
+    "orderShopTitle": "Passer commande"
   },
   "ru": {
     "navIndex": "Каталог",
@@ -1125,7 +1140,12 @@
     "giveawayOdds": "Чем больше вы вкладываете в AlreadyBuild, тем выше шанс выиграть.",
     "giveawayContribute": "Ссылка на вклад (+3)",
     "giveawayContributePlaceholder": "Ссылка на проект, Gap Board или пост в сообществе",
-    "giveawayContributeHint": "Вклад засчитывается один раз. Билеты: 1 базовый + 1 за каждую подписку + 3 за вклад, максимум 8."
+    "giveawayContributeHint": "Вклад засчитывается один раз. Билеты: 1 базовый + 1 за каждую подписку + 3 за вклад, максимум 8.",
+    "shopPageTitle": "Магазин",
+    "shopPageLead": "Товар в наличии, цена с доставкой.",
+    "shopBuy": "Купить · {price}",
+    "orderShipRegion": "Регион доставки",
+    "orderShopTitle": "Оформить заказ"
   },
   "ja": {
     "navIndex": "プロジェクト一覧",
@@ -1407,7 +1427,12 @@
     "giveawayOdds": "AlreadyBuildへの貢献が多いほど、当選確率が上がります。",
     "giveawayContribute": "貢献リンク（+3）",
     "giveawayContributePlaceholder": "プロジェクトURL、Gap Board、またはコミュニティ投稿",
-    "giveawayContributeHint": "貢献は1回だけ加算。チケット：基本1 + フォローごとに+1 + 貢献+3、最大8。"
+    "giveawayContributeHint": "貢献は1回だけ加算。チケット：基本1 + フォローごとに+1 + 貢献+3、最大8。",
+    "shopPageTitle": "ショップ",
+    "shopPageLead": "在庫ありのハードウェア、着荷価格。",
+    "shopBuy": "購入 · {price}",
+    "orderShipRegion": "配送地域",
+    "orderShopTitle": "注文する"
   },
   "es": {
     "navIndex": "Índice",
@@ -1689,7 +1714,12 @@
     "giveawayOdds": "Cuanto más contribuyas a AlreadyBuild, mayores serán tus probabilidades de ganar.",
     "giveawayContribute": "Enlace de aporte (+3)",
     "giveawayContributePlaceholder": "URL del proyecto, enlace del Gap Board o publicación comunitaria",
-    "giveawayContributeHint": "Una contribución cuenta una sola vez. Boletos: 1 base + 1 por cada seguimiento + 3 por contribución, máximo 8."
+    "giveawayContributeHint": "Una contribución cuenta una sola vez. Boletos: 1 base + 1 por cada seguimiento + 3 por contribución, máximo 8.",
+    "shopPageTitle": "Tienda",
+    "shopPageLead": "Hardware en stock, precio entregado.",
+    "shopBuy": "Comprar · {price}",
+    "orderShipRegion": "Región de envío",
+    "orderShopTitle": "Hacer un pedido"
   },
   "de": {
     "navIndex": "Index",
@@ -1971,7 +2001,12 @@
     "giveawayOdds": "Je mehr du zu AlreadyBuild beiträgst, desto höher sind deine Gewinnchancen.",
     "giveawayContribute": "Beitragslink (+3)",
     "giveawayContributePlaceholder": "Projekt-URL, Gap-Board-Link oder Community-Post",
-    "giveawayContributeHint": "Ein Beitrag zählt einmal. Lose: 1 Basis + 1 pro Follow + 3 für einen Beitrag, maximal 8."
+    "giveawayContributeHint": "Ein Beitrag zählt einmal. Lose: 1 Basis + 1 pro Follow + 3 für einen Beitrag, maximal 8.",
+    "shopPageTitle": "Shop",
+    "shopPageLead": "Hardware auf Lager, Lieferpreis.",
+    "shopBuy": "Kaufen · {price}",
+    "orderShipRegion": "Lieferregion",
+    "orderShopTitle": "Bestellen"
   },
   "ko": {
     "navIndex": "프로젝트 목록",
@@ -2253,7 +2288,12 @@
     "giveawayOdds": "AlreadyBuild에 더 많이 기여할수록 당첨 확률이 높아집니다.",
     "giveawayContribute": "기여 링크 (+3)",
     "giveawayContributePlaceholder": "프로젝트 URL, Gap Board 링크 또는 커뮤니티 게시물",
-    "giveawayContributeHint": "기여는 한 번만 반영됩니다. 티켓: 기본 1 + 팔로우당 1 + 기여 3, 최대 8."
+    "giveawayContributeHint": "기여는 한 번만 반영됩니다. 티켓: 기본 1 + 팔로우당 1 + 기여 3, 최대 8.",
+    "shopPageTitle": "상점",
+    "shopPageLead": "재고 하드웨어, 배송 포함 가격.",
+    "shopBuy": "구매 · {price}",
+    "orderShipRegion": "배송 지역",
+    "orderShopTitle": "주문하기"
   },
   "pt": {
     "navIndex": "Índice",
@@ -2535,6 +2575,11 @@
     "giveawayOdds": "Quanto mais você contribuir para o AlreadyBuild, maiores são suas chances de ganhar.",
     "giveawayContribute": "Link de contribuição (+3)",
     "giveawayContributePlaceholder": "URL do projeto, link do Gap Board ou post da comunidade",
-    "giveawayContributeHint": "Uma contribuição conta uma vez. Bilhetes: 1 base + 1 por follow + 3 por contribuição, máximo 8."
+    "giveawayContributeHint": "Uma contribuição conta uma vez. Bilhetes: 1 base + 1 por follow + 3 por contribuição, máximo 8.",
+    "shopPageTitle": "Loja",
+    "shopPageLead": "Hardware em estoque, preço entregue.",
+    "shopBuy": "Comprar · {price}",
+    "orderShipRegion": "Região de envio",
+    "orderShopTitle": "Fazer pedido"
   }
 }

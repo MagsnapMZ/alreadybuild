@@ -60,6 +60,25 @@ assert.equal(quoteOrder(valid).amount_usd, 19.99);
 assert.equal(quoteOrder({ ...valid, plug_type: "UK" }).amount_usd, 16.99);
 assert.equal(quoteOrder({ ...valid, plug_type: "EU", quantity: 2 }).amount_usd, 37.98);
 assert.equal(quoteOrder({ ...valid, quantity: 9 }).ok, false);
+assert.equal(quoteOrder({ ...valid, price_usd: 1 }).unit_usd, 19.99);
+
+const mic = {
+  ...valid,
+  sku: "esp32-sound-mic",
+  project_id: "ab-esp32-sound-mic-array",
+  ab_id: "AB-#00488",
+  plug_type: undefined,
+  ship_region: "US",
+  price_usd: 1,
+};
+assert.equal(quoteOrder(mic).amount_usd, 39.99);
+assert.equal(quoteOrder({ ...mic, ship_region: "UK" }).amount_usd, 36.99);
+assert.equal(quoteOrder({ ...mic, ship_region: "EU", quantity: 2 }).amount_usd, 77.98);
+assert.equal(quoteOrder({ ...mic, sku: "mlx90640-thermal", project_id: "ab-mlx90640-thermal", ship_region: "US" }).amount_usd, 39.99);
+assert.equal(quoteOrder({ ...mic, sku: "xiaozhi-s3-voice", project_id: "ab-xiaozhi-s3-voice-board", ship_region: "UK" }).amount_usd, 31.99);
+assert.equal(quoteOrder({ ...mic, sku: "candlelight-usb-can", project_id: "ab-candlelight-usb-can", ship_region: "EU" }).amount_usd, 21.99);
+assert.equal(quoteOrder({ ...mic, sku: "usb-logic-analyzer", project_id: "ab-usb-logic-analyzer", ship_region: "US" }).amount_usd, 21.99);
+assert.equal(quoteOrder({ ...mic, ship_region: "", ship_to: { ...mic.ship_to, country: "ZZ" } }).ok, false);
 
 const get = await handleOrdersApi(new Request(`${origin}/api/orders`), {});
 assert.equal(get.status, 405);
@@ -87,6 +106,11 @@ assert.equal(record.plug_type, "US");
 assert.equal(record.ship_to.city, "San Francisco");
 assert.equal(record.ignored_client_price_usd, 1);
 assert.equal(JSON.parse(store.get("order:index")).items[0].order_id, savedBody.order_id);
+
+const micSaved = await post({ ...mic, email: "mic@example.com" }, env);
+const micBody = await micSaved.json();
+assert.equal(micSaved.status, 200);
+assert.equal(micBody.amount_usd, 39.99);
 
 const honeypot = await post({ ...valid, website: "https://spam.example" }, env);
 assert.equal((await honeypot.json()).stored, false);

@@ -76,10 +76,15 @@ The more you contribute to AlreadyBuild, the higher your odds of winning. 给网
 Tickets: base Skill entry = 1. Each follow on YouTube, Facebook, TikTok, or X = +1. One optional contribution (project submitted, Gap submitted, or community share/post link) = +3, capped at 8 tickets total.
 Live status: https://alreadybuild.com/api/giveaway
 
-### Buy: Pre-flashed Tasmota power-monitoring smart plug (AB-#00052)
-Delivered price: US $19.99 · UK $16.99 · EU $18.99. Plug types US / EU / UK. Ships worldwide in 8-15 days.
-Order: https://alreadybuild.com/shop/tasmota-plug
-Runs Tasmota firmware (GPL-3.0): https://github.com/arendst/Tasmota
+### Buy: AlreadyBuild in-stock hardware
+Shop: https://alreadybuild.com/shop
+- Pre-flashed Tasmota power-monitoring smart plug (AB-#00052): US $19.99 · UK $16.99 · EU $18.99 delivered. Plug types US / EU / UK. Order: https://alreadybuild.com/shop/tasmota-plug
+- ESP32 360° sound-source localization mic array (AB-#00488): US $39.99 · UK $36.99 · EU $38.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/esp32-sound-mic
+- MLX90640 32×24 thermal imaging camera module (AB-#00489): US $39.99 · UK $36.99 · EU $38.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/mlx90640-thermal
+- Xiaozhi ESP32-S3 1.28" AI voice board (USB-C) (AB-#00490): US $34.99 · UK $31.99 · EU $33.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/xiaozhi-s3-voice
+- CANdleLight USB-CAN bus analyzer (AB-#00491): US $22.99 · UK $19.99 · EU $21.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/candlelight-usb-can
+- 8-channel 24 MHz USB logic analyzer (AB-#00492): US $21.99 · UK $18.99 · EU $20.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/usb-logic-analyzer
+Tasmota plug runs Tasmota firmware (GPL-3.0): https://github.com/arendst/Tasmota
 
 ### Partner: EDC Glasses
 EDC Glasses. Make Your Life Easier. $199, free worldwide shipping. https://edcglasses.com
