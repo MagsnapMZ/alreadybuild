@@ -284,7 +284,9 @@
     "shopPageLead": "In-stock hardware, delivered price.",
     "shopBuy": "Buy · {price}",
     "orderShipRegion": "Shipping region",
-    "orderShopTitle": "Place an order"
+    "orderShopTitle": "Place an order",
+    "bindLabel": "Copy & send to your AI to bind AlreadyBuild (+ enter the free hardware giveaway)",
+    "bindCopied": "Copied!"
   },
   "zh": {
     "navIndex": "项目库",
@@ -571,7 +573,9 @@
     "shopPageLead": "现货硬件，到手价。",
     "shopBuy": "购买 · {price}",
     "orderShipRegion": "配送地区",
-    "orderShopTitle": "下单"
+    "orderShopTitle": "下单",
+    "bindLabel": "复制这段给你的 AI，立刻绑定 AlreadyBuild（同步参加免费硬件抽奖）",
+    "bindCopied": "已复制！"
   },
   "fr": {
     "navIndex": "Index",
@@ -858,7 +862,9 @@
     "shopPageLead": "Matériel en stock, prix livré.",
     "shopBuy": "Acheter · {price}",
     "orderShipRegion": "Zone de livraison",
-    "orderShopTitle": "Passer commande"
+    "orderShopTitle": "Passer commande",
+    "bindLabel": "Copiez et envoyez à votre IA pour lier AlreadyBuild (+ tirage matériel gratuit)",
+    "bindCopied": "Copié !"
   },
   "ru": {
     "navIndex": "Каталог",
@@ -1145,7 +1151,9 @@
     "shopPageLead": "Товар в наличии, цена с доставкой.",
     "shopBuy": "Купить · {price}",
     "orderShipRegion": "Регион доставки",
-    "orderShopTitle": "Оформить заказ"
+    "orderShopTitle": "Оформить заказ",
+    "bindLabel": "Скопируйте и отправьте ИИ, чтобы привязать AlreadyBuild (+ бесплатный розыгрыш)",
+    "bindCopied": "Скопировано!"
   },
   "ja": {
     "navIndex": "プロジェクト一覧",
@@ -1432,7 +1440,9 @@
     "shopPageLead": "在庫ありのハードウェア、着荷価格。",
     "shopBuy": "購入 · {price}",
     "orderShipRegion": "配送地域",
-    "orderShopTitle": "注文する"
+    "orderShopTitle": "注文する",
+    "bindLabel": "コピーしてAIに送り、AlreadyBuildを連携（無料ハードウェア抽選にも参加）",
+    "bindCopied": "コピーしました！"
   },
   "es": {
     "navIndex": "Índice",
@@ -1719,7 +1729,9 @@
     "shopPageLead": "Hardware en stock, precio entregado.",
     "shopBuy": "Comprar · {price}",
     "orderShipRegion": "Región de envío",
-    "orderShopTitle": "Hacer un pedido"
+    "orderShopTitle": "Hacer un pedido",
+    "bindLabel": "Copia y envía a tu IA para vincular AlreadyBuild (+ sorteo de hardware gratis)",
+    "bindCopied": "¡Copiado!"
   },
   "de": {
     "navIndex": "Index",
@@ -2006,7 +2018,9 @@
     "shopPageLead": "Hardware auf Lager, Lieferpreis.",
     "shopBuy": "Kaufen · {price}",
     "orderShipRegion": "Lieferregion",
-    "orderShopTitle": "Bestellen"
+    "orderShopTitle": "Bestellen",
+    "bindLabel": "Kopieren und an Ihre KI senden, um AlreadyBuild zu binden (+ Gratis-Verlosung)",
+    "bindCopied": "Kopiert!"
   },
   "ko": {
     "navIndex": "프로젝트 목록",
@@ -2293,7 +2307,9 @@
     "shopPageLead": "재고 하드웨어, 배송 포함 가격.",
     "shopBuy": "구매 · {price}",
     "orderShipRegion": "배송 지역",
-    "orderShopTitle": "주문하기"
+    "orderShopTitle": "주문하기",
+    "bindLabel": "복사해 AI에 보내 AlreadyBuild를 연결하세요(+무료 하드웨어 추첨)",
+    "bindCopied": "복사됨!"
   },
   "pt": {
     "navIndex": "Índice",
@@ -2580,6 +2596,8 @@
     "shopPageLead": "Hardware em estoque, preço entregue.",
     "shopBuy": "Comprar · {price}",
     "orderShipRegion": "Região de envio",
-    "orderShopTitle": "Fazer pedido"
+    "orderShopTitle": "Fazer pedido",
+    "bindLabel": "Copie e envie à sua IA para vincular o AlreadyBuild (+ sorteio de hardware grátis)",
+    "bindCopied": "Copiado!"
   }
 }

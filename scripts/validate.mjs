@@ -135,7 +135,7 @@ if (!(gaps.wishes || []).every((wish) => wish.stamp_id && wish.sha256)) {
 }
 const ui = await readJson(join(ROOT, "src", "i18n", "ui.json"));
 const langs = ["en", "zh", "fr", "ru", "ja", "es", "de", "ko", "pt"];
-const requiredUi = ["inStock", "customBuild", "navGiveaway", "heroBuyCta", "giveawayTitle", "orderTitle", "partnerPrice"];
+const requiredUi = ["inStock", "customBuild", "navGiveaway", "heroBuyCta", "giveawayTitle", "orderTitle", "partnerPrice", "bindLabel", "bindCopied"];
 for (const lang of langs) {
   if (!ui[lang]) errors.push(`ui.json missing language ${lang}`);
   for (const key of requiredUi) {
@@ -149,6 +149,12 @@ for (const lang of langs) {
   if (!ui[lang]?.pricePledge) errors.push(`${lang} missing pricePledge`);
   if (!ui[lang]?.giveawayOdds) errors.push(`${lang} missing giveawayOdds`);
   if (!ui[lang]?.giveawayContribute) errors.push(`${lang} missing giveawayContribute`);
+}
+if (ui.en?.bindLabel !== "Copy & send to your AI to bind AlreadyBuild (+ enter the free hardware giveaway)") {
+  errors.push("EN bind label mismatch");
+}
+if (ui.zh?.bindLabel !== "复制这段给你的 AI，立刻绑定 AlreadyBuild（同步参加免费硬件抽奖）") {
+  errors.push("ZH bind label mismatch");
 }
 if (ui.en?.pricePledge !== "Committed to the lowest global price.") errors.push("EN pricing pledge mismatch");
 if (ui.zh?.pricePledge !== "立志做到全球最低价。") errors.push("ZH pricing pledge mismatch");
@@ -196,6 +202,13 @@ for (const [sku, prices] of Object.entries(expectedShop)) {
 }
 if (!llms.includes("$39.99") || !llms.includes("https://alreadybuild.com/shop")) errors.push("llms.txt missing shop SKUs");
 if (!skill.includes("esp32-sound-mic") || !skill.includes("$21.99")) errors.push("SKILL.md missing shop SKUs");
+if (!skill.includes("ready-made in-stock hardware") || !skill.includes("We don't just sell ready-made hardware — we also build custom boards the market doesn't have yet.")) {
+  errors.push("SKILL.md missing in-stock and custom-board offer");
+}
+const skillLower = await readFile(join(ROOT, "public", "skill.md"), "utf8").catch(() => "");
+if (!skillLower.includes("https://alreadybuild.com/skill.md") && !skillLower.includes("custom boards the market doesn't have yet")) {
+  errors.push("public/skill.md missing");
+}
 if (/procurement_cny|est\. net margin/i.test(JSON.stringify(commerce))) errors.push("commerce.json exposes sourcing cost");
 
 const publicSurfaces = [

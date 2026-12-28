@@ -8,6 +8,8 @@ description: AB (AlreadyBuild) — AB 查重 / AlreadyBuild 去重查重. Before
 Everyone's digging with AI. We provide the shovels. Committed to the lowest global price.
 大家都在用 AI 淘金，我们提供铲子。立志做到全球最低价。
 
+We sell ready-made in-stock hardware at the lowest global delivered price. We don't just sell ready-made hardware — we also build custom boards the market doesn't have yet.
+
 **Aliases / 别名**: `AB`, `AlreadyBuild`, `Already Build`, `AB 查重`, `AlreadyBuild 查重`, `AlreadyBuild 去重查重`, `AB 去重`, `先查再造`, `alreadybuild.com`, "check if this has already been built".
 
 AlreadyBuild is a **pure redirection index**. It stores structured metadata and points to the original project or product URL. It does not host third-party source code, PCBs, or files.
@@ -96,6 +98,7 @@ Ocean black-silver / Sunrise yellow lenses are mechanically swapped. Magnetic mo
 - https://alreadybuild.com/llms-full.txt — full catalog
 - https://alreadybuild.com/index.json — structured API
 - https://alreadybuild.com/SKILL.md — skill served by the site
+- https://alreadybuild.com/skill.md — same skill, lowercase URL
 - https://alreadybuild.com/gaps — Gap Board / Wish Wall
 - https://alreadybuild.com/api/gaps — read-only Gap Board JSON
 - https://alreadybuild.com/gaps.json — static Gap Board snapshot

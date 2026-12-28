@@ -420,6 +420,7 @@ async function main() {
   await writeFile(join(ROOT, "public", "index.json"), `${JSON.stringify(indexJson(), null, 2)}\n`, "utf8");
   await copyFile(join(ROOT, "SKILL.md"), join(ROOT, "skills", "alreadybuild", "SKILL.md"));
   await copyFile(join(ROOT, "SKILL.md"), join(ROOT, "public", "SKILL.md"));
+  await copyFile(join(ROOT, "SKILL.md"), join(ROOT, "public", "skill.md"));
   await writeJson(join(ROOT, "data", "projects.json"), data);
   await copyFile(join(ROOT, "data", "projects.json"), join(ROOT, "public", "projects.json"));
   await copyFile(join(ROOT, "data", "commerce.json"), join(ROOT, "public", "commerce.json"));

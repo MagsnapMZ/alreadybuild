@@ -19,7 +19,7 @@ import InquiryForm from "./InquiryForm";
 import OrderForm from "./OrderForm";
 import Shop from "./Shop";
 import PartnerEdc from "./PartnerEdc";
-import { fulfillmentKind, TASMOTA_ID } from "./fulfillment";
+import { BIND_PROMPT, fulfillmentKind, TASMOTA_ID } from "./fulfillment";
 import { isHardwareProject } from "./inquiry";
 import PricePoll from "./PricePoll";
 import { closestProjects, needsDisclaimer, overlapLevel } from "./health";
@@ -500,6 +500,24 @@ export default function App() {
         <section className="hero">
           <h1>{t("heroTitle")}</h1>
           <p className="slogan">{t("pricePledge")}</p>
+          <div className="bind-box">
+            <p className="bind-label">{t("bindLabel")}</p>
+            <div className="bind-row">
+              <code className="bind-prompt">{BIND_PROMPT}</code>
+              <button
+                type="button"
+                className="bind-copy"
+                onClick={() => {
+                  void copyText(BIND_PROMPT).then(() => {
+                    setCopied("bind");
+                    window.setTimeout(() => setCopied((current) => (current === "bind" ? "" : current)), 2000);
+                  });
+                }}
+              >
+                {copied === "bind" ? t("bindCopied") : t("copy")}
+              </button>
+            </div>
+          </div>
           <div className="hero-actions">
             <article className="hero-card giveaway-hero">
               <h2>{t("heroGiveawayTitle")}</h2>
@@ -529,7 +547,6 @@ export default function App() {
               value={query}
               onChange={(event) => setQuery(event.target.value)}
               placeholder={t("searchPlaceholder")}
-              autoFocus
             />
           </label>
         </section>
