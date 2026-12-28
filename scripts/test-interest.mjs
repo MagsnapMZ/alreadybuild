@@ -35,6 +35,9 @@ assert.equal((await call('/api/price-votes?project=existing')).status,200);
 assert.equal((await call('/another',{}, {ASSETS:{fetch:()=>new Response("asset")}})).status,200);
 
 const html=readFileSync(new URL('../public/projects/fliptrack/index.html',import.meta.url),'utf8');
+assert.doesNotMatch(html, /data-inquiry|inquiry-widget|Pre-order|api\/orders|type="email"|href="\/(?:\?|")/i);
+assert.match(html, /https:\/\/github.com\/griffotron\/FlipTrack/);
+assert.match(html, /https:\/\/youtu.be\/t78lDbjub_c/);
 const script=html.split('<script>')[1].split('</script>')[0];
 const render = async (ctx,search) => {
   const nodes={};

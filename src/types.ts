@@ -41,6 +41,7 @@ export interface Project {
   mcu?: string;
   use_case?: string;
   use_case_label?: string;
+  difficulty?: string;
 }
 
 export interface ChipFamily {

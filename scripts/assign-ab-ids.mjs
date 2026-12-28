@@ -39,6 +39,8 @@ function reconcile(projects, ledger) {
   }
   for (const [id, number] of Object.entries(ledger)) claim(id, number);
   for (const { id, ab_id } of projects) {
+    if (id === "ready-rp2040-lcd-0-96" && byId.has("ready-waveshare-rp2040-lcd-0-96"))
+      throw Error("Use the canonical Waveshare project ID for AB-#00407");
     if (typeof id !== "string" || !id.trim() || seen.has(id)) throw Error(`Missing or duplicate project id: ${id}`);
     seen.add(id);
     if (ab_id !== undefined && ab_id !== null && ab_id !== "") claim(id, ab_id);
@@ -75,9 +77,28 @@ export function checkAbIds(projects, ledger = readLedger()) {
   }
 }
 
+// A reservation keeps a number stable. It does not ensure the project is
+// present in a proposed release. Require coverage of the whole prior snapshot.
+export function checkCoverage(candidate, published, ledger = readLedger()) {
+  for (const catalog of [candidate, published]) {
+    if (!Array.isArray(catalog?.projects) || catalog.count !== catalog.projects.length)
+      throw Error("Invalid catalog count");
+    checkAbIds(catalog.projects, ledger);
+  }
+  const included = new Set(candidate.projects.map(p => p.id));
+  const missing = published.projects.filter(p => !included.has(p.id));
+  if (missing.length) throw Error("Candidate is missing " + missing.length + " published projects");
+}
+
 const isDirect = process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1];
 if (isDirect) {
-  if (process.argv[2] === "--check") {
+  if (process.argv[2] === "--covers") {
+    if (process.argv.length !== 4) throw Error("Provide the saved published index path");
+    const published = JSON.parse(readFileSync(process.argv[3], "utf8"));
+    const candidate = await readJson(join(ROOT, "public", "index.json"));
+    checkCoverage(candidate, published);
+    console.log("Candidate includes every project/number pair in the saved snapshot");
+  } else if (process.argv[2] === "--check") {
     if (!process.argv[3]) throw Error("Provide a saved catalog JSON path");
     const data = JSON.parse(readFileSync(process.argv[3], "utf8"));
     checkAbIds(data.projects);

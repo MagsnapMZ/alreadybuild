@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import { mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { assignAbIds, checkAbIds, reserveAbIds } from "./assign-ab-ids.mjs";
+import { assignAbIds, checkAbIds, checkCoverage, reserveAbIds } from "./assign-ab-ids.mjs";
 
 const read = async relative => JSON.parse(await readFile(new URL("../" + relative, import.meta.url), "utf8"));
 const ledger = await read("data/ab-ids.json");
@@ -16,6 +16,10 @@ assert.equal(ledger["ready-stm32f103c8t6-blue-pill"], "AB-#00384");
 assert.equal(ledger["ready-nucleo-g071rb"], "AB-#00392");
 assert.equal(ledger["ready-air780epm-4g-module"], "AB-#00417");
 
+assert.equal(ledger["ready-waveshare-rp2040-lcd-0-96"], "AB-#00407");
+assert.throws(() => assignAbIds([{ id: "ready-rp2040-lcd-0-96" }]), /canonical/);
+assert.equal(ledger["github-foostan-crkbd"], "AB-#00418");
+assert.equal(ledger["github-jlcjak-neurband"], "AB-#00487");
 const snapshot = { previous: "AB-#00383", archived: "AB-#00384", other: "AB-#00417" };
 assert.deepEqual(assignAbIds([{id:"z"}, {id:"archived"}, {id:"a"}], snapshot), [
   {id:"z", ab_id:"AB-#00419"}, {id:"archived", ab_id:"AB-#00384"}, {id:"a", ab_id:"AB-#00418"}
@@ -29,6 +33,12 @@ assert.throws(() => checkAbIds([{id:"new",ab_id:"AB-#00418"}], snapshot), /Unreg
 assert.throws(() => checkAbIds([], snapshot), /Empty/);
 assert.throws(() => assignAbIds([{id:"new",ab_id:"broken"}], snapshot), /Invalid/);
 assert.equal(assignAbIds([{id:"added"}, {id:"later",ab_id:"AB-#00430"}], snapshot)[0].ab_id, "AB-#00431");
+
+const small = {count:1, projects:[{id:"previous", ab_id:"AB-#00383"}]};
+const large = {count:2, projects:[...small.projects, {id:"other", ab_id:"AB-#00417"}]};
+checkCoverage(large, small, snapshot);
+assert.throws(() => checkCoverage(small, large, snapshot), /missing 1 published/);
+assert.throws(() => checkCoverage({...large, count:1}, small, snapshot), /count/);
 
 const dir = await mkdtemp(join(tmpdir(), "ab-test-"));
 try {

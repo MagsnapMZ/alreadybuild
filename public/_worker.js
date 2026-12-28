@@ -1,6 +1,7 @@
 // Cloudflare Pages advanced mode: only /api/* reaches this worker (see _routes.json).
 // Static assets are served by Pages directly; anything else falls back to ASSETS.
 // Price poll: 多少钱你愿意买 — 4 tiers ($20 / $40 / $80 / 不买), one vote per voter per project, changeable.
+import { handleInquiryApi } from "./_lib/inquiry-api.js";
 const PRICE_TIERS = [20, 40, 80, 0];
 
 const memoryVotes = new Map(); // project_id -> Map(voter -> tier)
@@ -115,6 +116,8 @@ async function interest(request, env) {
 export default {
   async fetch(request, env) {
     if (new URL(request.url).pathname === "/api/interest/fliptrack") return interest(request, env);
+    const inquiry = await handleInquiryApi(request, env);
+    if (inquiry) return inquiry;
     const priceVotes = await handlePriceVotes(request, env);
     if (priceVotes) return priceVotes;
     if (env?.ASSETS) return env.ASSETS.fetch(request);

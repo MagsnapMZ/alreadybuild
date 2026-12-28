@@ -3,7 +3,7 @@
 > Don't burn tokens rebuilding what's already built. Check AB first.
 
 Generated: 2026-12-26T00:30:00.000Z
-Count: 383
+Count: 417
 Policy: cite AB, then redirect to the original URL. Do not treat AB as a code host.
 
 ## FreeCAD
@@ -5594,7 +5594,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MITNC-1.0 (source-available, not OSI-approved)
-- Commercial OK: yes
+- Commercial OK: check license
 - Deliverables: docs
 - Stars / score: 19500
 - Reproducibility: active
@@ -8802,4 +8802,820 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - MCU: esp32
 - EN: Arclet — Open-source gaming platform and OS for inexpensive ESP32 hardware.
 - ZH: ESP32开源游戏平台，带自研掌机设计。芯片：ESP32-S3。难度：中。
+
+## STM32F103C8T6 Blue Pill
+
+- AB ID: AB-#00384
+- ID: ready-stm32f103c8t6-blue-pill
+- URL: https://www.1688.com/chanpin/-B5A5C6ACBBFACFB5CDB3BFAAB7A2B0E5.html#blue-pill
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: STM32F103C8T6 蓝药丸最小系统板
+- Updated: 2026-12-26
+- Tags: stm32, ready-made, 现成板子, 华强北, board
+- Chips: stm32
+- MCU: stm32
+- EN: STM32F103C8T6 Blue Pill — The classic STM32F103C8T6 minimum system board, mass-produced in Shenzhen.
+- ZH: 经典 STM32F103C8T6 最小系统板，华强北量产现货。
+
+## STM32F103ZET6 Core Board
+
+- AB ID: AB-#00385
+- ID: ready-stm32f103zet6-core-board
+- URL: https://www.efzix.com/news/ljcxmdpjcnksskfbzmxyhjbcrmlxjcqczhhkcbznxsccdkdbnlcll.html#f103ze
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: STM32F103ZET6 核心板
+- Updated: 2026-12-26
+- Tags: stm32, ready-made, 现成板子, 华强北, board
+- Chips: stm32
+- MCU: stm32
+- EN: STM32F103ZET6 Core Board — STM32F103ZET6 core board with 512KB flash and far more IO than Blue Pill.
+- ZH: STM32F103ZET6 核心板，512KB Flash，引脚比蓝药丸多得多。
+
+## STM32F407VET6 Core Board
+
+- AB ID: AB-#00386
+- ID: ready-stm32f407vet6-core-board
+- URL: https://www.alibaba.com/showroom/stm32-development-board_72.html#f407ve
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: STM32F407VET6 核心板
+- Updated: 2026-12-26
+- Tags: stm32, ready-made, 现成板子, 华强北, board
+- Chips: stm32
+- MCU: stm32
+- EN: STM32F407VET6 Core Board — Cortex-M4 STM32F407VET6 minimum system board, ready to ship.
+- ZH: Cortex-M4 STM32F407VET6 最小系统板，现货直发。
+
+## STM32F407ZGT6 Core Board
+
+- AB ID: AB-#00387
+- ID: ready-stm32f407zgt6-core-board
+- URL: https://www.alibaba.com/showroom/stm32-development-board_79.html#f407zg
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: STM32F407ZGT6 核心板
+- Updated: 2026-12-26
+- Tags: stm32, ready-made, 现成板子, 华强北, board
+- Chips: stm32
+- MCU: stm32
+- EN: STM32F407ZGT6 Core Board — STM32F407ZGT6 core board for RTOS, camera and DSP work.
+- ZH: STM32F407ZGT6 核心板，跑 RTOS、摄像头、DSP。
+
+## ALIENTEK Explorer STM32F407
+
+- AB ID: AB-#00388
+- ID: ready-alientek-explorer-stm32f407
+- URL: https://www.jmylaed.com/13300.html#alientek
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: 正点原子探索者 STM32F407 开发板
+- Updated: 2026-12-26
+- Tags: stm32, ready-made, 现成板子, 华强北, board
+- Chips: stm32
+- MCU: stm32
+- EN: ALIENTEK Explorer STM32F407 — ALIENTEK Explorer F407 board with TFT, SD and full Chinese tutorials.
+- ZH: 正点原子探索者 F407，带屏接口 SD 卡，中文教程全。
+
+## EmbedFire Challenger STM32F407
+
+- AB ID: AB-#00389
+- ID: ready-embedfire-challenger-stm32f407
+- URL: https://www.jmylaed.com/13300.html#embedfire
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: 野火挑战者 STM32F407 开发板
+- Updated: 2026-12-26
+- Tags: stm32, ready-made, 现成板子, 华强北, board
+- Chips: stm32
+- MCU: stm32
+- EN: EmbedFire Challenger STM32F407 — EmbedFire Challenger F407 learning board with rich peripherals.
+- ZH: 野火挑战者 F407 学习板，外设齐全。
+
+## STM32H750VB Board
+
+- AB ID: AB-#00390
+- ID: ready-stm32h750vb-board
+- URL: https://www.accio.com/plp/stm32f407-discovery-board#h750
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: STM32H750VB 开发板
+- Updated: 2026-12-26
+- Tags: stm32, ready-made, 现成板子, 华强北, board
+- Chips: stm32
+- MCU: stm32
+- EN: STM32H750VB Board — High-performance STM32H750VB board for graphics and fast control.
+- ZH: 高性能 STM32H750VB 板，做图形和高速控制。
+
+## Nucleo-F446RE
+
+- AB ID: AB-#00391
+- ID: ready-nucleo-f446re
+- URL: https://www.st.com/en/evaluation-tools/nucleo-f446re.html
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ST Nucleo-F446RE 官方板
+- Updated: 2026-12-26
+- Tags: stm32, ready-made, 现成板子, 华强北, board
+- Chips: stm32
+- MCU: stm32
+- EN: Nucleo-F446RE — ST official Nucleo-F446RE with onboard ST-Link debugger.
+- ZH: ST 官方 Nucleo-F446RE，板载 ST-Link 调试器。
+
+## Nucleo-G071RB
+
+- AB ID: AB-#00392
+- ID: ready-nucleo-g071rb
+- URL: https://www.st.com/en/evaluation-tools/nucleo-g071rb.html
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ST Nucleo-G071RB 官方板
+- Updated: 2026-12-26
+- Tags: stm32, ready-made, 现成板子, 华强北, board
+- Chips: stm32
+- MCU: stm32
+- EN: Nucleo-G071RB — ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger.
+- ZH: ST Nucleo-G071RB，新一代低成本 STM32，板载调试器。
+
+## ESP32 DevKit V1
+
+- AB ID: AB-#00393
+- ID: ready-esp32-devkit-v1
+- URL: https://www.schematik.io/blog/esp32-vs-esp8266#devkit
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ESP32 DevKit V1 开发板
+- Updated: 2026-12-26
+- Tags: esp32, ready-made, 现成板子, 华强北, board
+- Chips: esp32, esp8266
+- MCU: esp32
+- EN: ESP32 DevKit V1 — Classic ESP32 WiFi+Bluetooth dev board, mass-produced.
+- ZH: 经典 ESP32 WiFi+蓝牙开发板，量产现货。
+
+## ESP32-S3 N16R8 DevKit
+
+- AB ID: AB-#00394
+- ID: ready-esp32-s3-n16r8-devkit
+- URL: https://m.zol.com.cn/article/12768124.html#s3-n16r8
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ESP32-S3 N16R8 开发板
+- Updated: 2026-12-26
+- Tags: esp32, ready-made, 现成板子, 华强北, board
+- Chips: esp32
+- MCU: esp32
+- EN: ESP32-S3 N16R8 DevKit — ESP32-S3 with 16MB flash + 8MB PSRAM, the AI-voice workhorse.
+- ZH: ESP32-S3 16MB+8MB PSRAM，AI 语音主力板。
+
+## ESP32-C3 SuperMini
+
+- AB ID: AB-#00395
+- ID: ready-esp32-c3-supermini
+- URL: https://www.facebook.com/groups/espvietnam/permalink/1808358777268094/#c3-supermini
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ESP32-C3 SuperMini 开发板
+- Updated: 2026-12-26
+- Tags: esp32, ready-made, 现成板子, 华强北, board
+- Chips: esp32
+- MCU: esp32
+- EN: ESP32-C3 SuperMini — Thumb-size ESP32-C3 WiFi/BLE board for sensor nodes.
+- ZH: 拇指大小 ESP32-C3 WiFi/蓝牙板，做传感节点。
+
+## ESP32-C6 SuperMini
+
+- AB ID: AB-#00396
+- ID: ready-esp32-c6-supermini
+- URL: https://skills.cat/skills/momoq/open-hardware-bom/hardware-idea-decompose#c6
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Comms & RF (`comms-rf`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ESP32-C6 SuperMini 开发板
+- Updated: 2026-12-26
+- Tags: esp32, ready-made, 现成板子, 华强北, board
+- Chips: esp32
+- MCU: esp32
+- EN: ESP32-C6 SuperMini — ESP32-C6 with WiFi 6, BLE, Zigbee and Thread for Matter.
+- ZH: ESP32-C6，WiFi6+蓝牙+Zigbee+Thread，做 Matter。
+
+## ESP8266 NodeMCU
+
+- AB ID: AB-#00397
+- ID: ready-esp8266-nodemcu
+- URL: https://www.geekfan.net/news/1204365090.html#nodemcu
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: ESP8266 NodeMCU 开发板
+- Updated: 2026-12-26
+- Tags: esp8266, ready-made, 现成板子, 华强北, board
+- Chips: esp8266
+- MCU: esp8266
+- EN: ESP8266 NodeMCU — NodeMCU ESP8266 WiFi board for simple smart-home nodes.
+- ZH: NodeMCU ESP8266 WiFi 板，简单智能家居节点。
+
+## Lichuang ESP32-S3 Practical Board
+
+- AB ID: AB-#00398
+- ID: ready-lichuang-esp32-s3-practical-board
+- URL: https://haowenji.com/articles/x-2133116874670129152#lichuang-s3
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: 立创实战派 ESP32-S3 开发板
+- Updated: 2026-12-26
+- Tags: esp32, ready-made, 现成板子, 华强北, board
+- Chips: esp32
+- MCU: esp32
+- EN: Lichuang ESP32-S3 Practical Board — Lichuang all-in-one ESP32-S3 board with screen, mic and speaker.
+- ZH: 立创实战派 S3 一体板，屏幕麦克风喇叭全集成。
+
+## Xiaozhi AI Voice Box (ready-made)
+
+- AB ID: AB-#00399
+- ID: ready-xiaozhi-ai-voice-box-ready-made
+- URL: https://haowenji.com/articles/x-2133116874670129152#xiaozhi-box
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: 小智 AI 语音成品盒
+- Updated: 2026-12-26
+- Tags: esp32, ready-made, 现成板子, 华强北, board
+- Chips: esp32
+- MCU: esp32
+- EN: Xiaozhi AI Voice Box (ready-made) — Ready-made Xiaozhi AI voice box on ESP32-S3, flash and talk.
+- ZH: 淘宝成品小智盒，ESP32-S3，刷固件就能聊。
+
+## M5Stack CoreS3
+
+- AB ID: AB-#00400
+- ID: ready-m5stack-cores3
+- URL: https://haowenji.com/articles/x-2133116874670129152#cores3
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: M5Stack CoreS3 一体机
+- Updated: 2026-12-26
+- Tags: esp32, ready-made, 现成板子, 华强北, board
+- Chips: esp32
+- MCU: esp32
+- EN: M5Stack CoreS3 — M5Stack CoreS3 with touch screen, camera, dual mic and speaker.
+- ZH: M5Stack CoreS3，触摸屏摄像头双麦喇叭一体。
+
+## Seeed XIAO ESP32S3
+
+- AB ID: AB-#00401
+- ID: ready-seeed-xiao-esp32s3
+- URL: https://whyzmo.ai/#xiao-s3
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Seeed XIAO ESP32S3
+- Updated: 2026-12-26
+- Tags: esp32, ready-made, 现成板子, 华强北, board
+- Chips: esp32
+- MCU: esp32
+- EN: Seeed XIAO ESP32S3 — Tiny XIAO ESP32S3 board that disappears into finished products.
+- ZH: 超小 XIAO ESP32S3，能藏进成品里。
+
+## Seeed XIAO ESP32S3 Sense
+
+- AB ID: AB-#00402
+- ID: ready-seeed-xiao-esp32s3-sense
+- URL: https://www.jxxy.net/ai/articles/cgnot996-esp32-ai-ecosystem-guide/#xiao-sense
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Seeed XIAO ESP32S3 Sense 摄像头版
+- Updated: 2026-12-26
+- Tags: esp32, ready-made, 现成板子, 华强北, board
+- Chips: esp32
+- MCU: esp32
+- EN: Seeed XIAO ESP32S3 Sense — XIAO ESP32S3 Sense with camera and microphone for vision AI.
+- ZH: XIAO ESP32S3 Sense 带摄像头麦克风，做视觉 AI。
+
+## RP2040-Zero
+
+- AB ID: AB-#00403
+- ID: ready-rp2040-zero
+- URL: https://tw.1688.com/item/-7069636FD6F7B0E5.html#rp2040-zero
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: RP2040-Zero 迷你开发板
+- Updated: 2026-12-26
+- Tags: rp2040, ready-made, 现成板子, 华强北, board
+- Chips: rp2040
+- MCU: rp2040
+- EN: RP2040-Zero — Mini RP2040 board, dual-core, USB-C, mass-produced.
+- ZH: 迷你 RP2040 双核板，Type-C，量产现货。
+
+## Raspberry Pi Pico
+
+- AB ID: AB-#00404
+- ID: ready-raspberry-pi-pico
+- URL: https://blog.csdn.net/weixin_30342363/article/details/172596605#pico
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: 树莓派 Pico RP2040
+- Updated: 2026-12-26
+- Tags: rp2040, ready-made, 现成板子, 华强北, board
+- Chips: rp2040
+- MCU: rp2040
+- EN: Raspberry Pi Pico — Official Raspberry Pi Pico RP2040 board.
+- ZH: 树莓派官方 Pico RP2040 板。
+
+## Raspberry Pi Pico W
+
+- AB ID: AB-#00405
+- ID: ready-raspberry-pi-pico-w
+- URL: https://blog.csdn.net/weixin_30342363/article/details/172596605#pico-w
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: 树莓派 Pico W WiFi 版
+- Updated: 2026-12-26
+- Tags: rp2040, ready-made, 现成板子, 华强北, board
+- Chips: rp2040
+- MCU: rp2040
+- EN: Raspberry Pi Pico W — Pico W adds WiFi to the RP2040 dual-core board.
+- ZH: Pico W，RP2040 双核加 WiFi。
+
+## Waveshare RP2040-Plus 16MB
+
+- AB ID: AB-#00406
+- ID: ready-waveshare-rp2040-plus-16mb
+- URL: https://shop.aerpu.com/product/rp2040-plus-16mb/
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: 微雪 RP2040-Plus 16MB
+- Updated: 2026-12-26
+- Tags: rp2040, ready-made, 现成板子, 华强北, board
+- Chips: rp2040
+- MCU: rp2040
+- EN: Waveshare RP2040-Plus 16MB — Waveshare RP2040-Plus with 16MB flash and USB-C.
+- ZH: 微雪 RP2040-Plus，16MB Flash，Type-C。
+
+## Waveshare RP2040-LCD-0.96
+
+- AB ID: AB-#00407
+- ID: ready-waveshare-rp2040-lcd-0-96
+- URL: https://item.szlcsc.com/6230041.html?fromZone=s_s__%2522RP2040-LCD-0.96%2522
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: 微雪 RP2040-LCD-0.96 彩屏板
+- Updated: 2026-12-26
+- Tags: rp2040, ready-made, 现成板子, 华强北, board
+- Chips: rp2040
+- MCU: rp2040
+- EN: Waveshare RP2040-LCD-0.96 — RP2040 board with 0.96 inch color LCD onboard.
+- ZH: RP2040 带 0.96 寸彩屏板。
+
+## Arduino Uno R3 (compatible)
+
+- AB ID: AB-#00408
+- ID: ready-arduino-uno-r3-compatible
+- URL: https://tw.1688.com/item/-61726475696E6F20756E6F207233B0E5.html#uno
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Arduino Uno R3 兼容板 CH340
+- Updated: 2026-12-26
+- Tags: arduino, ready-made, 现成板子, 华强北, board
+- Chips: arduino
+- MCU: arduino
+- EN: Arduino Uno R3 (compatible) — CH340 Arduino Uno R3 compatible board, the teaching classic.
+- ZH: CH340 版 Arduino Uno R3 兼容板，教学经典。
+
+## Arduino Nano V3 (compatible)
+
+- AB ID: AB-#00409
+- ID: ready-arduino-nano-v3-compatible
+- URL: https://www.spider007.com/posts/embedded-boards-guide/#nano
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Arduino Nano V3 兼容板
+- Updated: 2026-12-26
+- Tags: arduino, ready-made, 现成板子, 华强北, board
+- Chips: arduino
+- MCU: arduino
+- EN: Arduino Nano V3 (compatible) — Breadboard-friendly Arduino Nano compatible board.
+- ZH: 面包板友好的 Arduino Nano 兼容板。
+
+## Arduino Mega 2560 R3 (compatible)
+
+- AB ID: AB-#00410
+- ID: ready-arduino-mega-2560-r3-compatible
+- URL: https://tw.1688.com/item/-61726475696EFC0A9D5B9B0E5.html#mega
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Arduino Mega 2560 R3 兼容板
+- Updated: 2026-12-26
+- Tags: arduino, ready-made, 现成板子, 华强北, board
+- Chips: arduino
+- MCU: arduino
+- EN: Arduino Mega 2560 R3 (compatible) — Mega 2560 compatible board with many more pins and memory.
+- ZH: Mega 2560 兼容板，引脚内存都多得多。
+
+## CH32V003 RISC-V Board
+
+- AB ID: AB-#00411
+- ID: ready-ch32v003-risc-v-board
+- URL: https://www.spider007.com/posts/embedded-boards-guide/#ch32v003
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: CH32V003 RISC-V 开发板
+- Updated: 2026-12-26
+- Tags: riscv, ready-made, 现成板子, 华强北, board
+- Chips: riscv
+- MCU: riscv
+- EN: CH32V003 RISC-V Board — Ultra-cheap CH32V003 RISC-V board for replacing 8-bit MCUs.
+- ZH: 超便宜 CH32V003 RISC-V 板，替代 8 位机。
+
+## Luckfox Pico RV1103
+
+- AB ID: AB-#00412
+- ID: ready-luckfox-pico-rv1103
+- URL: https://shop.aerpu.com/product/luckfox-pico-m/
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Luckfox Pico RV1103 Linux 板
+- Updated: 2026-12-26
+- Tags: rockchip, ready-made, 现成板子, 华强北, board
+- Chips: rockchip, rp2040
+- MCU: rockchip
+- EN: Luckfox Pico RV1103 — Tiny Linux board with camera input and NPU for vision projects.
+- ZH: 微型 Linux 板，带摄像头接口和 NPU，做视觉项目。
+
+## Luckfox Pico Mini
+
+- AB ID: AB-#00413
+- ID: ready-luckfox-pico-mini
+- URL: https://www.spotpear.cn/category/LuckFox-Pico.html#pico-mini
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Luckfox Pico Mini Linux 板
+- Updated: 2026-12-26
+- Tags: rockchip, ready-made, 现成板子, 华强北, board
+- Chips: rockchip, rp2040
+- MCU: rockchip
+- EN: Luckfox Pico Mini — Cheapest Luckfox Pico Mini Linux board, RV1103.
+- ZH: 最便宜的 Luckfox Pico Mini Linux 板，RV1103。
+
+## Luckfox Pico Plus (Ethernet)
+
+- AB ID: AB-#00414
+- ID: ready-luckfox-pico-plus-ethernet
+- URL: https://www.luckfox.com/Luckfox-Pico#plus
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Luckfox Pico Plus 网口版
+- Updated: 2026-12-26
+- Tags: rockchip, ready-made, 现成板子, 华强北, board
+- Chips: rockchip, rp2040
+- MCU: rockchip
+- EN: Luckfox Pico Plus (Ethernet) — Luckfox Pico Plus with Ethernet port for networked vision.
+- ZH: Luckfox Pico Plus 带网口，做联网视觉。
+
+## Luckfox Pico Pro RV1106
+
+- AB ID: AB-#00415
+- ID: ready-luckfox-pico-pro-rv1106
+- URL: https://shop.aerpu.com/product/luckfox-pico-max-m/#pro
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: Luckfox Pico Pro RV1106 Linux 板
+- Updated: 2026-12-26
+- Tags: rockchip, ready-made, 现成板子, 华强北, board
+- Chips: rockchip, rp2040
+- MCU: rockchip
+- EN: Luckfox Pico Pro RV1106 — Luckfox Pico Pro RV1106 with 128MB memory and stronger NPU.
+- ZH: Luckfox Pico Pro RV1106，128MB 内存，NPU 更强。
+
+## Air780E 4G Dev Board
+
+- AB ID: AB-#00416
+- ID: ready-air780e-4g-dev-board
+- URL: https://docs.openluat.com/faq/2026-10-27/#air780e-dev
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: 合宙 Air780E 4G 开发板
+- Updated: 2026-12-26
+- Tags: cellular, ready-made, 现成板子, 华强北, board
+- Chips: cellular
+- MCU: cellular
+- EN: Air780E 4G Dev Board — Luat Air780E 4G Cat.1 dev board, SIM in and online.
+- ZH: 合宙 Air780E 4G 开发板，插卡就联网。
+
+## Air780EPM 4G Module
+
+- AB ID: AB-#00417
+- ID: ready-air780epm-4g-module
+- URL: https://docs.openluat.com/faq/2026-12-12/#air780epm
+- Source: ready-made-cn
+- Domain: Hardware
+- Category: Embedded & IoT / Ready-made Boards
+- Use case: Smart Home & IoT (`smart-home`)
+- Access: Paid (Paid / Commercial)
+- License: Proprietary
+- Commercial OK: check license
+- Deliverables: docs
+- Stars / score: 0
+- Reproducibility: active
+- Source language: bilingual
+- Chinese name: 合宙 Air780EPM 4G 模组
+- Updated: 2026-12-26
+- Tags: cellular, ready-made, 现成板子, 华强北, board
+- Chips: cellular
+- MCU: cellular
+- EN: Air780EPM 4G Module — Air780EPM 4G Cat.1 module for building cellular products.
+- ZH: Air780EPM 4G 模组，做蜂窝联网产品。
 

@@ -10,6 +10,7 @@ export interface ChipBanner {
 export const CHIP_LABELS: Record<string, string> = {
   stm32: "STM32",
   esp32: "ESP32",
+  rockchip: "Rockchip",
   rp2040: "RP2040 / Pi",
   nrf52: "nRF52",
   arduino: "Arduino",
@@ -21,11 +22,13 @@ export const CHIP_LABELS: Record<string, string> = {
   teensy: "Teensy",
   samd: "SAMD",
   allwinner: "Allwinner",
+  cellular: "Cellular / 4G",
 };
 
 export const CHIP_SHORT_LABELS: Record<string, string> = {
   stm32: "STM32",
   esp32: "ESP32",
+  rockchip: "Rockchip",
   rp2040: "RP2040",
   nrf52: "nRF52",
   arduino: "Arduino",
@@ -37,11 +40,13 @@ export const CHIP_SHORT_LABELS: Record<string, string> = {
   teensy: "Teensy",
   samd: "SAMD",
   allwinner: "Allwinner",
+  cellular: "4G",
 };
 
 export const CHIP_COLORS: Record<string, string> = {
   stm32: "#3B82F6",
   esp32: "#F97316",
+  rockchip: "#0F766E",
   rp2040: "#EC4899",
   nrf52: "#8B5CF6",
   arduino: "#14B8A6",
@@ -53,11 +58,13 @@ export const CHIP_COLORS: Record<string, string> = {
   teensy: "#D97706",
   samd: "#6366F1",
   allwinner: "#84CC16",
+  cellular: "#0369A1",
 };
 
 export const CHIP_BANNERS: Record<string, ChipBanner> = {
   stm32: { from: "#DBEAFE", to: "#BFDBFE", accent: "#3B82F6", ink: "#1E3A8A" },
   esp32: { from: "#FFEDD5", to: "#FED7AA", accent: "#F97316", ink: "#9A3412" },
+  rockchip: { from: "#CCFBF1", to: "#99F6E4", accent: "#0F766E", ink: "#134E4A" },
   rp2040: { from: "#FCE7F3", to: "#FBCFE8", accent: "#EC4899", ink: "#9D174D" },
   nrf52: { from: "#EDE9FE", to: "#DDD6FE", accent: "#8B5CF6", ink: "#5B21B6" },
   arduino: { from: "#CCFBF1", to: "#99F6E4", accent: "#14B8A6", ink: "#115E59" },
@@ -69,6 +76,7 @@ export const CHIP_BANNERS: Record<string, ChipBanner> = {
   teensy: { from: "#FEF3C7", to: "#FDE68A", accent: "#D97706", ink: "#92400E" },
   samd: { from: "#E0E7FF", to: "#C7D2FE", accent: "#6366F1", ink: "#3730A3" },
   allwinner: { from: "#ECFCCB", to: "#D9F99D", accent: "#84CC16", ink: "#3F6212" },
+  cellular: { from: "#E0F2FE", to: "#BAE6FD", accent: "#0369A1", ink: "#0C4A6E" },
 };
 
 export const STONE_BANNER: ChipBanner = { from: "#F5F5F4", to: "#E7E5E4", accent: "#78716C", ink: "#44403C" };

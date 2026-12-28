@@ -1,5 +1,4 @@
 #!/usr/bin/env node
-import { applyReviewedLicense } from "./source-licenses.mjs";
 import { readFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -21,19 +20,23 @@ const translations = await readJson(join(ROOT, "data", "translations.json"));
 const seed = await readJson(join(ROOT, "data", "gaps-seed.json"));
 const projects = data.projects || [];
 
-// A software-only license must not become a kit-wide permission on recrawl.
-const mindpaw = {id:"github-mindpaw",url:"https://github.com/ace-trump-tech/MindPaw",license:"MIT",commercial_ok:true};
-const reviewed = applyReviewedLicense(mindpaw);
-assert(reviewed.license.includes("CC BY-NC 4.0") && !reviewed.commercial_ok, "MindPaw hardware scope lost");
-const moved = applyReviewedLicense({...mindpaw,url:"https://example.org/new"});
-assert(!moved.commercial_ok && moved.license === "See original source", "check rights again after a source change");
-for (const project of projects) {
-  const expected = applyReviewedLicense(project);
-  assert(expected.license === project.license && expected.commercial_ok === project.commercial_ok,
-    `stale component license for ${project.id}`);
-}
-
 assert(projects.length >= 60, "expected seeded projects");
+assert(projects.length >= 417, `expected at least 417 catalog projects, got ${projects.length}`);
+assert(data.count === projects.length, "data/projects.json count must match catalog length");
+const readyMade = projects.filter((project) => project.source === "ready-made-cn");
+assert(readyMade.length === 34, `expected 34 ready-made Chinese boards, got ${readyMade.length}`);
+assert(
+  readyMade.map(p => p.ab_id).sort().every((id, i) => id === "AB-#" + String(384 + i).padStart(5, "0")),
+  "ready-made boards must keep AB-#00384 through AB-#00417",
+);
+assert(readyMade.every(p => p.domain === "Hardware" && !p.commercial_ok && !("ready_made" in p)),
+  "board references must be public metadata only");
+assert(
+  ["ready-stm32f103c8t6-blue-pill", "ready-esp32-devkit-v1", "ready-raspberry-pi-pico", "ready-luckfox-pico-rv1103", "ready-air780e-4g-dev-board"].every(
+    (id) => readyMade.some((project) => project.id === id),
+  ),
+  "ready-made import is missing expected board IDs",
+);
 assert(projects.every((project) => /^AB-#\d{5}$/.test(project.ab_id || "")), "every project needs a permanent ab_id");
 assert(new Set(projects.map((project) => project.ab_id)).size === projects.length, "project ab_id values must be unique");
 assert(
@@ -203,6 +206,7 @@ for (let i = 0; i < 25; i += 1) {
 assert(limited, "wish API should rate-limit");
 
 const index = await readJson(join(ROOT, "public", "index.json"));
+assert(index.count === projects.length && index.projects.length === projects.length, "catalog counts differ");
 assert(index.projects.every((project) => project.reproducibility_status), "index.json missing reproducibility_status");
 assert(index.projects.every((project) => /^AB-#\d{5}$/.test(project.ab_id || "")), "index.json missing ab_id");
 assert(new Set(index.projects.map((project) => project.ab_id)).size === index.projects.length, "ab_id values must be unique");

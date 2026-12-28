@@ -2,6 +2,9 @@
 import { readFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { isDeepStrictEqual } from "node:util";
+import { publicProject } from "./public-project.mjs";
+import { checkAbIds } from "./assign-ab-ids.mjs";
 import { physical, buildReview } from "./build-review.mjs";
 import { readJson } from "./lib.mjs";
 
@@ -14,6 +17,14 @@ const skill = await readFile(join(ROOT, "public", "SKILL.md"), "utf8");
 const readme = await readFile(join(ROOT, "README.md"), "utf8");
 
 const errors = [];
+const web = await readJson(join(ROOT, "public", "projects.json"));
+for (const snapshot of [data, index, web]) {
+  checkAbIds(snapshot.projects);
+  if (snapshot.count !== snapshot.projects.length || !isDeepStrictEqual(data.projects, snapshot.projects))
+    errors.push("Catalog records differ across outputs");
+  if (snapshot.projects.some(p => !isDeepStrictEqual(publicProject(p), p)))
+    errors.push("Catalog contains unreviewed metadata. Rebuild the public projection.");
+}
 for (const record of [...data.projects, ...index.projects]) {
   if (physical(record) && record.reproducibility_status === "verified_build" &&
       (!buildReview(record) || record.build_review?.report !== buildReview(record).report)) {
@@ -107,6 +118,9 @@ const commercial = (data.projects || []).filter((project) => project.commercial_
 if (commercial.length < 10) errors.push(`Expected commercial/paid coverage, got ${commercial.length}`);
 
 if (index.count !== data.projects.length) errors.push("index.json count mismatch");
+if (data.count !== data.projects.length) errors.push("data/projects.json count mismatch");
+if (!llmsFull.includes(`Count: ${data.projects.length}`)) errors.push("llms-full.txt count mismatch");
+if (!readme.includes(`Indexed entries: **${data.projects.length}**`)) errors.push("README indexed count mismatch");
 if (!llms.startsWith("# AlreadyBuild")) errors.push("llms.txt missing H1");
 if (!llms.includes("Don't burn tokens")) errors.push("llms.txt missing AI-era hook");
 if (!llmsFull.includes("## ")) errors.push("llms-full.txt missing entries");

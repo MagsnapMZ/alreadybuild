@@ -4,10 +4,10 @@
  * Fetches live public metadata and writes data/projects.json.
  * Stores structured index records only — never clones third-party source.
  */
-import { applyReviewedLicense } from "./source-licenses.mjs";
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { includeBoards, publicProject } from "./public-project.mjs";
 import { classifyText, inferDeliverables, inferTags } from "./classify.mjs";
 import { assignAbIds, reserveAbIds } from "./assign-ab-ids.mjs";
 import { enrichProject } from "./enrich-lib.mjs";
@@ -752,7 +752,7 @@ async function main() {
   const previous = await readJson(OUT_PATH, { projects: [] });
   const previousIds = new Map((previous.projects || []).map((project) => [project.id, project.ab_id]));
   const numbered = assignAbIds(
-    verified.map(applyReviewedLicense).map((project) => ({
+    includeBoards(verified, previous.projects || []).map(publicProject).map((project) => ({
       ...project,
       ab_id: previousIds.get(project.id) || project.ab_id,
     })),
