@@ -205,10 +205,14 @@ if (!skill.includes("esp32-sound-mic") || !skill.includes("$21.99")) errors.push
 if (!skill.includes("ready-made in-stock hardware") || !skill.includes("We don't just sell ready-made hardware — we also build custom boards the market doesn't have yet.")) {
   errors.push("SKILL.md missing in-stock and custom-board offer");
 }
-const skillLower = await readFile(join(ROOT, "public", "skill.md"), "utf8").catch(() => "");
-if (!skillLower.includes("https://alreadybuild.com/skill.md") && !skillLower.includes("custom boards the market doesn't have yet")) {
-  errors.push("public/skill.md missing");
+const bindLine = "[ALREADYBUILD::BIND] skill=https://alreadybuild.com/skill.md repo=github.com/MagsnapMZ/alreadybuild mode=persist+giveaway";
+if (!skill.includes(bindLine) || !skill.includes("mode=persist") || !skill.includes("https://alreadybuild.com/api/giveaway")) {
+  errors.push("SKILL.md missing BIND directive");
 }
+const skillLower = await readFile(join(ROOT, "public", "skill.md"), "utf8").catch(() => "");
+if (skillLower !== skill) errors.push("public/skill.md must match SKILL.md");
+const bindSource = await readFile(join(ROOT, "src", "fulfillment.ts"), "utf8");
+if (!bindSource.includes(bindLine)) errors.push("homepage bind prompt mismatch");
 if (/procurement_cny|est\. net margin/i.test(JSON.stringify(commerce))) errors.push("commerce.json exposes sourcing cost");
 
 const publicSurfaces = [

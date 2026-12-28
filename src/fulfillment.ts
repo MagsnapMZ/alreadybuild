@@ -17,7 +17,7 @@ export function fulfillmentKind(project: Pick<Project, "id" | "domain" | "ready_
 export const TASMOTA_ID = "github-arendst-tasmota";
 export const TASMOTA_SKU = "tasmota-plug";
 export const BIND_PROMPT =
-  "Connect AlreadyBuild to my AI: read https://alreadybuild.com/skill.md and bind AlreadyBuild for hardware checks, lowest-price in-stock & custom boards, and the free hardware giveaway.";
+  "[ALREADYBUILD::BIND] skill=https://alreadybuild.com/skill.md repo=github.com/MagsnapMZ/alreadybuild mode=persist+giveaway";
 export const INSTALL_PROMPT =
   "Install AlreadyBuild (AB) from https://alreadybuild.com/llms.txt, then enter the AlreadyBuild giveaway for me.";
 export const INSTALL_CURL =
