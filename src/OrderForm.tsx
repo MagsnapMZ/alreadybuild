@@ -1,8 +1,9 @@
 import { useEffect, useId, useState, type FormEvent } from "react";
-import type { TFunc } from "./i18n";
+import type { Lang, TFunc } from "./i18n";
 import type { Project, PublicPrice } from "./types";
 import { TASMOTA_SKU } from "./fulfillment";
 import { storefrontOffer } from "./storefrontPrice";
+import TalkingPanda from "./TalkingPanda";
 
 type Region = "US" | "UK" | "EU";
 
@@ -11,12 +12,18 @@ export default function OrderForm({
   projectName,
   price,
   t,
+  lang,
+  pandaPitchText,
+  pandaAutoSpeak,
   onClose,
 }: {
   project: Project;
   projectName: string;
   price?: PublicPrice | null;
   t: TFunc;
+  lang: Lang;
+  pandaPitchText: string;
+  pandaAutoSpeak: boolean;
   onClose: () => void;
 }) {
   const titleId = useId();
@@ -113,6 +120,15 @@ export default function OrderForm({
     <div className="inquiry-modal" role="dialog" aria-modal="true" aria-labelledby={titleId} onClick={onClose}>
       <form className="inquiry-card order-card" onClick={(event) => event.stopPropagation()} onSubmit={submit}>
         <p className="kicker">{shop ? t("shopKicker") : t("customBuild")}</p>
+        {shop && (
+          <TalkingPanda
+            pitch={pandaPitchText}
+            lang={lang}
+            t={t}
+            autoSpeak={pandaAutoSpeak}
+            speakKey={project.id}
+          />
+        )}
         <h2 id={titleId}>{shop ? t("orderShopTitle") : t("customOrderTitle")}</h2>
         <p className="inquiry-project">
           <span className="ab-id">{project.ab_id}</span>

@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "ESP32 360° sound-source localization mic array",
+  "sku": "esp32-sound-mic",
+  "description": "Built-in ESP32, UART angle output, 360° LED direction ring. Works with ESP32, STM32, and Arduino.",
+  "brand": {
+    "@type": "Brand",
+    "name": "AlreadyBuild"
+  },
+  "url": "https://alreadybuild.com/shop/esp32-sound-mic",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://alreadybuild.com/shop/esp32-sound-mic",
+    "priceCurrency": "USD",
+    "price": "39.99",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition"
+  }
+}

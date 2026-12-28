@@ -1,8 +1,29 @@
 User-agent: *
 Allow: /
 
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://alreadybuild.com/sitemap.xml
+
 # AI agents: start here
-# /llms.txt
-# /llms-full.txt
-# /index.json
-# /SKILL.md
+# https://alreadybuild.com/llms.txt
+# https://alreadybuild.com/llms-full.txt
+# https://alreadybuild.com/index.json
+# https://alreadybuild.com/SKILL.md
+# https://alreadybuild.com/sitemap.xml

@@ -18,6 +18,10 @@ const IN_STOCK_AB_IDS = new Set([
   "AB-#00490",
   "AB-#00491",
   "AB-#00492",
+  "AB-#00493",
+  "AB-#00494",
+  "AB-#00495",
+  "AB-#00496",
 ]);
 
 const COMPLEX_RE =

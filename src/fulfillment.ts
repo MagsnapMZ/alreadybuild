@@ -16,7 +16,7 @@ export function fulfillmentKind(project: Pick<Project, "id" | "domain" | "ready_
 
 export const TASMOTA_ID = "github-arendst-tasmota";
 export const TASMOTA_SKU = "tasmota-plug";
-/** Default Model Library lead: the 6 green In Stock / Ready to Ship shop projects. */
+/** Default Model Library lead: the 10 green In Stock / Ready to Ship shop projects. */
 export const IN_STOCK_LEAD_AB_IDS = [
   "AB-#00052",
   "AB-#00488",
@@ -24,6 +24,10 @@ export const IN_STOCK_LEAD_AB_IDS = [
   "AB-#00490",
   "AB-#00491",
   "AB-#00492",
+  "AB-#00493",
+  "AB-#00494",
+  "AB-#00495",
+  "AB-#00496",
 ] as const;
 
 export function isInStockLead(abId: string) {

@@ -132,6 +132,90 @@
       "order_url": "https://alreadybuild.com/shop/usb-logic-analyzer",
       "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
       "stock": "in_stock"
+    },
+    {
+      "sku": "sequre-s99",
+      "ab_id": "AB-#00493",
+      "project_id": "ab-sequre-s99",
+      "title": "SEQURE S99 USB-C Soldering Iron",
+      "summary": "Dual-type C245/TS100 PD 65W–100W pocket soldering iron, heats in seconds.",
+      "needs_plug": false,
+      "ship_regions": [
+        "US",
+        "UK",
+        "EU"
+      ],
+      "price_delivered_usd": {
+        "US": 27.99,
+        "UK": 24.99,
+        "EU": 26.99
+      },
+      "order_url": "https://alreadybuild.com/shop/sequre-s99",
+      "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+      "stock": "in_stock"
+    },
+    {
+      "sku": "uni-t-ut210e",
+      "ab_id": "AB-#00494",
+      "project_id": "ab-uni-t-ut210e",
+      "title": "UNI-T UT210E Mini Clamp Multimeter",
+      "summary": "True RMS 2A/20A/100A AC/DC mini clamp meter, maker favorite for PCB current debug.",
+      "needs_plug": false,
+      "ship_regions": [
+        "US",
+        "UK",
+        "EU"
+      ],
+      "price_delivered_usd": {
+        "US": 49.99,
+        "UK": 45.99,
+        "EU": 47.99
+      },
+      "order_url": "https://alreadybuild.com/shop/uni-t-ut210e",
+      "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+      "stock": "in_stock"
+    },
+    {
+      "sku": "miniware-mhp30",
+      "ab_id": "AB-#00495",
+      "project_id": "ab-miniware-mhp30",
+      "title": "MINIWARE MHP30 USB-C Mini Hot Plate",
+      "summary": "Palm-sized 60W PD USB-C SMD reflow preheater plate (30×30mm, up to 350°C).",
+      "needs_plug": false,
+      "ship_regions": [
+        "US",
+        "UK",
+        "EU"
+      ],
+      "price_delivered_usd": {
+        "US": 94.99,
+        "UK": 88.99,
+        "EU": 91.99
+      },
+      "order_url": "https://alreadybuild.com/shop/miniware-mhp30",
+      "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+      "stock": "in_stock"
+    },
+    {
+      "sku": "miniware-ts101",
+      "ab_id": "AB-#00496",
+      "project_id": "ab-miniware-ts101",
+      "title": "MINIWARE TS101 USB-C Soldering Iron Kit",
+      "summary": "Flagship 90W PD USB-C smart soldering iron with OLED screen & open-source IronOS firmware support.",
+      "needs_plug": false,
+      "ship_regions": [
+        "US",
+        "UK",
+        "EU"
+      ],
+      "price_delivered_usd": {
+        "US": 74.99,
+        "UK": 69.99,
+        "EU": 72.99
+      },
+      "order_url": "https://alreadybuild.com/shop/miniware-ts101",
+      "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+      "stock": "in_stock"
     }
   ],
   "giveaway": {

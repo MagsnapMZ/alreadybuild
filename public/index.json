@@ -5,7 +5,7 @@
   "hook": "AI Store for AI",
   "policy": "Pure redirection index. Metadata only. Always open the original URL.",
   "generated_at": "2026-12-27T08:16:00.000Z",
-  "count": 492,
+  "count": 496,
   "daily_picks": [
     "github-petoicamp-opencat-quadruped-robot",
     "github-meshtastic-firmware",
@@ -156,6 +156,90 @@
           "EU": 20.99
         },
         "order_url": "https://alreadybuild.com/shop/usb-logic-analyzer",
+        "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+        "stock": "in_stock"
+      },
+      {
+        "sku": "sequre-s99",
+        "ab_id": "AB-#00493",
+        "project_id": "ab-sequre-s99",
+        "title": "SEQURE S99 USB-C Soldering Iron",
+        "summary": "Dual-type C245/TS100 PD 65W–100W pocket soldering iron, heats in seconds.",
+        "needs_plug": false,
+        "ship_regions": [
+          "US",
+          "UK",
+          "EU"
+        ],
+        "price_delivered_usd": {
+          "US": 27.99,
+          "UK": 24.99,
+          "EU": 26.99
+        },
+        "order_url": "https://alreadybuild.com/shop/sequre-s99",
+        "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+        "stock": "in_stock"
+      },
+      {
+        "sku": "uni-t-ut210e",
+        "ab_id": "AB-#00494",
+        "project_id": "ab-uni-t-ut210e",
+        "title": "UNI-T UT210E Mini Clamp Multimeter",
+        "summary": "True RMS 2A/20A/100A AC/DC mini clamp meter, maker favorite for PCB current debug.",
+        "needs_plug": false,
+        "ship_regions": [
+          "US",
+          "UK",
+          "EU"
+        ],
+        "price_delivered_usd": {
+          "US": 49.99,
+          "UK": 45.99,
+          "EU": 47.99
+        },
+        "order_url": "https://alreadybuild.com/shop/uni-t-ut210e",
+        "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+        "stock": "in_stock"
+      },
+      {
+        "sku": "miniware-mhp30",
+        "ab_id": "AB-#00495",
+        "project_id": "ab-miniware-mhp30",
+        "title": "MINIWARE MHP30 USB-C Mini Hot Plate",
+        "summary": "Palm-sized 60W PD USB-C SMD reflow preheater plate (30×30mm, up to 350°C).",
+        "needs_plug": false,
+        "ship_regions": [
+          "US",
+          "UK",
+          "EU"
+        ],
+        "price_delivered_usd": {
+          "US": 94.99,
+          "UK": 88.99,
+          "EU": 91.99
+        },
+        "order_url": "https://alreadybuild.com/shop/miniware-mhp30",
+        "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
+        "stock": "in_stock"
+      },
+      {
+        "sku": "miniware-ts101",
+        "ab_id": "AB-#00496",
+        "project_id": "ab-miniware-ts101",
+        "title": "MINIWARE TS101 USB-C Soldering Iron Kit",
+        "summary": "Flagship 90W PD USB-C smart soldering iron with OLED screen & open-source IronOS firmware support.",
+        "needs_plug": false,
+        "ship_regions": [
+          "US",
+          "UK",
+          "EU"
+        ],
+        "price_delivered_usd": {
+          "US": 74.99,
+          "UK": 69.99,
+          "EU": 72.99
+        },
+        "order_url": "https://alreadybuild.com/shop/miniware-ts101",
         "fulfillment": "Bought on demand per order and shipped worldwide from our Shenzhen fulfillment warehouse, 8-15 days",
         "stock": "in_stock"
       }
@@ -453,7 +537,7 @@
         "id": "tools-instruments",
         "label": "Tools & Instruments",
         "label_zh": "工具 / 仪器",
-        "count": 47
+        "count": 51
       },
       {
         "id": "displays-wearables",
@@ -28456,6 +28540,210 @@
         "estimate": false,
         "ship_time": "2–3d",
         "price_display": "$21.99 · 2–3d"
+      }
+    },
+    {
+      "id": "ab-sequre-s99",
+      "ab_id": "AB-#00493",
+      "name": "SEQURE S99 USB-C Soldering Iron",
+      "name_zh": "SEQURE S99 USB-C 电烙铁",
+      "tagline": "Dual-type C245/TS100 PD 65W–100W pocket soldering iron, heats in seconds.",
+      "tagline_zh": "双头 C245/TS100、PD 65W–100W 口袋电烙铁，几秒即热。",
+      "url": "https://alreadybuild.com/shop/sequre-s99",
+      "chips": [],
+      "mcu": "",
+      "use_case": "tools-instruments",
+      "use_case_label": "Tools & Instruments",
+      "source": "alreadybuild-shop",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Modules",
+      "tags": [
+        "ready-made",
+        "ab-shop",
+        "usb",
+        "maker-tools",
+        "Embedded & IoT"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Dual-type C245/TS100 PD 65W–100W pocket soldering iron, heats in seconds.",
+      "updated_at": "2026-12-28",
+      "verified_at": "2026-12-28T00:00:00.000Z",
+      "source_id": "ab-sequre-s99",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "ab_shop_sku": "sequre-s99",
+      "price_display": "$27.99 · 2–3d",
+      "ship_time": "2–3d",
+      "commerce": {
+        "kind": "in_stock",
+        "price_usd": 27.99,
+        "estimate": false,
+        "ship_time": "2–3d",
+        "price_display": "$27.99 · 2–3d"
+      }
+    },
+    {
+      "id": "ab-uni-t-ut210e",
+      "ab_id": "AB-#00494",
+      "name": "UNI-T UT210E Mini Clamp Multimeter",
+      "name_zh": "UNI-T UT210E 迷你钳形万用表",
+      "tagline": "True RMS 2A/20A/100A AC/DC mini clamp meter, maker favorite for PCB current debug.",
+      "tagline_zh": "真有效值 2A/20A/100A 交直流迷你钳表，适合 PCB 电流调试。",
+      "url": "https://alreadybuild.com/shop/uni-t-ut210e",
+      "chips": [],
+      "mcu": "",
+      "use_case": "tools-instruments",
+      "use_case_label": "Tools & Instruments",
+      "source": "alreadybuild-shop",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Modules",
+      "tags": [
+        "ready-made",
+        "ab-shop",
+        "usb",
+        "maker-tools",
+        "Embedded & IoT"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "True RMS 2A/20A/100A AC/DC mini clamp meter, maker favorite for PCB current debug.",
+      "updated_at": "2026-12-28",
+      "verified_at": "2026-12-28T00:00:00.000Z",
+      "source_id": "ab-uni-t-ut210e",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "ab_shop_sku": "uni-t-ut210e",
+      "price_display": "$49.99 · 2–3d",
+      "ship_time": "2–3d",
+      "commerce": {
+        "kind": "in_stock",
+        "price_usd": 49.99,
+        "estimate": false,
+        "ship_time": "2–3d",
+        "price_display": "$49.99 · 2–3d"
+      }
+    },
+    {
+      "id": "ab-miniware-mhp30",
+      "ab_id": "AB-#00495",
+      "name": "MINIWARE MHP30 USB-C Mini Hot Plate",
+      "name_zh": "MINIWARE MHP30 USB-C 迷你加热台",
+      "tagline": "Palm-sized 60W PD USB-C SMD reflow preheater plate (30×30mm, up to 350°C).",
+      "tagline_zh": "掌上 60W PD USB-C 贴片回流预热台（30×30mm，最高 350°C）。",
+      "url": "https://alreadybuild.com/shop/miniware-mhp30",
+      "chips": [],
+      "mcu": "",
+      "use_case": "tools-instruments",
+      "use_case_label": "Tools & Instruments",
+      "source": "alreadybuild-shop",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Modules",
+      "tags": [
+        "ready-made",
+        "ab-shop",
+        "usb",
+        "maker-tools",
+        "Embedded & IoT"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Palm-sized 60W PD USB-C SMD reflow preheater plate (30×30mm, up to 350°C).",
+      "updated_at": "2026-12-28",
+      "verified_at": "2026-12-28T00:00:00.000Z",
+      "source_id": "ab-miniware-mhp30",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "ab_shop_sku": "miniware-mhp30",
+      "price_display": "$94.99 · 2–3d",
+      "ship_time": "2–3d",
+      "commerce": {
+        "kind": "in_stock",
+        "price_usd": 94.99,
+        "estimate": false,
+        "ship_time": "2–3d",
+        "price_display": "$94.99 · 2–3d"
+      }
+    },
+    {
+      "id": "ab-miniware-ts101",
+      "ab_id": "AB-#00496",
+      "name": "MINIWARE TS101 USB-C Soldering Iron Kit",
+      "name_zh": "MINIWARE TS101 USB-C 电烙铁套装",
+      "tagline": "Flagship 90W PD USB-C smart soldering iron with OLED screen & open-source IronOS firmware support.",
+      "tagline_zh": "旗舰 90W PD USB-C 智能电烙铁，OLED 屏，支持开源 IronOS 固件。",
+      "url": "https://alreadybuild.com/shop/miniware-ts101",
+      "chips": [],
+      "mcu": "",
+      "use_case": "tools-instruments",
+      "use_case_label": "Tools & Instruments",
+      "source": "alreadybuild-shop",
+      "domain": "Hardware",
+      "category": "Embedded & IoT",
+      "subcategory": "Ready-made Modules",
+      "tags": [
+        "ready-made",
+        "ab-shop",
+        "usb",
+        "maker-tools",
+        "Embedded & IoT"
+      ],
+      "pricing": "Paid / Commercial",
+      "license": "Proprietary",
+      "commercial_ok": true,
+      "deliverables": [
+        "buyable_kit",
+        "docs"
+      ],
+      "stars": 0,
+      "featured": false,
+      "hook": "Flagship 90W PD USB-C smart soldering iron with OLED screen & open-source IronOS firmware support.",
+      "updated_at": "2026-12-28",
+      "verified_at": "2026-12-28T00:00:00.000Z",
+      "source_id": "ab-miniware-ts101",
+      "access": "Paid",
+      "commercial_product": true,
+      "source_language": "bilingual",
+      "reproducibility_status": "active",
+      "ab_shop_sku": "miniware-ts101",
+      "price_display": "$74.99 · 2–3d",
+      "ship_time": "2–3d",
+      "commerce": {
+        "kind": "in_stock",
+        "price_usd": 74.99,
+        "estimate": false,
+        "ship_time": "2–3d",
+        "price_display": "$74.99 · 2–3d"
       }
     }
   ]
