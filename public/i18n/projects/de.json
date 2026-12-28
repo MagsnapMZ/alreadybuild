@@ -2,5 +2,25 @@
   "alreadybuild-diy-pcb-printer": {
     "name": "DIY-Desktop-Leiterplattendrucker / Dispenser / Reflow-All-in-One (AlreadyBuild-Original)",
     "tagline": "AlreadyBuild-Original: Leiterplatten-Prototypen am Schreibtisch ohne einen Voltera V-One für 3.499,99 $. Baue deine eigene Maschine, die Leiterbahnen mit leitfähiger Silbertinte druckt, Lötpaste dosiert, die Plattenhöhe abtastet und auf einem Heizbett aushärtet/reflowt, für etwa 1/8 der Kosten: ≈ ¥2.663 (≈ $397) Basisversion, ≈ ¥3.043 (≈ $454) mit optionaler Bestückungsdüse. Vollständige Einkaufs-BOM enthalten. Steuerung: BTT SKR Mini E3 V3 / Octopus (STM32) + TMC2209 mit Klipper, OpenPnP für die Bestückung."
+  },
+  "ab-esp32-sound-mic-array": {
+    "name": "ESP32-Mikrofonarray zur 360°-Schallquellenortung",
+    "tagline": "Eingebauter ESP32, UART-Winkelausgabe und 360°-LED-Ring für ESP32, STM32 und Arduino."
+  },
+  "ab-mlx90640-thermal": {
+    "name": "MLX90640 32×24 Wärmebildkamera-Modul",
+    "tagline": "I2C-/USB-C-Infrarot-Wärmesensorplatine ohne Akku, 32×24 Pixel."
+  },
+  "ab-xiaozhi-s3-voice-board": {
+    "name": "Xiaozhi ESP32-S3 1,28\" KI-Sprachboard (USB-C)",
+    "tagline": "ESP32-S3 KI-Sprachassistent mit Runddisplay, USB-C, ohne Akku."
+  },
+  "ab-candlelight-usb-can": {
+    "name": "CANdleLight USB-CAN-Bus-Analysator",
+    "tagline": "Open-Source-CAN-Sniffer-Dongle mit STM32 SocketCAN / gs_usb."
+  },
+  "ab-usb-logic-analyzer": {
+    "name": "8-Kanal 24 MHz USB-Logikanalysator",
+    "tagline": "CY7C68013A USB-Logikanalysator, kompatibel mit sigrok / PulseView."
   }
 }

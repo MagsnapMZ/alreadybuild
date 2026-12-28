@@ -95,7 +95,8 @@ export default function PricePoll({ projectId, t }: { projectId: string; t: TFun
   };
 
   return (
-    <section className="price-poll" aria-label={t("pricePollTitle")}>
+    <details className="price-poll">
+      <summary>{t("pricePollTitle")}</summary>
       <div className="price-poll-head">
         <strong>{t("pricePollTitle")}</strong>
         <span>{vote === null ? t("pricePollHint") : t("pricePollTotal", { total })}</span>
@@ -125,6 +126,6 @@ export default function PricePoll({ projectId, t }: { projectId: string; t: TFun
           );
         })}
       </div>
-    </section>
+    </details>
   );
 }

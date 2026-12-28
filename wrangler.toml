@@ -4,8 +4,19 @@
 # Functions directory: functions/
 # Local: npm run build && npx wrangler pages dev dist
 #
+# Production Pages project `alreadybuild` already binds KV namespace AB_KV
+# (id 89bd4160c15b4314a8f6d4fa06e32628) for preview and production.
+# Orders and giveaway writes require that binding and return 503 if it is missing
+# on alreadybuild.com / *.alreadybuild.pages.dev.
+#
+# Optional payment env vars (Pages dashboard, never commit secrets):
+#   PAYMENT_LINK_USD     Stripe Payment Link or other checkout URL
+#   PAYMENT_LINK_PAYPAL  PayPal checkout / PayPal.me URL
+#   PAYMENT_USDC_ADDRESS Public USDC receiving address
+#   GIVEAWAY_SEED        Secret seed whose SHA-256 is published as the round commitment
+#
 # After Max confirms publish:
-# 1. Create a KV namespace and paste its id below.
+# 1. Keep AB_KV bound.
 # 2. Optional: create D1 database `alreadybuild`, apply schema.sql, paste database_id.
 # 3. Bind alreadybuild.com to the Pages project.
 # 4. Schedule `npm run anchor-stamps` once per UTC day after publish.
@@ -17,12 +28,13 @@ compatibility_date = "2026-12-19"
 [observability]
 enabled = true
 
-# Uncomment after creating production bindings. Functions fall back to
-# in-memory storage when these are absent, which is the local/dev path.
+# Production binding is configured on the Pages project. Uncomment for local wrangler.
 # Hardware inquiries: inquiry:<iso-date>:<id>, plus inquiry:index and inquiry:meta.
+# Orders: order:<iso-created>:<order_id>, order:index, order:seq.
+# Giveaway: giveaway:R1:seq, giveaway:R1:entry:<n>, giveaway:R1:email:<hash>, giveaway:R1:meta.
 # [[kv_namespaces]]
 # binding = "AB_KV"
-# id = "REPLACE_WITH_KV_NAMESPACE_ID"
+# id = "89bd4160c15b4314a8f6d4fa06e32628"
 
 # [[d1_databases]]
 # binding = "AB_D1"

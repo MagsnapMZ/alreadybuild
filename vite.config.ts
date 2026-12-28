@@ -4,7 +4,9 @@ import { fileURLToPath } from "node:url";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
 import { handleGapApi } from "./functions/_lib/gap-api.js";
+import { handleGiveawayApi } from "./public/_lib/giveaway-api.js";
 import { handleInquiryApi } from "./public/_lib/inquiry-api.js";
+import { handleOrdersApi } from "./public/_lib/orders-api.js";
 
 const ROOT = dirname(fileURLToPath(import.meta.url));
 const RUNTIME = join(ROOT, "data", "runtime", "gap-state.json");
@@ -30,8 +32,10 @@ function gapApiPlugin(): Plugin {
         headers: req.headers as HeadersInit,
         body: req.method === "GET" || req.method === "HEAD" ? undefined : body,
       });
-      const inquiry = await handleInquiryApi(request, env);
-      const response = inquiry || (await handleGapApi(request, env, seed));
+      const orders = await handleOrdersApi(request, env);
+      const giveaway = orders ? null : await handleGiveawayApi(request, env);
+      const inquiry = orders || giveaway ? null : await handleInquiryApi(request, env);
+      const response = orders || giveaway || inquiry || (await handleGapApi(request, env, seed));
       res.statusCode = response.status;
       response.headers.forEach((value, key) => res.setHeader(key, value));
       res.end(Buffer.from(await response.arrayBuffer()));

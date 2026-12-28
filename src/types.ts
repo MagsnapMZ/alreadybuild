@@ -50,6 +50,8 @@ export interface Project {
     source_url: string;
     fulfillment: string;
   };
+  ab_shop_sku?: string;
+  author?: string;
 }
 
 export interface ChipFamily {
@@ -75,7 +77,24 @@ export interface IndexPayload {
   count: number;
   daily_picks: string[];
   taxonomy?: { chips?: ChipFamily[]; use_cases?: UseCaseFamily[] };
+  offers?: {
+    shop?: Array<Record<string, unknown>>;
+    giveaway?: Record<string, unknown>;
+    partners?: Array<Record<string, unknown>>;
+  };
   projects: Project[];
+}
+
+export interface PublicPrice {
+  sellable: boolean;
+  reason?: string;
+  status?: string;
+  sku?: string;
+  currency?: string;
+  moq?: number;
+  price_1pc_usd?: number;
+  price_delivered_usd?: { US: number; UK: number; EU: number };
+  price_tiers?: Array<{ qty: number; total_usd: number; per_set_usd: number; shipping_usd?: number }>;
 }
 
 export interface TaxonomyCategory {

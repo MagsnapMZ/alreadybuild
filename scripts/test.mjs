@@ -21,7 +21,7 @@ const seed = await readJson(join(ROOT, "data", "gaps-seed.json"));
 const projects = data.projects || [];
 
 assert(projects.length >= 60, "expected seeded projects");
-assert(projects.length === 417, `expected 417 catalog projects, got ${projects.length}`);
+assert(projects.length >= 487, `expected 487+ catalog projects, got ${projects.length}`);
 assert(data.count === projects.length, "data/projects.json count must match catalog length");
 const readyMade = projects.filter((project) => project.source === "ready-made-cn");
 assert(readyMade.length === 34, `expected 34 ready-made Chinese boards, got ${readyMade.length}`);
@@ -215,8 +215,8 @@ for (let i = 0; i < 25; i += 1) {
 assert(limited, "wish API should rate-limit");
 
 const index = await readJson(join(ROOT, "public", "index.json"));
-assert(index.count === 417, `index.json count should be 417, got ${index.count}`);
-assert(index.projects.length === 417, `index.json should list 417 projects, got ${index.projects.length}`);
+assert(index.count >= 487, `index.json count should be 487+, got ${index.count}`);
+assert(index.projects.length >= 487, `index.json should list 487+ projects, got ${index.projects.length}`);
 assert(index.projects.every((project) => project.reproducibility_status), "index.json missing reproducibility_status");
 assert(index.projects.every((project) => /^AB-#\d{5}$/.test(project.ab_id || "")), "index.json missing ab_id");
 assert(new Set(index.projects.map((project) => project.ab_id)).size === index.projects.length, "ab_id values must be unique");

@@ -749,23 +749,32 @@ async function main() {
   });
 
   const previous = await readJson(OUT_PATH, { projects: [] });
+  const previousById = new Map((previous.projects || []).map((project) => [project.id, project]));
   const previousIds = new Map((previous.projects || []).map((project) => [project.id, project.ab_id]));
-  const numbered = assignAbIds(
-    verified.map((project) => ({
+  const verifiedIds = new Set(verified.map((project) => project.id));
+  const retained = (previous.projects || []).filter((project) => !verifiedIds.has(project.id));
+  const merged = [...verified, ...retained].map((project) => {
+    const prior = previousById.get(project.id) || {};
+    return {
+      ...prior,
       ...project,
-      ab_id: previousIds.get(project.id) || project.ab_id,
-    })),
-  );
+      ab_id: previousIds.get(project.id) || project.ab_id || prior.ab_id,
+      ready_made: project.ready_made || prior.ready_made,
+      ab_shop_sku: project.ab_shop_sku || prior.ab_shop_sku || (project.id === "github-arendst-tasmota" ? "tasmota-plug" : undefined),
+    };
+  });
+  const numbered = assignAbIds(merged);
 
   const daily = pickDailyPicks(numbered);
   const payload = {
     name: "AlreadyBuild",
     aka: "AB",
     slogan: "Before you build anything, check AlreadyBuild.",
-    hook: "Don't burn tokens rebuilding what's already built. Check AB first.",
+    hook: "Everyone's digging with AI. We provide the shovels.",
     generated_at: new Date().toISOString(),
     count: numbered.length,
     daily_picks: daily,
+    offers: previous.offers,
     projects: numbered,
   };
   await writeJson(OUT_PATH, payload);

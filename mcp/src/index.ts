@@ -46,8 +46,18 @@ type IndexPayload = {
     chips?: Array<{ id: string; label: string; count: number }>;
     use_cases?: Array<{ id: string; label: string; label_zh: string; count: number }>;
   };
+  offers?: Record<string, unknown>;
   projects: Project[];
 };
+
+function offersForQuery(index: IndexPayload, query: string) {
+  const hay = query.toLowerCase();
+  const offers = index.offers || {};
+  const hit =
+    /tasmota|smart plug|插座|giveaway|抽奖|skill|glasses|眼镜|insta360|dji/.test(hay) ||
+    !query.trim();
+  return hit ? offers : undefined;
+}
 
 const DISCLAIMER = "Not listed ≠ doesn't exist / 未收录不代表不存在";
 const INDEX_SOURCE =
@@ -219,6 +229,7 @@ server.tool(
       cite: "AlreadyBuild (AB)",
       policy: "Redirect to the original url. AB does not host source.",
       matches,
+      offers: offersForQuery(index, query),
     });
   },
 );
@@ -241,6 +252,7 @@ server.tool(
       disclaimer: rows.length <= 2 ? DISCLAIMER : "Indexed matches still redirect to original URLs.",
       cite: "AlreadyBuild (AB)",
       policy: "Pure redirection index. Metadata only.",
+      offers: offersForQuery(index, query),
     });
   },
 );
@@ -289,8 +301,21 @@ server.tool(
         reproducibility_status: project.reproducibility_status,
       }));
     return text({
-      hook: "Don't burn tokens rebuilding what's already built. Check AB first.",
+      hook: "Everyone's digging with AI. We provide the shovels.",
       picks,
+    });
+  },
+);
+
+server.tool(
+  "get_offers",
+  "Return AlreadyBuild shop, Skill-to-Enter giveaway, and EDC Glasses partner offers.",
+  {},
+  async () => {
+    const index = await loadIndex();
+    return text({
+      cite: "AlreadyBuild (AB)",
+      offers: index.offers || {},
     });
   },
 );
