@@ -7,15 +7,18 @@ import { assignAbIds } from "./assign-ab-ids.mjs";
 import { assignChips, chipCounts } from "./chips.mjs";
 import { assignUseCase, useCaseCounts } from "./usecases.mjs";
 import { readJson, writeJson } from "./lib.mjs";
+import { applyStorefrontOffer } from "./storefront-price.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const data = await readJson(join(ROOT, "data", "projects.json"));
 const taxonomy = await readJson(join(ROOT, "data", "taxonomy.json"));
 const commerce = await readJson(join(ROOT, "data", "commerce.json"));
+const prices = await readJson(join(ROOT, "data", "prices.json"), {});
 const projects = assignAbIds(data.projects || []).map(gateBuild).map((project) => assignUseCase(assignChips(project)));
 const shopByProject = new Map((commerce.shop || []).map((item) => [item.project_id, item.sku]));
 for (const project of projects) {
   if (shopByProject.has(project.id)) project.ab_shop_sku = shopByProject.get(project.id);
+  applyStorefrontOffer(project, { commerce, prices });
 }
 data.projects = projects;
 data.count = projects.length;
@@ -35,9 +38,9 @@ for (const project of projects) {
 const chips = chipCounts(projects);
 const useCases = useCaseCounts(projects);
 
-const SLOGAN = "Before you build anything, check AlreadyBuild.";
-const HOOK = "Everyone's digging with AI. We provide the shovels.";
-const PLEDGE = "Committed to the lowest global price.";
+const SLOGAN = "Lowest-cost hardware. Maximum capability. Send your AI to order.";
+const HOOK = "AI Store for AI";
+const PLEDGE = "Lowest-cost hardware. Maximum capability. Send your AI to order.";
 data.hook = HOOK;
 data.slogan = SLOGAN;
 
@@ -286,7 +289,7 @@ function llmsTxt() {
   lines.push("");
   lines.push("- Tools: `search_alreadybuild`, `check_idea`, `list_categories`, `get_daily_picks`, `get_gap_board`");
   lines.push("- Trust rule: Not listed ≠ doesn't exist / 未收录不代表不存在");
-  lines.push("- Schema includes permanent `ab_id` (for example `AB-#00002`), `reproducibility_status` (`verified_build` | `schematics_only` | `active` | `archived`), and bilingual `source_language`.");
+  lines.push("- Schema includes permanent `ab_id` (for example `AB-#00002`), `reproducibility_status` (`verified_build` | `schematics_only` | `active` | `archived`), bilingual `source_language`, and storefront `price_display` + `ship_time` on every entry.");
   lines.push("- Source: `mcp/` in the AlreadyBuild repository");
   lines.push("");
   return `${lines.join("\n")}\n`;
@@ -354,6 +357,8 @@ function llmsFull() {
     lines.push(`- Deliverables: ${(project.deliverables || []).join(", ")}`);
     lines.push(`- Stars / score: ${project.stars}`);
     lines.push(`- Reproducibility: ${project.reproducibility_status}`);
+    if (project.price_display) lines.push(`- Price: ${project.price_display}`);
+    if (project.ship_time) lines.push(`- Ship time: ${project.ship_time}`);
     if (project.build_review) lines.push(`- Test report: ${project.build_review.report}`);
     lines.push(`- Source language: ${project.source_language}`);
     if (project.name_zh) lines.push(`- Chinese name: ${project.name_zh}`);

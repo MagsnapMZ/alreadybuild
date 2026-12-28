@@ -2,6 +2,7 @@ import { useEffect, useId, useState, type FormEvent } from "react";
 import type { TFunc } from "./i18n";
 import type { Project, PublicPrice } from "./types";
 import { TASMOTA_SKU } from "./fulfillment";
+import { storefrontOffer } from "./storefrontPrice";
 
 type Region = "US" | "UK" | "EU";
 
@@ -22,6 +23,7 @@ export default function OrderForm({
   const shopSku = project.ab_shop_sku || (project.id === "github-arendst-tasmota" ? TASMOTA_SKU : "");
   const shop = Boolean(shopSku);
   const needsPlug = shopSku === TASMOTA_SKU;
+  const offer = storefrontOffer(project, price || undefined);
   const [email, setEmail] = useState("");
   const [name, setName] = useState("");
   const [line1, setLine1] = useState("");
@@ -32,7 +34,9 @@ export default function OrderForm({
   const [country, setCountry] = useState("US");
   const [shipRegion, setShipRegion] = useState<Region>("US");
   const [quantity, setQuantity] = useState(1);
-  const [note, setNote] = useState("");
+  const [note, setNote] = useState(
+    shop ? "" : `${project.ab_id} · ${projectName} · Est. $${Math.ceil(offer.price_usd)} · ${offer.ship_time}`,
+  );
   const [website, setWebsite] = useState("");
   const [busy, setBusy] = useState(false);
   const [notice, setNotice] = useState("");
@@ -44,10 +48,10 @@ export default function OrderForm({
 
   const unit = shop
     ? price?.price_delivered_usd?.[shipRegion] || 0
-    : price?.price_tiers?.find((tier) => tier.qty === quantity)?.per_set_usd || price?.price_1pc_usd || 0;
+    : offer.price_usd || price?.price_tiers?.find((tier) => tier.qty === quantity)?.per_set_usd || price?.price_1pc_usd || 0;
   const total = shop
     ? Math.round(unit * quantity * 100) / 100
-    : price?.price_tiers?.find((tier) => tier.qty === quantity)?.total_usd || unit * quantity;
+    : Math.round(Number(unit || 0) * quantity * 100) / 100;
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
@@ -70,11 +74,16 @@ export default function OrderForm({
           sku: shop ? shopSku : project.id,
           project_id: project.id,
           ab_id: project.ab_id,
+          project_title: projectName,
           email: email.trim(),
           name: name.trim(),
           plug_type: needsPlug ? shipRegion : undefined,
-          ship_region: shop ? shipRegion : undefined,
+          ship_region: shop ? shipRegion : shipRegion,
           quantity,
+          fulfillment: shop ? "in_stock" : "custom_build",
+          estimate: !shop,
+          lead_time: offer.ship_time,
+          estimated_price_usd: shop ? undefined : offer.price_usd,
           ship_to: {
             line1: line1.trim(),
             line2: line2.trim(),
@@ -103,13 +112,20 @@ export default function OrderForm({
   return (
     <div className="inquiry-modal" role="dialog" aria-modal="true" aria-labelledby={titleId} onClick={onClose}>
       <form className="inquiry-card order-card" onClick={(event) => event.stopPropagation()} onSubmit={submit}>
-        <p className="kicker">{shop ? t("shopKicker") : t("buyTitle")}</p>
-        <h2 id={titleId}>{shop ? t("orderShopTitle") : t("buyTitle")}</h2>
+        <p className="kicker">{shop ? t("shopKicker") : t("customBuild")}</p>
+        <h2 id={titleId}>{shop ? t("orderShopTitle") : t("customOrderTitle")}</h2>
         <p className="inquiry-project">
           <span className="ab-id">{project.ab_id}</span>
           <strong>{projectName}</strong>
         </p>
-        {shop && <p className="inquiry-lead">{t("orderLead")}</p>}
+        {shop ? (
+          <p className="inquiry-lead">{t("orderLead")}</p>
+        ) : (
+          <>
+            <p className={`price-pill ${offer.kind}`}>{t("customEstimateNote", { price: String(Math.ceil(offer.price_usd)), lead: offer.ship_time })}</p>
+            <p className="inquiry-lead">{t("customOrderLead")}</p>
+          </>
+        )}
         {result ? (
           <div className="order-confirm" role="status">
             <p>{t("orderSaved", { id: result.order_id, email })}</p>
@@ -133,25 +149,23 @@ export default function OrderForm({
           </div>
         ) : (
           <>
-            {shop && (
-              <fieldset className="inquiry-types">
-                <legend>{needsPlug ? t("orderPlug") : t("orderShipRegion")}</legend>
-                {(["US", "UK", "EU"] as Region[]).map((item) => (
-                  <label key={item} className={shipRegion === item ? "on" : ""}>
-                    <input
-                      type="radio"
-                      name="ship_region"
-                      checked={shipRegion === item}
-                      onChange={() => {
-                        setShipRegion(item);
-                        setCountry(item === "UK" ? "GB" : item);
-                      }}
-                    />
-                    {item} · ${price?.price_delivered_usd?.[item]?.toFixed(2) || "0.00"}
-                  </label>
-                ))}
-              </fieldset>
-            )}
+            <fieldset className="inquiry-types">
+              <legend>{needsPlug ? t("orderPlug") : t("orderShipRegion")}</legend>
+              {(["US", "UK", "EU"] as Region[]).map((item) => (
+                <label key={item} className={shipRegion === item ? "on" : ""}>
+                  <input
+                    type="radio"
+                    name="ship_region"
+                    checked={shipRegion === item}
+                    onChange={() => {
+                      setShipRegion(item);
+                      setCountry(item === "UK" ? "GB" : item);
+                    }}
+                  />
+                  {shop ? `${item} · $${price?.price_delivered_usd?.[item]?.toFixed(2) || "0.00"}` : item}
+                </label>
+              ))}
+            </fieldset>
             <p className="order-total">{t("orderTotal", { price: Number(total || 0).toFixed(2) })}</p>
             <label>
               {t("inquiryEmail")}

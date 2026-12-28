@@ -2,7 +2,7 @@
   "name": "alreadybuild",
   "version": "1.0.0",
   "private": true,
-  "description": "AlreadyBuild (AB) — Everyone's digging with AI. We provide the shovels. A pure redirection index for hardware, software, hybrid, and commercial products.",
+  "description": "AlreadyBuild (AB) — AI Store for AI. Lowest-cost hardware. Maximum capability. Send your AI to order.",
   "type": "module",
   "scripts": {
     "dev": "vite",

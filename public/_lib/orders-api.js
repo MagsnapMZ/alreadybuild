@@ -1,5 +1,6 @@
 import commerce from "../commerce.json" with { type: "json" };
 import prices from "../prices.json" with { type: "json" };
+import catalog from "../projects.json" with { type: "json" };
 import {
   clip,
   createRateLimiter,
@@ -25,6 +26,10 @@ const memory = {
 
 function shopItem(sku) {
   return (commerce.shop || []).find((item) => item.sku === sku) || null;
+}
+
+function catalogProject(projectId, abId) {
+  return (catalog.projects || []).find((item) => item.id === projectId || (abId && item.ab_id === abId)) || null;
 }
 
 function shopItemFor(body = {}) {
@@ -90,21 +95,44 @@ export function quoteOrder(body = {}) {
 
   if (!PROJECT_ID_RE.test(projectId)) return { ok: false, error: "invalid_project" };
   const price = prices[projectId];
-  if (!price?.sellable) return { ok: false, error: "not_sellable" };
-  const tier = (price.price_tiers || []).find((item) => item.qty === quantity) || null;
-  const unit = Number(tier?.per_set_usd ?? price.price_1pc_usd);
-  const amount = Number(tier?.total_usd ?? unit * quantity);
-  if (!Number.isFinite(amount)) return { ok: false, error: "price_unavailable" };
+  if (price?.sellable) {
+    const tier = (price.price_tiers || []).find((item) => item.qty === quantity) || null;
+    const unit = Number(tier?.per_set_usd ?? price.price_1pc_usd);
+    const amount = Number(tier?.total_usd ?? unit * quantity);
+    if (!Number.isFinite(amount)) return { ok: false, error: "price_unavailable" };
+    return {
+      ok: true,
+      sku: sku || projectId,
+      project_id: projectId,
+      ab_id: clip(body.ab_id, 16),
+      quantity,
+      plug_type: clip(body.plug_type, 8).toUpperCase() || null,
+      unit_usd: unit,
+      amount_usd: Math.round(amount * 100) / 100,
+      fulfillment: price.status === "ready_made_buy_on_order" || price.status === "in_stock" ? "in_stock" : "custom_build",
+      estimate: true,
+      lead_time: catalogProject(projectId, body.ab_id)?.ship_time || "10–14d",
+    };
+  }
+
+  const project = catalogProject(projectId, clip(body.ab_id, 16));
+  if (!project || project.domain === "Software") return { ok: false, error: "not_sellable" };
+  const unit = Number(project.commerce?.price_usd);
+  if (!Number.isFinite(unit) || unit <= 0) return { ok: false, error: "not_sellable" };
   return {
     ok: true,
-    sku: sku || projectId,
-    project_id: projectId,
-    ab_id: clip(body.ab_id, 16),
+    sku: sku || project.id,
+    project_id: project.id,
+    ab_id: project.ab_id,
     quantity,
     plug_type: clip(body.plug_type, 8).toUpperCase() || null,
+    ship_region: shipRegion(body.ship_region || body.plug_type, body.ship_to?.country || body.country) || "US",
     unit_usd: unit,
-    amount_usd: Math.round(amount * 100) / 100,
-    fulfillment: price.status === "ready_made_buy_on_order" || price.status === "in_stock" ? "in_stock" : "custom_build",
+    amount_usd: Math.round(unit * quantity * 100) / 100,
+    fulfillment: "custom_build",
+    estimate: true,
+    lead_time: project.ship_time || project.commerce?.ship_time || "10–14d",
+    project_title: clip(body.project_title, 200) || project.name,
   };
 }
 
@@ -253,8 +281,11 @@ export async function handleOrdersApi(request, env = {}) {
     note: clip(body.note, 2000),
     utm_source: clip(body.utm_source, 80),
     fulfillment: quote.fulfillment,
+    estimate: Boolean(quote.estimate),
+    lead_time: quote.lead_time || clip(body.lead_time, 32) || null,
+    project_title: quote.project_title || clip(body.project_title, 200) || null,
     payment,
-    ignored_client_price_usd: body.price_usd ?? null,
+    ignored_client_price_usd: body.price_usd ?? body.estimated_price_usd ?? null,
   };
 
   try {

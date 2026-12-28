@@ -92,6 +92,24 @@ for (const project of data.projects || []) {
     errors.push(`${project.id} bad deliverables`);
   }
   if (!/^AB-#\d{5}$/.test(project.ab_id || "")) errors.push(`${project.id} bad ab_id ${project.ab_id}`);
+  if (!project.price_display || !/\$/.test(project.price_display)) {
+    errors.push(`${project.id} missing numeric price_display`);
+  }
+  if (!project.ship_time) errors.push(`${project.id} missing ship_time`);
+  if (!project.commerce?.kind || !project.commerce?.price_display) {
+    errors.push(`${project.id} missing commerce price fields`);
+  }
+  if (project.domain === "Software") {
+    if (project.price_display !== "$0 · Instant" || project.ship_time !== "Instant") {
+      errors.push(`${project.id} software must be $0 · Instant`);
+    }
+  } else if (["AB-#00052", "AB-#00488", "AB-#00489", "AB-#00490", "AB-#00491", "AB-#00492"].includes(project.ab_id)) {
+    if (!/^\$\d+\.\d{2} · 2–3d$/.test(project.price_display)) {
+      errors.push(`${project.id} in-stock price_display mismatch: ${project.price_display}`);
+    }
+  } else if (!/^Est\. \$\d+ · (10–14d|14–21d)$/.test(project.price_display)) {
+    errors.push(`${project.id} custom price_display mismatch: ${project.price_display}`);
+  }
   if (ids.has(project.id)) errors.push(`duplicate id ${project.id}`);
   if (urls.has(project.url)) errors.push(`duplicate url ${project.url}`);
   if (abIds.has(project.ab_id)) errors.push(`duplicate ab_id ${project.ab_id}`);
@@ -111,13 +129,13 @@ if (data.count !== data.projects.length) errors.push("data/projects.json count m
 if (!llmsFull.includes(`Count: ${data.projects.length}`)) errors.push("llms-full.txt count mismatch");
 if (!readme.includes(`Indexed entries: **${data.projects.length}**`)) errors.push("README indexed count mismatch");
 if (!llms.startsWith("# AlreadyBuild")) errors.push("llms.txt missing H1");
-if (!llms.includes("Everyone's digging with AI. We provide the shovels.")) errors.push("llms.txt missing official slogan");
-if (!llms.includes("Committed to the lowest global price.")) errors.push("llms.txt missing pricing pledge");
-if (!llmsFull.includes("Everyone's digging with AI. We provide the shovels.")) errors.push("llms-full.txt missing official slogan");
-if (!skill.includes("Everyone's digging with AI. We provide the shovels.")) errors.push("SKILL.md missing official slogan");
-if (!skill.includes("大家都在用 AI 淘金，我们提供铲子。")) errors.push("SKILL.md missing Chinese official slogan");
-if (!skill.includes("Committed to the lowest global price.")) errors.push("SKILL.md missing pricing pledge");
-if (!skill.includes("立志做到全球最低价。")) errors.push("SKILL.md missing Chinese pricing pledge");
+if (!llms.includes("AI Store for AI")) errors.push("llms.txt missing official slogan");
+if (!llms.includes("Lowest-cost hardware. Maximum capability. Send your AI to order.")) errors.push("llms.txt missing pricing pledge");
+if (!llmsFull.includes("AI Store for AI")) errors.push("llms-full.txt missing official slogan");
+if (!skill.includes("AI Store for AI")) errors.push("SKILL.md missing official slogan");
+if (!skill.includes("最低价硬件，拉满能力。欢迎派你的 AI 来下单。")) errors.push("SKILL.md missing Chinese official slogan");
+if (!skill.includes("Lowest-cost hardware. Maximum capability. Send your AI to order.")) errors.push("SKILL.md missing pricing pledge");
+if (!skill.includes("最低价硬件，拉满能力。欢迎派你的 AI 来下单。")) errors.push("SKILL.md missing Chinese pricing pledge");
 if (!llmsFull.includes("## ")) errors.push("llms-full.txt missing entries");
 if (!skill.includes("AlreadyBuild")) errors.push("SKILL.md missing brand");
 if (!skill.includes("check_idea") || !skill.includes("get_gap_board")) errors.push("SKILL.md missing new MCP tools");
@@ -135,29 +153,30 @@ if (!(gaps.wishes || []).every((wish) => wish.stamp_id && wish.sha256)) {
 }
 const ui = await readJson(join(ROOT, "src", "i18n", "ui.json"));
 const langs = ["en", "zh", "fr", "ru", "ja", "es", "de", "ko", "pt"];
-const requiredUi = ["inStock", "customBuild", "navGiveaway", "heroBuyCta", "giveawayTitle", "orderTitle", "partnerPrice", "bindLabel", "bindCopied"];
+const requiredUi = ["inStock", "customBuild", "navGiveaway", "heroBuyCta", "giveawayTitle", "orderTitle", "partnerPrice", "bindLabel", "bindCopied", "heroTitle", "heroSub", "priceInStock", "priceCustom", "priceSoftware", "orderCustomBuild"];
 for (const lang of langs) {
   if (!ui[lang]) errors.push(`ui.json missing language ${lang}`);
   for (const key of requiredUi) {
     if (!ui[lang]?.[key]) errors.push(`${lang} missing UI key ${key}`);
   }
 }
-if (ui.en?.inStock !== "In Stock / Ready to Ship") errors.push("EN in-stock badge copy mismatch");
-if (ui.zh?.inStock !== "现货直发") errors.push("ZH in-stock badge copy mismatch");
-if (ui.zh?.customBuild !== "按需定做") errors.push("ZH custom-build badge copy mismatch");
+if (ui.en?.inStock !== "In Stock") errors.push("EN in-stock badge copy mismatch");
+if (ui.zh?.inStock !== "现货") errors.push("ZH in-stock badge copy mismatch");
+if (ui.zh?.customBuild !== "定制") errors.push("ZH custom-build badge copy mismatch");
+if (ui.en?.heroTitle !== "AI Store for AI") errors.push("EN hero title mismatch");
+if (ui.en?.heroSub !== "Lowest-cost hardware. Maximum capability. Send your AI to order.") errors.push("EN hero sub-line mismatch");
+if (ui.zh?.heroSub !== "最低价硬件，拉满能力。欢迎派你的 AI 来下单。") errors.push("ZH hero sub-line mismatch");
+if (ui.en?.bindLabel !== "Bind your AI (+ free hardware giveaway)") errors.push("EN bind label mismatch");
 for (const lang of langs) {
   if (!ui[lang]?.pricePledge) errors.push(`${lang} missing pricePledge`);
   if (!ui[lang]?.giveawayOdds) errors.push(`${lang} missing giveawayOdds`);
   if (!ui[lang]?.giveawayContribute) errors.push(`${lang} missing giveawayContribute`);
 }
-if (ui.en?.bindLabel !== "Copy & send to your AI to bind AlreadyBuild (+ enter the free hardware giveaway)") {
-  errors.push("EN bind label mismatch");
-}
-if (ui.zh?.bindLabel !== "复制这段给你的 AI，立刻绑定 AlreadyBuild（同步参加免费硬件抽奖）") {
+if (ui.zh?.bindLabel !== "绑定你的 AI（免费硬件抽奖）") {
   errors.push("ZH bind label mismatch");
 }
-if (ui.en?.pricePledge !== "Committed to the lowest global price.") errors.push("EN pricing pledge mismatch");
-if (ui.zh?.pricePledge !== "立志做到全球最低价。") errors.push("ZH pricing pledge mismatch");
+if (ui.en?.pricePledge !== "Lowest-cost hardware. Maximum capability. Send your AI to order.") errors.push("EN pricing pledge mismatch");
+if (ui.zh?.pricePledge !== "最低价硬件，拉满能力。欢迎派你的 AI 来下单。") errors.push("ZH pricing pledge mismatch");
 if (ui.en?.giveawayOdds !== "The more you contribute to AlreadyBuild, the higher your odds of winning.") {
   errors.push("EN giveaway odds copy mismatch");
 }
@@ -218,6 +237,11 @@ if (appSource.includes("hero-card") || appSource.includes("heroGiveawayTitle") |
   errors.push("homepage still renders the removed hero promo cards");
 }
 if (!appSource.includes("pinInStockLead")) errors.push("homepage must pin in-stock shop projects first");
+if (!appSource.includes("openStorefrontProject") || !appSource.includes("orderCustomBuild")) {
+  errors.push("homepage must route in-stock buys and custom-build orders");
+}
+if (!appSource.includes('t("heroSub")')) errors.push("homepage must show the hero sub-line");
+if (appSource.includes("Search the library")) errors.push("homepage still shows the old search helper label");
 if (!bindSource.includes("AB-#00052") || !bindSource.includes("AB-#00492")) {
   errors.push("in-stock lead order missing shop AB IDs");
 }
