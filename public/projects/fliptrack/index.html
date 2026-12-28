@@ -26,14 +26,14 @@ h1,h2,p{margin:0}h1{font-size:clamp(46px,6vw,82px);line-height:1.01;letter-spaci
 </style>
 </head>
 <body>
-<header><a class="brand" href="/"><img src="/logo-panda.png" alt="">AlreadyBuild</a><a href="/?q=FlipTrack">Index ↗</a></header>
+<header><span class="brand"><img src="/logo-panda.png" alt="">AlreadyBuild</span><a href="https://github.com/MagsnapMZ/alreadybuild/tree/main/stories/fliptrack" rel="noreferrer">Project notes ↗</a></header>
 <main>
 <section class="lead">
 <div>
 <div class="kicker">FlipTrack &nbsp; / &nbsp; #00243</div>
 <h1>A clock with moving pixels.</h1>
 <p>One motor moves nine tiny pushers across the board. Each one can flip a pixel. At noon it can say <strong>12:00</strong>. I’d go with <strong>LUNCH</strong>.</p>
-<div class="actions"><a href="https://youtu.be/t78lDbjub_c" rel="noreferrer">Watch the real build ↗</a><a href="https://github.com/griffotron/FlipTrack" rel="noreferrer">Creator’s files ↗</a><button type="button" data-inquiry data-project-id="github-griffotron-fliptrack" data-ab-id="AB-#00243" data-project-name="FlipTrack" data-domain="Hardware" data-license="MIT / CERN-OHL-P v2" data-commercial-ok="false">Pre-order / Customize</button></div>
+<div class="actions"><a href="https://youtu.be/t78lDbjub_c" rel="noreferrer">Watch the real build ↗</a><a href="https://github.com/griffotron/FlipTrack" rel="noreferrer">Creator’s files ↗</a><a href="#preferences">About the prototype ↓</a></div>
 </div>
 <div>
 <div class="meta"><span>Try the animation</span><span>09 × 29</span></div>
@@ -45,7 +45,7 @@ h1,h2,p{margin:0}h1{font-size:clamp(46px,6vw,82px);line-height:1.01;letter-spaci
 <noscript>Enable JavaScript for the animation. The links to the real project work without it.</noscript>
 </div>
 </section>
-<section class="survey">
+<section id="preferences" class="survey">
 <div><h2>Would you want one?</h2>
 <p>FlipTrack is a prototype by <strong>griffotron</strong>. The parts list is incomplete. Assembly and tuning take time. AlreadyBuild hasn’t built or tested it, and there’s no kit for sale here.</p>
 <p style="margin-top:18px" class="small">The illustration shows the idea. The creator’s hardware uses an ESP32-S3, a stepper motor and nine solenoids.</p>
@@ -62,7 +62,7 @@ h1,h2,p{margin:0}h1{font-size:clamp(46px,6vw,82px);line-height:1.01;letter-spaci
 <p role="status" id="response" hidden></p>
 </section>
 </main>
-<footer><span>Make your dream come true.</span><a href="/">Explore AlreadyBuild ↗</a></footer>
+<footer><span>Make your dream come true.</span><a href="https://github.com/griffotron/FlipTrack" rel="noreferrer">Original project ↗</a></footer>
 <script>
 'use strict';
 const font={"0":"6999996","1":"2622227","2":"691248f","3":"e11611e","4":"1399f11","5":"f88e11e","6":"688e996","7":"f112244","8":"6996996","9":"6997116","A":"699f999","B":"e99e99e","C":"7888887","D":"e99999e","E":"f88e88f","F":"f88e888","G":"788b997","H":"999f999","I":"e44444e","J":"7111196","K":"99aca99","L":"888888f","M":"9ff9999","N":"9ddbb99","O":"6999996","P":"e99e888","Q":"69999b7","R":"e99ea99","S":"788611e","T":"e444444","U":"9999996","V":"9999966","W":"9999ff9","X":"9966699","Y":"9996444","Z":"f11248f",":":"0040040","?":"6912202","!":"4444404"," ":"0000000"};
@@ -94,7 +94,7 @@ el('demo').onsubmit=e=>{
 };
 const params=new URLSearchParams(location.search);
 const pick=(key,allowed,other)=>allowed.includes(params.get(key))?params.get(key):other;
-const source=pick('utm_source',['youtube','instagram','tiktok','index'],'direct');
+const source=pick('utm_source',['youtube','instagram','tiktok','facebook','index'],'direct');
 const creative=pick('utm_content',['ft01a','ft01b'],'none');
 const endpoint='/api/interest/fliptrack';
 function notice(text){el('response').hidden=false;el('response').textContent=text}
@@ -130,6 +130,5 @@ async function initPoll(){
 }
 initPoll();
 </script>
-<script src="/inquiry-widget.js"></script>
 </body>
 </html>

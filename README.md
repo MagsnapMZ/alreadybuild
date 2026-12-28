@@ -148,8 +148,8 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [Luckfox Pico RV1103](https://shop.aerpu.com/product/luckfox-pico-m/) | Tiny Linux board with camera input and NPU for vision projects. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [M5Stack Cardputer ADV](https://shop.m5stack.com/products/cardputer-mesh-kit-for-meshtastic-esp32-s3) | Name-card-size keyboard computer, buyable, runs many firmwares. | Paid | active | See original source | 0 | official |
 | [M5Stack CoreS3](https://haowenji.com/articles/x-2133116874670129152#cores3) | M5Stack CoreS3 with touch screen, camera, dual mic and speaker. | Paid | active | Proprietary | 0 | ready-made-cn |
-| [Nucleo-F446RE](https://www.alibaba.com/showroom/stm32-development-board_79.html#nucleo-f446) | ST official Nucleo-F446RE with onboard ST-Link debugger. | Paid | active | Proprietary | 0 | ready-made-cn |
-| [Nucleo-G071RB](https://zhuguang-zfg.github.io/BMS-Z/budget.html#nucleo-g071) | ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Nucleo-F446RE](https://www.st.com/en/evaluation-tools/nucleo-f446re.html) | ST official Nucleo-F446RE with onboard ST-Link debugger. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [Nucleo-G071RB](https://www.st.com/en/evaluation-tools/nucleo-g071rb.html) | ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [Pilot Kit Box](https://hackaday.io/project/207796-pilot-kit-box-esp32-p4-ads-b-receiver-and-logger) | ESP32-P4 + RP2040 dual-band ADS-B aviation receiver and logger. | Free | active | See original source | 0 | hackaday |
 | [Raspberry Pi Pico](https://blog.csdn.net/weixin_30342363/article/details/172596605#pico) | Official Raspberry Pi Pico RP2040 board. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [Raspberry Pi Pico W](https://blog.csdn.net/weixin_30342363/article/details/172596605#pico-w) | Pico W adds WiFi to the RP2040 dual-core board. | Paid | active | Proprietary | 0 | ready-made-cn |
@@ -198,7 +198,7 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [HoloCubic](https://github.com/peng-zhihui/HoloCubic) | Transparent pseudo-holographic desktop mini TV by peng-zhihui, ESP32 based. | Free | active | See original source | 6916 | github |
 | [HachimoDock](https://github.com/ai-maker-lab/HachimoDock) | ESP32-P4 desktop pet display showing AI status. | Free | active | See original source | 1184 | github |
 | [Muxcard墨水屏名片](https://github.com/krauseler/muxcard) | Credit-card-size ESP32-C3 e-ink + NFC name card. | Free | active | See original source | 1025 | github |
-| [FlipTrack](https://github.com/griffotron/FlipTrack) | A clock and message board with moving pixels. FlipTrack uses one stepper motor, nine solenoids and an ESP32-S3. The prototype has a partial parts list. | Free | active | MIT / CERN-OHL-P v2 | 105 | github |
+| [FlipTrack](https://github.com/griffotron/FlipTrack) | A clock and message board with moving pixels. FlipTrack uses one stepper motor, nine solenoids and an ESP32-S3. The prototype has a partial parts list. | Free | active | MIT (firmware and CAD), CERN-OHL-P v2 (PCB) | 105 | github |
 | [赛博鱼缸 cyber-aquarium-c3](https://github.com/forthedreammia/cyber-aquarium) | Cyber aquarium: pixel fish floating in a prism cube, ESP32-C3. | Free | active | See original source | 8 | github |
 | [Apple Vision Pro](https://www.apple.com/apple-vision-pro/) | Spatial computer with high-resolution passthrough and eye/hand input. | Paid | active | Proprietary | 0 | official |
 | [BARKLEY PC V2](https://www.threads.com/@hacksterio/post/DhGV6uQIIGJ) | Mint-tin-size ESP32-S3 handheld / GBA emulator. | Free | active | See original source | 0 | official |
@@ -395,9 +395,9 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [dimos](https://github.com/dimensionalOS/dimos) | Dimensional is the agentic operating system for physical space. | Free | active | Apache-2.0 | 4876 | github |
 | [inav](https://github.com/iNavFlight/inav) | INAV: Navigation-enabled flight control software | Free | active | GPL-3.0 | 4339 | github |
 | [openarm](https://github.com/enactic/openarm) | A fully open-source humanoid arm for physical AI research and deployment in contact-rich environments. | Free | active | Apache-2.0 | 3801 | github |
-| [PAROL6-Desktop-robot-arm](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) | PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions. | Free | active | CERN-OHL-S-2.0 | 3754 | github |
+| [PAROL6-Desktop-robot-arm](https://github.com/Source-Robotics/PAROL6-Desktop-robot-arm) | PAROL6: open-source 3D-printed 6-axis desktop robot arm. BOM, STL files, firmware and build instructions. | Free | active | CERN-OHL-S-2.0 (hardware), GPL-3.0 (firmware), separate library terms | 3754 | github |
 | [Avem](https://github.com/but0n/Avem) | 🚁 轻量级无人机飞控-[Drone]-[STM32]-[PID]-[BLDC] | Free | active | MIT | 2958 | github |
-| [MindPaw](https://github.com/ace-trump-tech/MindPaw) | 🐕 MindPaw — 基于 ESP8266 的开源桌面四足机器狗，支持语音、手势、网页遥控、豆包 AI 对话与 PAD 情感交互。可选 AI Infra 网关，适合机器人入门、嵌入式 AI、边缘 Agent 与 HRI 研究。 | Free | active | See original source | 2881 | github |
+| [MindPaw](https://github.com/ace-trump-tech/MindPaw) | 🐕 MindPaw — 基于 ESP8266 的开源桌面四足机器狗，支持语音、手势、网页遥控、豆包 AI 对话与 PAD 情感交互。可选 AI Infra 网关，适合机器人入门、嵌入式 AI、边缘 Agent 与 HRI 研究。 | Free | active | CC BY-NC 4.0 (hardware and 3D models), MIT (software), CC BY 4.0 (original docs) | 2881 | github |
 | [Low-Cost-Mocap](https://github.com/jyjblrd/Low-Cost-Mocap) | Low cost motion capture system for room scale tracking | Free | active | MIT | 2719 | github |
 | [OpenHD](https://github.com/OpenHD/OpenHD) | OpenHD | Free | active | GPL-3.0 | 2713 | github |
 | [flix](https://github.com/okalachev/flix) | Making an ESP32-based quadcopter from scratch | Free | active | See original source | 2650 | github |
@@ -547,7 +547,7 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [opendps](https://github.com/kanflo/opendps) | Give your DPS5005 the upgrade it deserves | Free | active | MIT | 956 | github |
 | [ula](https://github.com/dotcypress/ula) | μLA: Micro Logic Analyzer for RP2040 | Free | active | Apache-2.0 | 955 | github |
 | [piantor](https://github.com/beekeeb/piantor) | The Piantor Keyboard is a beginner-friendly, easy-to-solder, 42-key or 36-key, diodeless, low profile aggressive column staggered, hotswappable and non-hotswappable, programmabl... | Free | active | GPL-3.0 | 871 | github |
-| [RS-Key](https://github.com/TheMaxMur/RS-Key) | Turn a $5 Raspberry Pi RP2350 board into an open-source hardware passkey: WebAuthn/FIDO2 logins, ssh & git signing, OpenPGP, PIV, TOTP. Rust firmware, no_std. | Free | active | AGPL-3.0 | 809 | github |
+| [RS-Key](https://github.com/TheMaxMur/RS-Key) | Turn a $5 Raspberry Pi RP2350 board into an open-source hardware passkey: WebAuthn/FIDO2 logins, ssh & git signing, OpenPGP, PIV, TOTP. Rust firmware, no_std. | Free | active | AGPL-3.0-only | 809 | github |
 | [pico-hsm](https://github.com/polhenarejos/pico-hsm) | Hardware Security Module (HSM) for Raspberry Pico and ESP32 | Free | active | AGPL-3.0 | 613 | github |
 | [stm32_soldering_iron_controller](https://github.com/deividAlfa/stm32_soldering_iron_controller) | Custom firmware for Quicko and KSGER T12 soldering stations | Free | active | GPL-3.0 | 603 | github |
 | [SPINC](https://github.com/CoretechR/SPINC) | DIY Automatic Battery Charger Using RP2040 | Free | active | GPL-3.0 | 471 | github |
@@ -694,8 +694,8 @@ Indexed entries: **417** · Generated: 2026-12-26T00:30:00.000Z
 | [Native Instruments](https://www.native-instruments.com/) | Hardware and software instruments, including Komplete and Maschine. | Hybrid | Paid |
 | [NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module](https://www.tindie.com/products/luckybot/ne2-s1w-series-serial-to-ethernetwifi-smd-module/) | NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module is a commercial hardware product from luckybot on Tindie. | Hardware | Paid |
 | [Notion](https://www.notion.so/) | All-in-one workspace for notes, docs, databases, and team wikis. | Software | Freemium |
-| [Nucleo-F446RE](https://www.alibaba.com/showroom/stm32-development-board_79.html#nucleo-f446) | ST official Nucleo-F446RE with onboard ST-Link debugger. | Hardware | Paid |
-| [Nucleo-G071RB](https://zhuguang-zfg.github.io/BMS-Z/budget.html#nucleo-g071) | ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger. | Hardware | Paid |
+| [Nucleo-F446RE](https://www.st.com/en/evaluation-tools/nucleo-f446re.html) | ST official Nucleo-F446RE with onboard ST-Link debugger. | Hardware | Paid |
+| [Nucleo-G071RB](https://www.st.com/en/evaluation-tools/nucleo-g071rb.html) | ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger. | Hardware | Paid |
 | [Onshape](https://www.onshape.com/) | Cloud-native CAD and PDM platform for mechanical design teams. | Software | Freemium |
 | [Photon Matrix](https://store.photonmatrixlab.com/) | Commercial laser mosquito air-defense device that uses LiDAR, mmWave radar and AI vision to spot flying mosquitoes and zap them with a pulse laser, without sprays. | Hardware | Paid |
 | [PlantsIO Ivy Gen 2](https://store.plantsio.com/) | Commercial interactive smart planter with an emoji display that monitors soil moisture, light, temperature and water level and reminds you to water and care for your plant. | Hardware | Paid |

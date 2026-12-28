@@ -7,8 +7,9 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { includeBoards, publicProject } from "./public-project.mjs";
 import { classifyText, inferDeliverables, inferTags } from "./classify.mjs";
-import { assignAbIds } from "./assign-ab-ids.mjs";
+import { assignAbIds, reserveAbIds } from "./assign-ab-ids.mjs";
 import { enrichProject } from "./enrich-lib.mjs";
 import {
   chineseSummary,
@@ -751,7 +752,7 @@ async function main() {
   const previous = await readJson(OUT_PATH, { projects: [] });
   const previousIds = new Map((previous.projects || []).map((project) => [project.id, project.ab_id]));
   const numbered = assignAbIds(
-    verified.map((project) => ({
+    includeBoards(verified, previous.projects || []).map(publicProject).map((project) => ({
       ...project,
       ab_id: previousIds.get(project.id) || project.ab_id,
     })),
@@ -768,6 +769,7 @@ async function main() {
     daily_picks: daily,
     projects: numbered,
   };
+  await reserveAbIds(numbered);
   await writeJson(OUT_PATH, payload);
   report.finished_at = new Date().toISOString();
   report.count = numbered.length;

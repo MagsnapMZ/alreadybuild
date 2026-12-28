@@ -120,9 +120,8 @@ export function normalizeLicense(raw) {
 
 export function commercialOk(license) {
   const normalized = normalizeLicense(license);
-  if (PERMISSIVE_LICENSES.has(normalized)) return true;
-  if (/^(MIT|BSD|Apache|ISC|CC0|CC-BY-4)/i.test(normalized)) return true;
-  return false;
+  // A shared prefix (e.g. MITNC) does not imply identical terms.
+  return PERMISSIVE_LICENSES.has(normalized);
 }
 
 export function isoDate(value) {

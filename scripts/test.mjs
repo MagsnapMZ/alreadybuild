@@ -21,25 +21,16 @@ const seed = await readJson(join(ROOT, "data", "gaps-seed.json"));
 const projects = data.projects || [];
 
 assert(projects.length >= 60, "expected seeded projects");
-assert(projects.length === 417, `expected 417 catalog projects, got ${projects.length}`);
+assert(projects.length >= 417, `expected at least 417 catalog projects, got ${projects.length}`);
 assert(data.count === projects.length, "data/projects.json count must match catalog length");
 const readyMade = projects.filter((project) => project.source === "ready-made-cn");
 assert(readyMade.length === 34, `expected 34 ready-made Chinese boards, got ${readyMade.length}`);
 assert(
-  readyMade.every((project, index) => project.ab_id === `AB-#${String(384 + index).padStart(5, "0")}`),
+  readyMade.map(p => p.ab_id).sort().every((id, i) => id === "AB-#" + String(384 + i).padStart(5, "0")),
   "ready-made boards must keep AB-#00384 through AB-#00417",
 );
-assert(
-  readyMade.every(
-    (project) =>
-      project.domain === "Hardware" &&
-      project.ready_made &&
-      typeof project.ready_made.procurement_cny === "number" &&
-      project.ready_made.channel &&
-      project.ready_made.source_url,
-  ),
-  "ready-made boards must keep Hardware domain and ready_made procurement fields",
-);
+assert(readyMade.every(p => p.domain === "Hardware" && !p.commercial_ok && !("ready_made" in p)),
+  "board references must be public metadata only");
 assert(
   ["ready-stm32f103c8t6-blue-pill", "ready-esp32-devkit-v1", "ready-raspberry-pi-pico", "ready-luckfox-pico-rv1103", "ready-air780e-4g-dev-board"].every(
     (id) => readyMade.some((project) => project.id === id),
@@ -215,8 +206,7 @@ for (let i = 0; i < 25; i += 1) {
 assert(limited, "wish API should rate-limit");
 
 const index = await readJson(join(ROOT, "public", "index.json"));
-assert(index.count === 417, `index.json count should be 417, got ${index.count}`);
-assert(index.projects.length === 417, `index.json should list 417 projects, got ${index.projects.length}`);
+assert(index.count === projects.length && index.projects.length === projects.length, "catalog counts differ");
 assert(index.projects.every((project) => project.reproducibility_status), "index.json missing reproducibility_status");
 assert(index.projects.every((project) => /^AB-#\d{5}$/.test(project.ab_id || "")), "index.json missing ab_id");
 assert(new Set(index.projects.map((project) => project.ab_id)).size === index.projects.length, "ab_id values must be unique");

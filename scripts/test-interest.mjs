@@ -35,6 +35,9 @@ assert.equal((await call('/api/price-votes?project=existing')).status,200);
 assert.equal((await call('/another',{}, {ASSETS:{fetch:()=>new Response("asset")}})).status,200);
 
 const html=readFileSync(new URL('../public/projects/fliptrack/index.html',import.meta.url),'utf8');
+assert.doesNotMatch(html, /data-inquiry|inquiry-widget|Pre-order|api\/orders|type="email"|href="\/(?:\?|")/i);
+assert.match(html, /https:\/\/github.com\/griffotron\/FlipTrack/);
+assert.match(html, /https:\/\/youtu.be\/t78lDbjub_c/);
 const script=html.split('<script>')[1].split('</script>')[0];
 const render = async (ctx,search) => {
   const nodes={};
@@ -66,4 +69,26 @@ assert.equal(saved.source,'youtube');
 assert.equal(saved.budget,'149');
 assert(!JSON.stringify(saved).includes('PANDA'));
 assert.equal(el('survey').hidden,true);
+for (const creative of ['ft01a','ft01b']) {
+  const page = await render(env,'?utm_source=facebook&utm_content='+creative+'&fbclid=discard-me');
+  const before = store.size;
+  page('path').value='case';
+  page('path').onchange();
+  page('budget').value='199';
+  await page('survey').onsubmit({preventDefault(){}});
+  assert.equal(store.size,before+1);
+  const response=[...store.values()].at(-1);
+  assert.equal(response.source,'facebook');
+  assert.equal(response.creative,creative);
+  assert.deepEqual(Object.keys(response).sort(),['budget','creative','date','path','source']);
+  assert(!JSON.stringify(response).includes('discard-me'));
+}
+const fallback=await render(env,'?utm_source=unlisted&utm_content=unlisted');
+fallback('path').value='pass';
+fallback('path').onchange();
+await fallback('survey').onsubmit({preventDefault(){}});
+const untagged=[...store.values()].at(-1);
+assert.equal(untagged.source,'direct');
+assert.equal(untagged.creative,'none');
+assert.equal(untagged.budget,'0');
 console.log('Interest tests passed. Closed state, private choices, attribution, deduped retry, display and existing routes verified.');

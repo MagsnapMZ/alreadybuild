@@ -42,14 +42,6 @@ export interface Project {
   use_case?: string;
   use_case_label?: string;
   difficulty?: string;
-  ready_made?: {
-    procurement_cny: number;
-    channel: string;
-    price_basis: string;
-    checked_at: string;
-    source_url: string;
-    fulfillment: string;
-  };
 }
 
 export interface ChipFamily {

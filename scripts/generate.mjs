@@ -2,8 +2,8 @@
 import { mkdir, readFile, writeFile, copyFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
-import { gateBuild } from "./build-review.mjs";
-import { assignAbIds } from "./assign-ab-ids.mjs";
+import { publicProject } from "./public-project.mjs";
+import { assignAbIds, reserveAbIds } from "./assign-ab-ids.mjs";
 import { assignChips, chipCounts } from "./chips.mjs";
 import { assignUseCase, useCaseCounts } from "./usecases.mjs";
 import { readJson, writeJson } from "./lib.mjs";
@@ -11,7 +11,7 @@ import { readJson, writeJson } from "./lib.mjs";
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const data = await readJson(join(ROOT, "data", "projects.json"));
 const taxonomy = await readJson(join(ROOT, "data", "taxonomy.json"));
-const projects = assignAbIds(data.projects || []).map(gateBuild).map((project) => assignUseCase(assignChips(project)));
+const projects = assignAbIds(data.projects || []).map(publicProject).map((project) => assignUseCase(assignChips(project)));
 data.projects = projects;
 data.count = projects.length;
 // Plain-Chinese names and "what problem it solves" taglines, keyed by project id.
@@ -358,6 +358,7 @@ function indexJson() {
 }
 
 async function main() {
+  await reserveAbIds(projects);
   await mkdir(join(ROOT, "public"), { recursive: true });
   await writeFile(join(ROOT, "README.md"), readme(), "utf8");
   await writeFile(join(ROOT, "public", "llms.txt"), llmsTxt(), "utf8");

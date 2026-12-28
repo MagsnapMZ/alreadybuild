@@ -5569,7 +5569,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Category: Optics & Wearables / Handhelds & Badges
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
-- License: MIT / CERN-OHL-P v2
+- License: MIT (firmware and CAD), CERN-OHL-P v2 (PCB)
 - Commercial OK: check license
 - Deliverables: code, firmware, cad_3d, docs
 - Stars / score: 105
@@ -5594,7 +5594,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MITNC-1.0 (source-available, not OSI-approved)
-- Commercial OK: yes
+- Commercial OK: check license
 - Deliverables: docs
 - Stars / score: 19500
 - Reproducibility: active
@@ -7147,7 +7147,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Category: Robotics & Drones / Robotics & Drones
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
-- License: See original source
+- License: CC BY-NC 4.0 (hardware and 3D models), MIT (software), CC BY 4.0 (original docs)
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2881
@@ -7195,7 +7195,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Category: Robotics & Drones / Robotics & Drones
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
-- License: CERN-OHL-S-2.0
+- License: CERN-OHL-S-2.0 (hardware), GPL-3.0 (firmware), separate library terms
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3754
@@ -7335,7 +7335,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Category: Developer Tools / Developer Tools
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
-- License: AGPL-3.0
+- License: AGPL-3.0-only
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 809
@@ -8814,14 +8814,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: STM32F103C8T6 蓝药丸最小系统板
 - Updated: 2026-12-26
-- Tags: stm32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: stm32, ready-made, 现成板子, 华强北, board
 - Chips: stm32
 - MCU: stm32
 - EN: STM32F103C8T6 Blue Pill — The classic STM32F103C8T6 minimum system board, mass-produced in Shenzhen.
@@ -8838,14 +8838,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: STM32F103ZET6 核心板
 - Updated: 2026-12-26
-- Tags: stm32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: stm32, ready-made, 现成板子, 华强北, board
 - Chips: stm32
 - MCU: stm32
 - EN: STM32F103ZET6 Core Board — STM32F103ZET6 core board with 512KB flash and far more IO than Blue Pill.
@@ -8862,14 +8862,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: STM32F407VET6 核心板
 - Updated: 2026-12-26
-- Tags: stm32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: stm32, ready-made, 现成板子, 华强北, board
 - Chips: stm32
 - MCU: stm32
 - EN: STM32F407VET6 Core Board — Cortex-M4 STM32F407VET6 minimum system board, ready to ship.
@@ -8886,14 +8886,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: STM32F407ZGT6 核心板
 - Updated: 2026-12-26
-- Tags: stm32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: stm32, ready-made, 现成板子, 华强北, board
 - Chips: stm32
 - MCU: stm32
 - EN: STM32F407ZGT6 Core Board — STM32F407ZGT6 core board for RTOS, camera and DSP work.
@@ -8910,14 +8910,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: 正点原子探索者 STM32F407 开发板
 - Updated: 2026-12-26
-- Tags: stm32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: stm32, ready-made, 现成板子, 华强北, board
 - Chips: stm32
 - MCU: stm32
 - EN: ALIENTEK Explorer STM32F407 — ALIENTEK Explorer F407 board with TFT, SD and full Chinese tutorials.
@@ -8934,14 +8934,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: 野火挑战者 STM32F407 开发板
 - Updated: 2026-12-26
-- Tags: stm32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: stm32, ready-made, 现成板子, 华强北, board
 - Chips: stm32
 - MCU: stm32
 - EN: EmbedFire Challenger STM32F407 — EmbedFire Challenger F407 learning board with rich peripherals.
@@ -8958,14 +8958,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: STM32H750VB 开发板
 - Updated: 2026-12-26
-- Tags: stm32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: stm32, ready-made, 现成板子, 华强北, board
 - Chips: stm32
 - MCU: stm32
 - EN: STM32H750VB Board — High-performance STM32H750VB board for graphics and fast control.
@@ -8975,21 +8975,21 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 
 - AB ID: AB-#00391
 - ID: ready-nucleo-f446re
-- URL: https://www.alibaba.com/showroom/stm32-development-board_79.html#nucleo-f446
+- URL: https://www.st.com/en/evaluation-tools/nucleo-f446re.html
 - Source: ready-made-cn
 - Domain: Hardware
 - Category: Embedded & IoT / Ready-made Boards
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: ST Nucleo-F446RE 官方板
 - Updated: 2026-12-26
-- Tags: stm32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: stm32, ready-made, 现成板子, 华强北, board
 - Chips: stm32
 - MCU: stm32
 - EN: Nucleo-F446RE — ST official Nucleo-F446RE with onboard ST-Link debugger.
@@ -8999,21 +8999,21 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 
 - AB ID: AB-#00392
 - ID: ready-nucleo-g071rb
-- URL: https://zhuguang-zfg.github.io/BMS-Z/budget.html#nucleo-g071
+- URL: https://www.st.com/en/evaluation-tools/nucleo-g071rb.html
 - Source: ready-made-cn
 - Domain: Hardware
 - Category: Embedded & IoT / Ready-made Boards
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: ST Nucleo-G071RB 官方板
 - Updated: 2026-12-26
-- Tags: stm32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: stm32, ready-made, 现成板子, 华强北, board
 - Chips: stm32
 - MCU: stm32
 - EN: Nucleo-G071RB — ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger.
@@ -9030,14 +9030,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: ESP32 DevKit V1 开发板
 - Updated: 2026-12-26
-- Tags: esp32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: esp32, ready-made, 现成板子, 华强北, board
 - Chips: esp32, esp8266
 - MCU: esp32
 - EN: ESP32 DevKit V1 — Classic ESP32 WiFi+Bluetooth dev board, mass-produced.
@@ -9054,14 +9054,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: ESP32-S3 N16R8 开发板
 - Updated: 2026-12-26
-- Tags: esp32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: esp32, ready-made, 现成板子, 华强北, board
 - Chips: esp32
 - MCU: esp32
 - EN: ESP32-S3 N16R8 DevKit — ESP32-S3 with 16MB flash + 8MB PSRAM, the AI-voice workhorse.
@@ -9078,14 +9078,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: ESP32-C3 SuperMini 开发板
 - Updated: 2026-12-26
-- Tags: esp32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: esp32, ready-made, 现成板子, 华强北, board
 - Chips: esp32
 - MCU: esp32
 - EN: ESP32-C3 SuperMini — Thumb-size ESP32-C3 WiFi/BLE board for sensor nodes.
@@ -9102,14 +9102,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: ESP32-C6 SuperMini 开发板
 - Updated: 2026-12-26
-- Tags: esp32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: esp32, ready-made, 现成板子, 华强北, board
 - Chips: esp32
 - MCU: esp32
 - EN: ESP32-C6 SuperMini — ESP32-C6 with WiFi 6, BLE, Zigbee and Thread for Matter.
@@ -9126,14 +9126,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: ESP8266 NodeMCU 开发板
 - Updated: 2026-12-26
-- Tags: esp8266, ready-made, 现成板子, 华强北, taobao, board
+- Tags: esp8266, ready-made, 现成板子, 华强北, board
 - Chips: esp8266
 - MCU: esp8266
 - EN: ESP8266 NodeMCU — NodeMCU ESP8266 WiFi board for simple smart-home nodes.
@@ -9150,14 +9150,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: 立创实战派 ESP32-S3 开发板
 - Updated: 2026-12-26
-- Tags: esp32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: esp32, ready-made, 现成板子, 华强北, board
 - Chips: esp32
 - MCU: esp32
 - EN: Lichuang ESP32-S3 Practical Board — Lichuang all-in-one ESP32-S3 board with screen, mic and speaker.
@@ -9174,14 +9174,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: 小智 AI 语音成品盒
 - Updated: 2026-12-26
-- Tags: esp32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: esp32, ready-made, 现成板子, 华强北, board
 - Chips: esp32
 - MCU: esp32
 - EN: Xiaozhi AI Voice Box (ready-made) — Ready-made Xiaozhi AI voice box on ESP32-S3, flash and talk.
@@ -9198,14 +9198,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: M5Stack CoreS3 一体机
 - Updated: 2026-12-26
-- Tags: esp32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: esp32, ready-made, 现成板子, 华强北, board
 - Chips: esp32
 - MCU: esp32
 - EN: M5Stack CoreS3 — M5Stack CoreS3 with touch screen, camera, dual mic and speaker.
@@ -9222,14 +9222,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: Seeed XIAO ESP32S3
 - Updated: 2026-12-26
-- Tags: esp32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: esp32, ready-made, 现成板子, 华强北, board
 - Chips: esp32
 - MCU: esp32
 - EN: Seeed XIAO ESP32S3 — Tiny XIAO ESP32S3 board that disappears into finished products.
@@ -9246,14 +9246,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: Seeed XIAO ESP32S3 Sense 摄像头版
 - Updated: 2026-12-26
-- Tags: esp32, ready-made, 现成板子, 华强北, taobao, board
+- Tags: esp32, ready-made, 现成板子, 华强北, board
 - Chips: esp32
 - MCU: esp32
 - EN: Seeed XIAO ESP32S3 Sense — XIAO ESP32S3 Sense with camera and microphone for vision AI.
@@ -9270,14 +9270,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: RP2040-Zero 迷你开发板
 - Updated: 2026-12-26
-- Tags: rp2040, ready-made, 现成板子, 华强北, taobao, board
+- Tags: rp2040, ready-made, 现成板子, 华强北, board
 - Chips: rp2040
 - MCU: rp2040
 - EN: RP2040-Zero — Mini RP2040 board, dual-core, USB-C, mass-produced.
@@ -9294,14 +9294,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: 树莓派 Pico RP2040
 - Updated: 2026-12-26
-- Tags: rp2040, ready-made, 现成板子, 华强北, taobao, board
+- Tags: rp2040, ready-made, 现成板子, 华强北, board
 - Chips: rp2040
 - MCU: rp2040
 - EN: Raspberry Pi Pico — Official Raspberry Pi Pico RP2040 board.
@@ -9318,14 +9318,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: 树莓派 Pico W WiFi 版
 - Updated: 2026-12-26
-- Tags: rp2040, ready-made, 现成板子, 华强北, taobao, board
+- Tags: rp2040, ready-made, 现成板子, 华强北, board
 - Chips: rp2040
 - MCU: rp2040
 - EN: Raspberry Pi Pico W — Pico W adds WiFi to the RP2040 dual-core board.
@@ -9342,14 +9342,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: 微雪 RP2040-Plus 16MB
 - Updated: 2026-12-26
-- Tags: rp2040, ready-made, 现成板子, 华强北, taobao, board
+- Tags: rp2040, ready-made, 现成板子, 华强北, board
 - Chips: rp2040
 - MCU: rp2040
 - EN: Waveshare RP2040-Plus 16MB — Waveshare RP2040-Plus with 16MB flash and USB-C.
@@ -9366,14 +9366,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: 微雪 RP2040-LCD-0.96 彩屏板
 - Updated: 2026-12-26
-- Tags: rp2040, ready-made, 现成板子, 华强北, taobao, board
+- Tags: rp2040, ready-made, 现成板子, 华强北, board
 - Chips: rp2040
 - MCU: rp2040
 - EN: Waveshare RP2040-LCD-0.96 — RP2040 board with 0.96 inch color LCD onboard.
@@ -9390,14 +9390,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: Arduino Uno R3 兼容板 CH340
 - Updated: 2026-12-26
-- Tags: arduino, ready-made, 现成板子, 华强北, taobao, board
+- Tags: arduino, ready-made, 现成板子, 华强北, board
 - Chips: arduino
 - MCU: arduino
 - EN: Arduino Uno R3 (compatible) — CH340 Arduino Uno R3 compatible board, the teaching classic.
@@ -9414,14 +9414,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: Arduino Nano V3 兼容板
 - Updated: 2026-12-26
-- Tags: arduino, ready-made, 现成板子, 华强北, taobao, board
+- Tags: arduino, ready-made, 现成板子, 华强北, board
 - Chips: arduino
 - MCU: arduino
 - EN: Arduino Nano V3 (compatible) — Breadboard-friendly Arduino Nano compatible board.
@@ -9438,14 +9438,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: Arduino Mega 2560 R3 兼容板
 - Updated: 2026-12-26
-- Tags: arduino, ready-made, 现成板子, 华强北, taobao, board
+- Tags: arduino, ready-made, 现成板子, 华强北, board
 - Chips: arduino
 - MCU: arduino
 - EN: Arduino Mega 2560 R3 (compatible) — Mega 2560 compatible board with many more pins and memory.
@@ -9462,14 +9462,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: CH32V003 RISC-V 开发板
 - Updated: 2026-12-26
-- Tags: riscv, ready-made, 现成板子, 华强北, taobao, board
+- Tags: riscv, ready-made, 现成板子, 华强北, board
 - Chips: riscv
 - MCU: riscv
 - EN: CH32V003 RISC-V Board — Ultra-cheap CH32V003 RISC-V board for replacing 8-bit MCUs.
@@ -9486,14 +9486,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: Luckfox Pico RV1103 Linux 板
 - Updated: 2026-12-26
-- Tags: rockchip, ready-made, 现成板子, 华强北, taobao, board
+- Tags: rockchip, ready-made, 现成板子, 华强北, board
 - Chips: rockchip, rp2040
 - MCU: rockchip
 - EN: Luckfox Pico RV1103 — Tiny Linux board with camera input and NPU for vision projects.
@@ -9510,14 +9510,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: Luckfox Pico Mini Linux 板
 - Updated: 2026-12-26
-- Tags: rockchip, ready-made, 现成板子, 华强北, taobao, board
+- Tags: rockchip, ready-made, 现成板子, 华强北, board
 - Chips: rockchip, rp2040
 - MCU: rockchip
 - EN: Luckfox Pico Mini — Cheapest Luckfox Pico Mini Linux board, RV1103.
@@ -9534,14 +9534,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: Luckfox Pico Plus 网口版
 - Updated: 2026-12-26
-- Tags: rockchip, ready-made, 现成板子, 华强北, taobao, board
+- Tags: rockchip, ready-made, 现成板子, 华强北, board
 - Chips: rockchip, rp2040
 - MCU: rockchip
 - EN: Luckfox Pico Plus (Ethernet) — Luckfox Pico Plus with Ethernet port for networked vision.
@@ -9558,14 +9558,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: Luckfox Pico Pro RV1106 Linux 板
 - Updated: 2026-12-26
-- Tags: rockchip, ready-made, 现成板子, 华强北, taobao, board
+- Tags: rockchip, ready-made, 现成板子, 华强北, board
 - Chips: rockchip, rp2040
 - MCU: rockchip
 - EN: Luckfox Pico Pro RV1106 — Luckfox Pico Pro RV1106 with 128MB memory and stronger NPU.
@@ -9582,14 +9582,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: 合宙 Air780E 4G 开发板
 - Updated: 2026-12-26
-- Tags: cellular, ready-made, 现成板子, 华强北, taobao, board
+- Tags: cellular, ready-made, 现成板子, 华强北, board
 - Chips: cellular
 - MCU: cellular
 - EN: Air780E 4G Dev Board — Luat Air780E 4G Cat.1 dev board, SIM in and online.
@@ -9606,14 +9606,14 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: Proprietary
-- Commercial OK: yes
-- Deliverables: buyable_kit, docs
+- Commercial OK: check license
+- Deliverables: docs
 - Stars / score: 0
 - Reproducibility: active
 - Source language: bilingual
 - Chinese name: 合宙 Air780EPM 4G 模组
 - Updated: 2026-12-26
-- Tags: cellular, ready-made, 现成板子, 华强北, taobao, board
+- Tags: cellular, ready-made, 现成板子, 华强北, board
 - Chips: cellular
 - MCU: cellular
 - EN: Air780EPM 4G Module — Air780EPM 4G Cat.1 module for building cellular products.

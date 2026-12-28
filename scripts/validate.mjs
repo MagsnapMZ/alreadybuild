@@ -2,6 +2,9 @@
 import { readFile } from "node:fs/promises";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { isDeepStrictEqual } from "node:util";
+import { publicProject } from "./public-project.mjs";
+import { checkAbIds } from "./assign-ab-ids.mjs";
 import { physical, buildReview } from "./build-review.mjs";
 import { readJson } from "./lib.mjs";
 
@@ -14,6 +17,14 @@ const skill = await readFile(join(ROOT, "public", "SKILL.md"), "utf8");
 const readme = await readFile(join(ROOT, "README.md"), "utf8");
 
 const errors = [];
+const web = await readJson(join(ROOT, "public", "projects.json"));
+for (const snapshot of [data, index, web]) {
+  checkAbIds(snapshot.projects);
+  if (snapshot.count !== snapshot.projects.length || !isDeepStrictEqual(data.projects, snapshot.projects))
+    errors.push("Catalog records differ across outputs");
+  if (snapshot.projects.some(p => !isDeepStrictEqual(publicProject(p), p)))
+    errors.push("Catalog contains unreviewed metadata. Rebuild the public projection.");
+}
 for (const record of [...data.projects, ...index.projects]) {
   if (physical(record) && record.reproducibility_status === "verified_build" &&
       (!buildReview(record) || record.build_review?.report !== buildReview(record).report)) {

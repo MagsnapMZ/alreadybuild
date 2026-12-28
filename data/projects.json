@@ -11599,7 +11599,7 @@
         "ESP32-S3"
       ],
       "pricing": "Free Open-Source",
-      "license": "MIT / CERN-OHL-P v2",
+      "license": "MIT (firmware and CAD), CERN-OHL-P v2 (PCB)",
       "commercial_ok": false,
       "deliverables": [
         "code",
@@ -11655,7 +11655,7 @@
       ],
       "pricing": "Free Open-Source",
       "license": "MITNC-1.0 (source-available, not OSI-approved)",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
         "docs"
       ],
@@ -14801,7 +14801,7 @@
         "电池"
       ],
       "pricing": "Free Open-Source",
-      "license": "See original source",
+      "license": "CC BY-NC 4.0 (hardware and 3D models), MIT (software), CC BY 4.0 (original docs)",
       "commercial_ok": false,
       "deliverables": [
         "code",
@@ -14897,7 +14897,7 @@
         "电源"
       ],
       "pricing": "Free Open-Source",
-      "license": "CERN-OHL-S-2.0",
+      "license": "CERN-OHL-S-2.0 (hardware), GPL-3.0 (firmware), separate library terms",
       "commercial_ok": false,
       "deliverables": [
         "code",
@@ -15176,7 +15176,7 @@
         "USB-C线"
       ],
       "pricing": "Free Open-Source",
-      "license": "AGPL-3.0",
+      "license": "AGPL-3.0-only",
       "commercial_ok": false,
       "deliverables": [
         "code",
@@ -18088,14 +18088,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18114,15 +18112,7 @@
       "mcu": "stm32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 12,
-        "channel": "taobao",
-        "price_basis": "taobao_retail",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.1688.com/chanpin/-B5A5C6ACBBFACFB5CDB3BFAAB7A2B0E5.html#blue-pill",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-stm32f103zet6-core-board",
@@ -18141,14 +18131,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18167,15 +18155,7 @@
       "mcu": "stm32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 45,
-        "channel": "taobao",
-        "price_basis": "taobao_range_mid",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.efzix.com/news/ljcxmdpjcnksskfbzmxyhjbcrmlxjcqczhhkcbznxsccdkdbnlcll.html#f103ze",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-stm32f407vet6-core-board",
@@ -18194,14 +18174,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18220,15 +18198,7 @@
       "mcu": "stm32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 60,
-        "channel": "1688",
-        "price_basis": "alibaba_usd_converted",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.alibaba.com/showroom/stm32-development-board_72.html#f407ve",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-stm32f407zgt6-core-board",
@@ -18247,14 +18217,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18273,15 +18241,7 @@
       "mcu": "stm32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 62,
-        "channel": "1688",
-        "price_basis": "alibaba_usd_converted",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.alibaba.com/showroom/stm32-development-board_79.html#f407zg",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-alientek-explorer-stm32f407",
@@ -18300,14 +18260,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18326,15 +18284,7 @@
       "mcu": "stm32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 155,
-        "channel": "taobao/xianyu",
-        "price_basis": "taobao_range_mid",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.jmylaed.com/13300.html#alientek",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-embedfire-challenger-stm32f407",
@@ -18353,14 +18303,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18379,15 +18327,7 @@
       "mcu": "stm32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 155,
-        "channel": "taobao/xianyu",
-        "price_basis": "taobao_range_mid",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.jmylaed.com/13300.html#embedfire",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-stm32h750vb-board",
@@ -18406,14 +18346,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18432,15 +18370,7 @@
       "mcu": "stm32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 110,
-        "channel": "1688",
-        "price_basis": "alibaba_range_mid",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.accio.com/plp/stm32f407-discovery-board#h750",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-nucleo-f446re",
@@ -18449,7 +18379,7 @@
       "name_zh": "ST Nucleo-F446RE 官方板",
       "tagline": "ST official Nucleo-F446RE with onboard ST-Link debugger.",
       "tagline_zh": "ST 官方 Nucleo-F446RE，板载 ST-Link 调试器。",
-      "url": "https://www.alibaba.com/showroom/stm32-development-board_79.html#nucleo-f446",
+      "url": "https://www.st.com/en/evaluation-tools/nucleo-f446re.html",
       "source": "ready-made-cn",
       "domain": "Hardware",
       "category": "Embedded & IoT",
@@ -18459,14 +18389,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18485,15 +18413,7 @@
       "mcu": "stm32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 118,
-        "channel": "taobao/xianyu",
-        "price_basis": "alibaba_usd_converted",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.alibaba.com/showroom/stm32-development-board_79.html#nucleo-f446",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-nucleo-g071rb",
@@ -18502,7 +18422,7 @@
       "name_zh": "ST Nucleo-G071RB 官方板",
       "tagline": "ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger.",
       "tagline_zh": "ST Nucleo-G071RB，新一代低成本 STM32，板载调试器。",
-      "url": "https://zhuguang-zfg.github.io/BMS-Z/budget.html#nucleo-g071",
+      "url": "https://www.st.com/en/evaluation-tools/nucleo-g071rb.html",
       "source": "ready-made-cn",
       "domain": "Hardware",
       "category": "Embedded & IoT",
@@ -18512,14 +18432,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18538,15 +18456,7 @@
       "mcu": "stm32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 170,
-        "channel": "taobao/xianyu",
-        "price_basis": "rs_china_tax_included",
-        "checked_at": "2026-12-26",
-        "source_url": "https://zhuguang-zfg.github.io/BMS-Z/budget.html#nucleo-g071",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-esp32-devkit-v1",
@@ -18565,14 +18475,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18592,15 +18500,7 @@
       "mcu": "esp32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 22,
-        "channel": "taobao",
-        "price_basis": "taobao_retail",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.schematik.io/blog/esp32-vs-esp8266#devkit",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-esp32-s3-n16r8-devkit",
@@ -18619,14 +18519,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18645,15 +18543,7 @@
       "mcu": "esp32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 29,
-        "channel": "taobao",
-        "price_basis": "tmall_activity",
-        "checked_at": "2026-12-26",
-        "source_url": "https://m.zol.com.cn/article/12768124.html#s3-n16r8",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-esp32-c3-supermini",
@@ -18672,14 +18562,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18698,15 +18586,7 @@
       "mcu": "esp32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 10,
-        "channel": "taobao",
-        "price_basis": "taobao_order_evidence",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.facebook.com/groups/espvietnam/permalink/1808358777268094/#c3-supermini",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-esp32-c6-supermini",
@@ -18725,14 +18605,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18751,15 +18629,7 @@
       "mcu": "esp32",
       "use_case": "comms-rf",
       "use_case_label": "Comms & RF",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 40,
-        "channel": "taobao",
-        "price_basis": "taobao_range_mid",
-        "checked_at": "2026-12-26",
-        "source_url": "https://skills.cat/skills/momoq/open-hardware-bom/hardware-idea-decompose#c6",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-esp8266-nodemcu",
@@ -18778,14 +18648,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18804,15 +18672,7 @@
       "mcu": "esp8266",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 15,
-        "channel": "taobao",
-        "price_basis": "taobao_retail",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.geekfan.net/news/1204365090.html#nodemcu",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-lichuang-esp32-s3-practical-board",
@@ -18831,14 +18691,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18857,15 +18715,7 @@
       "mcu": "esp32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 148,
-        "channel": "taobao",
-        "price_basis": "taobao_retail",
-        "checked_at": "2026-12-26",
-        "source_url": "https://haowenji.com/articles/x-2133116874670129152#lichuang-s3",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-xiaozhi-ai-voice-box-ready-made",
@@ -18884,14 +18734,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18910,15 +18758,7 @@
       "mcu": "esp32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 80,
-        "channel": "taobao",
-        "price_basis": "taobao_range_mid",
-        "checked_at": "2026-12-26",
-        "source_url": "https://haowenji.com/articles/x-2133116874670129152#xiaozhi-box",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-m5stack-cores3",
@@ -18937,14 +18777,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -18963,15 +18801,7 @@
       "mcu": "esp32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 430,
-        "channel": "taobao",
-        "price_basis": "taobao_retail",
-        "checked_at": "2026-12-26",
-        "source_url": "https://haowenji.com/articles/x-2133116874670129152#cores3",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-seeed-xiao-esp32s3",
@@ -18990,14 +18820,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19016,15 +18844,7 @@
       "mcu": "esp32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 54,
-        "channel": "taobao",
-        "price_basis": "official_usd_converted",
-        "checked_at": "2026-12-26",
-        "source_url": "https://whyzmo.ai/#xiao-s3",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-seeed-xiao-esp32s3-sense",
@@ -19043,14 +18863,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19069,15 +18887,7 @@
       "mcu": "esp32",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 100,
-        "channel": "taobao",
-        "price_basis": "taobao_retail",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.jxxy.net/ai/articles/cgnot996-esp32-ai-ecosystem-guide/#xiao-sense",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-rp2040-zero",
@@ -19096,14 +18906,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19122,15 +18930,7 @@
       "mcu": "rp2040",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 9.5,
-        "channel": "1688",
-        "price_basis": "1688_listing",
-        "checked_at": "2026-12-26",
-        "source_url": "https://tw.1688.com/item/-7069636FD6F7B0E5.html#rp2040-zero",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-raspberry-pi-pico",
@@ -19149,14 +18949,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19175,15 +18973,7 @@
       "mcu": "rp2040",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 25,
-        "channel": "taobao",
-        "price_basis": "taobao_range_mid",
-        "checked_at": "2026-12-26",
-        "source_url": "https://blog.csdn.net/weixin_30342363/article/details/172596605#pico",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-raspberry-pi-pico-w",
@@ -19202,14 +18992,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19228,15 +19016,7 @@
       "mcu": "rp2040",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 42,
-        "channel": "taobao",
-        "price_basis": "taobao_range_mid",
-        "checked_at": "2026-12-26",
-        "source_url": "https://blog.csdn.net/weixin_30342363/article/details/172596605#pico-w",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-waveshare-rp2040-plus-16mb",
@@ -19255,14 +19035,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19281,15 +19059,7 @@
       "mcu": "rp2040",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 40.8,
-        "channel": "taobao",
-        "price_basis": "official_store",
-        "checked_at": "2026-12-26",
-        "source_url": "https://shop.aerpu.com/product/rp2040-plus-16mb/",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-waveshare-rp2040-lcd-0-96",
@@ -19308,14 +19078,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19334,15 +19102,7 @@
       "mcu": "rp2040",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 62.75,
-        "channel": "lcsc/taobao",
-        "price_basis": "lcsc_listing",
-        "checked_at": "2026-12-26",
-        "source_url": "https://item.szlcsc.com/6230041.html?fromZone=s_s__%2522RP2040-LCD-0.96%2522",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-arduino-uno-r3-compatible",
@@ -19361,14 +19121,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19387,15 +19145,7 @@
       "mcu": "arduino",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 16.66,
-        "channel": "1688",
-        "price_basis": "1688_listing",
-        "checked_at": "2026-12-26",
-        "source_url": "https://tw.1688.com/item/-61726475696E6F20756E6F207233B0E5.html#uno",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-arduino-nano-v3-compatible",
@@ -19414,14 +19164,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19440,15 +19188,7 @@
       "mcu": "arduino",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 15,
-        "channel": "taobao",
-        "price_basis": "taobao_range_mid",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.spider007.com/posts/embedded-boards-guide/#nano",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-arduino-mega-2560-r3-compatible",
@@ -19467,14 +19207,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19493,15 +19231,7 @@
       "mcu": "arduino",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 25,
-        "channel": "1688",
-        "price_basis": "1688_listing",
-        "checked_at": "2026-12-26",
-        "source_url": "https://tw.1688.com/item/-61726475696EFC0A9D5B9B0E5.html#mega",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-ch32v003-risc-v-board",
@@ -19520,14 +19250,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19546,15 +19274,7 @@
       "mcu": "riscv",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 15,
-        "channel": "taobao",
-        "price_basis": "taobao_range_mid",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.spider007.com/posts/embedded-boards-guide/#ch32v003",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-luckfox-pico-rv1103",
@@ -19573,14 +19293,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19600,15 +19318,7 @@
       "mcu": "rockchip",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 55,
-        "channel": "taobao",
-        "price_basis": "official_store",
-        "checked_at": "2026-12-26",
-        "source_url": "https://shop.aerpu.com/product/luckfox-pico-m/",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-luckfox-pico-mini",
@@ -19627,14 +19337,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19654,15 +19362,7 @@
       "mcu": "rockchip",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 44.9,
-        "channel": "taobao",
-        "price_basis": "store_listing",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.spotpear.cn/category/LuckFox-Pico.html#pico-mini",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-luckfox-pico-plus-ethernet",
@@ -19681,14 +19381,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19708,15 +19406,7 @@
       "mcu": "rockchip",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 128,
-        "channel": "taobao",
-        "price_basis": "official_usd_converted",
-        "checked_at": "2026-12-26",
-        "source_url": "https://www.luckfox.com/Luckfox-Pico#plus",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-luckfox-pico-pro-rv1106",
@@ -19735,14 +19425,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19762,15 +19450,7 @@
       "mcu": "rockchip",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 202,
-        "channel": "taobao",
-        "price_basis": "official_store",
-        "checked_at": "2026-12-26",
-        "source_url": "https://shop.aerpu.com/product/luckfox-pico-max-m/#pro",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-air780e-4g-dev-board",
@@ -19789,14 +19469,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19815,15 +19493,7 @@
       "mcu": "cellular",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 39.9,
-        "channel": "taobao",
-        "price_basis": "official_taobao",
-        "checked_at": "2026-12-26",
-        "source_url": "https://docs.openluat.com/faq/2026-10-27/#air780e-dev",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     },
     {
       "id": "ready-air780epm-4g-module",
@@ -19842,14 +19512,12 @@
         "ready-made",
         "现成板子",
         "华强北",
-        "taobao",
         "board"
       ],
       "pricing": "Paid / Commercial",
       "license": "Proprietary",
-      "commercial_ok": true,
+      "commercial_ok": false,
       "deliverables": [
-        "buyable_kit",
         "docs"
       ],
       "stars": 0,
@@ -19868,15 +19536,7 @@
       "mcu": "cellular",
       "use_case": "smart-home",
       "use_case_label": "Smart Home & IoT",
-      "difficulty": "Ready-made",
-      "ready_made": {
-        "procurement_cny": 16.8,
-        "channel": "taobao",
-        "price_basis": "official_list_price",
-        "checked_at": "2026-12-26",
-        "source_url": "https://docs.openluat.com/faq/2026-12-12/#air780epm",
-        "fulfillment": "buy_on_order_taobao_1688_xianyu_then_shenzhen_cloud_warehouse_global_small_parcel"
-      }
+      "difficulty": "Ready-made"
     }
   ],
   "enriched_at": "2026-12-19T14:18:25.461Z"
