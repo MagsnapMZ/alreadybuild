@@ -19,7 +19,7 @@ import InquiryForm from "./InquiryForm";
 import OrderForm from "./OrderForm";
 import Shop from "./Shop";
 import PartnerEdc from "./PartnerEdc";
-import { BIND_PROMPT, fulfillmentKind, TASMOTA_ID } from "./fulfillment";
+import { BIND_PROMPT, fulfillmentKind, isInStockLead, pinInStockLead } from "./fulfillment";
 import { isHardwareProject } from "./inquiry";
 import PricePoll from "./PricePoll";
 import { closestProjects, needsDisclaimer, overlapLevel } from "./health";
@@ -335,9 +335,8 @@ export default function App() {
       return true;
     });
     const ordered = query.trim() ? rows : showcaseChipOrder(rows);
-    const hero = ordered.find((project) => project.id === TASMOTA_ID);
-    if (!hero || query.trim()) return ordered;
-    return [hero, ...ordered.filter((project) => project.id !== TASMOTA_ID)];
+    if (query.trim()) return ordered;
+    return pinInStockLead(ordered);
   }, [scoped, chip, cat, query]);
 
   const picks = projects.filter((project) => project.featured);
@@ -517,29 +516,6 @@ export default function App() {
                 {copied === "bind" ? t("bindCopied") : t("copy")}
               </button>
             </div>
-          </div>
-          <div className="hero-actions">
-            <article className="hero-card giveaway-hero">
-              <h2>{t("heroGiveawayTitle")}</h2>
-              <p>{t("heroGiveawayBody")}</p>
-              <button type="button" className="buy-cta" onClick={goGiveaway}>
-                {t("heroGiveawayCta")}
-              </button>
-            </article>
-            <article className="hero-card shop-hero">
-              <h2>{t("heroBuyTitle")}</h2>
-              <p>{t("heroBuyBody")}</p>
-              <button
-                type="button"
-                className="buy-cta"
-                onClick={() => {
-                  const hero = projects.find((project) => project.id === TASMOTA_ID);
-                  if (hero) setOrderProject(hero);
-                }}
-              >
-                {t("heroBuyCta")}
-              </button>
-            </article>
           </div>
           <label className="search">
             <span>{t("searchLabel")}</span>
@@ -1127,7 +1103,7 @@ function ProjectCard({
   const reproLabel = (status: string) => (status ? t(status) : t("active"));
   return (
     <article
-      className={`card ${DOMAIN_CLASS[project.domain]}${project.mcu ? " tagged" : ""}${project.id === TASMOTA_ID ? " pinned" : ""}`}
+      className={`card ${DOMAIN_CLASS[project.domain]}${project.mcu ? " tagged" : ""}${isInStockLead(project.ab_id) ? " pinned" : ""}`}
       style={{ ["--tag" as string]: chipBanner(project).accent }}
     >
       <button className="card-hit" onClick={onOpen} aria-label={`${t("open")} ${text.name}`}>

@@ -252,6 +252,29 @@ assert(mcp.includes("ab_id"), "MCP results should expose ab_id");
 assert(mcp.includes("chips") && mcp.includes("mcu"), "MCP results should expose chip metadata");
 assert(mcp.includes("use_case") && mcp.includes("use_cases"), "MCP results should expose use-case categories");
 
+const app = await readFile(join(ROOT, "src", "App.tsx"), "utf8");
+const fulfillment = await readFile(join(ROOT, "src", "fulfillment.ts"), "utf8");
+assert(app.includes('t("heroTitle")'), "homepage must keep the hero headline");
+assert(app.includes("BIND_PROMPT"), "homepage must keep the BIND copy box");
+assert(app.includes('className="search"'), "homepage must keep the search bar under the BIND box");
+assert(!app.includes("hero-card"), "homepage must not render the removed hero promo cards");
+assert(!app.includes("hero-actions"), "homepage must not render the removed hero promo card row");
+assert(!app.includes('t("heroGiveawayTitle")'), "homepage must not render the giveaway promo card");
+assert(!app.includes('t("heroBuyTitle")'), "homepage must not render the Tasmota buy promo card");
+assert(app.includes("pinInStockLead"), "default Model Library order must pin in-stock shop projects first");
+const leadIds = ["AB-#00052", "AB-#00488", "AB-#00489", "AB-#00490", "AB-#00491", "AB-#00492"];
+const leadBlock = fulfillment.match(/IN_STOCK_LEAD_AB_IDS = \[([\s\S]*?)\] as const/);
+assert(leadBlock, "fulfillment.ts must declare the in-stock lead order");
+assert(
+  JSON.stringify([...leadBlock[1].matchAll(/AB-#\d{5}/g)].map((match) => match[0])) === JSON.stringify(leadIds),
+  "in-stock lead IDs must be AB-#00052, AB-#00488, AB-#00489, AB-#00490, AB-#00491, AB-#00492",
+);
+for (const id of leadIds) {
+  const project = projects.find((row) => row.ab_id === id);
+  assert(project, `catalog missing in-stock lead ${id}`);
+  assert(project.ab_shop_sku, `${id} must remain a direct-buy shop project`);
+}
+
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
