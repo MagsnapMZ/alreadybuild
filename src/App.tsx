@@ -20,6 +20,7 @@ import OrderForm from "./OrderForm";
 import Shop from "./Shop";
 import PartnerEdc from "./PartnerEdc";
 import { BIND_PROMPT, fulfillmentKind, isInStockLead, pinInStockLead } from "./fulfillment";
+import { formatStorefrontPill, shortSummary, storefrontOffer } from "./storefrontPrice";
 import { isHardwareProject } from "./inquiry";
 import PricePoll from "./PricePoll";
 import { closestProjects, needsDisclaimer, overlapLevel } from "./health";
@@ -60,12 +61,20 @@ function isGiveawayPath() {
 function shopSkuFromPath() {
   const path = currentPath();
   if (path === "/shop") return "";
+  const custom = path.match(/^\/shop\/custom\/([a-z0-9][a-z0-9._-]{0,127})$/i);
+  if (custom) return `custom:${custom[1]}`;
   const match = path.match(/^\/shop\/([a-z0-9-]+)$/);
   return match ? match[1] : null;
 }
 
 function isShopPath() {
   return shopSkuFromPath() !== null;
+}
+
+function shopPathFor(sku: string) {
+  if (!sku) return "/shop";
+  if (sku.startsWith("custom:")) return `/shop/custom/${sku.slice(7)}`;
+  return `/shop/${sku}`;
 }
 
 function readParams() {
@@ -244,6 +253,12 @@ export default function App() {
     if (!data || !shopView) return;
     const sku = shopSkuFromPath();
     if (!sku) return;
+    if (sku.startsWith("custom:")) {
+      const projectId = sku.slice(7);
+      const project = data.projects.find((item) => item.id === projectId || item.ab_id === projectId);
+      if (project) setOrderProject(project);
+      return;
+    }
     const offer = (data.offers?.shop || []).find((item) => item.sku === sku);
     const project = data.projects.find((item) => item.ab_shop_sku === sku || item.id === offer?.project_id);
     if (project) setOrderProject(project);
@@ -276,7 +291,7 @@ export default function App() {
     }
     if (shopView) {
       const sku = shopSkuFromPath();
-      const path = sku ? `/shop/${sku}` : "/shop";
+      const path = shopPathFor(sku || "");
       const url = next ? `${path}?${next}` : path;
       window.history.replaceState(null, "", url);
       return;
@@ -433,6 +448,31 @@ export default function App() {
     window.history.pushState(null, "", lang !== "en" ? `/shop?lang=${lang}` : "/shop");
   }
 
+  function openStorefrontProject(project: Project) {
+    const offer = storefrontOffer(project, prices[project.id]);
+    if (offer.kind === "in_stock" && project.ab_shop_sku) {
+      setDetail(null);
+      setGapsView(false);
+      setGiveawayView(false);
+      setShopView(true);
+      setOrderProject(project);
+      const path = `/shop/${project.ab_shop_sku}`;
+      window.history.pushState(null, "", lang !== "en" ? `${path}?lang=${lang}` : path);
+      return;
+    }
+    setDetail(project);
+  }
+
+  function orderCustomBuild(project: Project) {
+    setDetail(null);
+    setGapsView(false);
+    setGiveawayView(false);
+    setShopView(true);
+    setOrderProject(project);
+    const path = `/shop/custom/${project.id}`;
+    window.history.pushState(null, "", lang !== "en" ? `${path}?lang=${lang}` : path);
+  }
+
   function applyQuick(next: QuickFilter) {
     setOshwOnly(next === "oshw");
     setCommercialOnly(next === "commercial");
@@ -498,7 +538,7 @@ export default function App() {
       {!gapsView && !giveawayView && !shopView && (
         <section className="hero">
           <h1>{t("heroTitle")}</h1>
-          <p className="slogan">{t("pricePledge")}</p>
+          <p className="slogan">{t("heroSub")}</p>
           <div className="bind-box">
             <p className="bind-label">{t("bindLabel")}</p>
             <div className="bind-row">
@@ -518,11 +558,12 @@ export default function App() {
             </div>
           </div>
           <label className="search">
-            <span>{t("searchLabel")}</span>
+            <span className="sr-only">{t("searchLabel")}</span>
             <input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder={t("searchPlaceholder")}
+              placeholder={t("searchPlaceholder", { n: data?.count || 492 })}
+              aria-label={t("searchLabel")}
             />
           </label>
         </section>
@@ -690,7 +731,7 @@ export default function App() {
                             : t("library")}
                 </h2>
                 <p>
-                  {data ? t("shownIndexed", { shown: filtered.length, total: data.count }) : t("loading")}
+                  {data ? t("shownIndexed", { n: filtered.length }) : t("loading")}
                   {chip ? ` · ${chipLabel(chip)}` : ""}
                   {cat ? ` · ${ucLabel(cat)}` : ""}
                   {error ? ` · ${error}` : ""}
@@ -707,27 +748,25 @@ export default function App() {
               {(
                 [
                   ["all", t("all")],
+                  ["in_stock", t("inStock")],
+                  ["custom_build", t("customBuild")],
                   ["Hardware", t("hardware")],
                   ["Software", t("software")],
-                  ["Hybrid", t("hybrid")],
-                  ["commercial", t("commercial")],
-                  ["oshw", t("oshw")],
-                ] as [QuickFilter, string][]
+                ] as [QuickFilter | "in_stock" | "custom_build", string][]
               ).map(([id, label]) => (
                 <button
                   key={id}
-                  className={`chip ${id === "Hardware" ? "hw" : id === "Software" ? "sw" : id === "Hybrid" ? "hy" : id === "commercial" ? "commercial" : ""} ${quick === id ? "on" : ""}`}
-                  onClick={() => applyQuick(id)}
+                  className={`chip ${id === "Hardware" ? "hw" : id === "Software" ? "sw" : id === "in_stock" ? "stock-in" : id === "custom_build" ? "stock-custom" : ""} ${
+                    id === "in_stock" || id === "custom_build" ? (stock === id ? "on" : "") : quick === id ? "on" : ""
+                  }`}
+                  onClick={() => {
+                    if (id === "in_stock" || id === "custom_build") setStock(stock === id ? "" : id);
+                    else applyQuick(id);
+                  }}
                 >
                   {label}
                 </button>
               ))}
-              <button className={`chip stock-in ${stock === "in_stock" ? "on" : ""}`} onClick={() => setStock(stock === "in_stock" ? "" : "in_stock")}>
-                {t("inStock")}
-              </button>
-              <button className={`chip stock-custom ${stock === "custom_build" ? "on" : ""}`} onClick={() => setStock(stock === "custom_build" ? "" : "custom_build")}>
-                {t("customBuild")}
-              </button>
             </div>
 
             <button className="filter-toggle" onClick={() => setFiltersOpen((value) => !value)}>
@@ -735,6 +774,23 @@ export default function App() {
             </button>
 
             <div className={`filters ${filtersOpen ? "open" : ""}`}>
+              <div className="chip-row">
+                {(
+                  [
+                    ["Hybrid", t("hybrid")],
+                    ["commercial", t("commercial")],
+                    ["oshw", t("oshw")],
+                  ] as [QuickFilter, string][]
+                ).map(([id, label]) => (
+                  <button
+                    key={id}
+                    className={`chip ${id === "Hybrid" ? "hy" : id === "commercial" ? "commercial" : ""} ${quick === id ? "on" : ""}`}
+                    onClick={() => applyQuick(id)}
+                  >
+                    {label}
+                  </button>
+                ))}
+              </div>
               <div className="chip-row">
                 {(["Free", "Paid Kit", "Freemium", "Paid"] as Access[]).map((item) => (
                   <button
@@ -828,13 +884,10 @@ export default function App() {
                   <ProjectCard
                     key={project.id}
                     project={project}
-                    copied={copied}
                     lang={lang}
                     t={t}
                     text={pt(project)}
-                    onOpen={() => setDetail(project)}
-                    onFeed={() => feedToAi(project)}
-                    onInquire={() => setInquiry(project)}
+                    onOpen={() => openStorefrontProject(project)}
                     price={prices[project.id]}
                   />
                 ))}
@@ -943,9 +996,9 @@ export default function App() {
                   {reproLabel(detail.reproducibility_status)}
                 </span>
                 <span className="badge license">{licenseBadge(detail, t)}</span>
-                {fulfillmentKind(detail) && (
-                  <span className={`stock-badge ${fulfillmentKind(detail)}`}>
-                    {fulfillmentKind(detail) === "in_stock" ? t("inStock") : t("customBuild")}
+                {storefrontOffer(detail, prices[detail.id]).kind !== "software" && (
+                  <span className={`stock-badge ${storefrontOffer(detail, prices[detail.id]).kind}`}>
+                    {storefrontOffer(detail, prices[detail.id]).kind === "in_stock" ? t("inStock") : t("customBuild")}
                   </span>
                 )}
                 <RebuildBadge project={detail} t={t} />
@@ -969,6 +1022,9 @@ export default function App() {
               </div>
               <h2>{pt(detail).name}</h2>
               {pt(detail).name !== detail.name && <p className="zh orig-name">{detail.name}</p>}
+              <p className={`price-pill ${storefrontOffer(detail, prices[detail.id]).kind}`}>
+                {formatStorefrontPill(storefrontOffer(detail, prices[detail.id]), t)}
+              </p>
               <p><span className="fact-label">{t("solves")}</span>{pt(detail).tagline}</p>
               {lang !== "en" && pt(detail).tagline !== detail.tagline && <p className="zh orig-tagline">{detail.tagline}</p>}
               {chipDisplay(detail) && (
@@ -983,8 +1039,13 @@ export default function App() {
                 project={detail}
                 price={prices[detail.id]}
                 t={t}
-                onBuy={() => setOrderProject(detail)}
+                onBuy={() => {
+                  const offer = storefrontOffer(detail, prices[detail.id]);
+                  if (offer.kind === "in_stock") openStorefrontProject(detail);
+                  else orderCustomBuild(detail);
+                }}
                 onInquire={() => setInquiry(detail)}
+                onCustomBuild={() => orderCustomBuild(detail)}
               />
               <PricePoll projectId={detail.id} t={t} />
               <div className="card-actions">
@@ -1033,7 +1094,13 @@ export default function App() {
           projectName={pt(orderProject).name}
           price={prices[orderProject.id]}
           t={t}
-          onClose={() => setOrderProject(null)}
+          onClose={() => {
+            setOrderProject(null);
+            if ((shopSkuFromPath() || "").startsWith("custom:")) {
+              setShopView(false);
+              window.history.pushState(null, "", lang !== "en" ? `/?lang=${lang}` : "/");
+            }
+          }}
         />
       )}
 
@@ -1077,30 +1144,21 @@ function RebuildBadge({ project, t }: { project: Project; t: TFunc }) {
 }
 
 function ProjectCard({
-
   project,
-  copied,
   onOpen,
-  onFeed,
-  onInquire,
   lang,
   t,
   text,
   price,
 }: {
   project: Project;
-  copied: string;
   onOpen: () => void;
-  onFeed: () => void;
-  onInquire: () => void;
   lang: Lang;
   t: TFunc;
   text: { name: string; tagline: string };
   price?: PublicPrice;
 }) {
-  const chip = chipDisplay(project);
-  const stock = fulfillmentKind(project);
-  const reproLabel = (status: string) => (status ? t(status) : t("active"));
+  const offer = storefrontOffer(project, price);
   return (
     <article
       className={`card ${DOMAIN_CLASS[project.domain]}${project.mcu ? " tagged" : ""}${isInStockLead(project.ab_id) ? " pinned" : ""}`}
@@ -1110,76 +1168,13 @@ function ProjectCard({
         <Cover project={project} lang={lang} t={t} />
       </button>
       <div className="card-body">
-        <div className="card-top">
-          <span className="ab-id">{project.ab_id}</span>
-          <span className={`status ${project.reproducibility_status}`}>
-            {reproLabel(project.reproducibility_status)}
-          </span>
-          <span className="badge license">{licenseBadge(project, t)}</span>
-          {stock && <span className={`stock-badge ${stock}`}>{stock === "in_stock" ? t("inStock") : t("customBuild")}</span>}
-          {project.ab_shop_sku && <span className="shop-badge">{t("shopBadge")}</span>}
-          <RebuildBadge project={project} t={t} />
-        </div>
         <h3>
           <button className="title-hit" onClick={onOpen}>
             {text.name}
           </button>
         </h3>
-        {text.name !== project.name && <p className="zh orig-name">{project.name}</p>}
-        <p className="tagline">
-          <span className="fact-label">{t("solves")}</span>
-          {text.tagline}
-        </p>
-        <p className={`chip-fact${chip ? "" : " chip-none"}`}>
-          <span className="fact-label">{t("chipUsed")}</span>
-          <b>{chip || (project.domain === "Software" ? t("software") : t("generalHw"))}</b>
-        </p>
-        <div className="meta">
-          <span className={`pill ${DOMAIN_CLASS[project.domain]}`}>{t(DOMAIN_KEYS[project.domain])}</span>
-          {project.commercial_product && <span className="pill commercial">{t("commercial")}</span>}
-          {project.source === "oshwhub" && <span className="status bilingual">{t("bilingual")}</span>}
-          {project.use_case && (
-            <span
-              className="badge use-badge"
-              style={{
-                ["--cat" as string]: useCaseColor(project.use_case).accent,
-                ["--cat-soft" as string]: useCaseColor(project.use_case).wash,
-              }}
-            >
-              {t("uc_" + project.use_case)}
-            </span>
-          )}
-          {project.mcu && (
-            <span className="badge chip-badge" style={{ ["--tag" as string]: chipColor(project.mcu) }}>
-              <i className="tag-dot" aria-hidden="true" />
-              {chip || chipLabel(project.mcu)}
-            </span>
-          )}
-          <span>★ {formatStars(project.stars)}</span>
-        </div>
-        <div className="card-actions">
-          {project.ab_shop_sku && (
-            <button className="buy-cta" type="button" onClick={onOpen}>
-              {t("shopBuy", { price: Number(price?.price_delivered_usd?.US || price?.price_1pc_usd || 0).toFixed(2) })}
-            </button>
-          )}
-          {isHardwareProject(project) && !project.ab_shop_sku && price?.sellable && (
-            <button className="preorder" type="button" onClick={onOpen}>
-              {t("buyFrom", { price: Number(price.price_1pc_usd || 0).toFixed(2) })}
-            </button>
-          )}
-          {isHardwareProject(project) && (
-            <button className="ghost" type="button" onClick={onInquire}>
-              {t("preorderCta")}
-            </button>
-          )}
-          <button className="feed" onClick={onFeed}>
-            {copied === `feed-${project.id}` ? t("copiedForAi") : t("feed")}
-          </button>
-          <a href={project.url} target="_blank" rel="noreferrer">
-            {t("sourceRepo")}
-          </a>
-        </div>
+        <p className={`price-pill ${offer.kind}`}>{formatStorefrontPill(offer, t)}</p>
+        <p className="tagline">{shortSummary(text.tagline, 45)}</p>
       </div>
     </article>
   );

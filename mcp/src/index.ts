@@ -34,6 +34,15 @@ type Project = {
   mcu?: string;
   use_case?: string;
   use_case_label?: string;
+  price_display?: string;
+  ship_time?: string;
+  commerce?: {
+    kind?: string;
+    price_usd?: number;
+    estimate?: boolean;
+    ship_time?: string;
+    price_display?: string;
+  };
 };
 
 type IndexPayload = {
@@ -181,6 +190,8 @@ function summarize(project: Project) {
     mcu: project.mcu || "",
     use_case: project.use_case || "",
     use_case_label: project.use_case_label || "",
+    price_display: project.price_display || project.commerce?.price_display || "",
+    ship_time: project.ship_time || project.commerce?.ship_time || "",
   };
 }
 

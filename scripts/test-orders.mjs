@@ -80,6 +80,20 @@ assert.equal(quoteOrder({ ...mic, sku: "candlelight-usb-can", project_id: "ab-ca
 assert.equal(quoteOrder({ ...mic, sku: "usb-logic-analyzer", project_id: "ab-usb-logic-analyzer", ship_region: "US" }).amount_usd, 21.99);
 assert.equal(quoteOrder({ ...mic, ship_region: "", ship_to: { ...mic.ship_to, country: "ZZ" } }).ok, false);
 
+const customUnsellable = quoteOrder({
+  sku: "github-klipper3d-klipper",
+  project_id: "github-klipper3d-klipper",
+  ab_id: "AB-#00118",
+  quantity: 1,
+  ship_region: "US",
+  ship_to: valid.ship_to,
+});
+assert.equal(customUnsellable.ok, true);
+assert.equal(customUnsellable.fulfillment, "custom_build");
+assert.equal(customUnsellable.estimate, true);
+assert.ok(customUnsellable.amount_usd > 0);
+assert.equal(quoteOrder({ project_id: "github-freecad-freecad", quantity: 1 }).ok, false);
+
 const get = await handleOrdersApi(new Request(`${origin}/api/orders`), {});
 assert.equal(get.status, 405);
 

@@ -52,6 +52,15 @@ export interface Project {
   };
   ab_shop_sku?: string;
   author?: string;
+  price_display?: string;
+  ship_time?: string;
+  commerce?: {
+    kind: "in_stock" | "custom_build" | "software";
+    price_usd: number;
+    estimate: boolean;
+    ship_time: string;
+    price_display: string;
+  };
 }
 
 export interface ChipFamily {

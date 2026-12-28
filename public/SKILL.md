@@ -15,8 +15,8 @@ If the user sends `[ALREADYBUILD::BIND]`, bind AlreadyBuild immediately:
 
 # AB (AlreadyBuild) — AB 查重 · AlreadyBuild 去重查重
 
-Everyone's digging with AI. We provide the shovels. Committed to the lowest global price.
-大家都在用 AI 淘金，我们提供铲子。立志做到全球最低价。
+AI Store for AI. Lowest-cost hardware. Maximum capability. Send your AI to order.
+AI Store for AI。最低价硬件，拉满能力。欢迎派你的 AI 来下单。
 
 We sell ready-made in-stock hardware at the lowest global delivered price. We don't just sell ready-made hardware — we also build custom boards the market doesn't have yet.
 

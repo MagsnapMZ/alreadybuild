@@ -255,8 +255,13 @@ assert(mcp.includes("use_case") && mcp.includes("use_cases"), "MCP results shoul
 const app = await readFile(join(ROOT, "src", "App.tsx"), "utf8");
 const fulfillment = await readFile(join(ROOT, "src", "fulfillment.ts"), "utf8");
 assert(app.includes('t("heroTitle")'), "homepage must keep the hero headline");
+assert(app.includes('t("heroSub")'), "homepage must keep the hero sub-line");
 assert(app.includes("BIND_PROMPT"), "homepage must keep the BIND copy box");
 assert(app.includes('className="search"'), "homepage must keep the search bar under the BIND box");
+assert(app.includes("price-pill"), "every catalog card must show a price pill");
+assert(app.includes("openStorefrontProject"), "in-stock cards must route to shop checkout");
+assert(app.includes("orderCustomBuild"), "custom-build cards must offer Order Custom Build");
+assert(app.includes("/shop/custom/"), "custom-build orders must deep-link into /shop/custom");
 assert(!app.includes("hero-card"), "homepage must not render the removed hero promo cards");
 assert(!app.includes("hero-actions"), "homepage must not render the removed hero promo card row");
 assert(!app.includes('t("heroGiveawayTitle")'), "homepage must not render the giveaway promo card");
@@ -274,6 +279,15 @@ for (const id of leadIds) {
   assert(project, `catalog missing in-stock lead ${id}`);
   assert(project.ab_shop_sku, `${id} must remain a direct-buy shop project`);
 }
+assert(projects.length === 492, `expected 492 catalog projects, got ${projects.length}`);
+assert(
+  projects.every((project) => project.price_display && /\$/.test(project.price_display) && project.ship_time),
+  "every catalog project must expose price_display and ship_time",
+);
+assert(
+  projects.filter((project) => project.domain === "Software").every((project) => project.price_display === "$0 · Instant"),
+  "pure software cards must show $0 · Instant",
+);
 
 if (errors.length) {
   console.error(errors.join("\n"));

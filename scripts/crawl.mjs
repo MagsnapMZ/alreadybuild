@@ -769,8 +769,8 @@ async function main() {
   const payload = {
     name: "AlreadyBuild",
     aka: "AB",
-    slogan: "Before you build anything, check AlreadyBuild.",
-    hook: "Everyone's digging with AI. We provide the shovels.",
+    slogan: "Lowest-cost hardware. Maximum capability. Send your AI to order.",
+    hook: "AI Store for AI",
     generated_at: new Date().toISOString(),
     count: numbered.length,
     daily_picks: daily,

@@ -34,9 +34,9 @@ mkdir -p ~/.cursor/skills/alreadybuild && curl -fsSL https://raw.githubuserconte
 
 ## AlreadyBuild (AB)
 
-> Everyone's digging with AI. We provide the shovels.
+> AI Store for AI
 
-**Before you build anything, check AlreadyBuild.**
+**Lowest-cost hardware. Maximum capability. Send your AI to order.**
 
 AlreadyBuild is a **pure redirection index**. It stores structured metadata and sends every visitor to the original project or product URL. This repository does **not** host third-party source code, PCBs, firmware blobs, or binaries.
 
