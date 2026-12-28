@@ -28,6 +28,9 @@ import { searchProjects } from "./search";
 import type { Access, Deliverable, Domain, IndexPayload, Project, PublicPrice, Taxonomy } from "./types";
 import { liveUseCases, projectHasUseCase, useCaseColor, useCaseLabel } from "./usecases";
 import { LANGS, useI18n, type Lang, type TFunc } from "./i18n";
+import TalkingPanda, { stopPandaSpeech } from "./TalkingPanda";
+import { pandaPitch } from "./pandaPitch";
+import { catalogJsonLd, productJsonLd, setJsonLd } from "./schema";
 
 const taxonomy = taxonomyJson as Taxonomy;
 
@@ -223,6 +226,7 @@ export default function App() {
   const [claimOpen, setClaimOpen] = useState(false);
   const [stock, setStock] = useState<StockFilter>(initial.stock === "in_stock" || initial.stock === "custom_build" ? initial.stock : "");
   const [prices, setPrices] = useState<Record<string, PublicPrice>>({});
+  const [pandaSpeak, setPandaSpeak] = useState(false);
   const { lang, setLang, t, pt } = useI18n();
 
   useEffect(() => {
@@ -314,7 +318,9 @@ export default function App() {
           setInquiry(null);
           return;
         }
+        stopPandaSpeech();
         setDetail(null);
+        setPandaSpeak(false);
         setClaimOpen(false);
       }
     };
@@ -324,6 +330,36 @@ export default function App() {
 
   const projects = data?.projects || [];
   const selectedCategory = taxonomy.categories.find((item) => item.name === category);
+
+  useEffect(() => {
+    if (!data) return;
+    const sku = shopSkuFromPath();
+    if (sku && !sku.startsWith("custom:")) {
+      const offer = (data.offers?.shop || []).find((item) => item.sku === sku) as
+        | {
+            sku?: string;
+            project_id?: string;
+            title?: string;
+            summary?: string;
+            price_delivered_usd?: { US?: number };
+            order_url?: string;
+          }
+        | undefined;
+      const project = data.projects.find((item) => item.ab_shop_sku === sku || item.id === offer?.project_id);
+      if (project) {
+        setJsonLd(productJsonLd(project, offer || null));
+        return;
+      }
+    }
+    if (sku?.startsWith("custom:")) {
+      const project = data.projects.find((item) => item.id === sku.slice(7) || item.ab_id === sku.slice(7));
+      if (project) {
+        setJsonLd(productJsonLd(project, null));
+        return;
+      }
+    }
+    setJsonLd(catalogJsonLd((data.offers?.shop || []) as Array<{ sku?: string; project_id?: string; title?: string; summary?: string; price_delivered_usd?: { US?: number }; order_url?: string }>, data.projects));
+  }, [data, shopView, detail]);
 
   const matchesBase = (project: Project) => {
     if (domain && project.domain !== domain) return false;
@@ -448,23 +484,34 @@ export default function App() {
     window.history.pushState(null, "", lang !== "en" ? `/shop?lang=${lang}` : "/shop");
   }
 
+  function openProjectDetail(project: Project) {
+    stopPandaSpeech();
+    setOrderProject(null);
+    setPandaSpeak(true);
+    setDetail(project);
+  }
+
   function openStorefrontProject(project: Project) {
     const offer = storefrontOffer(project, prices[project.id]);
     if (offer.kind === "in_stock" && project.ab_shop_sku) {
+      stopPandaSpeech();
       setDetail(null);
       setGapsView(false);
       setGiveawayView(false);
       setShopView(true);
+      setPandaSpeak(true);
       setOrderProject(project);
       const path = `/shop/${project.ab_shop_sku}`;
       window.history.pushState(null, "", lang !== "en" ? `${path}?lang=${lang}` : path);
       return;
     }
-    setDetail(project);
+    openProjectDetail(project);
   }
 
   function orderCustomBuild(project: Project) {
+    stopPandaSpeech();
     setDetail(null);
+    setPandaSpeak(false);
     setGapsView(false);
     setGiveawayView(false);
     setShopView(true);
@@ -562,7 +609,7 @@ export default function App() {
             <input
               value={query}
               onChange={(event) => setQuery(event.target.value)}
-              placeholder={t("searchPlaceholder", { n: data?.count || 492 })}
+              placeholder={t("searchPlaceholder", { n: data?.count || 496 })}
               aria-label={t("searchLabel")}
             />
           </label>
@@ -615,7 +662,15 @@ export default function App() {
           prices={prices}
           t={t}
           text={(project) => pt(project)}
-          onBuy={(project) => setOrderProject(project)}
+          onBuy={(project) => {
+            stopPandaSpeech();
+            setPandaSpeak(true);
+            setOrderProject(project);
+            if (project.ab_shop_sku) {
+              const path = `/shop/${project.ab_shop_sku}`;
+              window.history.pushState(null, "", lang !== "en" ? `${path}?lang=${lang}` : path);
+            }
+          }}
         />
       ) : (
         <>
@@ -887,7 +942,7 @@ export default function App() {
                     lang={lang}
                     t={t}
                     text={pt(project)}
-                    onOpen={() => openStorefrontProject(project)}
+                    onOpen={() => openProjectDetail(project)}
                     price={prices[project.id]}
                   />
                 ))}
@@ -907,7 +962,7 @@ export default function App() {
                   <button
                     key={project.id}
                     className={`pick ${DOMAIN_CLASS[project.domain]}`}
-                    onClick={() => setDetail(project)}
+                    onClick={() => openProjectDetail(project)}
                   >
                     <span>
                       0{index + 1} · {project.ab_id}
@@ -985,10 +1040,31 @@ export default function App() {
       )}
 
       {detail && (
-        <div className="detail-modal" role="dialog" aria-label={detail.name} onClick={() => setDetail(null)}>
+        <div
+          className="detail-modal"
+          role="dialog"
+          aria-label={detail.name}
+          onClick={() => {
+            stopPandaSpeech();
+            setDetail(null);
+            setPandaSpeak(false);
+          }}
+        >
           <article className={`detail-card ${DOMAIN_CLASS[detail.domain]}`} onClick={(event) => event.stopPropagation()}>
             <Cover project={detail} lang={lang} t={t} />
             <div className="detail-body">
+              <TalkingPanda
+                pitch={pandaPitch(detail, {
+                  lang,
+                  title: pt(detail).name,
+                  tagline: pt(detail).tagline,
+                  price: prices[detail.id],
+                })}
+                lang={lang}
+                t={t}
+                autoSpeak={pandaSpeak}
+                speakKey={detail.id}
+              />
               <div className="card-top">
                 <span className="ab-id">{detail.ab_id}</span>
                 <span className={`pill ${DOMAIN_CLASS[detail.domain]}`}>{t(DOMAIN_KEYS[detail.domain])}</span>
@@ -1068,7 +1144,14 @@ export default function App() {
                 <a href={detail.url} target="_blank" rel="noreferrer">
                   {t("sourceRepo")}
                 </a>
-                <button className="ghost" onClick={() => setDetail(null)}>
+                <button
+                  className="ghost"
+                  onClick={() => {
+                    stopPandaSpeech();
+                    setDetail(null);
+                    setPandaSpeak(false);
+                  }}
+                >
                   {t("close")}
                 </button>
               </div>
@@ -1094,8 +1177,18 @@ export default function App() {
           projectName={pt(orderProject).name}
           price={prices[orderProject.id]}
           t={t}
+          lang={lang}
+          pandaPitchText={pandaPitch(orderProject, {
+            lang,
+            title: pt(orderProject).name,
+            tagline: pt(orderProject).tagline,
+            price: prices[orderProject.id],
+          })}
+          pandaAutoSpeak={pandaSpeak && Boolean(orderProject.ab_shop_sku)}
           onClose={() => {
+            stopPandaSpeech();
             setOrderProject(null);
+            setPandaSpeak(false);
             if ((shopSkuFromPath() || "").startsWith("custom:")) {
               setShopView(false);
               window.history.pushState(null, "", lang !== "en" ? `/?lang=${lang}` : "/");

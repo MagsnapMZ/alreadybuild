@@ -1154,5 +1154,21 @@
   "ready-air780epm-4g-module": {
     "name_zh": "合宙 Air780EPM 4G 模组",
     "tagline_zh": "Air780EPM 4G 模组，做蜂窝联网产品。"
+  },
+  "ab-sequre-s99": {
+    "name_zh": "SEQURE S99 USB-C 电烙铁",
+    "tagline_zh": "双头 C245/TS100、PD 65W–100W 口袋电烙铁，几秒即热。"
+  },
+  "ab-uni-t-ut210e": {
+    "name_zh": "UNI-T UT210E 迷你钳形万用表",
+    "tagline_zh": "真有效值 2A/20A/100A 交直流迷你钳表，适合 PCB 电流调试。"
+  },
+  "ab-miniware-mhp30": {
+    "name_zh": "MINIWARE MHP30 USB-C 迷你加热台",
+    "tagline_zh": "掌上 60W PD USB-C 贴片回流预热台（30×30mm，最高 350°C）。"
+  },
+  "ab-miniware-ts101": {
+    "name_zh": "MINIWARE TS101 USB-C 电烙铁套装",
+    "tagline_zh": "旗舰 90W PD USB-C 智能电烙铁，OLED 屏，支持开源 IronOS 固件。"
   }
 }

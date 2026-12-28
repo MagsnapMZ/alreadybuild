@@ -72,7 +72,7 @@ AI endpoints:
 - **Hybrid** — projects that ship both hardware and software
 - **Commercial / Paid** — products and tools a builder should know already exist
 
-Indexed entries: **492** · Generated: 2026-12-27T08:16:00.000Z
+Indexed entries: **496** · Generated: 2026-12-27T08:16:00.000Z
 
 ## Daily Picks
 
@@ -180,6 +180,8 @@ Indexed entries: **492** · Generated: 2026-12-27T08:16:00.000Z
 | [Luckfox Pico RV1103](https://shop.aerpu.com/product/luckfox-pico-m/) | Tiny Linux board with camera input and NPU for vision projects. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [M5Stack Cardputer ADV](https://shop.m5stack.com/products/cardputer-mesh-kit-for-meshtastic-esp32-s3) | Name-card-size keyboard computer, buyable, runs many firmwares. | Paid | active | See original source | 0 | official |
 | [M5Stack CoreS3](https://haowenji.com/articles/x-2133116874670129152#cores3) | M5Stack CoreS3 with touch screen, camera, dual mic and speaker. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [MINIWARE MHP30 USB-C Mini Hot Plate](https://alreadybuild.com/shop/miniware-mhp30) | Palm-sized 60W PD USB-C SMD reflow preheater plate (30×30mm, up to 350°C). | Paid | active | Proprietary | 0 | alreadybuild-shop |
+| [MINIWARE TS101 USB-C Soldering Iron Kit](https://alreadybuild.com/shop/miniware-ts101) | Flagship 90W PD USB-C smart soldering iron with OLED screen & open-source IronOS firmware support. | Paid | active | Proprietary | 0 | alreadybuild-shop |
 | [MLX90640 32×24 Thermal Imaging Camera Module](https://alreadybuild.com/shop/mlx90640-thermal) | I2C and USB-C non-battery infrared thermal sensor board with a 32×24 pixel array. | Paid | active | Proprietary | 0 | alreadybuild-shop |
 | [Nucleo-F446RE](https://www.alibaba.com/showroom/stm32-development-board_79.html#nucleo-f446) | ST official Nucleo-F446RE with onboard ST-Link debugger. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [Nucleo-G071RB](https://zhuguang-zfg.github.io/BMS-Z/budget.html#nucleo-g071) | ST Nucleo-G071RB, modern low-cost STM32 with onboard debugger. | Paid | active | Proprietary | 0 | ready-made-cn |
@@ -190,11 +192,13 @@ Indexed entries: **492** · Generated: 2026-12-27T08:16:00.000Z
 | [Seeed Studio](https://www.seeedstudio.com/) | Hardware marketplace and manufacturer for IoT modules, kits, and custom boards. | Paid | active | See project | 0 | official |
 | [Seeed XIAO ESP32S3](https://whyzmo.ai/#xiao-s3) | Tiny XIAO ESP32S3 board that disappears into finished products. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [Seeed XIAO ESP32S3 Sense](https://www.jxxy.net/ai/articles/cgnot996-esp32-ai-ecosystem-guide/#xiao-sense) | XIAO ESP32S3 Sense with camera and microphone for vision AI. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [SEQURE S99 USB-C Soldering Iron](https://alreadybuild.com/shop/sequre-s99) | Dual-type C245/TS100 PD 65W–100W pocket soldering iron, heats in seconds. | Paid | active | Proprietary | 0 | alreadybuild-shop |
 | [STM32F103C8T6 Blue Pill](https://www.1688.com/chanpin/-B5A5C6ACBBFACFB5CDB3BFAAB7A2B0E5.html#blue-pill) | The classic STM32F103C8T6 minimum system board, mass-produced in Shenzhen. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [STM32F103ZET6 Core Board](https://www.efzix.com/news/ljcxmdpjcnksskfbzmxyhjbcrmlxjcqczhhkcbznxsccdkdbnlcll.html#f103ze) | STM32F103ZET6 core board with 512KB flash and far more IO than Blue Pill. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [STM32F407VET6 Core Board](https://www.alibaba.com/showroom/stm32-development-board_72.html#f407ve) | Cortex-M4 STM32F407VET6 minimum system board, ready to ship. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [STM32F407ZGT6 Core Board](https://www.alibaba.com/showroom/stm32-development-board_79.html#f407zg) | STM32F407ZGT6 core board for RTOS, camera and DSP work. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [STM32H750VB Board](https://www.accio.com/plp/stm32f407-discovery-board#h750) | High-performance STM32H750VB board for graphics and fast control. | Paid | active | Proprietary | 0 | ready-made-cn |
+| [UNI-T UT210E Mini Clamp Multimeter](https://alreadybuild.com/shop/uni-t-ut210e) | True RMS 2A/20A/100A AC/DC mini clamp meter, maker favorite for PCB current debug. | Paid | active | Proprietary | 0 | alreadybuild-shop |
 | [Waveshare RP2040-LCD-0.96](https://item.szlcsc.com/6230041.html?fromZone=s_s__%2522RP2040-LCD-0.96%2522) | RP2040 board with 0.96 inch color LCD onboard. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [Waveshare RP2040-Plus 16MB](https://shop.aerpu.com/product/rp2040-plus-16mb/) | Waveshare RP2040-Plus with 16MB flash and USB-C. | Paid | active | Proprietary | 0 | ready-made-cn |
 | [Xiaozhi AI Voice Box (ready-made)](https://haowenji.com/articles/x-2133116874670129152#xiaozhi-box) | Ready-made Xiaozhi AI voice box on ESP32-S3, flash and talk. | Paid | active | Proprietary | 0 | ready-made-cn |
@@ -769,6 +773,8 @@ Indexed entries: **492** · Generated: 2026-12-27T08:16:00.000Z
 | [M5Dial](https://notes.nicolasdeville.com/interests/hackable-gadgets/#m5dial) | Knob + round-screen smart-home controller, buyable. | Hardware | Paid |
 | [M5Stack Cardputer ADV](https://shop.m5stack.com/products/cardputer-mesh-kit-for-meshtastic-esp32-s3) | Name-card-size keyboard computer, buyable, runs many firmwares. | Hardware | Paid |
 | [M5Stack CoreS3](https://haowenji.com/articles/x-2133116874670129152#cores3) | M5Stack CoreS3 with touch screen, camera, dual mic and speaker. | Hardware | Paid |
+| [MINIWARE MHP30 USB-C Mini Hot Plate](https://alreadybuild.com/shop/miniware-mhp30) | Palm-sized 60W PD USB-C SMD reflow preheater plate (30×30mm, up to 350°C). | Hardware | Paid |
+| [MINIWARE TS101 USB-C Soldering Iron Kit](https://alreadybuild.com/shop/miniware-ts101) | Flagship 90W PD USB-C smart soldering iron with OLED screen & open-source IronOS firmware support. | Hardware | Paid |
 | [MLX90640 32×24 Thermal Imaging Camera Module](https://alreadybuild.com/shop/mlx90640-thermal) | I2C and USB-C non-battery infrared thermal sensor board with a 32×24 pixel array. | Hardware | Paid |
 | [Native Instruments](https://www.native-instruments.com/) | Hardware and software instruments, including Komplete and Maschine. | Hybrid | Paid |
 | [NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module](https://www.tindie.com/products/luckybot/ne2-s1w-series-serial-to-ethernetwifi-smd-module/) | NE2-S1W Series Serial-to-Ethernet/WiFi SMD Module is a commercial hardware product from luckybot on Tindie. | Hardware | Paid |
@@ -788,6 +794,7 @@ Indexed entries: **492** · Generated: 2026-12-27T08:16:00.000Z
 | [Seeed Studio](https://www.seeedstudio.com/) | Hardware marketplace and manufacturer for IoT modules, kits, and custom boards. | Hardware | Paid |
 | [Seeed XIAO ESP32S3](https://whyzmo.ai/#xiao-s3) | Tiny XIAO ESP32S3 board that disappears into finished products. | Hardware | Paid |
 | [Seeed XIAO ESP32S3 Sense](https://www.jxxy.net/ai/articles/cgnot996-esp32-ai-ecosystem-guide/#xiao-sense) | XIAO ESP32S3 Sense with camera and microphone for vision AI. | Hardware | Paid |
+| [SEQURE S99 USB-C Soldering Iron](https://alreadybuild.com/shop/sequre-s99) | Dual-type C245/TS100 PD 65W–100W pocket soldering iron, heats in seconds. | Hardware | Paid |
 | [Serum 2](https://xferrecords.com/products/serum-2) | Wavetable synthesizer widely used in electronic music production. | Software | Paid |
 | [Shopify](https://www.shopify.com/) | Commerce platform for storefronts, checkout, and merchant operations. | Software | Paid |
 | [SketchUp](https://www.sketchup.com/) | 3D modeling tool widely used for architecture, interiors, and fabrication. | Software | Freemium |
@@ -799,6 +806,7 @@ Indexed entries: **492** · Generated: 2026-12-27T08:16:00.000Z
 | [STM32F407ZGT6 Core Board](https://www.alibaba.com/showroom/stm32-development-board_79.html#f407zg) | STM32F407ZGT6 core board for RTOS, camera and DSP work. | Hardware | Paid |
 | [STM32H750VB Board](https://www.accio.com/plp/stm32f407-discovery-board#h750) | High-performance STM32H750VB board for graphics and fast control. | Hardware | Paid |
 | [Stripe](https://stripe.com/) | Payments infrastructure for online businesses and platforms. | Software | Paid |
+| [UNI-T UT210E Mini Clamp Multimeter](https://alreadybuild.com/shop/uni-t-ut210e) | True RMS 2A/20A/100A AC/DC mini clamp meter, maker favorite for PCB current debug. | Hardware | Paid |
 | [Unitree Go2](https://www.unitree.com/go2) | Buyable quadruped robot dog with onboard sensing and developer access. | Hardware | Paid |
 | [Unity](https://unity.com/) | Real-time 3D engine for games, simulation, and interactive experiences. | Software | Freemium |
 | [VCV Rack](https://github.com/VCVRack/Rack) | The virtual Eurorack studio | Software | Freemium |

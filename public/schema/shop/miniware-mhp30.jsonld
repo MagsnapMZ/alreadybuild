@@ -1,0 +1,20 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "MINIWARE MHP30 USB-C Mini Hot Plate",
+  "sku": "miniware-mhp30",
+  "description": "Palm-sized 60W PD USB-C SMD reflow preheater plate (30×30mm, up to 350°C).",
+  "brand": {
+    "@type": "Brand",
+    "name": "AlreadyBuild"
+  },
+  "url": "https://alreadybuild.com/shop/miniware-mhp30",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://alreadybuild.com/shop/miniware-mhp30",
+    "priceCurrency": "USD",
+    "price": "94.99",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition"
+  }
+}

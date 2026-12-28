@@ -267,19 +267,28 @@ assert(!app.includes("hero-actions"), "homepage must not render the removed hero
 assert(!app.includes('t("heroGiveawayTitle")'), "homepage must not render the giveaway promo card");
 assert(!app.includes('t("heroBuyTitle")'), "homepage must not render the Tasmota buy promo card");
 assert(app.includes("pinInStockLead"), "default Model Library order must pin in-stock shop projects first");
-const leadIds = ["AB-#00052", "AB-#00488", "AB-#00489", "AB-#00490", "AB-#00491", "AB-#00492"];
+const leadIds = ["AB-#00052", "AB-#00488", "AB-#00489", "AB-#00490", "AB-#00491", "AB-#00492", "AB-#00493", "AB-#00494", "AB-#00495", "AB-#00496"];
 const leadBlock = fulfillment.match(/IN_STOCK_LEAD_AB_IDS = \[([\s\S]*?)\] as const/);
 assert(leadBlock, "fulfillment.ts must declare the in-stock lead order");
 assert(
   JSON.stringify([...leadBlock[1].matchAll(/AB-#\d{5}/g)].map((match) => match[0])) === JSON.stringify(leadIds),
-  "in-stock lead IDs must be AB-#00052, AB-#00488, AB-#00489, AB-#00490, AB-#00491, AB-#00492",
+  "in-stock lead IDs must be AB-#00052 and AB-#00488 through AB-#00496",
 );
 for (const id of leadIds) {
   const project = projects.find((row) => row.ab_id === id);
   assert(project, `catalog missing in-stock lead ${id}`);
   assert(project.ab_shop_sku, `${id} must remain a direct-buy shop project`);
 }
-assert(projects.length === 492, `expected 492 catalog projects, got ${projects.length}`);
+assert(projects.length === 496, `expected 496 catalog projects, got ${projects.length}`);
+const panda = await readFile(join(ROOT, "src", "TalkingPanda.tsx"), "utf8");
+assert(app.includes("TalkingPanda"), "project detail modal must mount the official talking panda");
+assert(app.includes("openProjectDetail"), "project cards must open the detail modal");
+assert(panda.includes("/panda-expressions/deadpan_closed.png"), "talking panda must use official PNG sprites");
+assert(panda.includes("speechSynthesis"), "talking panda must use the Web Speech API");
+assert(panda.includes("ab_panda_muted"), "panda mute state must persist in localStorage");
+assert(!panda.includes("<svg") && !app.includes("panda-svg"), "talking panda must not draw a custom SVG panda");
+const robotsTxt = await readFile(join(ROOT, "public", "robots.txt"), "utf8");
+assert(robotsTxt.includes("GPTBot") && robotsTxt.includes("ClaudeBot") && robotsTxt.includes("/sitemap.xml"), "robots.txt must allow AI crawlers and point to the sitemap");
 assert(
   projects.every((project) => project.price_display && /\$/.test(project.price_display) && project.ship_time),
   "every catalog project must expose price_display and ship_time",

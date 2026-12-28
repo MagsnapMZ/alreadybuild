@@ -78,6 +78,10 @@ assert.equal(quoteOrder({ ...mic, sku: "mlx90640-thermal", project_id: "ab-mlx90
 assert.equal(quoteOrder({ ...mic, sku: "xiaozhi-s3-voice", project_id: "ab-xiaozhi-s3-voice-board", ship_region: "UK" }).amount_usd, 31.99);
 assert.equal(quoteOrder({ ...mic, sku: "candlelight-usb-can", project_id: "ab-candlelight-usb-can", ship_region: "EU" }).amount_usd, 21.99);
 assert.equal(quoteOrder({ ...mic, sku: "usb-logic-analyzer", project_id: "ab-usb-logic-analyzer", ship_region: "US" }).amount_usd, 21.99);
+assert.equal(quoteOrder({ ...mic, sku: "sequre-s99", project_id: "ab-sequre-s99", ship_region: "US" }).amount_usd, 27.99);
+assert.equal(quoteOrder({ ...mic, sku: "uni-t-ut210e", project_id: "ab-uni-t-ut210e", ship_region: "UK" }).amount_usd, 45.99);
+assert.equal(quoteOrder({ ...mic, sku: "miniware-mhp30", project_id: "ab-miniware-mhp30", ship_region: "EU" }).amount_usd, 91.99);
+assert.equal(quoteOrder({ ...mic, sku: "miniware-ts101", project_id: "ab-miniware-ts101", ship_region: "US" }).amount_usd, 74.99);
 assert.equal(quoteOrder({ ...mic, ship_region: "", ship_to: { ...mic.ship_to, country: "ZZ" } }).ok, false);
 
 const customUnsellable = quoteOrder({

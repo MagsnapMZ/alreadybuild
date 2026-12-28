@@ -103,7 +103,7 @@ for (const project of data.projects || []) {
     if (project.price_display !== "$0 · Instant" || project.ship_time !== "Instant") {
       errors.push(`${project.id} software must be $0 · Instant`);
     }
-  } else if (["AB-#00052", "AB-#00488", "AB-#00489", "AB-#00490", "AB-#00491", "AB-#00492"].includes(project.ab_id)) {
+  } else if (["AB-#00052", "AB-#00488", "AB-#00489", "AB-#00490", "AB-#00491", "AB-#00492", "AB-#00493", "AB-#00494", "AB-#00495", "AB-#00496"].includes(project.ab_id)) {
     if (!/^\$\d+\.\d{2} · 2–3d$/.test(project.price_display)) {
       errors.push(`${project.id} in-stock price_display mismatch: ${project.price_display}`);
     }
@@ -153,7 +153,7 @@ if (!(gaps.wishes || []).every((wish) => wish.stamp_id && wish.sha256)) {
 }
 const ui = await readJson(join(ROOT, "src", "i18n", "ui.json"));
 const langs = ["en", "zh", "fr", "ru", "ja", "es", "de", "ko", "pt"];
-const requiredUi = ["inStock", "customBuild", "navGiveaway", "heroBuyCta", "giveawayTitle", "orderTitle", "partnerPrice", "bindLabel", "bindCopied", "heroTitle", "heroSub", "priceInStock", "priceCustom", "priceSoftware", "orderCustomBuild"];
+const requiredUi = ["inStock", "customBuild", "navGiveaway", "heroBuyCta", "giveawayTitle", "orderTitle", "partnerPrice", "bindLabel", "bindCopied", "heroTitle", "heroSub", "priceInStock", "priceCustom", "priceSoftware", "orderCustomBuild", "pandaMute", "pandaUnmute", "pandaReplay"];
 for (const lang of langs) {
   if (!ui[lang]) errors.push(`ui.json missing language ${lang}`);
   for (const key of requiredUi) {
@@ -199,7 +199,7 @@ if (!llms.includes("AB-SKILL-R1") || !llms.includes("$19.99") || !llms.includes(
 }
 if (!skill.includes("AB-SKILL-R1") || !skill.includes("get_offers")) errors.push("SKILL.md missing giveaway or get_offers");
 if ((commerce.shop || [])[0]?.price_delivered_usd?.US !== 19.99) errors.push("commerce.json US price must be 19.99");
-if ((commerce.shop || []).length !== 6) errors.push(`commerce.json must list 6 shop SKUs, got ${(commerce.shop || []).length}`);
+if ((commerce.shop || []).length !== 10) errors.push(`commerce.json must list 10 shop SKUs, got ${(commerce.shop || []).length}`);
 const expectedShop = {
   "tasmota-plug": { US: 19.99, UK: 16.99, EU: 18.99 },
   "esp32-sound-mic": { US: 39.99, UK: 36.99, EU: 38.99 },
@@ -207,6 +207,10 @@ const expectedShop = {
   "xiaozhi-s3-voice": { US: 34.99, UK: 31.99, EU: 33.99 },
   "candlelight-usb-can": { US: 22.99, UK: 19.99, EU: 21.99 },
   "usb-logic-analyzer": { US: 21.99, UK: 18.99, EU: 20.99 },
+  "sequre-s99": { US: 27.99, UK: 24.99, EU: 26.99 },
+  "uni-t-ut210e": { US: 49.99, UK: 45.99, EU: 47.99 },
+  "miniware-mhp30": { US: 94.99, UK: 88.99, EU: 91.99 },
+  "miniware-ts101": { US: 74.99, UK: 69.99, EU: 72.99 },
 };
 for (const [sku, prices] of Object.entries(expectedShop)) {
   const item = (commerce.shop || []).find((row) => row.sku === sku);
@@ -220,7 +224,9 @@ for (const [sku, prices] of Object.entries(expectedShop)) {
   }
 }
 if (!llms.includes("$39.99") || !llms.includes("https://alreadybuild.com/shop")) errors.push("llms.txt missing shop SKUs");
-if (!skill.includes("esp32-sound-mic") || !skill.includes("$21.99")) errors.push("SKILL.md missing shop SKUs");
+if (!skill.includes("esp32-sound-mic") || !skill.includes("$21.99") || !skill.includes("sequre-s99") || !skill.includes("miniware-ts101")) {
+  errors.push("SKILL.md missing shop SKUs");
+}
 if (!skill.includes("ready-made in-stock hardware") || !skill.includes("We don't just sell ready-made hardware — we also build custom boards the market doesn't have yet.")) {
   errors.push("SKILL.md missing in-stock and custom-board offer");
 }
@@ -242,8 +248,36 @@ if (!appSource.includes("openStorefrontProject") || !appSource.includes("orderCu
 }
 if (!appSource.includes('t("heroSub")')) errors.push("homepage must show the hero sub-line");
 if (appSource.includes("Search the library")) errors.push("homepage still shows the old search helper label");
-if (!bindSource.includes("AB-#00052") || !bindSource.includes("AB-#00492")) {
+if (!bindSource.includes("AB-#00052") || !bindSource.includes("AB-#00492") || !bindSource.includes("AB-#00496")) {
   errors.push("in-stock lead order missing shop AB IDs");
+}
+const robots = await readFile(join(ROOT, "public", "robots.txt"), "utf8");
+for (const bot of ["GPTBot", "OAI-SearchBot", "ClaudeBot", "PerplexityBot", "Google-Extended", "Applebot-Extended"]) {
+  if (!robots.includes(bot)) errors.push(`robots.txt must allow ${bot}`);
+}
+if (!robots.includes("/sitemap.xml") || !robots.includes("/llms.txt")) {
+  errors.push("robots.txt must point to /sitemap.xml and /llms.txt");
+}
+const sitemap = await readFile(join(ROOT, "public", "sitemap.xml"), "utf8").catch(() => "");
+if (!sitemap.includes("https://alreadybuild.com/shop/sequre-s99")) errors.push("sitemap.xml missing shop SKUs");
+const catalogLd = await readJson(join(ROOT, "public", "schema", "catalog.jsonld"), null);
+if (!catalogLd || catalogLd["@type"] !== "ItemList" || (catalogLd.itemListElement || []).length !== 10) {
+  errors.push("catalog JSON-LD ItemList must list 10 shop products");
+}
+const s99Ld = await readJson(join(ROOT, "public", "schema", "shop", "sequre-s99.jsonld"), null);
+if (!s99Ld || s99Ld["@type"] !== "Product" || s99Ld.offers?.price !== "27.99" || s99Ld.offers?.priceCurrency !== "USD") {
+  errors.push("SEQURE S99 Product JSON-LD missing exact USD offer");
+}
+const pandaDir = ["deadpan_closed", "stare_deadpan", "talk_tiny_o", "talk_small_o", "talk_o", "open_wide", "smirk", "smile", "frown", "swear_bleep", "squiggle_bleep", "tongue", "drool"];
+for (const name of pandaDir) {
+  try {
+    await readFile(join(ROOT, "public", "panda-expressions", `${name}.png`));
+  } catch {
+    errors.push(`missing official panda sprite ${name}.png`);
+  }
+}
+if (!appSource.includes("TalkingPanda") || !appSource.includes("ab_panda_muted") && !(await readFile(join(ROOT, "src", "TalkingPanda.tsx"), "utf8")).includes("ab_panda_muted")) {
+  errors.push("project modal must use the official talking panda");
 }
 if (/procurement_cny|est\. net margin/i.test(JSON.stringify(commerce))) errors.push("commerce.json exposes sourcing cost");
 

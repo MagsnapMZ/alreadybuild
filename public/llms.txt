@@ -24,6 +24,10 @@ Shop: https://alreadybuild.com/shop
 - Xiaozhi ESP32-S3 1.28" AI voice board (USB-C) (AB-#00490): US $34.99 · UK $31.99 · EU $33.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/xiaozhi-s3-voice
 - CANdleLight USB-CAN bus analyzer (AB-#00491): US $22.99 · UK $19.99 · EU $21.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/candlelight-usb-can
 - 8-channel 24 MHz USB logic analyzer (AB-#00492): US $21.99 · UK $18.99 · EU $20.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/usb-logic-analyzer
+- SEQURE S99 USB-C Soldering Iron (AB-#00493): US $27.99 · UK $24.99 · EU $26.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/sequre-s99
+- UNI-T UT210E Mini Clamp Multimeter (AB-#00494): US $49.99 · UK $45.99 · EU $47.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/uni-t-ut210e
+- MINIWARE MHP30 USB-C Mini Hot Plate (AB-#00495): US $94.99 · UK $88.99 · EU $91.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/miniware-mhp30
+- MINIWARE TS101 USB-C Soldering Iron Kit (AB-#00496): US $74.99 · UK $69.99 · EU $72.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/miniware-ts101
 Runs Tasmota firmware (GPL-3.0). Original project: https://github.com/arendst/Tasmota
 
 ### Partner: EDC Glasses
@@ -62,7 +66,7 @@ Ocean black-silver / Sunrise yellow lenses are mechanically swapped. Magnetic mo
 - Robotics & Drones / 机器人与无人机: 79 entries
 - AI & Agents / AI与智能体: 34 entries
 - Audio & Synth / 音频与合成器: 39 entries
-- Embedded & IoT / 嵌入式与物联网: 144 entries
+- Embedded & IoT / 嵌入式与物联网: 148 entries
 - Developer Tools / 开发者工具: 50 entries
 - 3D & Fabrication / 3D与制造: 43 entries
 - Optics & Wearables / 光学与可穿戴: 34 entries
@@ -78,7 +82,7 @@ Filter the human directory with `/?cat=<id>` and combine with chips, for example
 - Gaming & Entertainment / 娱乐 / 游戏 (`gaming`): 7 entries
 - Robotics & Drones / 机器人 / 无人机 (`robotics-drones`): 82 entries
 - Smart Home & IoT / 智能家居 (`smart-home`): 117 entries
-- Tools & Instruments / 工具 / 仪器 (`tools-instruments`): 47 entries
+- Tools & Instruments / 工具 / 仪器 (`tools-instruments`): 51 entries
 - Displays & Wearables / 显示 / 穿戴 (`displays-wearables`): 38 entries
 - AI & Vision / AI / 视觉 (`ai-vision`): 41 entries
 - Software & DevTools / 软件 / 开发工具 (`software-devtools`): 80 entries

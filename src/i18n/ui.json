@@ -294,7 +294,10 @@
     "orderCustomBuild": "Order Custom Build",
     "customOrderTitle": "Order custom build",
     "customOrderLead": "Estimate only. We confirm the final price and lead time before payment.",
-    "customEstimateNote": "Est. ${price} · {lead}"
+    "customEstimateNote": "Est. ${price} · {lead}",
+    "pandaMute": "Mute",
+    "pandaUnmute": "Unmute",
+    "pandaReplay": "Replay"
   },
   "zh": {
     "navIndex": "项目库",
@@ -591,7 +594,10 @@
     "orderCustomBuild": "订购定制",
     "customOrderTitle": "订购定制硬件",
     "customOrderLead": "此为预估价。付款前我们会确认最终价格和交期。",
-    "customEstimateNote": "预估 ${price} · {lead}"
+    "customEstimateNote": "预估 ${price} · {lead}",
+    "pandaMute": "静音",
+    "pandaUnmute": "取消静音",
+    "pandaReplay": "重播"
   },
   "fr": {
     "navIndex": "Index",
@@ -888,7 +894,10 @@
     "orderCustomBuild": "Commander la fabrication",
     "customOrderTitle": "Commander une fabrication",
     "customOrderLead": "Estimation seulement. Nous confirmons le prix et le délai avant paiement.",
-    "customEstimateNote": "Est. ${price} · {lead}"
+    "customEstimateNote": "Est. ${price} · {lead}",
+    "pandaMute": "Muet",
+    "pandaUnmute": "Son",
+    "pandaReplay": "Rejouer"
   },
   "ru": {
     "navIndex": "Каталог",
@@ -1185,7 +1194,10 @@
     "orderCustomBuild": "Заказать изготовление",
     "customOrderTitle": "Заказать изготовление",
     "customOrderLead": "Это оценка. Итоговую цену и срок подтвердим до оплаты.",
-    "customEstimateNote": "Оценка ${price} · {lead}"
+    "customEstimateNote": "Оценка ${price} · {lead}",
+    "pandaMute": "Без звука",
+    "pandaUnmute": "Со звуком",
+    "pandaReplay": "Повтор"
   },
   "ja": {
     "navIndex": "プロジェクト一覧",
@@ -1482,7 +1494,10 @@
     "orderCustomBuild": "カスタム製作を注文",
     "customOrderTitle": "カスタム製作を注文",
     "customOrderLead": "表示は見積です。支払い前に最終価格と納期を確認します。",
-    "customEstimateNote": "見積 ${price} · {lead}"
+    "customEstimateNote": "見積 ${price} · {lead}",
+    "pandaMute": "ミュート",
+    "pandaUnmute": "ミュート解除",
+    "pandaReplay": "再生"
   },
   "es": {
     "navIndex": "Índice",
@@ -1779,7 +1794,10 @@
     "orderCustomBuild": "Pedir fabricación",
     "customOrderTitle": "Pedir fabricación a medida",
     "customOrderLead": "Solo una estimación. Confirmamos precio y plazo antes del pago.",
-    "customEstimateNote": "Est. ${price} · {lead}"
+    "customEstimateNote": "Est. ${price} · {lead}",
+    "pandaMute": "Silenciar",
+    "pandaUnmute": "Activar sonido",
+    "pandaReplay": "Repetir"
   },
   "de": {
     "navIndex": "Index",
@@ -2076,7 +2094,10 @@
     "orderCustomBuild": "Sonderanfertigung bestellen",
     "customOrderTitle": "Sonderanfertigung bestellen",
     "customOrderLead": "Nur eine Schätzung. Preis und Lieferzeit bestätigen wir vor der Zahlung.",
-    "customEstimateNote": "Geschätzt ${price} · {lead}"
+    "customEstimateNote": "Geschätzt ${price} · {lead}",
+    "pandaMute": "Stumm",
+    "pandaUnmute": "Ton an",
+    "pandaReplay": "Nochmal"
   },
   "ko": {
     "navIndex": "프로젝트 목록",
@@ -2373,7 +2394,10 @@
     "orderCustomBuild": "맞춤 제작 주문",
     "customOrderTitle": "맞춤 제작 주문",
     "customOrderLead": "예상 금액입니다. 결제 전에 최종 가격과 납기를 확인합니다.",
-    "customEstimateNote": "예상 ${price} · {lead}"
+    "customEstimateNote": "예상 ${price} · {lead}",
+    "pandaMute": "음소거",
+    "pandaUnmute": "음소거 해제",
+    "pandaReplay": "다시 듣기"
   },
   "pt": {
     "navIndex": "Índice",
@@ -2670,6 +2694,9 @@
     "orderCustomBuild": "Pedir fabricação",
     "customOrderTitle": "Pedir fabricação sob medida",
     "customOrderLead": "Apenas uma estimativa. Confirmamos preço e prazo antes do pagamento.",
-    "customEstimateNote": "Est. ${price} · {lead}"
+    "customEstimateNote": "Est. ${price} · {lead}",
+    "pandaMute": "Mudo",
+    "pandaUnmute": "Ativar som",
+    "pandaReplay": "Repetir"
   }
 }

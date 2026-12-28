@@ -96,6 +96,10 @@ Shop: https://alreadybuild.com/shop
 - Xiaozhi ESP32-S3 1.28" AI voice board (USB-C) (AB-#00490): US $34.99 · UK $31.99 · EU $33.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/xiaozhi-s3-voice
 - CANdleLight USB-CAN bus analyzer (AB-#00491): US $22.99 · UK $19.99 · EU $21.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/candlelight-usb-can
 - 8-channel 24 MHz USB logic analyzer (AB-#00492): US $21.99 · UK $18.99 · EU $20.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/usb-logic-analyzer
+- SEQURE S99 USB-C Soldering Iron (AB-#00493): US $27.99 · UK $24.99 · EU $26.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/sequre-s99
+- UNI-T UT210E Mini Clamp Multimeter (AB-#00494): US $49.99 · UK $45.99 · EU $47.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/uni-t-ut210e
+- MINIWARE MHP30 USB-C Mini Hot Plate (AB-#00495): US $94.99 · UK $88.99 · EU $91.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/miniware-mhp30
+- MINIWARE TS101 USB-C Soldering Iron Kit (AB-#00496): US $74.99 · UK $69.99 · EU $72.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/miniware-ts101
 Tasmota plug runs Tasmota firmware (GPL-3.0): https://github.com/arendst/Tasmota
 
 ### Partner: EDC Glasses

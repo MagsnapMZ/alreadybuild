@@ -417,6 +417,89 @@ function indexJson() {
   };
 }
 
+function productJsonLd(project, offer) {
+  const inStock = Boolean(offer?.sku || project.ab_shop_sku || project.commerce?.kind === "in_stock");
+  const software = project.domain === "Software" || project.commerce?.kind === "software";
+  const price = software ? 0 : Number(offer?.price_delivered_usd?.US ?? project.commerce?.price_usd ?? 0);
+  const url = offer?.order_url || (project.ab_shop_sku ? `https://alreadybuild.com/shop/${project.ab_shop_sku}` : project.url);
+  return {
+    "@context": "https://schema.org",
+    "@type": "Product",
+    name: offer?.title || project.name,
+    sku: offer?.sku || project.ab_shop_sku || project.ab_id,
+    description: offer?.summary || project.tagline,
+    brand: { "@type": "Brand", name: "AlreadyBuild" },
+    url,
+    offers: {
+      "@type": "Offer",
+      url,
+      priceCurrency: "USD",
+      price: price.toFixed(2),
+      availability: inStock || software ? "https://schema.org/InStock" : "https://schema.org/MadeToOrder",
+      itemCondition: "https://schema.org/NewCondition",
+    },
+  };
+}
+
+function catalogJsonLd() {
+  const shop = commerce.shop || [];
+  return {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    name: "AlreadyBuild in-stock hardware",
+    numberOfItems: shop.length,
+    itemListElement: shop.map((offer, index) => {
+      const project = projects.find((item) => item.id === offer.project_id || item.ab_shop_sku === offer.sku);
+      return {
+        "@type": "ListItem",
+        position: index + 1,
+        url: offer.order_url,
+        item: productJsonLd(project || { name: offer.title, tagline: offer.summary, url: offer.order_url, ab_id: offer.ab_id }, offer),
+      };
+    }),
+  };
+}
+
+async function writeDiscoveryFiles() {
+  const schemaDir = join(ROOT, "public", "schema");
+  await mkdir(join(schemaDir, "shop"), { recursive: true });
+  const catalog = catalogJsonLd();
+  await writeFile(join(schemaDir, "catalog.jsonld"), `${JSON.stringify(catalog, null, 2)}\n`, "utf8");
+  for (const offer of commerce.shop || []) {
+    const project = projects.find((item) => item.id === offer.project_id || item.ab_shop_sku === offer.sku);
+    await writeFile(
+      join(schemaDir, "shop", `${offer.sku}.jsonld`),
+      `${JSON.stringify(productJsonLd(project || { name: offer.title, tagline: offer.summary, url: offer.order_url }, offer), null, 2)}\n`,
+      "utf8",
+    );
+  }
+  const urls = [
+    "https://alreadybuild.com/",
+    "https://alreadybuild.com/shop",
+    "https://alreadybuild.com/llms.txt",
+    "https://alreadybuild.com/sitemap.xml",
+    ...(commerce.shop || []).map((offer) => offer.order_url),
+  ];
+  const sitemap = `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${urls.map((loc) => `  <url><loc>${loc}</loc></url>`).join("\n")}
+</urlset>
+`;
+  await writeFile(join(ROOT, "public", "sitemap.xml"), sitemap, "utf8");
+  const htmlPath = join(ROOT, "index.html");
+  let html = await readFile(htmlPath, "utf8");
+  const json = JSON.stringify(catalog).replace(/</g, "\\u003c");
+  if (html.includes('id="ab-jsonld"')) {
+    html = html.replace(
+      /<script type="application\/ld\+json" id="ab-jsonld">[\s\S]*?<\/script>/,
+      `<script type="application/ld+json" id="ab-jsonld">${json}</script>`,
+    );
+  } else {
+    html = html.replace("</head>", `    <script type="application/ld+json" id="ab-jsonld">${json}</script>\n  </head>`);
+  }
+  await writeFile(htmlPath, html, "utf8");
+}
+
 async function main() {
   await mkdir(join(ROOT, "public"), { recursive: true });
   await writeFile(join(ROOT, "README.md"), readme(), "utf8");
@@ -451,6 +534,7 @@ async function main() {
   if (!(gapsSeed.wishes || []).every((wish) => wish.stamp_id && wish.sha256)) {
     throw new Error("Seed wishes need Idea Stamps. Run npm run stamp-seed.");
   }
+  await writeDiscoveryFiles();
   await writeFile(
     join(ROOT, "public", "gaps.json"),
     `${JSON.stringify(
