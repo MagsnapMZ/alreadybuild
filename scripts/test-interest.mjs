@@ -38,6 +38,8 @@ const html=readFileSync(new URL('../public/projects/fliptrack/index.html',import
 assert.doesNotMatch(html, /data-inquiry|inquiry-widget|Pre-order|api\/orders|type="email"|href="\/(?:\?|")/i);
 assert.match(html, /https:\/\/github.com\/griffotron\/FlipTrack/);
 assert.match(html, /https:\/\/youtu.be\/t78lDbjub_c/);
+assert.match(html, /hypothetical fee/);
+assert.match(html, /With fees, tax and shipping/);
 const script=html.split('<script>')[1].split('</script>')[0];
 const render = async (ctx,search) => {
   const nodes={};

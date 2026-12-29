@@ -20,6 +20,10 @@ assert.equal(ledger["ready-waveshare-rp2040-lcd-0-96"], "AB-#00407");
 assert.throws(() => assignAbIds([{ id: "ready-rp2040-lcd-0-96" }]), /canonical/);
 assert.equal(ledger["github-foostan-crkbd"], "AB-#00418");
 assert.equal(ledger["github-jlcjak-neurband"], "AB-#00487");
+assert.equal(ledger["ab-esp32-sound-mic-array"], "AB-#00488");
+assert.equal(ledger["ab-miniware-ts101"], "AB-#00496");
+const last = Math.max(...Object.values(ledger).map(n => Number(n.slice(4))));
+assert.equal(assignAbIds([{id:"next-test-project"}])[0].ab_id, "AB-#" + String(last + 1).padStart(5, "0"));
 const snapshot = { previous: "AB-#00383", archived: "AB-#00384", other: "AB-#00417" };
 assert.deepEqual(assignAbIds([{id:"z"}, {id:"archived"}, {id:"a"}], snapshot), [
   {id:"z", ab_id:"AB-#00419"}, {id:"archived", ab_id:"AB-#00384"}, {id:"a", ab_id:"AB-#00418"}

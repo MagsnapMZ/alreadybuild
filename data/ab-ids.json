@@ -485,5 +485,14 @@
   "github-opengammaproject-open-gamma-detector": "AB-#00484",
   "github-ashisha26-orion-quadruped": "AB-#00485",
   "github-sasakaranovic-openfancontroller": "AB-#00486",
-  "github-jlcjak-neurband": "AB-#00487"
+  "github-jlcjak-neurband": "AB-#00487",
+  "ab-esp32-sound-mic-array": "AB-#00488",
+  "ab-mlx90640-thermal": "AB-#00489",
+  "ab-xiaozhi-s3-voice-board": "AB-#00490",
+  "ab-candlelight-usb-can": "AB-#00491",
+  "ab-usb-logic-analyzer": "AB-#00492",
+  "ab-sequre-s99": "AB-#00493",
+  "ab-uni-t-ut210e": "AB-#00494",
+  "ab-miniware-mhp30": "AB-#00495",
+  "ab-miniware-ts101": "AB-#00496"
 }
