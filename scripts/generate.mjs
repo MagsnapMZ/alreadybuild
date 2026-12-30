@@ -26,6 +26,8 @@ data.offers = {
   shop: commerce.shop || [],
   giveaway: commerce.giveaway || {},
   partners: commerce.partners || [],
+  payment_method: commerce.payment_method || commerce.payment?.payment_method || "paypal_invoice",
+  payment: commerce.payment || {},
 };
 // Plain-Chinese names and "what problem it solves" taglines, keyed by project id.
 const zhProjects = await readJson(join(ROOT, "data", "zh-projects.json"), {});
@@ -322,6 +324,7 @@ function offersMarkdown() {
       ];
     }),
     shop.license_note || "Tasmota plug runs Tasmota firmware (GPL-3.0): https://github.com/arendst/Tasmota",
+    `Payment: \`payment_method: ${commerce.payment_method || "paypal_invoice"}\`. ${commerce.payment?.note || "We'll email you a PayPal invoice within 24 hours. Pay by PayPal or card through PayPal; we ship after payment."} Order with \`POST /api/orders\`.`,
     "",
     "### Partner: EDC Glasses",
     `${partner.tagline || "EDC Glasses. Make Your Life Easier."} ${partner.price || "$199, free worldwide shipping"}. ${partner.url || "https://edcglasses.com"}`,

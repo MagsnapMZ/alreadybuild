@@ -10,6 +10,8 @@ import {
   readJsonBody,
 } from "./kv.js";
 
+const PAYPAL_INVOICE_NOTE =
+  "We'll email you a PayPal invoice within 24 hours. Pay by PayPal or card through PayPal; we ship after payment.";
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const PROJECT_ID_RE = /^[a-z0-9][a-z0-9._-]{0,127}$/i;
 const AB_ID_RE = /^AB-#\d{5}$/;
@@ -147,7 +149,11 @@ function paymentStep(env, orderId, amount) {
   if (paypal) return { mode: "link", url: paypal, amount_usd: amount };
   const usdc = String(env?.PAYMENT_USDC_ADDRESS || "").trim();
   if (usdc) return { mode: "usdc", address: usdc, amount_usd: amount };
-  return { mode: "invoice" };
+  return {
+    mode: "invoice",
+    payment_method: "paypal_invoice",
+    message: PAYPAL_INVOICE_NOTE,
+  };
 }
 
 async function nextOrderId(env) {
@@ -296,7 +302,9 @@ export async function handleOrdersApi(request, env = {}) {
         order_id: orderId,
         amount_usd: quote.amount_usd,
         currency: "USD",
+        payment_method: payment.payment_method || (payment.mode === "invoice" ? "paypal_invoice" : payment.mode),
         payment,
+        message: payment.message || (payment.mode === "invoice" ? PAYPAL_INVOICE_NOTE : undefined),
       },
       200,
       { headers: rateHeaders },

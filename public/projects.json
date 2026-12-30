@@ -28589,6 +28589,12 @@
         "mounts": "Magnetic mounts on the bridge and both temples for tested Insta360, DJI, wireless mics, walkie-talkies, magnetic mask, wind wings, and Stash Pod. Third-party devices sold separately.",
         "logo": "panda"
       }
-    ]
+    ],
+    "payment_method": "paypal_invoice",
+    "payment": {
+      "payment_method": "paypal_invoice",
+      "invoice": "PayPal Goods & Services",
+      "note": "We'll email you a PayPal invoice within 24 hours. Pay by PayPal or card through PayPal; we ship after payment."
+    }
   }
 }

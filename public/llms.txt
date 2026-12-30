@@ -29,6 +29,7 @@ Shop: https://alreadybuild.com/shop
 - MINIWARE MHP30 USB-C Mini Hot Plate (AB-#00495): US $94.99 · UK $88.99 · EU $91.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/miniware-mhp30
 - MINIWARE TS101 USB-C Soldering Iron Kit (AB-#00496): US $74.99 · UK $69.99 · EU $72.99 delivered. Shipping region US / UK / EU. Order: https://alreadybuild.com/shop/miniware-ts101
 Runs Tasmota firmware (GPL-3.0). Original project: https://github.com/arendst/Tasmota
+Payment: `payment_method: paypal_invoice`. We'll email you a PayPal invoice within 24 hours. Pay by PayPal or card through PayPal; we ship after payment. Order with `POST /api/orders`.
 
 ### Partner: EDC Glasses
 EDC Glasses. Make Your Life Easier. $199, free worldwide shipping. https://edcglasses.com
