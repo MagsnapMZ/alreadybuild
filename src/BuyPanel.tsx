@@ -21,18 +21,6 @@ export default function BuyPanel({
   const kind = fulfillmentKind(project);
   const shop = Boolean(project.ab_shop_sku);
   const offer = storefrontOffer(project, price || undefined);
-  if (project.showcase) {
-    return (
-      <section className="buy-price" aria-label={t("showcase")}>
-        <div className="buy-head">
-          <strong>{t("showcase")}</strong>
-          <span className="stock-badge showcase">{t("showcase")}</span>
-        </div>
-        <p className={`price-pill ${offer.kind}`}>{formatStorefrontPill(offer, t)}</p>
-        <p className="muted">{t("showcaseLead")}</p>
-      </section>
-    );
-  }
   if (!kind) return null;
   const delivered = price?.price_delivered_usd;
   const unit = shop ? delivered?.US : offer.price_usd;

@@ -33,7 +33,7 @@ h1,h2,p{margin:0}h1{font-size:clamp(46px,6vw,82px);line-height:1.01;letter-spaci
 <div class="kicker">FlipTrack &nbsp; / &nbsp; #00243</div>
 <h1>A clock with moving pixels.</h1>
 <p>One motor moves nine tiny pushers across the board. Each one can flip a pixel. At noon it can say <strong>12:00</strong>. I’d go with <strong>LUNCH</strong>.</p>
-<div class="actions"><a href="https://youtu.be/t78lDbjub_c" rel="noreferrer">Watch the real build ↗</a><a href="https://github.com/griffotron/FlipTrack" rel="noreferrer">Creator’s files ↗</a><button type="button" data-inquiry data-project-id="github-griffotron-fliptrack" data-ab-id="AB-#00243" data-project-name="FlipTrack" data-domain="Hardware" data-license="MIT / CERN-OHL-P v2" data-commercial-ok="false">Pre-order / Customize</button></div>
+<div class="actions"><a href="https://youtu.be/t78lDbjub_c" rel="noreferrer">Watch the creator’s prototype ↗</a><a href="https://github.com/griffotron/FlipTrack" rel="noreferrer">Creator’s files ↗</a></div>
 </div>
 <div>
 <div class="meta"><span>Try the animation</span><span>09 × 29</span></div>
@@ -47,14 +47,14 @@ h1,h2,p{margin:0}h1{font-size:clamp(46px,6vw,82px);line-height:1.01;letter-spaci
 </section>
 <section class="survey">
 <div><h2>Would you want one?</h2>
-<p>FlipTrack is a prototype by <strong>griffotron</strong>. The parts list is incomplete. Assembly and tuning take time. AlreadyBuild hasn’t built or tested it, and there’s no kit for sale here.</p>
+<p>FlipTrack is a prototype by <strong>griffotron</strong>. The parts list is incomplete. Assembly and tuning take time. AB has no published build test for this version. No kit is offered here.</p>
 <p style="margin-top:18px" class="small">The illustration shows the idea. The creator’s hardware uses an ESP32-S3, a stepper motor and nine solenoids.</p>
 </div>
 <form class="form" id="survey" hidden>
-<label>What would suit you?
-<select id="path" required><option value="">Choose a version</option><option value="buy">Same design, ready to use</option><option value="case">Same functions, custom case</option><option value="build">New functions, custom build</option><option value="pass">I’d pass</option></select></label>
-<p class="small" id="fee" hidden>A custom build could add a $100 design service fee on top of all other costs. Include that fee in your total below.</p>
-<label id="budgetLabel">Maximum delivered total in USD
+<label>If available, which version would suit you?
+<select id="path" required><option value="">Choose a version</option><option value="buy">Existing design, ready to use</option><option value="case">Same functions, custom case</option><option value="build">New functions, custom build</option><option value="pass">I’d pass</option></select></label>
+<p class="small" id="fee" hidden>For this question, assume an extra $100 design fee on top of parts, assembly, shipping and tax. Include it in your total. This is a hypothetical fee.</p>
+<label id="budgetLabel">Maximum total in USD, including fees, shipping and tax
 <select id="budget" required><option value="">With fees, tax and shipping</option><option value="49">$49</option><option value="99">$99</option><option value="149">$149</option><option value="199">$199</option><option value="299">$299</option><option value="more">Over $299</option><option value="unsure">Not sure</option></select></label>
 <p class="small">This optional poll sends your choices, referral channel, clip code and a random response ID. We keep the response for 30 days. No orders or payments.</p>
 <button type="submit" id="vote">Send my preference</button>
@@ -94,7 +94,7 @@ el('demo').onsubmit=e=>{
 };
 const params=new URLSearchParams(location.search);
 const pick=(key,allowed,other)=>allowed.includes(params.get(key))?params.get(key):other;
-const source=pick('utm_source',['youtube','instagram','tiktok','index'],'direct');
+const source=pick('utm_source',['youtube','facebook','instagram','tiktok','index'],'direct');
 const creative=pick('utm_content',['ft01a','ft01b'],'none');
 const endpoint='/api/interest/fliptrack';
 function notice(text){el('response').hidden=false;el('response').textContent=text}
@@ -130,6 +130,5 @@ async function initPoll(){
 }
 initPoll();
 </script>
-<script src="/inquiry-widget.js"></script>
 </body>
 </html>

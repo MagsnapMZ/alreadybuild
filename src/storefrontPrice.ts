@@ -5,6 +5,7 @@ export type StorefrontKind = "in_stock" | "custom_build" | "software";
 
 export interface StorefrontOffer {
   kind: StorefrontKind;
+  showcase?: boolean;
   price_usd: number;
   estimate: boolean;
   ship_time: string;
@@ -87,6 +88,11 @@ function fallbackOffer(project: Project, price?: PublicPrice): StorefrontOffer {
 }
 
 export function storefrontOffer(project: Project, price?: PublicPrice): StorefrontOffer {
+  const offer = resolveOffer(project, price);
+  return project.showcase ? { ...offer, showcase: true } : offer;
+}
+
+function resolveOffer(project: Project, price?: PublicPrice): StorefrontOffer {
   if (project.commerce?.price_display && project.commerce.ship_time && project.commerce.kind) {
     return {
       kind: project.commerce.kind,
@@ -111,6 +117,7 @@ export function storefrontOffer(project: Project, price?: PublicPrice): Storefro
 }
 
 export function formatStorefrontPill(offer: StorefrontOffer, t: TFunc) {
+  if (offer.showcase) return t("showcase");
   if (offer.kind === "software") return t("priceSoftware");
   if (offer.kind === "in_stock") return t("priceInStock", { price: offer.price_usd.toFixed(2), lead: offer.ship_time });
   return t("priceCustom", { price: String(Math.ceil(offer.price_usd)), lead: offer.ship_time });

@@ -14,6 +14,9 @@ type ShopOffer = {
 };
 
 export function productJsonLd(project: Project, offer?: ShopOffer | null) {
+  if (project.showcase) {
+    return { "@context": "https://schema.org", "@type": "WebPage", name: project.name, url: project.url };
+  }
   const inStock = Boolean(offer?.sku || project.ab_shop_sku || project.commerce?.kind === "in_stock");
   const software = project.domain === "Software" || project.commerce?.kind === "software";
   const price = software
