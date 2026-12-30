@@ -62,4 +62,5 @@ try {
 } finally {
   rmSync(temp,{recursive:true,force:true});
 }
+await import("./test-reference-requests.mjs");
 console.log("Discovery checks passed. IDs, documentation, independent showcases and rejection cases verified.");

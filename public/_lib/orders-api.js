@@ -1,6 +1,7 @@
 import commerce from "../commerce.json" with { type: "json" };
 import prices from "../prices.json" with { type: "json" };
 import catalog from "../projects.json" with { type: "json" };
+import { isReferenceRequest } from "./reference-request.js";
 import {
   clip,
   createRateLimiter,
@@ -63,6 +64,7 @@ function plugRegion(plugType, country) {
 }
 
 export function quoteOrder(body = {}) {
+  if (isReferenceRequest(body)) return { ok: false, error: "reference_only" };
   const sku = clip(body.sku, 64) || (body.project_id === "github-arendst-tasmota" ? "tasmota-plug" : "");
   const projectId = clip(body.project_id, 128);
   const quantity = Number(body.quantity ?? body.qty);
@@ -223,6 +225,8 @@ export async function handleOrdersApi(request, env = {}) {
     return json({ ok: true, stored: false }, 200, { headers: rateHeaders });
   }
 
+  // No requests for contact details or fallback checkout link for a showcase.
+  if (isReferenceRequest(body)) return json({ error: "reference_only" }, 400, { headers: rateHeaders });
   const email = clip(body.email, 254).toLowerCase();
   if (!email) {
     return json(

@@ -1,3 +1,4 @@
+import { isReferenceRequest } from "./reference-request.js";
 import { licenseNoticeKind } from "./inquiry-license.js";
 
 export const REQUEST_TYPES = ["preorder_kit", "custom_mod", "build_scratch"];
@@ -69,6 +70,7 @@ export function inquiryKey(isoDate, id) {
 export function validateInquiry(body = {}) {
   const honeypot = clip(body.website || body.company_url || body.hp || "", 200);
   if (honeypot) return { ok: true, discarded: true };
+  if (isReferenceRequest(body)) return { ok: false, error: "reference_only" };
 
   const email = clip(body.email, 254).toLowerCase();
   if (!EMAIL_RE.test(email)) return { ok: false, error: "invalid_email" };

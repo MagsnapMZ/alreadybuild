@@ -45,15 +45,16 @@ function post(body, env = {}, headers = {}) {
   );
 }
 
+// Positive-path storage fixture, independent of actual catalog entries.
 const valid = {
-  project_id: "github-griffotron-fliptrack",
-  ab_id: "AB-#00243",
-  project_name: "FlipTrack",
+  project_id: "fixture-lab-board",
+  ab_id: "AB-#99999",
+  project_name: "Fixture only",
   domain: "Hardware",
-  license: "MIT / CERN-OHL-P v2",
+  license: "See original source",
   commercial_ok: false,
   request_type: "preorder_kit",
-  email: "Buyer@Example.com",
+  email: "Buyer@Example.invalid",
   quantity: 2,
   notes: "Need 12V and a black case",
 };
@@ -67,6 +68,11 @@ assert.equal(isNonCommercialLicense("MIT"), false);
 assert.equal(licenseNoticeKind({ license: "CC BY-NC-SA 3.0", commercial_ok: false }), "nc");
 assert.equal(licenseNoticeKind({ license: "MIT", commercial_ok: true }), null);
 assert.equal(licenseNoticeKind({ license: "See original source", commercial_ok: false }), "check");
+
+const referenceOnly = validateInquiry({
+  ...valid, project_id: "github-griffotron-fliptrack", ab_id: "AB-#00243", project_name: "FlipTrack",
+});
+assert.deepEqual(referenceOnly, { ok: false, error: "reference_only" });
 
 const rejectedEmail = validateInquiry({ ...valid, email: "not-an-email" });
 assert.equal(rejectedEmail.ok, false);
@@ -99,14 +105,14 @@ assert.equal(savedBody.ok, true);
 assert.equal(savedBody.storage, "kv");
 assert.equal(savedBody.quote, "pending");
 const record = JSON.parse(store.get(savedBody.key));
-assert.equal(record.email, "buyer@example.com");
+assert.equal(record.email, "buyer@example.invalid");
 assert.equal(record.quantity, 2);
 assert.equal(record.request_type, "preorder_kit");
-assert.equal(record.ab_id, "AB-#00243");
+assert.equal(record.ab_id, "AB-#99999");
 assert.equal(inquiryKey(record.created_at.slice(0, 10), record.id), savedBody.key);
 const index = JSON.parse(store.get("inquiry:index"));
 assert.equal(index.items[0].id, savedBody.id);
-assert.equal(index.items[0].email, "buyer@example.com");
+assert.equal(index.items[0].email, "buyer@example.invalid");
 const meta = JSON.parse(store.get("inquiry:meta"));
 assert.equal(meta.last_id, savedBody.id);
 assert.equal(meta.count, 1);
@@ -122,7 +128,7 @@ const viaWorker = await worker.fetch(
   new Request(`${origin}/api/inquiry`, {
     method: "POST",
     headers: { "content-type": "application/json", origin },
-    body: JSON.stringify({ ...valid, email: "worker@example.com", quantity: 1 }),
+    body: JSON.stringify({ ...valid, email: "worker@example.invalid", quantity: 1 }),
   }),
   env,
 );
