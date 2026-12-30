@@ -60,6 +60,14 @@ export default function Cover({ project, lang = "en", t }: { project: Project; l
   const category = useCaseColor(project.use_case || "software-devtools");
   const tt: TFunc = t || ((key, vars) => translate("en", key, vars));
 
+  if (project.image) {
+    return (
+      <div className="cover has-photo">
+        <img src={project.image} alt={project.image_credit ? `${project.name}. ${project.image_credit}` : project.name} />
+      </div>
+    );
+  }
+
   return (
     <div
       className="cover"

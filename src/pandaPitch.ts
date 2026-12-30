@@ -76,6 +76,9 @@ export function pandaPitch(
       : offer.kind === "in_stock"
         ? `$${offer.price_usd.toFixed(2)}`
         : `$${Math.ceil(offer.price_usd)}`;
+  if (project.showcase) {
+    return `${opts.title}. ${opts.tagline.replace(/\s+/g, " ").trim()} Showcase. Estimated DIY build around ${price}, ${offer.ship_time}.`;
+  }
   return fill(table[offer.kind], {
     title: opts.title,
     short_pitch: opts.tagline.replace(/\s+/g, " ").trim().replace(/[.。!?！？]+$/u, ""),

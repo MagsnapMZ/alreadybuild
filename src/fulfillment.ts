@@ -6,8 +6,9 @@ export function isHardwareLike(project: Pick<Project, "domain">) {
   return project.domain === "Hardware" || project.domain === "Hybrid";
 }
 
-export function fulfillmentKind(project: Pick<Project, "id" | "domain" | "ready_made" | "ab_shop_sku">): FulfillmentKind | null {
+export function fulfillmentKind(project: Pick<Project, "id" | "domain" | "ready_made" | "ab_shop_sku" | "showcase">): FulfillmentKind | null {
   if (!isHardwareLike(project)) return null;
+  if (project.showcase) return null;
   if (project.ab_shop_sku || project.id === "github-arendst-tasmota" || project.ready_made) {
     return "in_stock";
   }

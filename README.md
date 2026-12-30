@@ -72,7 +72,7 @@ AI endpoints:
 - **Hybrid** — projects that ship both hardware and software
 - **Commercial / Paid** — products and tools a builder should know already exist
 
-Indexed entries: **496** · Generated: 2026-12-27T08:16:00.000Z
+Indexed entries: **498** · Generated: 2026-12-30T03:00:00.000Z
 
 ## Daily Picks
 
@@ -669,6 +669,8 @@ Indexed entries: **496** · Generated: 2026-12-27T08:16:00.000Z
 | [OpenVision](https://github.com/rayl15/OpenVision) | Open-source iOS app connecting Meta Ray-Ban smart glasses to AI — 5 backends (on-device MLX models, Apple Intelligence, OpenAI, Gemini Live, OpenClaw), on-device neural voice, f... | Free | active | MIT | 265 | github |
 | [even-g2-protocol](https://github.com/i-soxi/even-g2-protocol) | Let's reverse engineer the EvenRealities G2s! | Free | active | See project | 203 | github |
 | [RokidAIAssistant](https://github.com/zero2005x/RokidAIAssistant) | Your smart companion for Rokid Glasses. | Free | active | Apache-2.0 | 115 | github |
+| [AnimatedPixelClock](https://github.com/Keralots/AnimatedPixelClock) | ESP32-S3 128x64 LED clock. Showcase. | Free | active | MIT | 108 | github |
+| [DeskBuddy](https://github.com/Ren0X1/DeskBuddy) | ESP32-C3 radar. Stats need Windows app. | Free | active | MIT | 1 | github |
 | [Flipper Zero](https://www.flipperzero.one/) | Portable multi-tool for RFID, radio, GPIO, and hardware exploration. | Paid Kit | active | GPL-3.0 | 0 | official |
 
 #### Home & Automation / 家居与自动化

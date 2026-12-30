@@ -8257,5 +8257,83 @@
         "per_set_usd": 74.99
       }
     ]
+  },
+  "github-ren0x1-deskbuddy": {
+    "sellable": true,
+    "status": "estimate_verify_at_order",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 49,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 49,
+        "per_set_usd": 49,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 80,
+        "per_set_usd": 40,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 111,
+        "per_set_usd": 37,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 174,
+        "per_set_usd": 34.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 334,
+        "per_set_usd": 33.4,
+        "shipping_usd": 20
+      }
+    ]
+  },
+  "github-keralots-animatedpixelclock": {
+    "sellable": false,
+    "reason": "showcase_readme_noncommercial",
+    "currency": "USD",
+    "moq": 1,
+    "price_1pc_usd": 129,
+    "price_tiers": [
+      {
+        "qty": 1,
+        "total_usd": 129,
+        "per_set_usd": 129,
+        "shipping_usd": 12
+      },
+      {
+        "qty": 2,
+        "total_usd": 160,
+        "per_set_usd": 80,
+        "shipping_usd": 13
+      },
+      {
+        "qty": 3,
+        "total_usd": 191,
+        "per_set_usd": 63.67,
+        "shipping_usd": 14
+      },
+      {
+        "qty": 5,
+        "total_usd": 254,
+        "per_set_usd": 50.8,
+        "shipping_usd": 16
+      },
+      {
+        "qty": 10,
+        "total_usd": 414,
+        "per_set_usd": 41.4,
+        "shipping_usd": 20
+      }
+    ]
   }
 }

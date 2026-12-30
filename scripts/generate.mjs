@@ -353,6 +353,11 @@ function llmsFull() {
     lines.push(`- Use case: ${project.use_case_label} (\`${project.use_case}\`)`);
     lines.push(`- Access: ${accessLabel(project)} (${project.pricing})`);
     lines.push(`- License: ${project.license}`);
+    if (project.author) lines.push(`- Author: ${project.author}`);
+    if (project.image) lines.push(`- Image: ${project.image}`);
+    if (project.image_credit) lines.push(`- Image credit: ${project.image_credit}`);
+    if (project.video_url) lines.push(`- Video: ${project.video_url}`);
+    if (project.showcase) lines.push(`- Listing: showcase`);
     lines.push(`- Commercial OK: ${project.commercial_ok ? "yes" : "check license"}`);
     lines.push(`- Deliverables: ${(project.deliverables || []).join(", ")}`);
     lines.push(`- Stars / score: ${project.stars}`);

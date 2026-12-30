@@ -73,7 +73,7 @@ function fallbackOffer(project: Project, price?: PublicPrice): StorefrontOffer {
     };
   }
   const complexity = buildComplexity(project);
-  const quoted = price?.sellable ? Number(price.price_1pc_usd) : NaN;
+  const quoted = Number(price?.price_1pc_usd);
   const estimateUsd =
     Number.isFinite(quoted) && quoted > 0 ? Math.ceil(quoted) : complexity === "complex" ? 249 : complexity === "mid" ? 99 : 49;
   const ship = complexity === "complex" || estimateUsd >= 149 ? "14–21d" : "10–14d";

@@ -69,7 +69,7 @@ Ocean black-silver / Sunrise yellow lenses are mechanically swapped. Magnetic mo
 - Embedded & IoT / 嵌入式与物联网: 148 entries
 - Developer Tools / 开发者工具: 50 entries
 - 3D & Fabrication / 3D与制造: 43 entries
-- Optics & Wearables / 光学与可穿戴: 34 entries
+- Optics & Wearables / 光学与可穿戴: 36 entries
 - Home & Automation / 家居与自动化: 49 entries
 - Media & Video / 媒体与视频: 20 entries
 
@@ -83,7 +83,7 @@ Filter the human directory with `/?cat=<id>` and combine with chips, for example
 - Robotics & Drones / 机器人 / 无人机 (`robotics-drones`): 82 entries
 - Smart Home & IoT / 智能家居 (`smart-home`): 117 entries
 - Tools & Instruments / 工具 / 仪器 (`tools-instruments`): 51 entries
-- Displays & Wearables / 显示 / 穿戴 (`displays-wearables`): 38 entries
+- Displays & Wearables / 显示 / 穿戴 (`displays-wearables`): 40 entries
 - AI & Vision / AI / 视觉 (`ai-vision`): 41 entries
 - Software & DevTools / 软件 / 开发工具 (`software-devtools`): 80 entries
 
@@ -92,7 +92,7 @@ Filter the human directory with `/?cat=<id>` and combine with chips, for example
 Filter the human directory with `/?chip=<id>` (for example `/?chip=stm32`). Counts below are real catalog matches only.
 
 - STM32 (`stm32`): 46 entries
-- ESP32 (`esp32`): 167 entries
+- ESP32 (`esp32`): 169 entries
 - Rockchip (`rockchip`): 4 entries
 - RP2040 / Pi (`rp2040`): 60 entries
 - nRF52 (`nrf52`): 11 entries

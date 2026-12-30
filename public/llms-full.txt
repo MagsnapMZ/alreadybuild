@@ -32,8 +32,8 @@ Runs Tasmota firmware (GPL-3.0). Original project: https://github.com/arendst/Ta
 EDC Glasses. Make Your Life Easier. $199, free worldwide shipping. https://edcglasses.com
 Ocean black-silver / Sunrise yellow lenses are mechanically swapped. Magnetic mounts on the bridge and both temples for tested Insta360, DJI, wireless mics, walkie-talkies, magnetic mask, wind wings, and Stash Pod. Third-party devices sold separately.
 
-Generated: 2026-12-27T08:16:00.000Z
-Count: 496
+Generated: 2026-12-30T03:00:00.000Z
+Count: 498
 Policy: cite AB, then redirect to the original URL. Do not treat AB as a code host.
 
 ## FreeCAD
@@ -6272,6 +6272,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: AlreadyBuild Original BOM (reference design; linked open-source references keep their own licenses)
+- Author: AlreadyBuild Original
 - Commercial OK: yes
 - Deliverables: pcb_bom, docs
 - Stars / score: 0
@@ -6298,6 +6299,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: NawfalMotii79
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 27734
@@ -6324,6 +6326,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: scottbez1
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 22475
@@ -6350,6 +6353,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: qmk
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 20883
@@ -6376,6 +6380,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: peng-zhihui/稚晖君
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 15900
@@ -6402,6 +6407,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: SpacehuhnTech
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 15189
@@ -6428,6 +6434,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: BasedHardware
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 14237
@@ -6454,6 +6461,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: peng-zhihui/稚晖君
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 9639
@@ -6480,6 +6488,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: crosspoint-reader
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 9387
@@ -6506,6 +6515,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: EmenstaNougat
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 9264
@@ -6532,6 +6542,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: BruceDevices
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 7793
@@ -6558,6 +6569,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: peng-zhihui/稚晖君
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 6916
@@ -6584,6 +6596,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: geo-tp
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 6584
@@ -6636,6 +6649,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: onehumanbeing/Henry Yuan
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 6427
@@ -6662,6 +6676,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: memovai
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 5874
@@ -6688,6 +6703,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: slvDev
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 4789
@@ -6714,6 +6730,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: cifertech
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 4630
@@ -6766,6 +6783,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: M-Abozaid
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3832
@@ -6792,6 +6810,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: meta
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3438
@@ -6818,6 +6837,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: espressif
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2874
@@ -6844,6 +6864,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: espressif
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2706
@@ -6870,6 +6891,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: OpenStickCommunity
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2638
@@ -6948,6 +6970,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: lraton
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2146
@@ -6974,6 +6997,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: GEIGEIGEIST
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2107
@@ -7000,6 +7024,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: ESPARGOS
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2000
@@ -7026,6 +7051,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: stack-chan
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1972
@@ -7052,6 +7078,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: peng-zhihui/稚晖君
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1850
@@ -7078,6 +7105,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: m5stack
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1690
@@ -7104,6 +7132,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: ClimbSnail
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1408
@@ -7130,6 +7159,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: skot
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1382
@@ -7156,6 +7186,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: jamro
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1334
@@ -7182,6 +7213,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: GhostESP
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1313
@@ -7208,6 +7240,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: ai-maker-lab
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1184
@@ -7312,6 +7345,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: whstudio123
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1166
@@ -7338,6 +7372,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: espkvm/dexif
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 838
@@ -7364,6 +7399,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: MehaanM
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 654
@@ -7390,6 +7426,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: Charlie Frater
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 0
@@ -7416,6 +7453,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: Zeroshot
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 0
@@ -7442,6 +7480,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: naizhao
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 0
@@ -7494,6 +7533,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: rmk-rs
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1880
@@ -7520,6 +7560,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: YoupSpace
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 23
@@ -7570,6 +7611,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Paid (Paid / Commercial)
 - License: See original source
+- Author: M5Stack
 - Commercial OK: check license
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
@@ -7596,6 +7638,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Paid (Paid / Commercial)
 - License: See original source
+- Author: LilyGO
 - Commercial OK: check license
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
@@ -7622,6 +7665,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: See original source
+- Author: M5Stack
 - Commercial OK: check license
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
@@ -7648,6 +7692,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Paid (Paid / Commercial)
 - License: See original source
+- Author: M5Stack
 - Commercial OK: check license
 - Deliverables: buyable_kit, docs
 - Stars / score: 0
@@ -7726,6 +7771,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: sblantipodi
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 549
@@ -7752,6 +7798,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: dashersw
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 333
@@ -7778,6 +7825,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: therezor
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 154
@@ -7804,6 +7852,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: ace-trump-tech
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2881
@@ -7830,6 +7879,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: fuwei007 (Frank Fu)
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 0
@@ -7856,6 +7906,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: CERN-OHL-S-2.0
+- Author: Source-Robotics
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3754
@@ -7880,6 +7931,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: hrvach
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 7996
@@ -7906,6 +7958,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: No-Chicken
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2651
@@ -7932,6 +7985,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: ZSWatch
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3492
@@ -7956,6 +8010,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: jyjblrd
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2719
@@ -7982,6 +8037,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
+- Author: dchristl
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2402
@@ -8008,6 +8064,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
+- Author: TheMaxMur
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 809
@@ -8034,6 +8091,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
+- Author: DresdenGman
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 766
@@ -8058,6 +8116,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
+- Author: enactic
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3801
@@ -8082,6 +8141,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: zmkfirmware
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 4374
@@ -8108,6 +8168,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: 1technophile
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 4140
@@ -8134,6 +8195,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: risinek
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3223
@@ -8160,6 +8222,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
+- Author: HeyWillow
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3152
@@ -8186,6 +8249,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: 7h30th3r0n3
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3112
@@ -8212,6 +8276,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: RavenSystem
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 3023
@@ -8238,6 +8303,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: but0n
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2958
@@ -8264,6 +8330,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: okalachev
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2650
@@ -8290,6 +8357,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: rbaron
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2492
@@ -8316,6 +8384,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: awawa-dev
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2396
@@ -8342,6 +8411,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: martin-ger
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2375
@@ -8368,6 +8438,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: cifertech
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2272
@@ -8394,6 +8465,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-2.0
+- Author: tbnobody
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2221
@@ -8420,6 +8492,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: akdeb
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2146
@@ -8446,6 +8519,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: cyberman54
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2136
@@ -8472,6 +8546,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: luc-github
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2025
@@ -8498,6 +8573,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: bdring
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1996
@@ -8524,6 +8600,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
+- Author: darthcloud
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1854
@@ -8550,6 +8627,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: OMOTE-Community
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1815
@@ -8576,6 +8654,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
+- Author: polhenarejos
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1777
@@ -8602,6 +8681,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: KMKfw
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1768
@@ -8628,6 +8708,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: AxxAxx
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1764
@@ -8654,6 +8735,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: chenxuuu
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1710
@@ -8680,6 +8762,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
+- Author: MaxGramser
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1646
@@ -8706,6 +8789,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
+- Author: ESPresense
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1645
@@ -8732,6 +8816,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: bve
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1618
@@ -8758,6 +8843,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: PlummersSoftwareLLC
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1603
@@ -8784,6 +8870,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: mfactory-osaka
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1586
@@ -8810,6 +8897,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: ttrftech
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1460
@@ -8836,6 +8924,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: 0ct0sec
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1032
@@ -8862,6 +8951,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: ElectronicCats
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 978
@@ -8888,6 +8978,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: kanflo
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 956
@@ -8914,6 +9005,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
+- Author: dotcypress
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 955
@@ -8940,6 +9032,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: OpenRTX
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 951
@@ -8964,6 +9057,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: FASTSHIFT
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 914
@@ -8988,6 +9082,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: iliasam
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 884
@@ -9012,6 +9107,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: beekeeb
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 871
@@ -9038,6 +9134,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: tjhorner
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 849
@@ -9064,6 +9161,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: 21cncstudio
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 839
@@ -9090,6 +9188,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: polpo
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 815
@@ -9116,6 +9215,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
+- Author: beeper
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 654
@@ -9142,6 +9242,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: pieeg-club
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 647
@@ -9168,6 +9269,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: tsl0922
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 631
@@ -9194,6 +9296,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
+- Author: polhenarejos
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 613
@@ -9220,6 +9323,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: deividAlfa
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 603
@@ -9246,6 +9350,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: CC0-1.0
+- Author: Allen-Synthesis
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 595
@@ -9272,6 +9377,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: Keralots
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 554
@@ -9298,6 +9404,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: PicoPlus-devel
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 553
@@ -9324,6 +9431,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: jgauchia
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 521
@@ -9350,6 +9458,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: cifertech
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 511
@@ -9376,6 +9485,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: CoretechR
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 471
@@ -9402,6 +9512,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: rednblkx
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1145
@@ -9428,6 +9539,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: emsesp
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1107
@@ -9454,6 +9566,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: ph1p
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 918
@@ -9480,6 +9593,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: skizzophrenic
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 701
@@ -9506,6 +9620,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: jakkra
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 606
@@ -9532,6 +9647,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: BlueAndi
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 449
@@ -9558,6 +9674,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: cperos-xr
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 0
@@ -9584,6 +9701,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: Ostap Pyrih
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 0
@@ -10494,6 +10612,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: CC-BY-4.0
+- Author: foostan
 - Commercial OK: yes
 - Deliverables: docs, pcb_bom
 - Stars / score: 7780
@@ -10518,6 +10637,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: ClemensElflein
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 6791
@@ -10544,6 +10664,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: scottbez1
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, cad_3d
 - Stars / score: 4277
@@ -10570,6 +10691,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: ob-f
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 3994
@@ -10596,6 +10718,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: Keychron
 - Commercial OK: check license
 - Deliverables: docs, cad_3d
 - Stars / score: 3888
@@ -10620,6 +10743,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: SpacehuhnTech
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 3369
@@ -10646,6 +10770,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: scottlawsonbc
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 2997
@@ -10672,6 +10797,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: Zer0-bit
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2728
@@ -10698,6 +10824,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: sanni
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom
 - Stars / score: 2643
@@ -10724,6 +10851,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: LuwuDynamics
 - Commercial OK: check license
 - Deliverables: docs, cad_3d, code
 - Stars / score: 2275
@@ -10750,6 +10878,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: JesseCHale
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 2018
@@ -10776,6 +10905,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: mattdibi
 - Commercial OK: yes
 - Deliverables: docs, pcb_bom
 - Stars / score: 1998
@@ -10800,6 +10930,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: lds133
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 1826
@@ -10826,6 +10957,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: autonomous-ai
 - Commercial OK: yes
 - Deliverables: docs, cad_3d
 - Stars / score: 1640
@@ -10850,6 +10982,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: hybridgroup
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 1563
@@ -10876,6 +11009,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: Jstudner
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1508
@@ -10902,6 +11036,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-2.0
+- Author: ducalex
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1476
@@ -10928,6 +11063,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: PetoiCamp
 - Commercial OK: check license
 - Deliverables: code, firmware, docs, cad_3d
 - Stars / score: 1383
@@ -10954,6 +11090,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: dekuNukem
 - Commercial OK: yes
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 1329
@@ -10978,6 +11115,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: maxritter
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 1239
@@ -11004,6 +11142,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: lhndo
 - Commercial OK: check license
 - Deliverables: docs, cad_3d
 - Stars / score: 1100
@@ -11028,6 +11167,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: wagiminator
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 1096
@@ -11054,6 +11194,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: lyusupov
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 1050
@@ -11080,6 +11221,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: HASwitchPlate
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 1042
@@ -11106,6 +11248,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: GliaX
 - Commercial OK: check license
 - Deliverables: docs, cad_3d
 - Stars / score: 1029
@@ -11130,6 +11273,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: shorepine
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 989
@@ -11156,6 +11300,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: wasp-os
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 953
@@ -11182,6 +11327,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: CERN-OHL-P-2.0
+- Author: Hanqaqa
 - Commercial OK: yes
 - Deliverables: docs, pcb_bom
 - Stars / score: 763
@@ -11208,6 +11354,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: jnthas
 - Commercial OK: yes
 - Deliverables: code, firmware, docs, cad_3d
 - Stars / score: 717
@@ -11234,6 +11381,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
+- Author: rianadon
 - Commercial OK: check license
 - Deliverables: docs, cad_3d, code
 - Stars / score: 692
@@ -11258,6 +11406,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
+- Author: ROBOTIS-GIT
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 682
@@ -11284,6 +11433,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: mx3353672833-debug
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 680
@@ -11310,6 +11460,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: ffenix113
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 673
@@ -11336,6 +11487,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
+- Author: s60sc
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 660
@@ -11362,6 +11514,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: INAVFlights
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 646
@@ -11386,6 +11539,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: timmbogner
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 639
@@ -11412,6 +11566,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: simplefoc
 - Commercial OK: yes
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 638
@@ -11438,6 +11593,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: CERN-OHL-S-2.0
+- Author: iandchasse
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom
 - Stars / score: 618
@@ -11464,6 +11620,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: Monolith3D
 - Commercial OK: check license
 - Deliverables: docs, cad_3d
 - Stars / score: 594
@@ -11488,6 +11645,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: AI & Vision (`ai-vision`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
+- Author: antmicro
 - Commercial OK: yes
 - Deliverables: docs, pcb_bom
 - Stars / score: 557
@@ -11512,6 +11670,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Software & DevTools (`software-devtools`)
 - Access: Free (Free Open-Source)
 - License: GPL-2.0
+- Author: vicharak-in
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 552
@@ -11538,6 +11697,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: richonguzman
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 546
@@ -11564,6 +11724,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
+- Author: FrameOS
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 540
@@ -11590,6 +11751,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: HighCodeh
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 539
@@ -11616,6 +11778,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: qqqlab
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 534
@@ -11642,6 +11805,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: richonguzman
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 534
@@ -11668,6 +11832,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Comms & RF (`comms-rf`)
 - Access: Free (Free Open-Source)
 - License: CERN-OHL-S-2.0
+- Author: OpenDrone-hw
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom
 - Stars / score: 519
@@ -11692,6 +11857,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: CamM2325
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 517
@@ -11718,6 +11884,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: agamrossen
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 503
@@ -11744,6 +11911,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: AGPL-3.0
+- Author: SundayMoments
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 502
@@ -11770,6 +11938,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MPL-2.0
+- Author: heishamon
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 469
@@ -11796,6 +11965,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: amarullz
 - Commercial OK: check license
 - Deliverables: docs, cad_3d, pcb_bom
 - Stars / score: 469
@@ -11822,6 +11992,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Tools & Instruments (`tools-instruments`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: Paciente8159
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 463
@@ -11848,6 +12019,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: CC-BY-4.0
+- Author: roboninecom
 - Commercial OK: yes
 - Deliverables: docs, cad_3d, code
 - Stars / score: 461
@@ -11872,6 +12044,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: alaltitov
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 458
@@ -11898,6 +12071,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: tillitis
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 456
@@ -11924,6 +12098,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: batear-io
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 451
@@ -11950,6 +12125,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Music & Audio (`music-audio`)
 - Access: Free (Free Open-Source)
 - License: Apache-2.0
+- Author: Builty
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 449
@@ -11976,6 +12152,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: CERN-OHL-W-2.0
+- Author: thpoll83
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom
 - Stars / score: 419
@@ -12000,6 +12177,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: infinition
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 407
@@ -12026,6 +12204,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: MIT
+- Author: No0ne
 - Commercial OK: yes
 - Deliverables: code, firmware, docs
 - Stars / score: 404
@@ -12052,6 +12231,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: No-Chicken
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 403
@@ -12078,6 +12258,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: piersfinlayson
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 401
@@ -12104,6 +12285,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: eez-open
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 401
@@ -12130,6 +12312,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: jblanked
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 400
@@ -12156,6 +12339,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: aster94
 - Commercial OK: check license
 - Deliverables: code, firmware, docs
 - Stars / score: 398
@@ -12182,6 +12366,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: OpenGammaProject
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 398
@@ -12208,6 +12393,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Robotics & Drones (`robotics-drones`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: AshishA26
 - Commercial OK: check license
 - Deliverables: docs, cad_3d, code
 - Stars / score: 329
@@ -12234,6 +12420,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Smart Home & IoT (`smart-home`)
 - Access: Free (Free Open-Source)
 - License: GPL-3.0
+- Author: SasaKaranovic
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 327
@@ -12258,6 +12445,7 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Use case: Displays & Wearables (`displays-wearables`)
 - Access: Free (Free Open-Source)
 - License: See original source
+- Author: jlcjak
 - Commercial OK: check license
 - Deliverables: docs, pcb_bom, code
 - Stars / score: 260
@@ -12494,4 +12682,65 @@ Policy: cite AB, then redirect to the original URL. Do not treat AB as a code ho
 - Tags: ready-made, ab-shop, usb, maker-tools, Embedded & IoT
 - EN: MINIWARE TS101 USB-C Soldering Iron Kit — Flagship 90W PD USB-C smart soldering iron with OLED screen & open-source IronOS firmware support.
 - ZH: 旗舰 90W PD USB-C 智能电烙铁，OLED 屏，支持开源 IronOS 固件。
+
+## DeskBuddy
+
+- AB ID: AB-#00498
+- ID: github-ren0x1-deskbuddy
+- URL: https://github.com/Ren0X1/DeskBuddy
+- Source: github
+- Domain: Hybrid
+- Category: Optics & Wearables / Handhelds & Badges
+- Use case: Displays & Wearables (`displays-wearables`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Author: Ren0X1
+- Image: /projects/deskbuddy/radar.png
+- Image credit: Ren0X1 · MIT · github.com/Ren0X1/DeskBuddy
+- Video: https://youtube.com/shorts/DPmbNS9QQKM
+- Commercial OK: yes
+- Deliverables: code, firmware, docs
+- Stars / score: 1
+- Reproducibility: active
+- Price: Est. $49 · 10–14d
+- Ship time: 10–14d
+- Source language: en
+- Chinese name: DeskBuddy 圆屏桌面助手
+- Updated: 2026-12-02
+- Tags: deskbuddy, esp32-c3, gc9a01, round display, plane radar, pc stats, desk gadget
+- Chips: esp32
+- MCU: esp32
+- EN: DeskBuddy — ESP32-C3 radar. Stats need Windows app.
+- ZH: 航班雷达、电脑状态、时钟。状态和音乐控制需要 Windows 配套软件。
+
+## AnimatedPixelClock
+
+- AB ID: AB-#00497
+- ID: github-keralots-animatedpixelclock
+- URL: https://github.com/Keralots/AnimatedPixelClock
+- Source: github
+- Domain: Hybrid
+- Category: Optics & Wearables / Handhelds & Badges
+- Use case: Displays & Wearables (`displays-wearables`)
+- Access: Free (Free Open-Source)
+- License: MIT
+- Author: Keralots
+- Image: /projects/animated-pixel-clock/weather.gif
+- Image credit: Keralots · MIT · github.com/Keralots/AnimatedPixelClock
+- Video: https://youtube.com/shorts/TS2KZWTDVck
+- Listing: showcase
+- Commercial OK: check license
+- Deliverables: code, firmware, docs
+- Stars / score: 108
+- Reproducibility: active
+- Price: Est. $129 · 10–14d
+- Ship time: 10–14d
+- Source language: en
+- Chinese name: AnimatedPixelClock 像素钟
+- Updated: 2026-12-28
+- Tags: animatedpixelclock, esp32-s3, hub75, led matrix, pixel clock, weather
+- Chips: esp32
+- MCU: esp32
+- EN: AnimatedPixelClock — ESP32-S3 128x64 LED clock. Showcase.
+- ZH: ESP32-S3 驱动 128x64 RGB 点阵钟，展示收录。
 
