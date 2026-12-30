@@ -4,8 +4,8 @@
   "slogan": "Lowest-cost hardware. Maximum capability. Send your AI to order.",
   "hook": "AI Store for AI",
   "policy": "Pure redirection index. Metadata only. Always open the original URL.",
-  "generated_at": "2026-12-27T08:16:00.000Z",
-  "count": 496,
+  "generated_at": "2026-12-30T03:00:00.000Z",
+  "count": 498,
   "daily_picks": [
     "github-petoicamp-opencat-quadruped-robot",
     "github-meshtastic-firmware",
@@ -421,7 +421,7 @@
         "id": "esp32",
         "label": "ESP32",
         "color": "#F97316",
-        "count": 167
+        "count": 169
       },
       {
         "id": "rockchip",
@@ -543,7 +543,7 @@
         "id": "displays-wearables",
         "label": "Displays & Wearables",
         "label_zh": "显示 / 穿戴",
-        "count": 38
+        "count": 40
       },
       {
         "id": "ai-vision",
@@ -28745,6 +28745,137 @@
         "ship_time": "2–3d",
         "price_display": "$74.99 · 2–3d"
       }
+    },
+    {
+      "id": "github-ren0x1-deskbuddy",
+      "name": "DeskBuddy",
+      "tagline": "ESP32-C3 radar. Stats need Windows app.",
+      "tagline_zh": "航班雷达、电脑状态、时钟。状态和音乐控制需要 Windows 配套软件。",
+      "url": "https://github.com/Ren0X1/DeskBuddy",
+      "source": "github",
+      "domain": "Hybrid",
+      "category": "Optics & Wearables",
+      "subcategory": "Handhelds & Badges",
+      "tags": [
+        "deskbuddy",
+        "esp32-c3",
+        "gc9a01",
+        "round display",
+        "plane radar",
+        "pc stats",
+        "desk gadget"
+      ],
+      "pricing": "Free Open-Source",
+      "license": "MIT",
+      "commercial_ok": true,
+      "deliverables": [
+        "code",
+        "firmware",
+        "docs"
+      ],
+      "stars": 1,
+      "updated_at": "2026-12-02",
+      "featured": false,
+      "hook": "ESP32-C3 radar. Stats need Windows app.",
+      "verified_at": "2026-12-30T03:00:00.000Z",
+      "source_id": "Ren0X1/DeskBuddy",
+      "access": "Free",
+      "commercial_product": false,
+      "source_language": "en",
+      "reproducibility_status": "active",
+      "difficulty": "Easy",
+      "name_zh": "DeskBuddy 圆屏桌面助手",
+      "author": "Ren0X1",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32",
+      "use_case": "displays-wearables",
+      "use_case_label": "Displays & Wearables",
+      "image": "/projects/deskbuddy/radar.png",
+      "images": [
+        "/projects/deskbuddy/radar.png",
+        "/projects/deskbuddy/clock.png",
+        "/projects/deskbuddy/monitor.png",
+        "/projects/deskbuddy/eye.png"
+      ],
+      "image_credit": "Ren0X1 · MIT · github.com/Ren0X1/DeskBuddy",
+      "video_url": "https://youtube.com/shorts/DPmbNS9QQKM",
+      "price_display": "Est. $49 · 10–14d",
+      "ship_time": "10–14d",
+      "commerce": {
+        "kind": "custom_build",
+        "price_usd": 49,
+        "estimate": true,
+        "ship_time": "10–14d",
+        "price_display": "Est. $49 · 10–14d"
+      },
+      "ab_id": "AB-#00498"
+    },
+    {
+      "id": "github-keralots-animatedpixelclock",
+      "name": "AnimatedPixelClock",
+      "tagline": "ESP32-S3 128x64 LED clock. Showcase.",
+      "tagline_zh": "ESP32-S3 驱动 128x64 RGB 点阵钟，展示收录。",
+      "url": "https://github.com/Keralots/AnimatedPixelClock",
+      "source": "github",
+      "domain": "Hybrid",
+      "category": "Optics & Wearables",
+      "subcategory": "Handhelds & Badges",
+      "tags": [
+        "animatedpixelclock",
+        "esp32-s3",
+        "hub75",
+        "led matrix",
+        "pixel clock",
+        "weather"
+      ],
+      "pricing": "Free Open-Source",
+      "license": "MIT",
+      "commercial_ok": false,
+      "deliverables": [
+        "code",
+        "firmware",
+        "docs"
+      ],
+      "stars": 108,
+      "updated_at": "2026-12-28",
+      "featured": false,
+      "hook": "ESP32-S3 128x64 LED clock. Showcase.",
+      "verified_at": "2026-12-30T03:00:00.000Z",
+      "source_id": "Keralots/AnimatedPixelClock",
+      "access": "Free",
+      "commercial_product": false,
+      "source_language": "en",
+      "reproducibility_status": "active",
+      "difficulty": "Medium",
+      "name_zh": "AnimatedPixelClock 像素钟",
+      "author": "Keralots",
+      "chips": [
+        "esp32"
+      ],
+      "mcu": "esp32",
+      "use_case": "displays-wearables",
+      "use_case_label": "Displays & Wearables",
+      "showcase": true,
+      "image": "/projects/animated-pixel-clock/weather.gif",
+      "images": [
+        "/projects/animated-pixel-clock/weather.gif",
+        "/projects/animated-pixel-clock/hardware.jpg",
+        "/projects/animated-pixel-clock/board.jpg"
+      ],
+      "image_credit": "Keralots · MIT · github.com/Keralots/AnimatedPixelClock",
+      "video_url": "https://youtube.com/shorts/TS2KZWTDVck",
+      "price_display": "Est. $129 · 10–14d",
+      "ship_time": "10–14d",
+      "commerce": {
+        "kind": "custom_build",
+        "price_usd": 129,
+        "estimate": true,
+        "ship_time": "10–14d",
+        "price_display": "Est. $129 · 10–14d"
+      },
+      "ab_id": "AB-#00497"
     }
   ]
 }

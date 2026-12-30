@@ -818,6 +818,13 @@ footer { border-top: 1px solid var(--line); padding-top: 16px; color: var(--mute
 
 /* Compact 50/50 cover strip */
 .cover { aspect-ratio: auto; height: 60px; }
+.cover.has-photo { height: 148px; background: #0b0f14; }
+.cover.has-photo img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.detail-card .cover.has-photo { height: 220px; }
+.photo-credit, .project-video { margin: 0; font-size: 12px; color: var(--muted); }
+.detail-gallery { display: flex; gap: 8px; overflow-x: auto; padding: 8px 0 0; }
+.detail-gallery img { height: 72px; width: auto; border-radius: 8px; background: #0b0f14; }
+.stock-badge.showcase { background: #334155; color: #fff; }
 .cover-strip {
   display: grid;
   grid-template-columns: 1fr 1fr;

@@ -97,7 +97,7 @@ export function storefrontOffer(project, { commerce, prices } = {}) {
 
   const complexity = buildComplexity(project);
   const quoted = prices?.[project.id];
-  const quotedUsd = quoted?.sellable ? Number(quoted.price_1pc_usd) : NaN;
+  const quotedUsd = Number(quoted?.price_1pc_usd);
   const estimateUsd = Number.isFinite(quotedUsd) && quotedUsd > 0 ? Math.ceil(quotedUsd) : bucketPrice(complexity);
   const complexLead = complexity === "complex" || estimateUsd >= 149;
   const ship = complexLead ? "14–21d" : "10–14d";

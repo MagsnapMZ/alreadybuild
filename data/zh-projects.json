@@ -1170,5 +1170,13 @@
   "ab-miniware-ts101": {
     "name_zh": "MINIWARE TS101 USB-C 电烙铁套装",
     "tagline_zh": "旗舰 90W PD USB-C 智能电烙铁，OLED 屏，支持开源 IronOS 固件。"
+  },
+  "github-ren0x1-deskbuddy": {
+    "name_zh": "DeskBuddy 圆屏桌面助手",
+    "tagline_zh": "航班雷达、电脑状态、时钟。状态和音乐控制需要 Windows 配套软件。"
+  },
+  "github-keralots-animatedpixelclock": {
+    "name_zh": "AnimatedPixelClock 像素钟",
+    "tagline_zh": "ESP32-S3 驱动 128x64 RGB 点阵钟，展示收录。"
   }
 }

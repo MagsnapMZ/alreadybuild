@@ -260,6 +260,11 @@ export default function App() {
     if (sku.startsWith("custom:")) {
       const projectId = sku.slice(7);
       const project = data.projects.find((item) => item.id === projectId || item.ab_id === projectId);
+      if (project?.showcase) {
+        setShopView(false);
+        setDetail(project);
+        return;
+      }
       if (project) setOrderProject(project);
       return;
     }
@@ -509,6 +514,10 @@ export default function App() {
   }
 
   function orderCustomBuild(project: Project) {
+    if (project.showcase) {
+      openProjectDetail(project);
+      return;
+    }
     stopPandaSpeech();
     setDetail(null);
     setPandaSpeak(false);
@@ -1072,7 +1081,9 @@ export default function App() {
                   {reproLabel(detail.reproducibility_status)}
                 </span>
                 <span className="badge license">{licenseBadge(detail, t)}</span>
-                {storefrontOffer(detail, prices[detail.id]).kind !== "software" && (
+                {detail.showcase ? (
+                  <span className="stock-badge showcase">{t("showcase")}</span>
+                ) : storefrontOffer(detail, prices[detail.id]).kind !== "software" && (
                   <span className={`stock-badge ${storefrontOffer(detail, prices[detail.id]).kind}`}>
                     {storefrontOffer(detail, prices[detail.id]).kind === "in_stock" ? t("inStock") : t("customBuild")}
                   </span>
@@ -1098,6 +1109,21 @@ export default function App() {
               </div>
               <h2>{pt(detail).name}</h2>
               {pt(detail).name !== detail.name && <p className="zh orig-name">{detail.name}</p>}
+              {detail.image_credit && <p className="photo-credit">{detail.image_credit}</p>}
+              {(detail.images || []).length > 1 && (
+                <div className="detail-gallery">
+                  {(detail.images || []).map((src) => (
+                    <img key={src} src={src} alt={detail.image_credit || detail.name} />
+                  ))}
+                </div>
+              )}
+              {detail.video_url && (
+                <p className="project-video">
+                  <a href={detail.video_url} target="_blank" rel="noreferrer">
+                    Video
+                  </a>
+                </p>
+              )}
               <p className={`price-pill ${storefrontOffer(detail, prices[detail.id]).kind}`}>
                 {formatStorefrontPill(storefrontOffer(detail, prices[detail.id]), t)}
               </p>
@@ -1133,7 +1159,7 @@ export default function App() {
                 {detail.id === "github-griffotron-fliptrack" && (
                   <a href="/projects/fliptrack/?utm_source=index">{lang === "zh" ? "试试翻点屏" : "Try the display"}</a>
                 )}
-                {isHardwareProject(detail) && (
+                {isHardwareProject(detail) && !detail.showcase && (
                   <button className="ghost" type="button" onClick={() => setInquiry(detail)}>
                     {t("preorderCta")}
                   </button>

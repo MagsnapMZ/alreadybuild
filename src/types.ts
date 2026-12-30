@@ -15,6 +15,10 @@ export interface Project {
   ab_id: string;
   name: string;
   image?: string;
+  images?: string[];
+  image_credit?: string;
+  video_url?: string;
+  showcase?: boolean;
   name_zh?: string;
   tagline: string;
   tagline_zh: string;

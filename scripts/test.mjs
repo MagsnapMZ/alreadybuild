@@ -279,7 +279,9 @@ for (const id of leadIds) {
   assert(project, `catalog missing in-stock lead ${id}`);
   assert(project.ab_shop_sku, `${id} must remain a direct-buy shop project`);
 }
-assert(projects.length === 496, `expected 496 catalog projects, got ${projects.length}`);
+assert(projects.length === 498, `expected 498 catalog projects, got ${projects.length}`);
+assert(projects.some((project) => project.id === "github-ren0x1-deskbuddy"), "catalog missing DeskBuddy");
+assert(projects.some((project) => project.id === "github-keralots-animatedpixelclock" && project.showcase), "AnimatedPixelClock must be a showcase listing");
 const panda = await readFile(join(ROOT, "src", "TalkingPanda.tsx"), "utf8");
 assert(app.includes("TalkingPanda"), "project detail modal must mount the official talking panda");
 assert(app.includes("openProjectDetail"), "project cards must open the detail modal");
