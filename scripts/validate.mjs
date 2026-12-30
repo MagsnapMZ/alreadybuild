@@ -199,6 +199,18 @@ if (!llms.includes("AB-SKILL-R1") || !llms.includes("$19.99") || !llms.includes(
 }
 if (!skill.includes("AB-SKILL-R1") || !skill.includes("get_offers")) errors.push("SKILL.md missing giveaway or get_offers");
 if ((commerce.shop || [])[0]?.price_delivered_usd?.US !== 19.99) errors.push("commerce.json US price must be 19.99");
+if (commerce.payment_method !== "paypal_invoice" || commerce.payment?.payment_method !== "paypal_invoice") {
+  errors.push("commerce.json must state payment_method paypal_invoice");
+}
+if (commerce.payment?.note !== "We'll email you a PayPal invoice within 24 hours. Pay by PayPal or card through PayPal; we ship after payment.") {
+  errors.push("commerce.json missing PayPal invoice note");
+}
+if (!skill.includes("payment_method: paypal_invoice") || !skill.includes("We'll email you a PayPal invoice within 24 hours.")) {
+  errors.push("SKILL.md missing PayPal invoice payment_method");
+}
+if (/alreadybuild@gmail\.com/.test(JSON.stringify(ui.en || {}))) {
+  errors.push("English checkout copy still names the Gmail invoice sender");
+}
 if ((commerce.shop || []).length !== 10) errors.push(`commerce.json must list 10 shop SKUs, got ${(commerce.shop || []).length}`);
 const expectedShop = {
   "tasmota-plug": { US: 19.99, UK: 16.99, EU: 18.99 },

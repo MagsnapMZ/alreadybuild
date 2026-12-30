@@ -116,6 +116,12 @@ assert.equal(saved.status, 200);
 assert.equal(savedBody.ok, true);
 assert.equal(savedBody.amount_usd, 19.99);
 assert.equal(savedBody.payment.mode, "invoice");
+assert.equal(savedBody.payment_method, "paypal_invoice");
+assert.equal(savedBody.payment.payment_method, "paypal_invoice");
+assert.equal(
+  savedBody.message,
+  "We'll email you a PayPal invoice within 24 hours. Pay by PayPal or card through PayPal; we ship after payment.",
+);
 assert.match(savedBody.order_id, /^ABO-\d{6}$/);
 const record = JSON.parse([...store.entries()].find(([key]) => key.startsWith("order:2"))[1]);
 assert.equal(record.email, "buyer@example.com");
