@@ -42,7 +42,7 @@ async function interest(request, env) {
   const { id, source, creative, path, budget } = entry || {};
   if (typeof id !== "string" || !/^[a-f0-9]{8}-[a-f0-9]{4}-4[a-f0-9]{3}-[89ab][a-f0-9]{3}-[a-f0-9]{12}$/.test(id) ||
       Object.keys(entry).length !== 5 ||
-      !["youtube", "instagram", "tiktok", "index", "direct"].includes(source) ||
+      !["youtube", "facebook", "instagram", "tiktok", "index", "direct"].includes(source) ||
       !["ft01a", "ft01b", "none"].includes(creative) ||
       !["buy", "case", "build", "pass"].includes(path) ||
       !(path === "pass" ? budget === "0" : ["49", "99", "149", "199", "299", "more", "unsure"].includes(budget)))

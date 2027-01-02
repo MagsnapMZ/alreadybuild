@@ -1,3 +1,4 @@
+import { isReference } from "./reference.mjs";
 import { useEffect, useState } from "react";
 import type { TFunc } from "./i18n";
 
@@ -29,8 +30,12 @@ function storedVote(projectId: string): Tier | null {
   }
 }
 
-/** Price poll shown on every project detail page: 多少钱你愿意买，4档，投票看结果. */
-export default function PricePoll({ projectId, t }: { projectId: string; t: TFunc }) {
+type Props = { projectId: string; t: TFunc };
+export default function PricePoll(props: Props) {
+  return isReference(props.projectId) ? null : <Poll {...props} />;
+}
+
+function Poll({ projectId, t }: Props) {
   const [vote, setVote] = useState<Tier | null>(() => storedVote(projectId));
   const [counts, setCounts] = useState<Counts | null>(null);
   const [busy, setBusy] = useState(false);

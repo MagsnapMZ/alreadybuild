@@ -3,6 +3,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { defineConfig, type Plugin } from "vite";
 import react from "@vitejs/plugin-react";
+import { protectDiscovery } from "./scripts/discovery.mjs";
 import commerce from "./data/commerce.json";
 import projectsFile from "./data/projects.json";
 import { handleGapApi } from "./functions/_lib/gap-api.js";
@@ -100,7 +101,18 @@ function shopJsonLdPlugin(): Plugin {
 }
 
 export default defineConfig({
-  plugins: [react(), gapApiPlugin(), shopJsonLdPlugin()],
+  plugins: [
+    react(), gapApiPlugin(), shopJsonLdPlugin(),
+    {
+      name: "alreadybuild-discovery",
+      apply: "build",
+      enforce: "post",
+      writeBundle(output) {
+        if (!output.dir) throw new Error("Expected a static build directory");
+        protectDiscovery(output.dir);
+      },
+    },
+  ],
   appType: "spa",
   server: {
     host: "0.0.0.0",

@@ -35,6 +35,8 @@ assert.equal((await call('/api/price-votes?project=existing')).status,200);
 assert.equal((await call('/another',{}, {ASSETS:{fetch:()=>new Response("asset")}})).status,200);
 
 const html=readFileSync(new URL('../public/projects/fliptrack/index.html',import.meta.url),'utf8');
+assert.doesNotMatch(html, /data-inquiry|inquiry-widget|pre-order|\/shop\//i);
+assert.match(html, /extra \$100 design fee/);
 const script=html.split('<script>')[1].split('</script>')[0];
 const render = async (ctx,search) => {
   const nodes={};
@@ -66,4 +68,17 @@ assert.equal(saved.source,'youtube');
 assert.equal(saved.budget,'149');
 assert(!JSON.stringify(saved).includes('PANDA'));
 assert.equal(el('survey').hidden,true);
+const fb=await render(env,'?utm_source=facebook&utm_content=ft01a');
+fb('path').value='pass';
+fb('path').onchange();
+await fb('survey').onsubmit({preventDefault(){}});
+const skip=[...store.values()].at(-1);
+assert.deepEqual([skip.source,skip.creative,skip.path,skip.budget],['facebook','ft01a','pass','0']);
+const other=await render(env,'?utm_source=bogus&utm_content=bogus');
+other('path').value='buy';
+other('budget').value='unsure';
+await other('survey').onsubmit({preventDefault(){}});
+assert.deepEqual(Object.keys([...store.values()].at(-1)).sort(),['budget','creative','date','path','source']);
+assert.equal([...store.values()].at(-1).source,'direct');
+assert.equal([...store.values()].at(-1).creative,'none');
 console.log('Interest tests passed. Closed state, private choices, attribution, deduped retry, display and existing routes verified.');
