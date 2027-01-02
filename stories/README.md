@@ -1,5 +1,7 @@
 # Which build did you see? · 你看到的是哪一个？
 
+[**Six wheels. One reverse command. Which side gets it first?**](./rover-timing/README.md) Guess, reveal the answer, then try a second command. · [火星车倒车，程序先写左侧、右侧，还是同时？](./rover-timing/README.md) · AB-#00346
+
 **The robot stopped halfway across the kitchen. Its lights are still on.** Did the motor controller go quiet, or did two signals arrive in the wrong order?
 
 [**Pick a USB tool in two questions →**](./usb-tools/README.md)　USB–CAN or logic analyzer · AB-#00491 / AB-#00492
